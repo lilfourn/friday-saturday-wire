@@ -1,5 +1,66 @@
 [
   {
+    "id": "399ab8a182a720f7",
+    "title": "Tracking potential Texas transfer portal targets: Auburn LB Xavier Atkins addresses dismissal",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-xavier-atkins",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T20:02:02.000Z",
+    "snippet": "As the No. 5 Texas Longhorns prepare to face off against the Boise State Broncos in the first round of the College Football Playoff, the NCAA transfer portal…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2297972739.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "399ab8a182a720f7"
+  },
+  {
+    "id": "2f0db707aa6c0a58",
+    "title": "2 reasons Texas should glide past Boise State and 2 reasons to worry about the CFP 1st round",
+    "url": "https://hookemheadlines.com/2-reasons-texas-should-glide-past-boise-state-and-2-reasons-to-worry-about-cfp-1st-round",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T20:00:01.000Z",
+    "snippet": "The Texas Longhorns should be just fine against the Boise State Broncos, but nobody can afford to look past this College Football Playoff game quite yet.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2557,h_1438,x_0,y_509/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma4xxcpnj6j3d5pnr4.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "2f0db707aa6c0a58"
+  },
+  {
+    "id": "9d0c0b818ebd17c2",
+    "title": "The Chiefs could still go back to Harrison Butker if Justin Tucker fails",
+    "url": "https://sports.yahoo.com/nfl/articles/chiefs-could-still-back-harrison-193000813.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T19:30:00.000Z",
+    "snippet": "Kansas City’s options at kicker still include the man who was benched this season.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/f28764bd89913c376411ea81e19955a5.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Justin Tucker"
+    ],
+    "clusterId": "9d0c0b818ebd17c2"
+  },
+  {
     "id": "33595399ee4ca2e4",
     "title": "College Football Playoff Game: Boise State Broncos in Austin",
     "url": "https://austinhornsfan.com/college-football-playoff-game-boise-state-broncos-in-austin/",

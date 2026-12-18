@@ -428,6 +428,15 @@
     ],
     "summary": null
   },
+  "2f0db707aa6c0a58": {
+    "createdAt": "2026-12-18T20:12:35.285Z",
+    "inputHash": "eeb32d2db2c7cd56",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
+  },
   "2f40b03440e73240": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "228d947c05ef4432",
@@ -467,6 +476,15 @@
       "CBS Sports"
     ],
     "summary": "Texas hosts Boise State on Saturday in the first-round CFP showdown. Texas is looking for its second trip to the CFP quarterfinals in three years."
+  },
+  "399ab8a182a720f7": {
+    "createdAt": "2026-12-18T20:12:35.285Z",
+    "inputHash": "db496468b3863874",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas is tracking potential transfer portal targets as the Longhorns prepare for the College Football Playoff first round against Boise State. Auburn linebacker Xavier Atkins, dismissed in October, took responsibility for what he could have handled differently without giving specifics. He led Auburn last season with 84 tackles, 17.0 tackles for loss and 9.0 sacks, and is ranked the top linebacker in the portal."
   },
   "3a0a9e5ac4fdb911": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1325,6 +1343,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "9d0c0b818ebd17c2": {
+    "createdAt": "2026-12-18T20:12:35.285Z",
+    "inputHash": "668574e468107f93",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Kansas City signed Justin Tucker off the practice squad, putting Tucker and Harrison Butker on the 53-man roster. Tucker has handled kicking duties for the last two games. Special teams coordinator Dave Toub said the Chiefs cannot use both kickers on game day and plan to return to Butker if Tucker fails, with four regular-season games left."
   },
   "9f2cdf50258617a9": {
     "createdAt": "2026-12-18T17:47:21.824Z",
