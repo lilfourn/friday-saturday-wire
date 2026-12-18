@@ -661,6 +661,15 @@
     ],
     "summary": "Texas linebacker Rasheem Biles is among the finalists for the inaugural CFP Community Champion Award. The honor recognizes volunteer work supporting the education and development of K-12 students. Biles launched the Dr3am Foundation in September 2025 to support youth with mental and behavioral health challenges in Columbus and beyond, and he funded a $20,000 grant cycle for greater Austin families."
   },
+  "5055664256b86edf": {
+    "createdAt": "2026-12-18T19:09:50.107Z",
+    "inputHash": "f8b1c2183fe59370",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": null
+  },
   "519580e3f4197572": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "00377103b582f3f9",
@@ -1467,6 +1476,15 @@
       "TexasLonghorns.com"
     ],
     "summary": "Texas beat No. 16/15 Miami (Fla.) 85-80 in overtime on Saturday. Punch scored 20 points and grabbed a game-high 11 rebounds, while Freeman also posted 20 points."
+  },
+  "c0b1900fe856b252": {
+    "createdAt": "2026-12-18T19:09:50.107Z",
+    "inputHash": "c8b863c72f57be94",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
   },
   "c1c6db4650976ce6": {
     "createdAt": "2026-12-16T21:45:56.352Z",

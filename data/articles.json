@@ -1,5 +1,43 @@
 [
   {
+    "id": "5055664256b86edf",
+    "title": "2027 NCAA Tournament Bracketology: Texas rises to No. 1 seed, North Carolina squeaks in 76-team projection",
+    "url": "https://www.cbssports.com/college-basketball/news/bracketology-2027-ncaa-tournament-texas-no-1-seed-north-carolina-76-team-projection/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-basketball/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T18:51:06.000Z",
+    "snippet": "There is another shift among the No. 1 seeds in our latest Bracketology update",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/18/df20727d-db85-4644-9b1b-9c5713271acf/bracketology-texas.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "cbssports-cbb",
+    "clusterId": "5055664256b86edf"
+  },
+  {
+    "id": "c0b1900fe856b252",
+    "title": "How much impact players out of the 2027 transfer portal will cost your team",
+    "url": "https://on3.com/news/how-much-impact-players-out-of-the-2027-transfer-portal-will-cost-your-team/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T18:50:13.000Z",
+    "snippet": "This is premium content.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/18124623/Drake-Lindsey-Jackson-Cantwell-Xavier-Atkins-1.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "c0b1900fe856b252"
+  },
+  {
     "id": "7e4061697a010f6d",
     "title": "Texas Portal Watch: The Connections and Intel Behind Two Linebacker Names",
     "url": "https://on3.com/teams/texas-longhorns/news/texas-portal-watch-the-connections-and-intel-behind-two-linebacker-names/",
@@ -7097,9 +7135,8 @@
     "publishedAt": "2026-12-11T20:01:01.000Z",
     "snippet": "C.E. King punched its ticket to the state semifinals for a second straight season with a 50-10 rout of district rival Atascocita in the Region III final, the…",
     "image": {
-      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=980",
+      "width": 980
     },
     "topics": [
       "westlake"
