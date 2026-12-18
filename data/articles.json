@@ -100,7 +100,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Boise State"
     ],
@@ -336,7 +336,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "clusterId": "d7c834b8db5193cf"
   },
   {
@@ -502,7 +502,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Rasheem Biles",
       "Colin Simmons"
@@ -653,7 +653,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "clusterId": "1ca4ca18f31629b1"
   },
   {
@@ -800,7 +800,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Will Muschamp",
       "Boise State"
