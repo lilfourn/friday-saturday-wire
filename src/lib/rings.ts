@@ -2,7 +2,7 @@ import { TRACKED_PEOPLE } from "../config/people";
 import { WESTLAKE_COACHES } from "../config/westlake-schedule";
 import { TEXAS_TEAM, westlakeEntities } from "./entity-data";
 import { orderStream } from "./feed";
-import { type ImageSources, imageSources } from "./images";
+import { type ImageSources, imageSources, resizedImageUrl } from "./images";
 import { type PersonEntry, peopleDirectory } from "./people";
 import { type QuickCard, type QuickPage, quickCard, quickPages, quickUrls } from "./quick";
 import { rankClusters } from "./rank";
@@ -41,11 +41,15 @@ export interface StoryRing {
   label: string;
   title: string;
   image: ImageSources;
+  /** Opening Quick card photo, warmed on pointer/focus intent before navigation. */
+  hero?: ImageSources;
 }
 
 export interface StoryRings {
   /** Start of the stream's Quick deck. */
   deckHref: string;
+  /** Opening Quick card photo for the stream's deck, warmed on pointer/focus intent. */
+  deckHero?: ImageSources;
   total: number;
   rings: StoryRing[];
 }
@@ -132,15 +136,21 @@ export function storyRings(key: StreamKey): StoryRings | undefined {
 
     for (const deck of personDecks()) {
       if (key !== "all" && deck.person.topic !== key) continue;
-      const pictured = deck.page.cards.find((card) => card.article.image);
-      if (!pictured) continue;
+      const firstPictured = deck.page.cards.find((card) => card.article.image);
+      if (!firstPictured) continue;
+      // Prefer a CDN-resizable photo for the 64px ring avatar so an unresizable multi-megabyte
+      // image doesn't stall the strip when another recent story in the deck has a resizable one.
+      const avatarCard =
+        deck.page.cards.find((card) => card.article.image && resizedImageUrl(card.article.image.url, RINGS_CONFIG.size * 2)) ??
+        firstPictured;
       rings.push({
         kind: "person",
         id: deck.page.cards[0]!.id,
         href: personDeckUrl(deck.person.slug),
         label: deck.person.short,
         title: `${deck.person.name}: ${deck.page.total} ${deck.page.total === 1 ? "story" : "stories"}`,
-        image: imageSources(pictured.article.image!.url, RINGS_CONFIG.size),
+        image: imageSources(avatarCard.article.image!.url, RINGS_CONFIG.size),
+        ...(firstPictured.image ? { hero: firstPictured.image } : {}),
       });
       if (rings.length >= RINGS_CONFIG.max) break;
     }
@@ -160,11 +170,13 @@ export function storyRings(key: StreamKey): StoryRings | undefined {
           label,
           title: card.article.title,
           image: imageSources(url, RINGS_CONFIG.size),
+          ...(card.image ? { hero: card.image } : {}),
         });
         if (rings.length >= RINGS_CONFIG.minRings) break;
       }
     }
-    result = { deckHref, total: first.total, rings };
+    const deckHero = first.cards.find((c) => c.image)?.image;
+    result = { deckHref, ...(deckHero ? { deckHero } : {}), total: first.total, rings };
   }
   ringsCache.set(key, result);
   return result;

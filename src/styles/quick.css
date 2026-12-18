@@ -281,6 +281,9 @@ svg {
   content-visibility: auto;
   contain-intrinsic-size: 100svh;
 }
+.card[data-near] {
+  content-visibility: visible;
+}
 .card:focus {
   outline: none;
 }

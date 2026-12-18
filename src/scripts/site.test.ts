@@ -470,4 +470,58 @@ describe("site.js behavior", () => {
     expect(noIoEnv.lazyImg!.src).toBe("https://cdn.test/fallback.jpg");
     expect(noIoEnv.lazyImg!.dataset.src).toBeUndefined();
   });
+
+  it("warms a story ring's opening Quick photo once on pointer/focus intent in top.js", () => {
+    const topSrc = readFileSync(new URL("./top.js", import.meta.url), "utf8");
+    const nav = new MockEl("nav", {
+      classes: ["rings"],
+      dataset: { sizes: "(min-width: 1024px) 480px, 100vw" },
+    });
+    const ring = new MockEl("a", {
+      classes: ["ring"],
+      dataset: {
+        id: "c1",
+        w: "https://cdn.test/hero-1200.jpg",
+        ws: "https://cdn.test/hero-720.jpg 720w, https://cdn.test/hero-1200.jpg 1200w",
+      },
+    });
+    const label = new MockEl("span");
+    ring.append(label);
+    nav.append(ring);
+    const doc = {
+      querySelector: (s: string) => (s === ".rings" ? nav : null),
+      querySelectorAll: () => [],
+    };
+    const warmed: Array<{ src: string; srcset: string; sizes: string; referrerPolicy: string }> = [];
+    class MockImage {
+      src = "";
+      srcset = "";
+      sizes = "";
+      referrerPolicy = "";
+      constructor() {
+        warmed.push(this);
+      }
+    }
+    const localStorage = { getItem: () => JSON.stringify({ seen: ["c1"] }) };
+    new Function("document", "localStorage", "Image", topSrc)(doc, localStorage, MockImage);
+
+    expect(ring.dataset.seen).toBe("");
+    nav.dispatch("pointerdown", { target: label });
+    expect(warmed).toEqual([
+      {
+        src: "https://cdn.test/hero-1200.jpg",
+        srcset: "https://cdn.test/hero-720.jpg 720w, https://cdn.test/hero-1200.jpg 1200w",
+        sizes: "(min-width: 1024px) 480px, 100vw",
+        referrerPolicy: "no-referrer",
+      },
+    ]);
+    // Subsequent focusin on the same ring does not duplicate the warm fetch.
+    nav.dispatch("focusin", { target: ring });
+    expect(warmed).toHaveLength(1);
+    // Hover alone never warms (a mouse sweep would fetch every ring's photo).
+    const other = new MockEl("a", { classes: ["ring"], dataset: { id: "c2", w: "https://cdn.test/other.jpg" } });
+    nav.append(other);
+    nav.dispatch("pointerenter", { target: other });
+    expect(warmed).toHaveLength(1);
+  });
 });

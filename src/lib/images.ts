@@ -1,3 +1,11 @@
+/** Akamai Image Manager AVIF breakpoints live-verified on gsp-image-cdn.wmsports.io (2026-12-18). */
+const WMSPORTS_WIDTHS = [64, 128, 200, 256, 384, 640, 960, 1080, 1200, 1600] as const;
+
+function wmSportsWidth(width: number): number {
+  if (width <= 400 && width > 256) return 384;
+  return WMSPORTS_WIDTHS.find((w) => w >= width) ?? 1600;
+}
+
 /** WordPress hosts confirmed to run Photon/VIP query resizing (`?w=`). */
 const PHOTON_HOSTS = new Set(["www.kxan.com", "platform.burntorangenation.com"]);
 
@@ -144,9 +152,9 @@ export function resizedImageUrl(url: string, width: number): string | null {
     }
   }
 
-  // CBS Sports / 247Sports: ?width= serves resized WebP (5/5 live URLs verified).
+  // CBS Sports / 247Sports: ?width=&quality=75 serves resized WebP (5/5 live URLs verified, -31-38% bytes).
   if (host === "sportshub.cbsistatic.com" && path.startsWith("/i/")) {
-    return setRawParam(url, "width", String(width));
+    return setRawParam(setRawParam(url, "width", String(width)), "quality", "75");
   }
 
   // Arena / Tempest (CollegeFootballNews): /.image/<id>/<file> -> /.image/c_limit,w_<w>/<id>/<file>
@@ -155,21 +163,22 @@ export function resizedImageUrl(url: string, width: number): string | null {
     if (cfn) return `${parsed.origin}/.image/c_limit,w_${width}/${cfn[1]}`;
   }
 
-  // Bleacher Report / Warner Media Sports CDN: ?w=
+  // Bleacher Report / Warner Media Sports CDN: snap to Akamai Image Manager AVIF breakpoints
+  // (non-breakpoint widths fall back to legacy Image Server JPEG at 1-4s TTFB).
   if (host === "gsp-image-cdn.wmsports.io") {
-    return setRawParam(url, "w", String(width));
+    return setRawParam(url, "w", String(wmSportsWidth(width)));
   }
 
-  // ESPN Combiner: /combiner/i?img=...&w= (400 Bad Request above w=2000, live-checked 2026-12-17)
+  // ESPN Combiner: /combiner/i?img=...&w=&cquality=75 (400 Bad Request above w=2000, live-checked 2026-12-17)
   if (host === "a2.espncdn.com" && path === "/combiner/i" && parsed.searchParams.has("img")) {
-    return setRawParam(url, "w", String(Math.min(width, 2000)));
+    return setRawParam(setRawParam(url, "w", String(Math.min(width, 2000))), "cquality", "75");
   }
 
   return null;
 }
 
-/** Shared `sizes` for Quick full-screen cards (matches QuickLayout preload + QuickCard img). */
-export const QUICK_IMAGE_SIZES = "(min-width: 1024px) 600px, 100vw";
+/** Shared `sizes` for Quick full-screen cards (matches --col: 480px in quick.css, QuickLayout preload, and QuickCard img). */
+export const QUICK_IMAGE_SIZES = "(min-width: 1024px) 480px, 100vw";
 
 /** HTTP(S) origin of an image URL, for non-CORS `<link rel="preconnect">`. */
 export function imageOrigin(url: string): string | undefined {
@@ -202,20 +211,23 @@ export interface ImageSources {
 }
 
 /** `src` (and deduplicated `srcset` when resizable) for an image shown at up to `cssWidth` CSS pixels. */
-export function imageSources(url: string, cssWidth: number): ImageSources {
-  const single = resizedImageUrl(url, cssWidth * 2);
-  if (!single) return { src: url };
-  if (cssWidth <= 160) return { src: single };
+export function imageSources(url: string, cssWidth: number, customWidths?: readonly number[]): ImageSources {
   const widths =
-    cssWidth >= 600
-      ? [
-          Math.round((cssWidth * 2) / 3),
-          cssWidth,
-          Math.round((cssWidth * 4) / 3),
-          Math.round((cssWidth * 5) / 3),
-          cssWidth * 2,
-        ]
-      : [cssWidth, cssWidth * 2];
+    customWidths ??
+    (cssWidth <= 160
+      ? [cssWidth * 2]
+      : cssWidth >= 600
+        ? [
+            Math.round((cssWidth * 2) / 3),
+            cssWidth,
+            Math.round((cssWidth * 4) / 3),
+            Math.round((cssWidth * 5) / 3),
+            cssWidth * 2,
+          ]
+        : [cssWidth, cssWidth * 2]);
+  const single = resizedImageUrl(url, widths[widths.length - 1] ?? cssWidth * 2);
+  if (!single) return { src: url };
+  if (widths.length <= 1) return { src: single };
   const byUrl = new Map<string, number>();
   for (const w of widths) {
     const candidate = resizedImageUrl(url, w);

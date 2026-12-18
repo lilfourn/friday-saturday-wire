@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { resizedImageUrl } from "./images";
 import { quickPages } from "./quick";
 import { featuredPeople, personDecks, personDeckUrl, RINGS_CONFIG, ringLabel, storyRings } from "./rings";
 import { BUILD_TIME, STREAM_KEYS } from "./streams";
@@ -63,12 +64,22 @@ describe("storyRings", () => {
           expect(ring.href).toBe(personDeckUrl(slug));
           expect(ring.id).toBe(deck.page.cards[0]!.id);
           if (key !== "all") expect(deck.person.topic).toBe(key);
+          const firstPictured = deck.page.cards.find((c) => c.image);
+          expect(ring.hero).toEqual(firstPictured?.image);
+          // When any card in the person's deck has a resizable photo, the 64px ring picks a resizable one.
+          const resizable = deck.page.cards.find(
+            (c) => c.article.image && resizedImageUrl(c.article.image.url, RINGS_CONFIG.size * 2),
+          );
+          if (resizable) expect(ring.image.src).toBe(resizedImageUrl(resizable.article.image!.url, RINGS_CONFIG.size * 2));
         } else {
           seenStory = true;
           expect(ring.href).toBe(`${rings.deckHref}#s-${ring.id}`);
-          expect(page.cards.some((c) => c.id === ring.id)).toBe(true);
+          const match = page.cards.find((c) => c.id === ring.id);
+          expect(match).toBeDefined();
+          expect(ring.hero).toEqual(match?.image);
         }
       }
+      expect(rings.deckHero).toEqual(page.cards.find((c) => c.image)?.image);
     }
   });
 });

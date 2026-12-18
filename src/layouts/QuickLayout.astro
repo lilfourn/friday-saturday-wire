@@ -3,7 +3,7 @@ import "../styles/quick.css";
 import { SITE_NAME } from "../config/site";
 import { TOPICS } from "../config/topics";
 import QuickCard from "../components/QuickCard.astro";
-import { imageOrigin, QUICK_IMAGE_SIZES } from "../lib/images";
+import { preconnectOrigins, QUICK_IMAGE_SIZES } from "../lib/images";
 import { type QuickPage, quickUrls } from "../lib/quick";
 import { TOPIC_IDS } from "../lib/types";
 
@@ -24,8 +24,14 @@ const chips = [
 const fullFeed = page.key === "all" ? "/" : `/${TOPICS[page.key].slug}/`;
 const offset = page.cards[0]?.index ?? 0;
 const [wordStart, wordEnd] = SITE_NAME.split(" & ");
-const firstImg = page.cards[0]?.image;
-const firstOrigin = firstImg ? imageOrigin(firstImg.src) : undefined;
+const firstPictured = page.cards.find((c) => c.image);
+const firstImg = firstPictured?.image;
+const allOrigins = preconnectOrigins(
+  page.cards.map((c) => c.image?.src),
+  8,
+);
+const preconnects = allOrigins.slice(0, 3);
+const dnsPrefetches = allOrigins.slice(3);
 ---
 
 <!doctype html>
@@ -33,7 +39,8 @@ const firstOrigin = firstImg ? imageOrigin(firstImg.src) : undefined;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    {firstOrigin && <link rel="preconnect" href={firstOrigin} />}
+    {preconnects.map((href) => <link rel="preconnect" href={href} />)}
+    {dnsPrefetches.map((href) => <link rel="dns-prefetch" href={href} />)}
     {
       firstImg && (
         <link
@@ -87,7 +94,7 @@ const firstOrigin = firstImg ? imageOrigin(firstImg.src) : undefined;
     <p class="new" role="status" hidden><span><b></b> new since your last visit</span></p>
     <main class="reel" id="reel">
       <h1 class="vh">{title}</h1>
-      {page.cards.map((card, i) => <QuickCard card={card} total={page.total} first={i === 0} />)}
+      {page.cards.map((card) => <QuickCard card={card} total={page.total} first={card === firstPictured} />)}
       <section class="card end" id="end" aria-label="End of Quick" tabindex="-1">
         <div class="end-in">
           <div class="end-more" hidden={!page.next}>

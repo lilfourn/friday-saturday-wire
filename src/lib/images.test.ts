@@ -6,6 +6,7 @@ import {
   imageOrigin,
   imageSources,
   preconnectOrigins,
+  QUICK_IMAGE_SIZES,
   resizedImageUrl,
   withoutGenericImages,
 } from "./images";
@@ -99,13 +100,17 @@ describe("resizedImageUrl", () => {
     expect(resizedImageUrl(CBS_AUSTIN, 2400)).toBe(
       "https://cbsaustin.com/resources/media2/16x9/1920/1920/center/75/c7a21ab2-cfd4-4321-af9e-6218a41ad546.png",
     );
-    expect(resizedImageUrl(CBS_SPORTS, 400)).toBe(`${CBS_SPORTS}?width=400`);
+    expect(resizedImageUrl(CBS_SPORTS, 400)).toBe(`${CBS_SPORTS}?width=400&quality=75`);
     expect(resizedImageUrl(CFN, 400)).toBe(
       "https://collegefootballnews.com/.image/c_limit,w_400/NjE6MDAwMDAwMDAwMDQ5Nzk1/ncaa-football-texas-at-oklahoma.jpg",
     );
-    expect(resizedImageUrl(WMSPORTS, 400)).toBe(`${WMSPORTS}?w=400`);
-    expect(resizedImageUrl(ESPN, 400)).toBe(`${ESPN}&w=400`);
-    expect(resizedImageUrl(ESPN, 2400)).toBe(`${ESPN}&w=2000`);
+    expect(resizedImageUrl(WMSPORTS, 128)).toBe(`${WMSPORTS}?w=128`);
+    expect(resizedImageUrl(WMSPORTS, 400)).toBe(`${WMSPORTS}?w=384`);
+    expect(resizedImageUrl(WMSPORTS, 720)).toBe(`${WMSPORTS}?w=960`);
+    expect(resizedImageUrl(WMSPORTS, 1200)).toBe(`${WMSPORTS}?w=1200`);
+    expect(resizedImageUrl(WMSPORTS, 2400)).toBe(`${WMSPORTS}?w=1600`);
+    expect(resizedImageUrl(ESPN, 400)).toBe(`${ESPN}&w=400&cquality=75`);
+    expect(resizedImageUrl(ESPN, 2400)).toBe(`${ESPN}&w=2000&cquality=75`);
   });
 
   it("leaves non-Photon WordPress, raw S3, signed Substack, and other unverified hosts untouched", () => {
@@ -149,6 +154,19 @@ describe("imageSources", () => {
     expect(imageSources(BON, 720)).toEqual({
       src: `${BON_Q75}&w=1440`,
       srcset: `${BON_Q75}&w=480 480w, ${BON_Q75}&w=720 720w, ${BON_Q75}&w=960 960w, ${BON_Q75}&w=1200 1200w, ${BON_Q75}&w=1440 1440w`,
+    });
+  });
+
+  it("supports custom responsive widths (Quick 720/960/1200) and deduplicates snapped CDN widths", () => {
+    expect(QUICK_IMAGE_SIZES).toBe("(min-width: 1024px) 480px, 100vw");
+    expect(imageSources(BON, 1200, [720, 960, 1200])).toEqual({
+      src: `${BON_Q75}&w=1200`,
+      srcset: `${BON_Q75}&w=720 720w, ${BON_Q75}&w=960 960w, ${BON_Q75}&w=1200 1200w`,
+    });
+    // WMSports snaps both 720 and 960 to Akamai Image Manager's 960w AVIF tier (deduped).
+    expect(imageSources(WMSPORTS, 1200, [720, 960, 1200])).toEqual({
+      src: `${WMSPORTS}?w=1200`,
+      srcset: `${WMSPORTS}?w=960 960w, ${WMSPORTS}?w=1200 1200w`,
     });
   });
 

@@ -1,15 +1,18 @@
 ---
+import { QUICK_IMAGE_SIZES } from "../lib/images";
 import { type StoryRings } from "../lib/rings";
 
 type Props = StoryRings;
 
-const { deckHref, total, rings } = Astro.props;
+const { deckHref, deckHero, total, rings } = Astro.props;
+// First 6 rings sit in the initial horizontal viewport; later rings stay lazy so they don't compete.
+const EAGER_RINGS = 6;
 ---
 
-<nav class="rings" aria-label="Quick: top stories, one per screen">
+<nav class="rings" data-sizes={QUICK_IMAGE_SIZES} aria-label="Quick: top stories, one per screen">
   <ol>
     <li>
-      <a class="ring ring--deck" href={deckHref}>
+      <a class="ring ring--deck" href={deckHref} data-w={deckHero?.src} data-ws={deckHero?.srcset}>
         <span class="ring-c">
           <span class="ring-play">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13l10-6.5z"></path></svg>
@@ -19,17 +22,25 @@ const { deckHref, total, rings } = Astro.props;
       </a>
     </li>
     {
-      rings.map((ring) => (
+      rings.map((ring, i) => (
         <li>
-          <a class="ring" href={ring.href} data-id={ring.id} aria-label={ring.title}>
+          <a
+            class="ring"
+            href={ring.href}
+            data-id={ring.id}
+            data-w={ring.hero?.src}
+            data-ws={ring.hero?.srcset}
+            aria-label={ring.title}
+          >
             <span class="ring-c">
               <img
                 src={ring.image.src}
                 width="64"
                 height="64"
                 alt=""
+                loading={i < EAGER_RINGS ? undefined : "lazy"}
                 decoding="async"
-                fetchpriority="low"
+                fetchpriority={i < EAGER_RINGS ? undefined : "low"}
                 referrerpolicy="no-referrer"
               />
             </span>

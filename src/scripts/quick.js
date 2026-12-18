@@ -1,12 +1,13 @@
 // Quick mode: progressive enhancement for a CSS scroll-snap reel. Without this file the reel still
 // swipes and every page links to the next. This adds keys, the counter and progress bar, "new
-// since your last visit", intent-gated image warming, and loads the next page's cards before
-// the reader reaches the end. Scrolling uses the reel's CSS scroll-behavior, so quick.css handles
-// reduced motion.
+// since your last visit", post-LCP & intent-gated image warming with pre-decode, and loads the
+// next page's cards before the reader reaches the end. Scrolling uses the reel's CSS
+// scroll-behavior, so quick.css handles reduced motion.
 (() => {
   const d = document;
   const $ = (s, r = d) => r.querySelector(s);
   const $$ = (s, r = d) => [...r.querySelectorAll(s)];
+  const on = (t, e, f, o) => t.addEventListener?.(e, f, o);
   const reel = $("#reel");
   const end = $("#end");
   const count = $(".count b");
@@ -18,16 +19,20 @@
   const STORE = "fsw-quick";
   const KEEP = 600;
   // Load the next page once the reader is this many cards from the end card.
-  const AHEAD = 4;
+  const AHEAD = 6;
+  // Keep this many upcoming photo cards hydrated and decoded ahead of the reader.
+  const WARM = 4;
 
-  let state = { visit: 0, seen: [] };
+  let state = {};
   try {
-    const saved = JSON.parse(localStorage.getItem(STORE));
-    if (saved && Array.isArray(saved.seen)) state = saved;
+    state = JSON.parse(localStorage.getItem(STORE)) || {};
   } catch {}
-  const seen = new Set(state.seen);
+  const seen = new Set(Array.isArray(state.seen) ? state.seen : []);
   const lastVisit = +state.visit || 0;
+  // A speculative prerender (hover/touch on a ring) must not mark cards seen or move the visit
+  // time; write once the page is actually shown (the event fires once; addEventListener dedupes).
   const save = () => {
+    if (d.prerendering) return on(d, "prerenderingchange", save);
     try {
       localStorage.setItem(STORE, JSON.stringify({ visit: Date.now(), seen: [...seen].slice(-KEEP) }));
     } catch {}
@@ -46,35 +51,24 @@
   let fresh = 0;
   let warmed = 0;
   let savedOnce = 0;
+  let near = [];
   const jump = (c) => reel.scrollTo({ top: c.offsetTop, behavior: "instant" });
 
-  // A story is new when it changed after the last visit and this browser has not shown it.
-  const markNew = (list) => {
-    if (!lastVisit) return;
-    for (const c of list) {
-      if (c.dataset.id && !seen.has(c.dataset.id) && +c.dataset.t > lastVisit) {
-        c.dataset.new = "";
-        fresh++;
-      }
-    }
-  };
-  markNew(cards);
-  const start = Math.max(0, cards.findIndex((c) => c.dataset.new !== undefined));
-  if (fresh) {
-    $("b", chip).textContent = fresh;
-    chip.hidden = false;
-    if (start) jump(cards[start]);
-  }
-
-  // Hydrate deferred card images on demand (active card immediately; next 2 on interaction/advance).
+  // Hydrate deferred card images on demand: set fetchPriority before src/srcset so the browser
+  // queues at the right priority, then pre-decode off the main thread so swipes paint in 0ms.
   const hydrate = (c, prio) => {
     const m = c && $("img", c);
     if (!m) return;
-    for (const k of ["srcset", "src"]) if (m.dataset[k]) (m[k] = m.dataset[k]), delete m.dataset[k];
     if (prio) m.fetchPriority = prio;
+    const ds = m.dataset;
+    for (const k of ["srcset", "src"]) if (ds[k]) (m[k] = ds[k]), delete ds[k];
+    m.decode?.().catch(() => {});
+    return m;
   };
   const warm = (i) => {
-    for (const c of cards.slice(i + 1, i + 3)) hydrate(c, "low");
+    let n = 0;
+    for (let j = i + 1; j < cards.length && n < WARM; j++) if (hydrate(cards[j], n ? "low" : "high")) n++;
+    for (let j = i - 1; j >= 0; j--) if (hydrate(cards[j], "low")) break;
   };
   const unlock = () => {
     if (!warmed) {
@@ -83,11 +77,30 @@
     }
   };
 
+  // A story is new when it changed after the last visit and this browser has not shown it.
+  const markNew = (list) => {
+    if (!lastVisit) return;
+    for (const c of list) {
+      const ds = c.dataset;
+      if (ds.id && !seen.has(ds.id) && +ds.t > lastVisit) (ds.new = ""), fresh++;
+    }
+  };
+  markNew(cards);
+  const hashCard = location.hash.startsWith("#s-") ? d.getElementById(location.hash.slice(1)) : 0;
+  const start = Math.max(0, cards.findIndex((c) => c.dataset.new !== undefined));
+  if (hashCard) {
+    hydrate(hashCard, "high");
+  } else if (fresh) {
+    $("b", chip).textContent = fresh;
+    chip.hidden = false;
+    if (start) hydrate(cards[start], "high"), jump(cards[start]);
+  }
+
   function load() {
-    const url = next?.dataset.next;
-    if (loading || !url) return;
+    const nds = next?.dataset;
+    if (loading || !nds?.next) return;
     loading = 1;
-    fetch(url)
+    fetch(nds.next)
       .then((r) => (r.ok ? r.text() : Promise.reject(r.status)))
       .then((html) => {
         const list = $(".cards", new DOMParser().parseFromString(html, "text/html"));
@@ -102,14 +115,16 @@
         // After a layout change a snap container re-snaps to the card it was on (CSS Scroll Snap
         // "re-snapping"), which would keep the end card in view with the new cards above it.
         if (onEnd && added.length) jump(added[0]);
-        if (list.dataset.next) {
-          next.dataset.next = list.dataset.next;
-          next.href = list.dataset.page;
+        const lds = list.dataset;
+        if (lds.next) {
+          nds.next = lds.next;
+          next.href = lds.page;
         } else {
-          delete next.dataset.next;
+          delete nds.next;
           $(".end-more", end).hidden = true;
           $(".end-done", end).hidden = false;
         }
+        if (warmed && current >= 0) warm(current);
       })
       // The link on the end card still opens the next page; the next card shown tries again.
       .catch(() => {})
@@ -122,17 +137,25 @@
     if (current >= 0) warmed = 1;
     current = i;
     const card = cards[i];
+    const ds = card.dataset;
     // The end card counts the stories loaded so far: all of them once the deck is complete.
-    const n = card.dataset.i === undefined ? cards.length - 1 : +card.dataset.i + 1;
+    const n = ds.i === undefined ? cards.length - 1 : +ds.i + 1;
     count.textContent = n;
     bar.value = n;
     navs[0].disabled = !i;
     navs[1].disabled = i === cards.length - 1;
     if (i !== start) chip.hidden = true;
-    hydrate(card, "high");
+    for (const c of near) delete c.dataset.near;
+    near = cards.slice(Math.max(0, i - 1), i + 2);
+    for (const c of near) c.dataset.near = "";
+    const m = hydrate(card, "high");
     if (warmed) warm(i);
-    if (!savedOnce || (card.dataset.id && !seen.has(card.dataset.id))) {
-      if (card.dataset.id) seen.add(card.dataset.id);
+    // Never compete with the active card's LCP photo; once it loads (or if text-only), warm ahead.
+    // unlock() runs once, so the listeners need no { once }.
+    else if (!m || m.complete) unlock();
+    else for (const ev of ["load", "error"]) on(m, ev, unlock);
+    if (!savedOnce || (ds.id && !seen.has(ds.id))) {
+      if (ds.id) seen.add(ds.id);
       savedOnce = 1;
       save();
     }
@@ -155,7 +178,7 @@
     cards[want].focus({ preventScroll: true });
   }
 
-  d.addEventListener("keydown", (e) => {
+  on(d, "keydown", (e) => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
     const k = e.key;
     if (k === "Escape") location.href = $(".close").href;
@@ -165,7 +188,6 @@
     go(step);
   });
 
-  for (const t of ["touchstart", "wheel"]) reel.addEventListener(t, () => ((want = -1), unlock()), { passive: true });
-  for (const b of navs) b.addEventListener("click", () => go(+b.dataset.go));
-
+  for (const t of ["touchstart", "pointerdown", "wheel"]) on(reel, t, () => ((want = -1), unlock()), { passive: true });
+  for (const b of navs) on(b, "click", () => go(+b.dataset.go));
 })();

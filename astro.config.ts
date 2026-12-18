@@ -13,7 +13,12 @@ const EARLY_HINT_ROUTES: ReadonlyArray<[route: string, htmlRel: string]> = [
   ["/westlake/", "westlake/index.html"],
   ["/texas-athletics/", "texas-athletics/index.html"],
   ["/quick/", "quick/index.html"],
+  ["/quick/texas-football/", "quick/texas-football/index.html"],
+  ["/quick/westlake/", "quick/westlake/index.html"],
+  ["/quick/texas-athletics/", "quick/texas-athletics/index.html"],
 ];
+
+const MAX_PEOPLE_EARLY_HINTS = 40;
 
 const EARLY_HINTS_MARKER = "# Early Hints preconnect for lead image origins (auto-updated by astro build).";
 
@@ -78,14 +83,34 @@ function buildHeaders(): AstroIntegration {
           })
           .join("\n\n");
 
+        const earlyRoutes: Array<[route: string, htmlRel: string, maxLinks: number]> = EARLY_HINT_ROUTES.map(
+          ([route, htmlRel]) => [route, htmlRel, route.startsWith("/quick/") ? 2 : 1],
+        );
+        const peopleDir = join(root, "quick", "people");
+        if (existsSync(peopleDir)) {
+          const slugs = readdirSync(peopleDir, { withFileTypes: true })
+            .filter((e) => e.isDirectory())
+            .map((e) => e.name)
+            .sort()
+            .slice(0, MAX_PEOPLE_EARLY_HINTS);
+          for (const slug of slugs) {
+            earlyRoutes.push([`/quick/people/${slug}/`, `quick/people/${slug}/index.html`, 2]);
+          }
+        }
+
         const hintBlocks: string[] = [];
-        for (const [route, htmlRel] of EARLY_HINT_ROUTES) {
+        for (const [route, htmlRel, maxLinks] of earlyRoutes) {
           const htmlPath = join(root, htmlRel);
           if (!existsSync(htmlPath)) continue;
           const html = readFileSync(htmlPath, "utf8");
-          const preconnect = html.match(/<link\b[^>]*rel="preconnect"[^>]*href="(https:\/\/[^"]+)"/i)?.[1];
-          if (preconnect) {
-            hintBlocks.push(`${route}\n  Link: <${preconnect}>; rel=preconnect`);
+          const links: string[] = [];
+          for (const m of html.matchAll(/<link\b[^>]*rel="preconnect"[^>]*href="(https:\/\/[^"]+)"/gi)) {
+            const origin = m[1]!;
+            if (!links.includes(origin)) links.push(origin);
+            if (links.length >= maxLinks) break;
+          }
+          if (links.length) {
+            hintBlocks.push(`${route}\n${links.map((o) => `  Link: <${o}>; rel=preconnect`).join("\n")}`);
           }
         }
 

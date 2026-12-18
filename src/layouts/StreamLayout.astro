@@ -34,11 +34,21 @@ const preconnects =
         2,
       )
     : [];
+const preconnectSet = new Set(preconnects);
+const ringDnsPrefetches = rings
+  ? preconnectOrigins(
+      rings.rings.slice(0, 6).map((r) => r.image.src),
+      6,
+    )
+      .filter((origin) => !preconnectSet.has(origin))
+      .slice(0, 4)
+  : [];
 const leadSizes = "(min-width: 1280px) 430px, (min-width: 1024px) 66vw, (min-width: 600px) 720px, 100vw";
 ---
 
 <Base title={title} description={description} prev={page.prev} next={page.next} hasRail={hasRail}>
   {preconnects.map((href) => <link slot="head-early" rel="preconnect" href={href} />)}
+  {ringDnsPrefetches.map((href) => <link slot="head-early" rel="dns-prefetch" href={href} />)}
   {
     leadImage && (
       <link

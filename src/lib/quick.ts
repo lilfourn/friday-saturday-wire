@@ -15,8 +15,9 @@ export const QUICK_CONFIG = {
   /** A deck shows at least this many, older than staleAfterHours if it must (Westlake out of season). */
   minStories: 10,
   pageSize: 12,
-  /** Full-screen pictures: largest CSS width requested from publisher resizers. */
+  /** Full-screen pictures: responsive widths shared with stream lead images (eliminates 1600w-2400w fetches). */
   imageWidth: 1200,
+  imageWidths: [720, 960, 1200] as const,
 };
 
 export interface QuickCard {
@@ -89,7 +90,7 @@ const quickImageCache = new Map<string, ImageSources>();
 function quickImageSources(url: string): ImageSources {
   let cached = quickImageCache.get(url);
   if (!cached) {
-    cached = imageSources(url, QUICK_CONFIG.imageWidth);
+    cached = imageSources(url, QUICK_CONFIG.imageWidth, QUICK_CONFIG.imageWidths);
     if (quickImageCache.size >= 2048) quickImageCache.clear();
     quickImageCache.set(url, cached);
   }

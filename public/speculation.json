@@ -11,7 +11,8 @@
           "/quick/",
           "/quick/texas-football/",
           "/quick/westlake/",
-          "/quick/texas-athletics/"
+          "/quick/texas-athletics/",
+          "/quick/people/*"
         ]
       },
       "eagerness": "moderate"
