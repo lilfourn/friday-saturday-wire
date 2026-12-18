@@ -1079,6 +1079,15 @@
     ],
     "summary": null
   },
+  "71994bc829a9a5aa": {
+    "createdAt": "2026-12-18T22:36:47.252Z",
+    "inputHash": "c27970885ae3a428",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas and Boise State meet in the College Football Playoff on Saturday for the first time. Both beat Texas State during the 2026 regular season, but Texas won 59-7 while Boise State prevailed 46-45. Texas allowed 38 fewer points in its game, and the Longhorns have five victories over opponents in the final CFP Top 25."
+  },
   "7330f4af3610ba19": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "7ab63e9f85a1cdf0",

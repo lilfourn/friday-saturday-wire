@@ -1,5 +1,26 @@
 [
   {
+    "id": "71994bc829a9a5aa",
+    "title": "One Common Opponent Reveals Interesting Difference Between Texas And Boise State",
+    "url": "https://sports.yahoo.com/college-football/articles/one-common-opponent-reveals-interesting-221500210.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T22:15:00.000Z",
+    "snippet": "AUSTIN, Texas — Saturday’s College Football Playoff matchup between Texas and Boise State will mark the first meeting between the two programs.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/e6085f1b1a336a02c9b2628f77393df8.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "71994bc829a9a5aa"
+  },
+  {
     "id": "62ca22298b715540",
     "title": "Arch Manning Has a Chance to Silence His Critics in the College Football Playoff",
     "url": "https://www.si.com/college/texas/football/arch-manning-has-chance-to-silence-his-critics-in-college-football-playoff",
@@ -6089,7 +6110,7 @@
     "publishedAt": "2026-12-14T17:50:46.000Z",
     "snippet": "Join Bob Ballou, Vince Young and Urban Meyer at the Athletes First Tailgate in Austin",
     "image": {
-      "url": "https://cbsaustin.com/resources/media2/16x9/1920/986/center/90/701ce913-c71e-4787-953b-07cbcef6d4fb-tailgatedec18_social_1920x1080_event_nhtsapo.png"
+      "url": "https://cbsaustin.com/resources/media2/16x9/4030/986/0x104/90/f66b92e9-3ae3-47b7-9e1c-19843491ac69-IMG_0036.jpeg"
     },
     "topics": [],
     "feedId": "keye-sports",
