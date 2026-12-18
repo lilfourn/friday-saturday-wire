@@ -1,5 +1,49 @@
 [
   {
+    "id": "62ca22298b715540",
+    "title": "Arch Manning Has a Chance to Silence His Critics in the College Football Playoff",
+    "url": "https://www.si.com/college/texas/football/arch-manning-has-chance-to-silence-his-critics-in-college-football-playoff",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-18T22:00:01.000Z",
+    "snippet": "After a season filled with uneven performances and questions about his development, Arch Manning has an opportunity to change the conversation when the stakes…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7455,h_4193,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma5e6cskbed7ex5y8b.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning"
+    ],
+    "clusterId": "62ca22298b715540"
+  },
+  {
+    "id": "1b53913c506b963d",
+    "title": "Texas Star Faces One Of His Biggest Challenges Of Season Against Boise State",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-star-faces-one-biggest-213000493.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T21:30:00.000Z",
+    "snippet": "AUSTIN, Texas — While quarterback Arch Manning will understandably receive considerable attention Saturday, Texas edge rusher Colin Simmons could play an…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/855902444f943ff7881b1488012fedb8.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State",
+      "Arch Manning",
+      "Colin Simmons"
+    ],
+    "clusterId": "1b53913c506b963d"
+  },
+  {
     "id": "9e68a8e5a0cf0fd2",
     "title": "What Texas is trying to prove to itself in Las Vegas Players Era Showcase",
     "url": "https://on3.com/teams/texas-longhorns/news/what-texas-trying-to-prove-womens-basketball-players-era-showcase/",
@@ -15041,27 +15085,5 @@
     ],
     "feedId": "athletic-texas-football",
     "clusterId": "6feca0eef1899e68"
-  },
-  {
-    "id": "38b18f67715f9c51",
-    "title": "Steve Sarkisian Addresses QB Situation, What Went Wrong vs. Florida",
-    "url": "https://www.spreaker.com/episode/steve-sarkisian-addresses-qb-situation-what-went-wrong-vs-florida--75864786",
-    "source": "Longhorns Sports Zone",
-    "sourceHomepage": "https://www.iheart.com/podcast/124919598/",
-    "kind": "podcast",
-    "publishedAt": "2026-10-19T21:42:04.000Z",
-    "snippet": "Listen to Steve Sarkisian's weekly press conference Monday's at 11:30 AM on AM 1300 The Zone!",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6569a886c484a00037b3b8b505917367.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorns-sports-zone",
-    "entities": [
-      "Steve Sarkisian",
-      "Florida"
-    ],
-    "clusterId": "38b18f67715f9c51"
   }
 ]

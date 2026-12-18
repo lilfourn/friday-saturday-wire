@@ -229,6 +229,15 @@
     ],
     "summary": "Kevin Durant apologized to Houston Rockets fans and teammates after a difficult shooting night played a major role in Monday's loss to the New York Knicks."
   },
+  "1b53913c506b963d": {
+    "createdAt": "2026-12-18T22:09:40.435Z",
+    "inputHash": "d0ddf135c7a9ad07",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas edge rusher Colin Simmons could play a key role against Boise State, one of college football's more effective pass-protecting offenses, in Saturday's game. Simmons has 10.5 sacks and first-team All-SEC recognition, while the Broncos have allowed just 10 sacks and Maddux Madsen has thrown for 2,847 yards and 21 touchdowns. The winner advances to face Wake Forest in the Rose Bowl."
+  },
   "1b9e0aed12077174": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "d67f6658c491ab7e",
@@ -897,6 +906,15 @@
       "KVUE"
     ],
     "summary": "Arch Manning gave $100,000 to an Austin nonprofit supporting NICU families. The gift builds on his relationship with families and patients at St. David's HealthCare hospitals."
+  },
+  "62ca22298b715540": {
+    "createdAt": "2026-12-18T22:09:40.435Z",
+    "inputHash": "9e733548f2c77030",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
   },
   "632ff7ba6d8886bc": {
     "createdAt": "2026-12-18T17:47:21.824Z",
