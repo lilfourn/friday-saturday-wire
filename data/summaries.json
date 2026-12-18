@@ -35,6 +35,15 @@
     ],
     "summary": "Texas' offensive line faces personnel and protection problems before the College Football Playoff matchup next Saturday against Boise State. Trevor Goosby is rehabilitating a torn patella tendon, while Brandon Baker and Andre Cojoe are dealing with high ankle sprains. Georgia sacked Arch Manning three times, hit him four times and pressured him nine more times in the SEC Championship game."
   },
+  "0480a885ebe89382": {
+    "createdAt": "2026-12-18T21:37:45.855Z",
+    "inputHash": "8f8e9deccec1e544",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Torrey Stafford earned second-team All-America honors from the American Volleyball Coaches Association, her fourth consecutive All-America selection. The Texas outside hitter started all 27 matches this season and led the team with 443 kills and 23 service aces."
+  },
   "04f783a5359568fe": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "0bfe1a9bb0730cd3",
@@ -1398,6 +1407,15 @@
     ],
     "summary": "Kansas City signed Justin Tucker off the practice squad, putting Tucker and Harrison Butker on the 53-man roster. Tucker has handled kicking duties for the last two games. Special teams coordinator Dave Toub said the Chiefs cannot use both kickers on game day and plan to return to Butker if Tucker fails, with four regular-season games left."
   },
+  "9e68a8e5a0cf0fd2": {
+    "createdAt": "2026-12-18T21:37:45.855Z",
+    "inputHash": "7efaddfbc27d8fd7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "9f2cdf50258617a9": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "99761a0c587bfc7b",
@@ -1973,6 +1991,16 @@
       "EssentiallySports"
     ],
     "summary": "Arch Manning has not taken a 2026 playoff snap for Texas, but people are already arguing over where he will be drafted. ESPN's Jordan Rodgers gave his bluntest answer yet, and it is not the answer Texas fans want to hear."
+  },
+  "fec0166de1b26580": {
+    "createdAt": "2026-12-18T21:37:45.855Z",
+    "inputHash": "5346fe991a4cf482",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker",
+      "On Texas Football"
+    ],
+    "summary": null
   },
   "fecc661facc915fe": {
     "createdAt": "2026-12-18T17:47:21.824Z",
