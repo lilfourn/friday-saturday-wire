@@ -1,5 +1,45 @@
 [
   {
+    "id": "76b77137ceef4001",
+    "title": "Humidor: Pot Luck Dinner for Texas Longhorns Injury Intel, Recruiting, and Transfer Portal",
+    "url": "https://on3.com/teams/texas-longhorns/news/humidor-pot-luck-dinner-for-texas-longhorns-injury-intel-recruiting-and-transfer-portal/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T20:52:27.000Z",
+    "snippet": "Inside Texas is in the Christmas spirit as we're serving pot luck dinner with team intel, recruiting news, and latest from the NCAA Transfer Portal in Friday's…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/07215719/rsz_12026-09-20t014148z_864730709_mt1usatoday29867030_rtrmadp_3_ncaa-football-texas-san-antonio-at-texas.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "76b77137ceef4001"
+  },
+  {
+    "id": "8d1cdbf6a616c29b",
+    "title": "Texas Longhorns College Football Playoff tickets, current prices",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-college-football-playoff-204759090.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T20:47:59.000Z",
+    "snippet": "The Texas Longhorns will play in the College Football Playoff first round.",
+    "image": {
+      "url": "https://media.zenfs.com/en/longhorns_wire_usa_today_articles_557/0047d5a243fe81313863a3baf124381e.jpg",
+      "width": 4578,
+      "height": 3060
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "8d1cdbf6a616c29b"
+  },
+  {
     "id": "790795a95d3b751c",
     "title": "Steve Sarkisian Reveals Why Texas is Built For Another College Football Playoff Run",
     "url": "https://www.si.com/college/texas/football/steve-sarkisian-reveals-why-texas-is-built-for-another-college-football-playoff-run",
@@ -7334,8 +7374,9 @@
     "publishedAt": "2026-12-11T20:01:01.000Z",
     "snippet": "C.E. King punched its ticket to the state semifinals for a second straight season with a 50-10 rout of district rival Atascocita in the Region III final, the…",
     "image": {
-      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=980",
-      "width": 980
+      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1245&height=700&coordinates=0%2C104%2C0%2C104",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "westlake"
