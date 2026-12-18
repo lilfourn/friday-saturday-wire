@@ -329,6 +329,15 @@
     ],
     "summary": "Steve Sarkisian's previous playoff experience gives Texas a blueprint for handling the preparation and pressure of a College Football Playoffs run."
   },
+  "21dee9a7b90a216e": {
+    "createdAt": "2026-12-18T18:17:35.678Z",
+    "inputHash": "c2ede3ef46c52ae5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Featherduster"
+    ],
+    "summary": "The Chaps beat Dripping Springs 41-22 to win the Region IV Championship. They led only 21-14 at halftime."
+  },
   "229190011fac5b9a": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "b42a40ca128562ce",
@@ -1043,6 +1052,15 @@
     ],
     "summary": "Texas finished the regular season 10-2 but could not consistently move the ball in its SEC Championship game against Georgia. The Longhorns dropped to No. 5 in the CFP rankings, missing a bye and setting up a game against Boise State in Austin and a potential Rose Bowl matchup with Wake Forest."
   },
+  "7e4061697a010f6d": {
+    "createdAt": "2026-12-18T18:17:35.678Z",
+    "inputHash": "670f0dfcc5ed0f6d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "7f96e02cb7fb2d01": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "27f259fe5219c8f5",
@@ -1373,6 +1391,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Bleacher Report"
+    ],
+    "summary": null
+  },
+  "accf8cf9266247da": {
+    "createdAt": "2026-12-18T18:17:35.678Z",
+    "inputHash": "5ae86880d7ba791d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
     ],
     "summary": null
   },

@@ -1,5 +1,47 @@
 [
   {
+    "id": "7e4061697a010f6d",
+    "title": "Texas Portal Watch: The Connections and Intel Behind Two Linebacker Names",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-portal-watch-the-connections-and-intel-behind-two-linebacker-names/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T17:43:56.000Z",
+    "snippet": "As we’ve reported, the portal is rotating a little faster behind the scenes than it publicly appears.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/28090700/muschamp.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "7e4061697a010f6d"
+  },
+  {
+    "id": "accf8cf9266247da",
+    "title": "The Boise State Freshman Texas Can’t Afford to Lose Sight Of",
+    "url": "https://www.si.com/college/texas/football/the-boise-state-freshman-texas-cant-afford-to-lose-sight-of",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-18T17:30:00.000Z",
+    "snippet": "Rasean Jones’ production downfield could complicate how Will Muschamp accounts for one of college football’s most dangerous backfields.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4679,h_2631,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma3a2ss297pjx6ygw0.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Boise State",
+      "Will Muschamp"
+    ],
+    "clusterId": "accf8cf9266247da"
+  },
+  {
     "id": "6cb04dbf1fdcfeed",
     "title": "Texas falls to Georgia in final edition of SEC Championship",
     "url": "https://thedailytexan.com/2026/12/18/texas-falls-to-georgia-in-final-edition-of-sec-championship/",
@@ -14664,27 +14706,5 @@
       "Florida"
     ],
     "clusterId": "38b18f67715f9c51"
-  },
-  {
-    "id": "59a95f458d0018b0",
-    "title": "Arch Manning remains Longhorns' starter but Steve Sarkisian needs to see 'a better version'",
-    "url": "https://www.nytimes.com/athletic/7704737/2026/10/19/texas-longhorns-arch-manning-starter/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-19T17:35:47.000Z",
-    "snippet": "Steve Sarkisian: \"I need to see a better version of Arch Manning, like I need to see a better version of a lot of guys on our offensive.\"",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/19110755/2026-10-13T005612Z_560147965_MT1USATODAY30068882_RTRMADP_3_NCAA-FOOTBALL-TEXAS-AT-OKLAHOMA-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "59a95f458d0018b0"
   }
 ]
