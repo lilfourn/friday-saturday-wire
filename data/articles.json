@@ -1,5 +1,23 @@
 [
   {
+    "id": "548b388e5864139e",
+    "title": "Texas court denies NCAA's appeal in Thomas Castellanos College Football Playoff eligibility case",
+    "url": "https://www.cbssports.com/college-football/news/ncaa-appeals-court-thomas-castellanos-texas-techs-cfp-miami/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T23:10:55.000Z",
+    "snippet": "A Texas court quickly shut down the NCAA's latest effort to deny the Texas Tech QB's eligibility for the CFP",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/18/1e212de8-1501-45cd-b85a-202c91240702/texas-tech-courth-1.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "clusterId": "548b388e5864139e"
+  },
+  {
     "id": "71994bc829a9a5aa",
     "title": "One Common Opponent Reveals Interesting Difference Between Texas And Boise State",
     "url": "https://sports.yahoo.com/college-football/articles/one-common-opponent-reveals-interesting-221500210.html",
@@ -419,6 +437,24 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "7e4061697a010f6d"
+  },
+  {
+    "id": "dde209c0871abae3",
+    "title": "No. 3 Women’s Basketball preview: Players Era Showcase",
+    "url": "https://texaslonghorns.com/news/2026/12/18/womens-basketball-no-3-womens-basketball-preview-players-era-showcase",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
+    "kind": "article",
+    "publishedAt": "2026-12-18T17:40:00.000Z",
+    "snippet": "Longhorns return to Las Vegas for Players Era Showcase.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/17/Team_Women_s_Basketball_vs_Little_Rock_SAM166.JPG"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-wbball",
+    "clusterId": "dde209c0871abae3"
   },
   {
     "id": "accf8cf9266247da",
@@ -1664,7 +1700,7 @@
     "publishedAt": "2026-12-17T21:10:26.000Z",
     "snippet": "Find out how to watch the Boise State Broncos play the Texas Longhorns, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18161120/Jd2WJtw.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18181006/o6CEzQy.jpg"
     },
     "topics": [
       "texas-football"
@@ -6102,13 +6138,13 @@
   },
   {
     "id": "84a55cfb505e15f2",
-    "title": "Join Bob Ballou, Vince Young and Urban Meyer at the Athletes First Tailgate in Austin",
+    "title": "Join Bob Ballou, Vince Young, and Urban Meyer at the Athletes First Tailgate in Austin",
     "url": "https://cbsaustin.com/sports/the-stampede/join-bob-ballou-vince-young-and-urban-meyer-at-the-athletes-first-tailgate-in-austin",
     "source": "CBS Austin",
     "sourceHomepage": "https://cbsaustin.com/sports",
     "kind": "article",
     "publishedAt": "2026-12-14T17:50:46.000Z",
-    "snippet": "Join Bob Ballou, Vince Young and Urban Meyer at the Athletes First Tailgate in Austin",
+    "snippet": "Join Bob Ballou, Vince Young, and Urban Meyer at the Athletes First Tailgate in Austin",
     "image": {
       "url": "https://cbsaustin.com/resources/media2/16x9/4030/986/0x104/90/f66b92e9-3ae3-47b7-9e1c-19843491ac69-IMG_0036.jpeg"
     },
