@@ -1,0 +1,1108 @@
+/* Stream pages (/, /<topic>/, /page/N/): Next game, Quick entry, story cards, rail, and infinite scroll. */
+
+@media (hover: hover) {
+  .h a:hover,
+  .story:has(.thumb:hover) .h a,
+  .story--lead:has(.media a:hover) .h a,
+  .read-credit a:hover,
+  .rank a:hover b,
+  a.game:hover .game-m {
+    text-decoration-line: underline;
+    text-decoration-color: var(--brand);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+}
+
+/* Next game: a quiet ticker strip above the stream. */
+
+.game {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 11px var(--pad) 12px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.game-body {
+  display: block;
+  min-width: 0;
+}
+
+.game-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+}
+
+.game-k,
+.game-badge {
+  font: 700 11px/1.3 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.game-badge[hidden] {
+  display: none;
+}
+
+.game-badge:not([hidden]) + .game-k::before {
+  content: "·";
+  margin-right: 8px;
+}
+
+.game-badge {
+  color: var(--brand);
+}
+
+.game-m {
+  display: block;
+  margin: 3px 0 1px;
+  font: 700 17px/1.25 var(--serif);
+}
+
+.game-t {
+  display: block;
+  font: 400 13px/1.35 var(--sans);
+  color: var(--muted);
+}
+
+.game-cta {
+  display: none;
+}
+
+.chev {
+  width: 8px;
+  height: 8px;
+  margin-right: 4px;
+  border-top: 1.5px solid var(--muted);
+  border-right: 1.5px solid var(--muted);
+  transform: rotate(45deg);
+  transition: transform 160ms var(--ease-out);
+}
+
+@media (hover: hover) {
+  a.game:hover .chev {
+    transform: translateX(3px) rotate(45deg);
+  }
+}
+
+/* Game-day banner: within two days of a game the strip turns into a dark banner with a countdown. */
+
+.game--day {
+  grid-template-columns: 1fr auto;
+  padding: 14px var(--pad) 15px;
+  border-bottom: 0;
+  background: var(--banner-bg);
+  color: var(--banner-ink);
+}
+
+.game--day .game-k {
+  color: var(--banner-muted);
+}
+
+.game--day .game-badge {
+  color: var(--brand-on-dark);
+}
+
+.game--day .game-m {
+  margin: 6px 0 3px;
+  font-size: 23px;
+  line-height: 1.1;
+  letter-spacing: -0.012em;
+}
+
+.game--day .game-t {
+  color: var(--banner-muted);
+}
+
+.game--day .chev {
+  border-color: var(--banner-muted);
+}
+
+.game-cd {
+  display: flex;
+  gap: 16px;
+  margin-top: 11px;
+}
+
+.cd-part {
+  display: grid;
+}
+
+.cd-n {
+  font: 700 21px/1 var(--serif);
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-u {
+  margin-top: 4px;
+  font: 600 9.5px/1 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--banner-muted);
+}
+
+/* Story rings: open Quick at the top of the deck or at one story. */
+
+.rings {
+  border-bottom: 1px solid var(--rule);
+}
+
+.rings ol {
+  display: flex;
+  gap: 14px;
+  padding: 12px var(--pad) 10px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--pad);
+  scrollbar-width: none;
+}
+
+.rings ol::-webkit-scrollbar {
+  display: none;
+}
+
+.rings li {
+  flex: none;
+  scroll-snap-align: start;
+}
+
+.ring {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  width: 68px;
+}
+
+.ring-c {
+  display: block;
+  width: 68px;
+  height: 68px;
+  padding: 3px;
+  border: 2px solid var(--brand);
+  border-radius: 50%;
+  transition: border-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-out);
+}
+
+.ring[data-seen] .ring-c {
+  border-color: var(--rule-2);
+}
+
+.ring-c img,
+.ring-play {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--surface);
+}
+
+.ring-play {
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.ring-play svg {
+  width: 22px;
+  height: 22px;
+  margin-left: 3px;
+  fill: currentColor;
+  stroke: none;
+}
+
+.ring-l {
+  max-width: 100%;
+  overflow: hidden;
+  font: 500 11.5px/1.2 var(--sans);
+  color: var(--ink-2);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ring--deck .ring-l {
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.ring:active .ring-c {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) {
+  .ring:hover .ring-c {
+    border-color: var(--ink);
+  }
+}
+
+.ring:focus-visible {
+  outline: none;
+}
+
+.ring:focus-visible .ring-c {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.rings li[hidden] {
+  display: none;
+}
+
+/* "Most covered" sits in the desktop rail only: on phones the ranked stream already leads with it. */
+.most {
+  display: none;
+}
+
+/* Stories. The thumbnail floats so an opened 30-sec read runs full width below it; the kicker,
+   headline and snippet are their own formatting contexts, so they keep to the text column. */
+
+.stream > li {
+  border-bottom: 1px solid var(--rule);
+}
+
+.stream > li:not(:first-child) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 126px;
+}
+
+.story {
+  position: relative;
+  display: flow-root;
+  padding: 15px var(--pad);
+}
+
+.story:has(.h:target)::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--accent);
+  pointer-events: none;
+}
+
+.story:has(.h:target)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--mark-bg);
+  pointer-events: none;
+  animation: target-flash 1.8s var(--ease-out) both;
+}
+
+@keyframes target-flash {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.thumb {
+  float: right;
+  width: 96px;
+  aspect-ratio: 1;
+  margin: 2px 0 4px 14px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.thumb img,
+.media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 320ms var(--ease-out), opacity var(--dur-med) var(--ease-out);
+}
+
+.thumb img[data-img="pending"] {
+  opacity: 0;
+}
+
+.thumb img[data-img="loaded"] {
+  opacity: 1;
+}
+
+.thumb[data-broken],
+.media[data-broken] {
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+}
+
+.thumb[data-broken] img,
+.media[data-broken] img {
+  display: none;
+}
+
+.media[data-broken] a {
+  position: absolute;
+  inset: 0;
+}
+
+.thumb[data-broken]::after,
+.media[data-broken]::after {
+  content: "F&S";
+  font: italic 700 18px/1 var(--serif);
+  letter-spacing: -0.02em;
+  color: var(--rule-2);
+  pointer-events: none;
+}
+
+.media[data-broken]::after {
+  font-size: 32px;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .story:has(.thumb:hover, .h a:hover) .thumb img {
+    transform: scale(1.045);
+  }
+
+  .story--lead:has(.media a:hover, .h a:hover) .media img {
+    transform: scale(1.03);
+  }
+}
+
+.k {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 6px;
+  font: 700 11px/1.2 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.k-ico {
+  width: 12px;
+  height: 12px;
+  flex: none;
+  stroke-width: 1.75;
+  color: currentColor;
+}
+
+.h {
+  display: flow-root;
+  font: 700 18px/1.25 var(--serif);
+  letter-spacing: -0.008em;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+.h a:visited {
+  color: var(--visited);
+}
+
+.dek {
+  display: none;
+}
+
+.meta {
+  margin-top: 8px;
+  font: 400 12.5px/1.35 var(--sans);
+  color: var(--muted);
+}
+
+.byline {
+  margin-right: 12px;
+}
+
+.src {
+  font-weight: 500;
+  color: var(--ink-2);
+}
+
+.byline time::before {
+  content: "·";
+  margin: 0 5px 0 1px;
+}
+
+/* The toggle sits in the meta line; its content box breaks onto the lines below. Browsers that
+   ignore display: contents on <details> put the toggle on its own line instead. */
+.read {
+  display: contents;
+}
+
+.read summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 26px;
+  padding: 0;
+  list-style: none;
+  font: 600 12.5px/1 var(--sans);
+  color: var(--ink-2);
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    border-color var(--dur-fast) ease,
+    background-color var(--dur-fast) ease,
+    color var(--dur-fast) ease;
+}
+
+@media (hover: hover) {
+  .read summary:hover {
+    color: var(--ink);
+  }
+}
+
+.read[open] summary {
+  color: var(--ink);
+}
+
+.read summary::-webkit-details-marker {
+  display: none;
+}
+
+.read summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform var(--dur-med) var(--ease-out), border-color var(--dur-fast) ease;
+}
+
+.read[open] summary::after {
+  transform: translateY(1px) rotate(225deg);
+}
+
+@supports (interpolate-size: allow-keywords) {
+  .read::details-content {
+    display: flow-root;
+    overflow: clip;
+    block-size: 0;
+    opacity: 0;
+    transition:
+      block-size 240ms var(--ease-out),
+      opacity 180ms ease,
+      content-visibility 240ms allow-discrete;
+  }
+
+  .read[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+  }
+}
+
+@supports not (interpolate-size: allow-keywords) {
+  .read[open] .read-body {
+    animation: read-fade 200ms var(--ease-out) both;
+  }
+}
+
+@keyframes read-fade {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.read-body {
+  margin-top: 10px;
+  padding: 2px 0 2px 14px;
+  border-left: 2px solid var(--rule-2);
+}
+
+.read-text {
+  font: 400 15.5px/1.5 var(--serif);
+  color: var(--ink);
+}
+
+.read-credit {
+  margin-top: 9px;
+  padding-top: 8px;
+  border-top: 1px solid var(--rule);
+  font: italic 400 12px/1.4 var(--sans);
+  color: var(--muted);
+}
+
+.read-credit a {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.also {
+  display: none;
+  margin-top: 6px;
+  font: 400 12.5px/1.4 var(--sans);
+  color: var(--muted);
+}
+
+.also a {
+  color: var(--ink-2);
+}
+
+.also a + a::before {
+  content: ", ";
+  color: var(--muted);
+}
+
+@media (hover: hover) {
+  .also a:hover {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+}
+
+.also-more {
+  font-variant-numeric: tabular-nums;
+}
+
+.story--lead {
+  padding: 0 0 18px;
+}
+
+.story--lead .story-text {
+  padding: 14px var(--pad) 0;
+}
+
+.media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.media a {
+  display: block;
+  height: 100%;
+}
+
+.story--lead .h {
+  font-size: 27px;
+  line-height: 1.12;
+  letter-spacing: -0.016em;
+  text-wrap: balance;
+}
+
+.story--lead .dek {
+  display: block;
+  margin-top: 8px;
+  font: 400 16px/1.42 var(--serif);
+  color: var(--ink-2);
+}
+
+.story--lead .meta {
+  margin-top: 9px;
+}
+
+.empty {
+  padding: 16px var(--pad);
+  color: var(--muted);
+}
+
+/* End of the stream: infinite.js inserts .stream-end after the list and hides rel="next". */
+
+.stream-end {
+  --row: 126px;
+  --tw: 96px;
+  --tx: var(--pad);
+  padding: 0 0 8px;
+}
+
+.stream-skel {
+  position: relative;
+  display: none;
+  height: 100vh;
+  overflow: hidden;
+  contain: strict;
+  background-image:
+    linear-gradient(var(--skel) 0 10px, transparent 0), linear-gradient(var(--skel) 0 16px, transparent 0),
+    linear-gradient(var(--skel) 0 16px, transparent 0), linear-gradient(var(--skel) 0 10px, transparent 0),
+    linear-gradient(var(--skel) 0 var(--tw), transparent 0), linear-gradient(transparent calc(var(--row) - 1px), var(--rule) 0);
+  background-repeat: repeat-y;
+  background-size:
+    28% var(--row),
+    calc(100% - var(--tw) - 2 * var(--tx) - 20px) var(--row),
+    52% var(--row),
+    36% var(--row),
+    var(--tw) var(--row),
+    100% var(--row);
+  background-position:
+    var(--tx) 18px,
+    var(--tx) 38px,
+    var(--tx) 62px,
+    var(--tx) 92px,
+    right var(--tx) top 16px,
+    0 0;
+}
+
+.stream-skel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 25%, var(--shimmer) 50%, transparent 75%);
+  transform: translateX(-100%);
+  animation: shimmer 1.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.stream-end[data-state="loading"] .stream-skel {
+  display: block;
+}
+
+.stream-end p {
+  min-height: 18px;
+  padding: 14px var(--pad) 0;
+  font: 500 13px/1.4 var(--sans);
+  color: var(--muted);
+  text-align: center;
+}
+
+.stream-end p:empty {
+  display: none;
+}
+
+.stream-end[data-state="error"] p {
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+
+.stream-end[data-state="done"]:has(p:not(:empty)) {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 18px var(--pad);
+}
+
+.stream-end[data-state="done"]:has(p:not(:empty))::before {
+  content: "";
+  position: absolute;
+  left: var(--pad);
+  right: var(--pad);
+  top: 50%;
+  height: 1px;
+  background: var(--rule-2);
+}
+
+.stream-end[data-state="done"] p:not(:empty) {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 12px;
+  background: var(--bg);
+  font: 600 12.5px/1.3 var(--sans);
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.stream-end[data-state="done"] p:not(:empty)::before {
+  content: "◆";
+  color: var(--accent);
+  font-size: 9px;
+  line-height: 1;
+}
+
+/* While pages still load on their own, new stories land above the end block. Layout-shift scoring
+   counts any visible box that moves, so the block is a hidden spacer (keeping the footer a screen
+   away), the skeleton filling it only appears and disappears, and the status text is a 1px live
+   region fixed to the viewport, still read by screen readers. */
+.stream-end[data-state="idle"],
+.stream-end[data-state="loading"] {
+  min-height: 100vh;
+  visibility: hidden;
+}
+
+.stream-end[data-state="loading"] .stream-skel {
+  visibility: visible;
+}
+
+.stream-end[data-state="idle"] p,
+.stream-end[data-state="loading"] p {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  visibility: visible;
+}
+
+.stream-end button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 2 * var(--pad));
+  min-height: 48px;
+  margin: 10px var(--pad) 0;
+  border: 1.5px solid var(--accent);
+  border-radius: 2px;
+  background: var(--bg);
+  color: var(--accent-ink);
+  font: 650 15px var(--sans);
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) ease,
+    border-color var(--dur-fast) ease,
+    color var(--dur-fast) ease,
+    transform var(--dur-fast) var(--ease-out);
+}
+
+@media (hover: hover) {
+  .stream-end button:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+    text-decoration: none;
+  }
+}
+
+.stream-end button:active {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--on-accent);
+  transform: scale(0.99);
+}
+
+.pager {
+  display: flex;
+  gap: 12px;
+  padding: 0 var(--pad);
+}
+
+.pager .more {
+  flex: 1;
+  width: auto;
+  margin: 10px 0 0;
+}
+
+.pager[hidden],
+.stream-end button[hidden] {
+  display: none;
+}
+
+/* Tablet */
+
+@media (min-width: 600px) {
+  .stream > li:not(:first-child) {
+    contain-intrinsic-size: auto 146px;
+  }
+
+  .story {
+    padding: 18px var(--pad);
+  }
+
+  .story--lead {
+    padding: 0 0 18px;
+  }
+
+  .thumb {
+    width: 168px;
+    aspect-ratio: 4 / 3;
+    margin-left: 20px;
+  }
+
+  .h {
+    font-size: 20px;
+  }
+
+  .also {
+    display: block;
+  }
+
+  .dek {
+    display: -webkit-box;
+    margin-top: 6px;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    font: 400 15px/1.42 var(--serif);
+    color: var(--muted);
+  }
+
+  .stream-end {
+    --tw: 168px;
+    --row: 146px;
+  }
+}
+
+/* Desktop: 12-column grid, stream in 8, rail in 4 */
+
+@media (min-width: 1024px) {
+  .page--rail {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 24px;
+    align-items: start;
+    max-width: 1200px;
+    padding: 0 24px;
+  }
+
+  .page--rail main {
+    grid-column: 1 / span 8;
+    grid-row: 1;
+  }
+
+  .rail {
+    grid-column: 9 / span 4;
+    grid-row: 1;
+    padding-top: 28px;
+  }
+
+  .game {
+    grid-template-columns: 1fr;
+    padding: 12px 0 16px;
+    border-top: 2px solid var(--strong);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .rings {
+    margin-bottom: 28px;
+  }
+
+  .rings ol {
+    padding: 20px 0 16px;
+  }
+
+  .game--day {
+    padding: 16px 18px 18px;
+    border-top: 0;
+    border-bottom: 0;
+  }
+
+  .game--day .game-cta {
+    color: var(--banner-ink);
+  }
+
+  .game-cta {
+    display: inline-block;
+    margin-top: 8px;
+    font: 600 12.5px/1 var(--sans);
+    color: var(--ink-2);
+  }
+
+  @media (hover: hover) {
+    a.game:hover .game-cta {
+      text-decoration: underline;
+      text-decoration-color: var(--accent);
+      text-underline-offset: 3px;
+    }
+  }
+
+  .chev {
+    display: none;
+  }
+
+  .most {
+    display: block;
+  }
+
+  .game + .most {
+    margin-top: 28px;
+  }
+
+  .rail-h {
+    padding-top: 10px;
+    border-top: 2px solid var(--strong);
+    font: 700 12px/1 var(--sans);
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
+  .rank {
+    margin-top: 6px;
+    counter-reset: rank;
+  }
+
+  .rank li {
+    border-bottom: 1px solid var(--rule);
+    counter-increment: rank;
+  }
+
+  .rank a {
+    position: relative;
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    padding: 12px 0 12px 8px;
+    margin-left: -8px;
+  }
+
+  .rank a::before {
+    content: counter(rank);
+    font: 700 22px/1 var(--serif);
+    font-variant-numeric: tabular-nums;
+    color: var(--rule-2);
+  }
+
+  .rank a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: var(--accent);
+    transform-origin: top;
+    transform: scaleY(0);
+    transition: transform 180ms var(--ease-out);
+  }
+
+  .rank-body {
+    display: block;
+    transition: transform 160ms var(--ease-out);
+  }
+
+  @media (hover: hover) {
+    .rank a:hover::after {
+      transform: scaleY(1);
+    }
+
+    .rank a:hover .rank-body {
+      transform: translateX(3px);
+    }
+  }
+
+  .rank b {
+    display: block;
+    font: 700 16px/1.25 var(--serif);
+  }
+
+  .rank b + span {
+    display: block;
+    margin-top: 4px;
+    font: 500 12.5px/1.3 var(--sans);
+    color: var(--muted);
+  }
+
+  .rank-outlets {
+    font-weight: 600;
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stream > li:not(:first-child) {
+    contain-intrinsic-size: auto 190px;
+  }
+
+  .story {
+    padding: 20px 0;
+  }
+
+  .story:has(.h:target)::before {
+    left: -10px;
+  }
+
+  .story:has(.h:target)::after {
+    left: -10px;
+    right: -10px;
+  }
+
+  .story--lead {
+    padding: 0 0 20px;
+  }
+
+  .thumb {
+    width: 200px;
+    margin-left: 24px;
+  }
+
+  .stream-end {
+    --tw: 200px;
+    --row: 190px;
+    --tx: 0px;
+  }
+
+  .story--lead .story-text {
+    padding: 16px 0 0;
+  }
+
+  .story--lead:not(:has(.media)) .story-text {
+    padding-top: 0;
+  }
+
+  .story--lead .h {
+    max-width: 30ch;
+    font-size: 32px;
+    line-height: 1.1;
+  }
+
+  .story--lead .dek {
+    max-width: 62ch;
+  }
+
+  .story--group .h {
+    font-size: 24px;
+  }
+
+  .stream-end button {
+    width: auto;
+    margin: 16px 0 0;
+    padding: 0 28px;
+  }
+
+  .pager .more {
+    flex: none;
+  }
+
+  .stream-end p {
+    padding: 16px 0 0;
+    text-align: left;
+  }
+
+  .stream-end[data-state="done"] p {
+    padding: 0 12px;
+  }
+}
+
+/* The rail follows the stream only when it fits on screen. */
+@media (min-width: 1024px) and (min-height: 860px) {
+  .rail {
+    position: sticky;
+    top: calc(var(--bar-h) + 24px);
+  }
+}
+
+@media (min-width: 1280px) {
+  .story--lead:has(.media) {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  .story--lead:has(.media) .story-text {
+    padding: 0;
+  }
+
+  .story--lead:has(.media) .h {
+    font-size: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stream-skel::after,
+  .story:has(.h:target)::after {
+    display: none;
+  }
+
+  .thumb img[data-img="pending"] {
+    opacity: 1;
+  }
+}
+
+@media (scripting: none) {
+  .thumb img[data-src] {
+    display: none;
+  }
+}

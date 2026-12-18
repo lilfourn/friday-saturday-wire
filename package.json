@@ -1,0 +1,41 @@
+{
+  "name": "friday-saturday-wire",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "ingest": "tsx scripts/ingest.ts",
+    "summarize": "tsx --env-file-if-exists=.env.local scripts/summarize.ts",
+    "build:js": "node -e \"console.log('Client scripts are bundled and content-hashed by astro build.')\"",
+    "build": "astro build && pagefind --site dist && node -e \"const fs=require('fs');for(const f of ['pagefind-ui.js','pagefind-ui.css','pagefind-modular-ui.js','pagefind-modular-ui.css','pagefind-component-ui.js','pagefind-component-ui.css','pagefind-highlight.js'])fs.rmSync('dist/pagefind/'+f,{force:true})\"",
+    "refresh": "npm run ingest && npm run summarize && npm run build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^5.18.2",
+    "fast-xml-parser": "^5.12.1",
+    "parse5": "^8.1.1",
+    "robots-parser": "3.0.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^22.20.8",
+    "esbuild": "0.27.7",
+    "fast-check": "^4.11.0",
+    "pagefind": "^1.6.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.175.0"
+  },
+  "overrides": {
+    "@astrojs/language-server": "2.16.16"
+  }
+}

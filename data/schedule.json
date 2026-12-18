@@ -1,0 +1,143 @@
+[
+  {
+    "date": "2026-09-05",
+    "time": "2:30 p.m. CT",
+    "kickoff": "2026-09-05T19:30:00.000Z",
+    "opponent": "Texas State",
+    "location": "H",
+    "venue": "Austin, Texas",
+    "result": "W 59-7",
+    "tv": "ESPN"
+  },
+  {
+    "date": "2026-09-12",
+    "time": "6:30 p.m. CT",
+    "kickoff": "2026-09-12T23:30:00.000Z",
+    "opponent": "Ohio State",
+    "location": "H",
+    "venue": "Austin, Texas",
+    "result": "W 24-23",
+    "tv": "ABC"
+  },
+  {
+    "date": "2026-09-19",
+    "time": "7 p.m. CT",
+    "kickoff": "2026-09-20T00:00:00.000Z",
+    "opponent": "UTSA",
+    "location": "H",
+    "venue": "Austin, Texas",
+    "result": "W 30-6",
+    "tv": "SEC Network+"
+  },
+  {
+    "date": "2026-09-26",
+    "time": "11 a.m. CT",
+    "kickoff": "2026-09-26T16:00:00.000Z",
+    "opponent": "Tennessee",
+    "location": "A",
+    "venue": "Knoxville, Tenn.",
+    "result": "W 20-17",
+    "tv": "ABC"
+  },
+  {
+    "date": "2026-10-10",
+    "time": "2:30 p.m. CT",
+    "kickoff": "2026-10-10T19:30:00.000Z",
+    "opponent": "Oklahoma",
+    "location": "N",
+    "venue": "Dallas, Texas",
+    "result": "L 24-27",
+    "tv": "ABC"
+  },
+  {
+    "date": "2026-10-17",
+    "time": "11 a.m. CT",
+    "kickoff": "2026-10-17T16:00:00.000Z",
+    "opponent": "Florida",
+    "location": "H",
+    "venue": "Austin, Texas",
+    "result": "L 24-27",
+    "tv": "ABC"
+  },
+  {
+    "date": "2026-10-24",
+    "time": "6:30 p.m. CT",
+    "kickoff": "2026-10-24T23:30:00.000Z",
+    "opponent": "Ole Miss",
+    "location": "H",
+    "venue": "Austin, Texas",
+    "result": "W 34-27",
+    "tv": "ABC"
+  },
+  {
+    "date": "2026-10-31",
+    "time": "6:30 p.m. CT",
+    "kickoff": "2026-10-31T23:30:00.000Z",
+    "opponent": "Mississippi State",
+    "location": "H",
+    "venue": "Austin, Texas",
+    "result": "W 31-3",
+    "tv": "ESPN"
+  },
+  {
+    "date": "2026-11-07",
+    "time": "11 a.m. CT",
+    "kickoff": "2026-11-07T17:00:00.000Z",
+    "opponent": "Missouri",
+    "location": "A",
+    "venue": "Columbia, Mo.",
+    "result": "W 34-20",
+    "tv": "ESPN"
+  },
+  {
+    "date": "2026-11-14",
+    "time": "6:30 p.m. CT",
+    "kickoff": "2026-11-15T00:30:00.000Z",
+    "opponent": "LSU",
+    "location": "A",
+    "venue": "Baton Rouge, La.",
+    "result": "W 22-21",
+    "tv": "ABC"
+  },
+  {
+    "date": "2026-11-21",
+    "time": "2:30 p.m. CT",
+    "kickoff": "2026-11-21T20:30:00.000Z",
+    "opponent": "Arkansas",
+    "location": "H",
+    "venue": "Austin, Texas",
+    "result": "W 45-3",
+    "tv": "ESPN"
+  },
+  {
+    "date": "2026-11-27",
+    "time": "6:30 p.m. CT",
+    "kickoff": "2026-11-28T00:30:00.000Z",
+    "opponent": "Texas A&M",
+    "location": "A",
+    "venue": "College Station, Texas",
+    "result": "W 16-6",
+    "tv": "ABC"
+  },
+  {
+    "date": "2026-12-05",
+    "time": "3 p.m. CT",
+    "kickoff": "2026-12-05T21:00:00.000Z",
+    "opponent": "Georgia",
+    "location": "N",
+    "venue": "Atlanta, Ga.",
+    "result": "L 17-34",
+    "tv": "ABC",
+    "event": "SEC Championship"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "2:30 p.m. CT",
+    "kickoff": "2026-12-19T20:30:00.000Z",
+    "opponent": "Boise State",
+    "location": "H",
+    "venue": "Austin, Texas",
+    "tv": "TNT/HBO Max",
+    "event": "CFP First Round"
+  }
+]

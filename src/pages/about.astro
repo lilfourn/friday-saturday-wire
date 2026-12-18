@@ -1,0 +1,109 @@
+---
+import { FEEDS } from "../config/feeds";
+import { DISCLAIMER, SITE_NAME } from "../config/site";
+import Base from "../layouts/Base.astro";
+import "../styles/prose.css";
+
+// Deduplicate publishers by name, preserving priority order (first appearance) and upgrading only
+// when a later feed carries the site's root homepage or a strict parent path prefix of the first.
+const normHref = (href: string) => {
+  const u = new URL(href);
+  const path = u.pathname.replace(/\/+$/, "");
+  return { origin: u.origin, path, pathLen: path.length };
+};
+const sourceMap = new Map<string, { name: string; homepage: string; origin: string; path: string; pathLen: number }>();
+for (const feed of FEEDS) {
+  const next = normHref(feed.homepage);
+  const existing = sourceMap.get(feed.name);
+  if (!existing) {
+    sourceMap.set(feed.name, { name: feed.name, homepage: feed.homepage, ...next });
+  } else {
+    const isRoot = next.pathLen === 0 && existing.pathLen > 0;
+    const isParentPrefix =
+      next.origin === existing.origin &&
+      next.pathLen < existing.pathLen &&
+      (next.pathLen === 0 || existing.path.startsWith(`${next.path}/`));
+    if (isRoot || isParentPrefix) {
+      existing.homepage = feed.homepage;
+      existing.origin = next.origin;
+      existing.path = next.path;
+      existing.pathLen = next.pathLen;
+    }
+  }
+}
+const sources = [...sourceMap.values()];
+---
+
+<Base title="About" description={`What ${SITE_NAME} is, how headlines are chosen, and terms of use.`}>
+  <div class="prose">
+    <p class="prose-kicker">Colophon &amp; policy</p>
+    <h1>About</h1>
+    <p>
+      {SITE_NAME} is an independent, non-commercial fan site. It puts the latest news about Texas Longhorns football and
+      Westlake High School (Austin, Texas) football on one fast page, with a section for other Longhorns sports.
+    </p>
+    <nav class="prose-jump" aria-label="On this page">
+      <a href="#policy">How it works</a>
+      <a href="#sources">Sources</a>
+      <a href="#terms">Terms</a>
+      <a href="#minors">Minors</a>
+    </nav>
+
+    <h2 id="policy">How it works</h2>
+    <ul>
+      <li>
+        Every 30 minutes we read public RSS and Atom feeds from the publishers listed below, plus the news sitemaps of
+        publishers whose terms allow automated access. We follow each site's robots.txt and wait between requests.
+      </li>
+      <li>
+        For each story we show the headline exactly as the publisher wrote it, the publisher's name, the time and about
+        one sentence from the feed's own description. The headline links to the full story on the publisher's site.
+      </li>
+      <li>
+        Thumbnails come from the publisher's own feed or link-preview image. They load straight from the publisher's
+        server and link to the story. We don't copy, store or re-host images, and we skip generic logos and stock art.
+      </li>
+      <li>We never copy full article text.</li>
+      <li>
+        A "30-sec read" is a short summary written by an AI model (Claude Haiku, via OpenRouter) using only the headline
+        and description the publisher put in its own feed, plus other outlets' headlines on the same story. It can
+        contain errors. The full story is always one tap away on the publisher's site.
+      </li>
+      <li>No ads, analytics, accounts or comments. The site makes no money.</li>
+    </ul>
+
+    <h2 id="sources">Sources ({sources.length} publishers)</h2>
+    <ul class="source-grid">
+      {
+        sources.map((source) => (
+          <li>
+            <a href={source.homepage} rel="noopener">
+              {source.name}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2 id="terms">Terms of use</h2>
+    <ul>
+      <li>Headlines, excerpts and images belong to their publishers. Trademarks belong to their owners.</li>
+      <li>
+        The site is provided as is. We don't verify the reporting we link to and may get things wrong. Linked sites are
+        run by others; their terms and privacy policies apply there.
+      </li>
+      <li>You're welcome to link to any page here.</li>
+    </ul>
+
+    <h2 id="minors">Student-athletes and minors</h2>
+    <p>Most Westlake players are minors, so we hold these rules:</p>
+    <ul>
+      <li>We only link to reporting a publisher has already published.</li>
+      <li>We don't link stories about named Westlake student-athletes that involve crime, discipline or medical details.</li>
+      <li>There are no comments, accounts or user submissions.</li>
+    </ul>
+
+    <h2 id="affiliation">Not affiliated</h2>
+    <p>{DISCLAIMER}</p>
+  </div>
+</Base>

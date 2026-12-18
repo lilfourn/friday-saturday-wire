@@ -1,0 +1,28 @@
+{
+  "prerender": [
+    {
+      "where": {
+        "href_matches": [
+          "/",
+          "/texas-football/",
+          "/westlake/",
+          "/texas-athletics/",
+          "/search/",
+          "/quick/",
+          "/quick/texas-football/",
+          "/quick/westlake/",
+          "/quick/texas-athletics/"
+        ]
+      },
+      "eagerness": "moderate"
+    }
+  ],
+  "prefetch": [
+    {
+      "where": {
+        "href_matches": ["/about/", "/privacy/"]
+      },
+      "eagerness": "moderate"
+    }
+  ]
+}

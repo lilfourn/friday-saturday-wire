@@ -1,0 +1,35 @@
+---
+import type { StreamItem } from "../lib/feed";
+import { storyLabel } from "../lib/labels";
+import type { StreamKey } from "../lib/streams";
+import Story from "./Story.astro";
+
+interface Props {
+  items: StreamItem[];
+  stream: StreamKey;
+  /** Give the first item the lead layout and load the first three images eagerly. */
+  leadFirst?: boolean;
+  /** Emit Pagefind ignore attributes on indexed topic pages only. */
+  indexed?: boolean;
+  /** Use tight-margin IO hydration (+ <noscript> fallback) for off-screen thumbs on full pages. */
+  deferThumbs?: boolean;
+}
+
+const { items, stream, leadFirst = false, indexed = false, deferThumbs = false } = Astro.props;
+---
+
+{
+  items.map((item, i) => (
+    <li class="stream-item" data-id={item.cluster.id}>
+      <Story
+        article={item.article}
+        lead={leadFirst && i === 0}
+        eager={leadFirst && i < 2}
+        deferThumb={deferThumbs}
+        indexed={indexed}
+        label={storyLabel(item.article, stream)}
+        also={item.also}
+      />
+    </li>
+  ))
+}

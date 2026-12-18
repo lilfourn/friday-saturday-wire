@@ -1,0 +1,59 @@
+---
+import { TIME_ZONE } from "../config/site";
+import { countdownParts, formatGameDate } from "../lib/dates";
+import { BUILD_TIME, type UpcomingGame } from "../lib/streams";
+
+type Props = UpcomingGame;
+
+const { team, game, href } = Astro.props;
+const PLACE = { H: "Home", A: "Away", N: "Neutral site" } as const;
+const details = [
+  formatGameDate(game.date),
+  game.time,
+  game.tv?.replaceAll("/", ", "),
+  game.venue?.split(",")[0] ?? PLACE[game.location],
+].filter(Boolean);
+const Tag = href ? "a" : "div";
+
+const todayIso = new Intl.DateTimeFormat("en-CA", { timeZone: TIME_ZONE }).format(BUILD_TIME);
+const diffDays = Math.round((Date.parse(`${game.date}T00:00:00Z`) - Date.parse(`${todayIso}T00:00:00Z`)) / 86_400_000);
+const badgeKind = diffDays === 0 ? "today" : diffDays === 1 ? "tomorrow" : diffDays > 1 ? "upcoming" : undefined;
+const badgeText =
+  diffDays === 0 ? "Game day" : diffDays === 1 ? "Tomorrow" : diffDays > 1 ? `In ${diffDays} days` : undefined;
+// Within two days of a game the strip becomes the game-day banner with a countdown to kickoff.
+const GAME_DAY_WITHIN = 2;
+const gameDay = diffDays >= 0 && diffDays <= GAME_DAY_WITHIN;
+const kickoffMs = game.kickoff ? Date.parse(game.kickoff) : Number.NaN;
+const countdown = gameDay && kickoffMs > BUILD_TIME.getTime() ? countdownParts(kickoffMs - BUILD_TIME.getTime()) : undefined;
+---
+
+<Tag class:list={["game", { "game--day": gameDay }]} href={href} rel={href ? "noopener" : undefined}>
+  <span class="game-body">
+    <span class="game-head">
+      {
+        badgeKind && (
+          <span class="game-badge" data-game-date={game.date} data-badge-kind={badgeKind}>
+            {badgeText}
+          </span>
+        )
+      }
+      <span class="game-k">{game.event ?? "Next game"}</span>
+    </span>
+    <span class="game-m">{team} {game.location === "A" ? "at" : "vs."} {game.opponent}</span>
+    <time class="game-t" datetime={game.kickoff ?? game.date}>{details.join(" · ")}</time>
+    {
+      countdown && (
+        <span class="game-cd" data-kickoff={game.kickoff} role="timer" aria-label="Time until kickoff">
+          {countdown.map(([n, unit]) => (
+            <span class="cd-part">
+              <b class="cd-n">{n}</b>
+              <span class="cd-u">{unit}</span>
+            </span>
+          ))}
+        </span>
+      )
+    }
+    {href && <span class="game-cta" aria-hidden="true">Schedule &rarr;</span>}
+  </span>
+  {href && <span class="chev" aria-hidden="true" />}
+</Tag>

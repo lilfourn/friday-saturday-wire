@@ -1,0 +1,19 @@
+---
+import type { GetStaticPaths } from "astro";
+import { TOPICS } from "../config/topics";
+import StreamLayout from "../layouts/StreamLayout.astro";
+import { streamPages } from "../lib/streams";
+import { TOPIC_IDS, type TopicId } from "../lib/types";
+
+export const getStaticPaths = (() =>
+  TOPIC_IDS.map((id) => ({ params: { topic: TOPICS[id].slug }, props: { id } }))) satisfies GetStaticPaths;
+
+interface Props {
+  id: TopicId;
+}
+
+const topic = TOPICS[Astro.props.id];
+const page = streamPages(Astro.props.id)[0]!;
+---
+
+<StreamLayout page={page} heading={topic.title} title={topic.title} description={topic.description} />

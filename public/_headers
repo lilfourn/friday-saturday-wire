@@ -1,0 +1,88 @@
+/*
+  Cache-Control: public, max-age=60, s-maxage=300, stale-while-revalidate=1800
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'sha256-0oGSNUsArs0thf9bWnkDavd9vIELhcnmD/F06B3gyoU=' 'sha256-Y2FcFCYnu93LVJa0d5Wbv1LciFz26f4NwiuGkF0fHYY='; img-src 'self' https: data:; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Speculation-Rules: "/speculation.json"
+
+/quick/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'sha256-NSalfwsTLLr+XNRuO1nwZgTBthm2nojvmW3PFJWBNVc='; img-src 'self' https: data:; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+
+/_astro/*
+  ! Cache-Control
+  ! Content-Security-Policy
+  ! Speculation-Rules
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Security-Policy: default-src 'self'
+
+/feed/*
+  ! Cache-Control
+  ! Speculation-Rules
+  Cache-Control: public, max-age=60, s-maxage=300, stale-while-revalidate=1800
+  X-Robots-Tag: noindex, nofollow
+
+/rss.xml
+  ! Cache-Control
+  ! Speculation-Rules
+  Cache-Control: public, max-age=300, stale-while-revalidate=1800
+
+/favicon.svg
+  ! Cache-Control
+  ! Content-Security-Policy
+  ! Speculation-Rules
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+  Content-Security-Policy: default-src 'self'
+
+/speculation.json
+  ! Cache-Control
+  ! Content-Security-Policy
+  ! Speculation-Rules
+  Content-Type: application/speculationrules+json
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+  Content-Security-Policy: default-src 'none'
+
+# Pagefind compiles WebAssembly on the search page and in its runtime under /pagefind/.
+# Nowhere else.
+/search/
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'sha256-WTUUFjqHm2pLcqjdrjmRWK6fyb3M1ayLFqx4BWGnCw4='; img-src 'self' https: data:; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+
+/pagefind/*
+  ! Cache-Control
+  ! Speculation-Rules
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' https: data:; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+
+/pagefind/pagefind-entry.json
+  ! Cache-Control
+  Cache-Control: public, max-age=300, stale-while-revalidate=1800
+
+/pagefind/index/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/pagefind/fragment/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/pagefind/filter/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+# Early Hints preconnect for lead image origins (auto-updated by astro build).
+/
+  Link: <https://images2.minutemediacdn.com>; rel=preconnect
+
+/texas-football/
+  Link: <https://images2.minutemediacdn.com>; rel=preconnect
+
+/westlake/
+  Link: <https://static-media.fox.com>; rel=preconnect
+
+/texas-athletics/
+  Link: <https://images.sidearmdev.com>; rel=preconnect
+
+/quick/
+  Link: <https://images2.minutemediacdn.com>; rel=preconnect

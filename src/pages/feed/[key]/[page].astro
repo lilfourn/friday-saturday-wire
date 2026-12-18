@@ -1,0 +1,20 @@
+---
+import type { GetStaticPaths } from "astro";
+import StreamItems from "../../../components/StreamItems.astro";
+import { STREAM_KEYS, slugFor, streamPages } from "../../../lib/streams";
+
+// Page n (n >= 2) of a stream as a bare list for public/infinite.js, which appends the items and
+// takes the next fragment URL from this list's data-next. Page 1 is in the page HTML.
+export const getStaticPaths = (() =>
+  STREAM_KEYS.flatMap((key) =>
+    streamPages(key)
+      .slice(1)
+      .map((page) => ({ params: { key: slugFor(key) ?? "all", page: String(page.number) }, props: { page } })),
+  )) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+---
+
+<ol class="stream" data-next={page.nextFragment}>
+  <StreamItems items={page.items} stream={page.key} />
+</ol>

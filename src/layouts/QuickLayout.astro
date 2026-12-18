@@ -1,0 +1,127 @@
+---
+import "../styles/quick.css";
+import { SITE_NAME } from "../config/site";
+import { TOPICS } from "../config/topics";
+import QuickCard from "../components/QuickCard.astro";
+import { imageOrigin, QUICK_IMAGE_SIZES } from "../lib/images";
+import { type QuickPage, quickUrls } from "../lib/quick";
+import { TOPIC_IDS } from "../lib/types";
+
+interface Props {
+  page: QuickPage;
+  title: string;
+  description: string;
+  /** A person's deck (from their ring): their name replaces the section tabs, and it isn't indexed. */
+  person?: { name: string; role: string };
+}
+
+const { page, title, description, person } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const chips = [
+  { key: "all" as const, label: "All" },
+  ...TOPIC_IDS.map((id) => ({ key: id, label: TOPICS[id].label })),
+].map((chip) => ({ ...chip, href: quickUrls(chip.key, 1).page, current: chip.key === page.key }));
+const fullFeed = page.key === "all" ? "/" : `/${TOPICS[page.key].slug}/`;
+const offset = page.cards[0]?.index ?? 0;
+const [wordStart, wordEnd] = SITE_NAME.split(" & ");
+const firstImg = page.cards[0]?.image;
+const firstOrigin = firstImg ? imageOrigin(firstImg.src) : undefined;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    {firstOrigin && <link rel="preconnect" href={firstOrigin} />}
+    {
+      firstImg && (
+        <link
+          rel="preload"
+          as="image"
+          href={firstImg.srcset ? undefined : firstImg.src}
+          imagesrcset={firstImg.srcset}
+          imagesizes={firstImg.srcset ? QUICK_IMAGE_SIZES : undefined}
+          fetchpriority="high"
+          referrerpolicy="no-referrer"
+        />
+      )
+    }
+    <title>{`${title} | ${SITE_NAME}`}</title>
+    <meta name="description" content={description} />
+    {page.number > 1 || person ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {page.next && <link rel="next" href={page.next.page} />}
+    <script>
+      import "../scripts/quick.js";
+    </script>
+  </head>
+  <body>
+    <header class="top">
+      <progress class="prog" max={page.total} value={offset + 1} aria-hidden="true"></progress>
+      <div class="top-row">
+        <a class="close" href={fullFeed} aria-label="Close Quick and go to the full feed">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+        </a>
+        <p class="mark">{wordEnd ? <>{`${wordStart} `}<i>&amp;</i>{` ${wordEnd}`}</> : SITE_NAME}</p>
+        <p class="count" aria-hidden="true"><b>{offset + 1}</b> / {page.total}</p>
+      </div>
+      {
+        person ? (
+          <p class="who">
+            <b>{person.name}</b> <span>{person.role}</span>
+          </p>
+        ) : (
+          <nav class="chips" aria-label="Topics">
+            {chips.map((chip) => <a href={chip.href} aria-current={chip.current ? "page" : undefined}>{chip.label}</a>)}
+          </nav>
+        )
+      }
+    </header>
+    <p class="new" role="status" hidden><span><b></b> new since your last visit</span></p>
+    <main class="reel" id="reel">
+      <h1 class="vh">{title}</h1>
+      {page.cards.map((card, i) => <QuickCard card={card} total={page.total} first={i === 0} />)}
+      <section class="card end" id="end" aria-label="End of Quick" tabindex="-1">
+        <div class="end-in">
+          <div class="end-more" hidden={!page.next}>
+            <p class="k">Quick · {page.total} stories</p>
+            <h2 class="end-h">Keep going?</h2>
+            <p class="end-p">Stories {offset + page.cards.length + 1} to {page.total} are next.</p>
+            {page.next && <a class="cta" href={page.next.page} data-next={page.next.fragment}>Next stories</a>}
+          </div>
+          <div class="end-done" hidden={!!page.next}>
+            <p class="k">Quick · {page.total} stories</p>
+            <h2 class="end-h">You’re caught up.</h2>
+            <p class="end-p">The full feed has everything, by topic.</p>
+            <a class="cta" href={fullFeed}>Back to the full feed</a>
+          </div>
+          <p class="fine">
+            Headlines and images belong to their publishers; every story links to the original. 30-sec reads are AI
+            summaries and may contain errors.
+          </p>
+        </div>
+      </section>
+    </main>
+    <div class="desk">
+      <button class="nav" type="button" data-go="-1" aria-label="Previous story">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"></path></svg>
+      </button>
+      <button class="nav" type="button" data-go="1" aria-label="Next story">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+      </button>
+      <dl class="keys">
+        <dt><kbd>↓</kbd> <kbd>J</kbd> <kbd>Space</kbd></dt><dd>Next</dd>
+        <dt><kbd>↑</kbd> <kbd>K</kbd></dt><dd>Previous</dd>
+        <dt><kbd>Tab</kbd></dt><dd>Links in a story</dd>
+        <dt><kbd>Esc</kbd></dt><dd>Back to the feed</dd>
+      </dl>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+---
+import { type StoryRings } from "../lib/rings";
+
+type Props = StoryRings;
+
+const { deckHref, total, rings } = Astro.props;
+---
+
+<nav class="rings" aria-label="Quick: top stories, one per screen">
+  <ol>
+    <li>
+      <a class="ring ring--deck" href={deckHref}>
+        <span class="ring-c">
+          <span class="ring-play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13l10-6.5z"></path></svg>
+          </span>
+        </span>
+        <span class="ring-l">Top {total}</span>
+      </a>
+    </li>
+    {
+      rings.map((ring) => (
+        <li>
+          <a class="ring" href={ring.href} data-id={ring.id} aria-label={ring.title}>
+            <span class="ring-c">
+              <img
+                src={ring.image.src}
+                width="64"
+                height="64"
+                alt=""
+                decoding="async"
+                fetchpriority="low"
+                referrerpolicy="no-referrer"
+              />
+            </span>
+            <span class="ring-l" aria-hidden="true">
+              {ring.label}
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ol>
+</nav>

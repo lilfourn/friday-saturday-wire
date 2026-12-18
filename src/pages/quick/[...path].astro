@@ -1,0 +1,26 @@
+---
+import type { GetStaticPaths } from "astro";
+import { TOPICS } from "../../config/topics";
+import QuickLayout from "../../layouts/QuickLayout.astro";
+import { quickPages } from "../../lib/quick";
+import { slugFor, STREAM_KEYS } from "../../lib/streams";
+
+// /quick/, /quick/page/n/, /quick/<topic>/ and /quick/<topic>/page/n/: every page renders whole
+// for readers without script; public/quick.js appends later pages from /feed/quick/.
+export const getStaticPaths = (() =>
+  STREAM_KEYS.flatMap((key) =>
+    quickPages(key).map((page) => {
+      const parts = [slugFor(key), page.number > 1 ? `page/${page.number}` : undefined].filter(Boolean);
+      return { params: { path: parts.length ? parts.join("/") : undefined }, props: { page } };
+    }),
+  )) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+const topic = page.key === "all" ? undefined : TOPICS[page.key];
+const title = `Quick: ${topic ? topic.label : "top stories"}${page.number > 1 ? `, page ${page.number}` : ""}`;
+const description = topic
+  ? `${topic.title} headlines one at a time, each with a 30-second read and a link to the publisher.`
+  : "Today’s Longhorns, Westlake and Texas sports headlines one at a time, each linked to its publisher.";
+---
+
+<QuickLayout page={page} title={title} description={description} />

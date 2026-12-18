@@ -1,0 +1,19 @@
+---
+import type { GetStaticPaths } from "astro";
+import StreamLayout from "../../layouts/StreamLayout.astro";
+import { type StreamPageData, streamPages } from "../../lib/streams";
+
+export const getStaticPaths = (() =>
+  streamPages("all")
+    .slice(1)
+    .map((page) => ({ params: { page: String(page.number) }, props: { page } }))) satisfies GetStaticPaths;
+
+interface Props {
+  page: StreamPageData;
+}
+
+const { page } = Astro.props;
+const heading = `Top headlines, page ${page.number}`;
+---
+
+<StreamLayout page={page} heading={heading} title={heading} />

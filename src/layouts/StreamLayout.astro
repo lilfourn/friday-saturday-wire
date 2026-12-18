@@ -1,0 +1,83 @@
+---
+import NextGame from "../components/NextGame.astro";
+import Stream from "../components/Stream.astro";
+import StoryRings from "../components/StoryRings.astro";
+import Trending from "../components/Trending.astro";
+import { imageSources, preconnectOrigins } from "../lib/images";
+import { storyRings } from "../lib/rings";
+import { type StreamPageData, trending, upcomingGame } from "../lib/streams";
+import Base from "./Base.astro";
+import "../styles/stream.css";
+
+interface Props {
+  page: StreamPageData;
+  /** Visually hidden: the active chip already names the page. */
+  heading: string;
+  title?: string;
+  description?: string;
+}
+
+const { page, heading, title, description } = Astro.props;
+const game = upcomingGame(page.key);
+const most = trending(page.key);
+const rings = page.number === 1 ? storyRings(page.key) : undefined;
+const hasRail = Boolean(game || most.length > 0);
+const leadImage =
+  page.number === 1 && page.items[0]?.article.image ? imageSources(page.items[0].article.image.url, 720) : undefined;
+const preconnects =
+  page.number === 1
+    ? preconnectOrigins(
+        page.items.slice(0, 3).map((item, i) => {
+          const raw = item.article.image?.url;
+          return raw ? imageSources(raw, i === 0 ? 720 : 200).src : undefined;
+        }),
+        2,
+      )
+    : [];
+const leadSizes = "(min-width: 1280px) 430px, (min-width: 1024px) 66vw, (min-width: 600px) 720px, 100vw";
+---
+
+<Base title={title} description={description} prev={page.prev} next={page.next} hasRail={hasRail}>
+  {preconnects.map((href) => <link slot="head-early" rel="preconnect" href={href} />)}
+  {
+    leadImage && (
+      <link
+        slot="head-early"
+        rel="preload"
+        as="image"
+        href={leadImage.srcset ? undefined : leadImage.src}
+        imagesrcset={leadImage.srcset}
+        imagesizes={leadImage.srcset ? leadSizes : undefined}
+        fetchpriority="high"
+        referrerpolicy="no-referrer"
+      />
+    )
+  }
+  {
+    hasRail && (
+      <aside class="rail" slot="rail">
+        {game && <NextGame {...game} />}
+        <Trending items={most} />
+      </aside>
+    )
+  }
+  <svg class="visually-hidden" aria-hidden="true">
+    <symbol id="k-podcast" viewBox="0 0 16 16">
+      <path d="M3 10V8a5 5 0 0 1 10 0v2" />
+      <rect x="2" y="9.5" width="2.5" height="4" rx="1" />
+      <rect x="11.5" y="9.5" width="2.5" height="4" rx="1" />
+    </symbol>
+    <symbol id="k-video" viewBox="0 0 16 16">
+      <polygon points="4.5,3 13,8 4.5,13" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="k-discussion" viewBox="0 0 16 16">
+      <path d="M3 3.5h10a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H7.5L4 14v-2.5H3a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1z" />
+    </symbol>
+  </svg>
+  <h1 class="visually-hidden">{heading}</h1>
+  {rings && <StoryRings {...rings} />}
+  <Stream page={page} />
+</Base>
+<script>
+  import "../scripts/top.js";
+</script>

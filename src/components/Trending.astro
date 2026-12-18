@@ -1,0 +1,31 @@
+---
+import type { TrendingItem } from "../lib/cluster";
+
+interface Props {
+  items: TrendingItem[];
+}
+
+const { items } = Astro.props;
+---
+
+{
+  items.length > 0 && (
+    <section class="most" aria-labelledby="h-most">
+      <h2 class="rail-h" id="h-most">Most covered</h2>
+      <ol class="rank">
+        {items.map(({ cluster, lead }) => (
+          <li>
+            <a href={lead.url} rel="noopener">
+              <span class="rank-body">
+                <b>{lead.title}</b>
+                <span class="rank-meta">
+                  {lead.source} · <span class="rank-outlets">{cluster.outlets.length} outlets</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+.env*
+.DS_Store
+# Publisher feed text for the summarizer: model input only, never committed (see README).
+data/source-material.json

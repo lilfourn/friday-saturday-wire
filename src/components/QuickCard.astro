@@ -1,0 +1,123 @@
+---
+import { formatStamp } from "../lib/dates";
+import { QUICK_IMAGE_SIZES, resizedImageUrl } from "../lib/images";
+import type { QuickCard } from "../lib/quick";
+import { BUILD_TIME } from "../lib/streams";
+
+interface Props {
+  card: QuickCard;
+  total: number;
+  /** The first card of a page: its picture is the largest paint. */
+  first?: boolean;
+}
+
+const { card, total, first = false } = Astro.props;
+const { article, summary, image } = card;
+const ALSO_SHOWN = 2;
+const headingId = `h-${card.id}`;
+const listFormat = () =>
+  ((globalThis as { __fswListFormat?: Intl.ListFormat }).__fswListFormat ??= new Intl.ListFormat("en", {
+    type: "conjunction",
+  }));
+const credit = summary && listFormat().format(summary.sources);
+---
+
+<article
+  class:list={["card", { "card--type": !image }]}
+  id={`s-${card.id}`}
+  data-id={card.id}
+  data-i={card.index}
+  data-t={card.updatedAt}
+  aria-labelledby={headingId}
+  tabindex="-1"
+>
+  {
+    image ? (
+      <div class="media">
+        {first ? (
+          <img
+            src={image.src}
+            srcset={image.srcset}
+            sizes={image.srcset ? QUICK_IMAGE_SIZES : undefined}
+            width={article.image?.width ?? 1200}
+            height={article.image?.height ?? 675}
+            alt=""
+            fetchpriority="high"
+            decoding="async"
+            referrerpolicy="no-referrer"
+          />
+        ) : (
+          <>
+            <img
+              data-src={image.src}
+              data-srcset={image.srcset}
+              sizes={image.srcset ? QUICK_IMAGE_SIZES : undefined}
+              width={article.image?.width ?? 1200}
+              height={article.image?.height ?? 675}
+              alt=""
+              fetchpriority="low"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            />
+            <noscript>
+              <img
+                src={(article.image && resizedImageUrl(article.image.url, 1200)) || image.src}
+                width={article.image?.width ?? 1200}
+                height={article.image?.height ?? 675}
+                alt=""
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+            </noscript>
+          </>
+        )}
+      </div>
+    ) : (
+      <div class="poster">
+        <p class="psrc">{article.source}</p>
+      </div>
+    )
+  }
+  <div class="panel">
+    <p class="k"><span class="vh">Story {card.index + 1} of {total}. </span>{card.label}</p>
+    <h2 class="h" id={headingId}>{article.title}</h2>
+    {
+      summary ? (
+        <>
+          <p class="read">
+            <b>30-sec read</b> {summary.text}
+          </p>
+          <p class="credit">AI summary of reporting by {credit}. May contain errors.</p>
+        </>
+      ) : (
+        article.snippet && <p class="read">{article.snippet}</p>
+      )
+    }
+    <p class="meta">
+      <b>{article.source}</b> <time datetime={article.publishedAt}>{formatStamp(article.publishedAt, BUILD_TIME)}</time>
+      {
+        card.also.length > 0 && (
+          <span class="also">
+            Also:{" "}
+            {card.also.slice(0, ALSO_SHOWN).map((a, i) => (
+              <>
+                {i > 0 && ", "}
+                <a href={a.url} rel="noopener">
+                  {a.source}
+                </a>
+              </>
+            ))}
+            {card.also.length > ALSO_SHOWN && (
+              <>
+                {` +${card.also.length - ALSO_SHOWN}`}
+                <span class="vh"> more outlets</span>
+              </>
+            )}
+          </span>
+        )
+      }
+    </p>
+    <a class="cta" href={article.url} rel="noopener">Read at {article.source}<span aria-hidden="true"> →</span></a>
+  </div>
+</article>

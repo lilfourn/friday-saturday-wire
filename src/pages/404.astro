@@ -1,0 +1,29 @@
+---
+import { TOPICS } from "../config/topics";
+import Base from "../layouts/Base.astro";
+import "../styles/prose.css";
+import { TOPIC_IDS } from "../lib/types";
+---
+
+<Base title="Page not found" noindex>
+  <div class="prose notfound">
+    <p class="prose-kicker notfound-code">404</p>
+    <h1>That page isn’t on the wire.</h1>
+    <p>The link may be outdated, or the page may have moved. Browse a section or search the archive below.</p>
+    <a class="notfound-cta" href="/search/">Search headlines</a>
+    <nav class="notfound-grid" aria-label="Sections">
+      <a href="/">
+        <strong>Top headlines</strong>
+        <span>All Longhorns &amp; Westlake news</span>
+      </a>
+      {
+        TOPIC_IDS.map((id) => (
+          <a href={`/${TOPICS[id].slug}/`}>
+            <strong>{TOPICS[id].label}</strong>
+            <span>{TOPICS[id].title}</span>
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+</Base>

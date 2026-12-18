@@ -1,0 +1,8 @@
+---
+import StreamLayout from "../layouts/StreamLayout.astro";
+import { streamPages } from "../lib/streams";
+
+const page = streamPages("all")[0]!;
+---
+
+<StreamLayout page={page} heading="Top headlines" />

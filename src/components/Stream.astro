@@ -1,0 +1,52 @@
+---
+import { TOPICS } from "../config/topics";
+import type { StreamPageData } from "../lib/streams";
+import StreamItems from "./StreamItems.astro";
+
+interface Props {
+  page: StreamPageData;
+}
+
+const { page } = Astro.props;
+// Topic pages are the site-search index; the home stream repeats them.
+const indexed = page.key !== "all";
+const pagefindFilter = page.key !== "all" ? `section:${TOPICS[page.key].label}` : undefined;
+---
+
+{
+  page.items.length === 0 ? (
+    <p class="empty">No recent headlines.</p>
+  ) : (
+    <ol
+      class="stream"
+      data-next={page.nextFragment}
+      data-pagefind-body={indexed ? "" : undefined}
+      data-pagefind-filter={pagefindFilter}
+    >
+      <StreamItems items={page.items} stream={page.key} leadFirst={page.number === 1} indexed={indexed} deferThumbs />
+    </ol>
+  )
+}
+{/* public/infinite.js hides only the rel="next" link right after the list: the no-JS way to the next page. */}
+{
+  page.number === 1
+    ? page.next && (
+        <a class="more" href={page.next} rel="next">
+          More stories
+        </a>
+      )
+    : (page.prev || page.next) && (
+        <nav class="pager" aria-label="More stories">
+          {page.prev && (
+            <a class="more" href={page.prev} rel="prev">
+              Newer stories
+            </a>
+          )}
+          {page.next && (
+            <a class="more" href={page.next} rel="next">
+              More stories
+            </a>
+          )}
+        </nav>
+      )
+}

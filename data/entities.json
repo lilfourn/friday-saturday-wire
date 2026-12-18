@@ -1,0 +1,855 @@
+{
+  "players": [
+    {
+      "name": "Alex January",
+      "position": "DL",
+      "jersey": "97",
+      "highSchool": "Duncanville",
+      "hometown": "Duncanville, Texas"
+    },
+    {
+      "name": "Andre Cojoe",
+      "position": "OL",
+      "jersey": "77",
+      "highSchool": "Mansfield Timberview",
+      "hometown": "Grand Prairie, Texas"
+    },
+    {
+      "name": "Arch Manning",
+      "position": "QB",
+      "jersey": "16",
+      "highSchool": "Isidore Newman",
+      "hometown": "New Orleans, La."
+    },
+    {
+      "name": "Bo Mascoe",
+      "position": "DB",
+      "jersey": "5",
+      "highSchool": "Osceola",
+      "hometown": "Kissimmee, Fla."
+    },
+    {
+      "name": "Brad Spence",
+      "position": "EDGE/LB",
+      "jersey": "14",
+      "highSchool": "Klein Forest",
+      "hometown": "Houston, Texas"
+    },
+    {
+      "name": "Brady Sarkisian",
+      "position": "LB",
+      "jersey": "32",
+      "highSchool": "Corona Del Mar",
+      "hometown": "Newport Beach, Calif."
+    },
+    {
+      "name": "Brandon Baker",
+      "position": "OL",
+      "jersey": "73",
+      "highSchool": "Mater Dei",
+      "hometown": "Ontario, Calif."
+    },
+    {
+      "name": "Brinley Tita",
+      "position": "EDGE",
+      "jersey": "80",
+      "highSchool": "Summer Creek",
+      "hometown": "Humble, Texas"
+    },
+    {
+      "name": "Brooks Kieschnick Jr.",
+      "position": "OL",
+      "jersey": "69",
+      "highSchool": "Alamo Heights",
+      "hometown": "San Antonio, Texas"
+    },
+    {
+      "name": "Bryce Chambers",
+      "position": "TE",
+      "jersey": "48",
+      "highSchool": "Westlake",
+      "hometown": "Austin, Texas"
+    },
+    {
+      "name": "Cam Coleman",
+      "position": "WR",
+      "jersey": "8",
+      "highSchool": "Central",
+      "hometown": "Phenix City, Ala."
+    },
+    {
+      "name": "Carson Berger",
+      "position": "RB",
+      "jersey": "33",
+      "highSchool": "John Cooper School",
+      "hometown": "Houston, Texas"
+    },
+    {
+      "name": "Charlie Jilek",
+      "position": "TE",
+      "jersey": "88",
+      "highSchool": "Portage Central",
+      "hometown": "Portage, Mich."
+    },
+    {
+      "name": "Chris Stewart",
+      "position": "WR",
+      "jersey": "14",
+      "highSchool": "Shadow Creek",
+      "hometown": "Missouri City, Texas"
+    },
+    {
+      "name": "Cole Hutson",
+      "position": "OL",
+      "jersey": "54",
+      "highSchool": "Frisco",
+      "hometown": "Frisco, Texas"
+    },
+    {
+      "name": "Colin Simmons",
+      "position": "EDGE",
+      "jersey": "1",
+      "highSchool": "Duncanville",
+      "hometown": "Dallas, Texas"
+    },
+    {
+      "name": "Colton Vasek",
+      "position": "EDGE",
+      "jersey": "92",
+      "highSchool": "Westlake",
+      "hometown": "Austin, Texas"
+    },
+    {
+      "name": "Connor Robertson",
+      "position": "OL",
+      "jersey": "62",
+      "highSchool": "Westlake",
+      "hometown": "Austin, Texas"
+    },
+    {
+      "name": "Darius Snow",
+      "position": "LB",
+      "jersey": "45",
+      "highSchool": "Hebron",
+      "hometown": "Frisco, Texas"
+    },
+    {
+      "name": "Daylan McCutcheon",
+      "position": "WR",
+      "jersey": "17",
+      "highSchool": "Lovejoy",
+      "hometown": "Lucas, Texas"
+    },
+    {
+      "name": "Derek Williams Jr.",
+      "position": "DB",
+      "jersey": "2",
+      "highSchool": "Westgate",
+      "hometown": "New Iberia, La."
+    },
+    {
+      "name": "Derrek Cooper",
+      "position": "RB",
+      "jersey": "5",
+      "highSchool": "Chaminade Madonna Prep",
+      "hometown": "Lauderhill, Fla."
+    },
+    {
+      "name": "Devin Coleman",
+      "position": "OL",
+      "jersey": "58",
+      "highSchool": "Cedar Hill",
+      "hometown": "Cedar Hill, Texas"
+    },
+    {
+      "name": "Dia Bell",
+      "position": "QB",
+      "jersey": "6",
+      "highSchool": "Mater Lakes Academy",
+      "hometown": "Fort Lauderdale, Fla."
+    },
+    {
+      "name": "Dylan Sikorski",
+      "position": "OL",
+      "jersey": "56",
+      "highSchool": "Sumner",
+      "hometown": "Sumner, Wash."
+    },
+    {
+      "name": "Elijah Ali",
+      "position": "DL",
+      "jersey": "55",
+      "highSchool": "St. Pius X-St. Matthias",
+      "hometown": "Downey, Calif."
+    },
+    {
+      "name": "Emaree Winston",
+      "position": "TE",
+      "jersey": "85",
+      "highSchool": "Calhoun",
+      "hometown": "Calhoun, Ga."
+    },
+    {
+      "name": "Emmett Mosley V",
+      "position": "WR",
+      "jersey": "3",
+      "highSchool": "Santa Margarita",
+      "hometown": "Chicago, Ill."
+    },
+    {
+      "name": "Eric Garza",
+      "position": "LB",
+      "jersey": "43",
+      "highSchool": "Southlake Carroll",
+      "hometown": "Southlake, Texas"
+    },
+    {
+      "name": "Evan Enderlin",
+      "position": "WR",
+      "jersey": "39",
+      "highSchool": "Hebron",
+      "hometown": "Carrollton, Texas"
+    },
+    {
+      "name": "Gianni Spetic",
+      "position": "K",
+      "jersey": "44",
+      "highSchool": "Notre Dame Cathedral Latin School",
+      "hometown": "Chardon, Ohio"
+    },
+    {
+      "name": "Graceson Littleton",
+      "position": "DB",
+      "jersey": "29",
+      "highSchool": "Wiregrass Ranch",
+      "hometown": "Tampa, Fla."
+    },
+    {
+      "name": "Hayward Howard Jr.",
+      "position": "DB",
+      "jersey": "21",
+      "highSchool": "Edna Karr",
+      "hometown": "New Orleans, La."
+    },
+    {
+      "name": "Hero Kanu",
+      "position": "DL",
+      "jersey": "93",
+      "highSchool": "Santa Margarita Catholic",
+      "hometown": "Geltendorf, Germany"
+    },
+    {
+      "name": "Hollywood Smothers",
+      "position": "RB",
+      "jersey": "2",
+      "highSchool": "W. Charlotte",
+      "hometown": "Charlotte, N.C."
+    },
+    {
+      "name": "Hudson Powell",
+      "position": "WR",
+      "jersey": "86",
+      "highSchool": "Regents School",
+      "hometown": "Austin, Texas"
+    },
+    {
+      "name": "Ian Geffrard",
+      "position": "DL",
+      "jersey": "95",
+      "highSchool": "Whitefield Academy",
+      "hometown": "Mableton, Ga."
+    },
+    {
+      "name": "Isaiah Coleman",
+      "position": "DL",
+      "jersey": "53",
+      "highSchool": "Cedar Hill",
+      "hometown": "Cedar Hill, Texas"
+    },
+    {
+      "name": "Jackson Christian",
+      "position": "OL",
+      "jersey": "76",
+      "highSchool": "Port Neches-Groves",
+      "hometown": "Port Neches, Texas"
+    },
+    {
+      "name": "Jackson Duffey",
+      "position": "DB",
+      "jersey": "48",
+      "highSchool": "Smithson Valley",
+      "hometown": "Spring Branch, Texas"
+    },
+    {
+      "name": "Jake Collett",
+      "position": "K",
+      "jersey": "49",
+      "highSchool": "Heritage",
+      "hometown": "Ringgold, Ga."
+    },
+    {
+      "name": "Jamarion Carlton",
+      "position": "EDGE",
+      "jersey": "94",
+      "highSchool": "Temple",
+      "hometown": "Temple, Texas"
+    },
+    {
+      "name": "James Johnson",
+      "position": "DL",
+      "jersey": "52",
+      "highSchool": "Rise Prep/Miami Northwestern",
+      "hometown": "Fort Myers, Fla."
+    },
+    {
+      "name": "James Simon",
+      "position": "RB",
+      "jersey": "31",
+      "highSchool": "Calvary Baptist Academy",
+      "hometown": "Shreveport, La."
+    },
+    {
+      "name": "Jaydon Chatman",
+      "position": "OL",
+      "jersey": "75",
+      "highSchool": "Harker Heights",
+      "hometown": "Harker Heights, Texas"
+    },
+    {
+      "name": "Jelani McDonald",
+      "position": "DB",
+      "jersey": "4",
+      "highSchool": "Connally",
+      "hometown": "Waco, Texas"
+    },
+    {
+      "name": "Jermaine Bishop Jr.",
+      "position": "WR",
+      "jersey": "4",
+      "highSchool": "Willis",
+      "hometown": "Willis, Texas"
+    },
+    {
+      "name": "Jett Walker",
+      "position": "RB",
+      "jersey": "28",
+      "highSchool": "Georgetown",
+      "hometown": "Georgetown, Texas"
+    },
+    {
+      "name": "John Meredith III",
+      "position": "DB",
+      "jersey": "0",
+      "highSchool": "North Crowley",
+      "hometown": "Fort Worth, Texas"
+    },
+    {
+      "name": "John Turntine III",
+      "position": "OL",
+      "jersey": "51",
+      "highSchool": "North Crowley",
+      "hometown": "Fort Worth, Texas"
+    },
+    {
+      "name": "Jonah Williams",
+      "position": "DB",
+      "jersey": "9",
+      "highSchool": "Ball",
+      "hometown": "Galveston, Texas"
+    },
+    {
+      "name": "Jonathan Cunningham",
+      "position": "LB",
+      "jersey": "37",
+      "highSchool": "North Crowley",
+      "hometown": "Fort Worth, Texas"
+    },
+    {
+      "name": "Jonte Newman",
+      "position": "OL",
+      "jersey": "79",
+      "highSchool": "Bridgeland",
+      "hometown": "Cypress, Texas"
+    },
+    {
+      "name": "Jordan Coleman",
+      "position": "OL",
+      "jersey": "78",
+      "highSchool": "Cedar Hill",
+      "hometown": "Cedar Hill, Texas"
+    },
+    {
+      "name": "Jordon Johnson-Rubell",
+      "position": "DB",
+      "jersey": "23",
+      "highSchool": "IMG Academy",
+      "hometown": "Fort Worth, Texas"
+    },
+    {
+      "name": "Josiah Sharma",
+      "position": "DL",
+      "jersey": "90",
+      "highSchool": "Folsom",
+      "hometown": "Folsom, Calif."
+    },
+    {
+      "name": "Justin Cryer",
+      "position": "LB",
+      "jersey": "28",
+      "highSchool": "Royal",
+      "hometown": "Katy, Texas"
+    },
+    {
+      "name": "Justus Terry",
+      "position": "DL",
+      "jersey": "15",
+      "highSchool": "Manchester",
+      "hometown": "Manchester, Ga."
+    },
+    {
+      "name": "Kade Phillips",
+      "position": "DB",
+      "jersey": "8",
+      "highSchool": "Hightower",
+      "hometown": "Missouri City, Texas"
+    },
+    {
+      "name": "Kaden Scherer",
+      "position": "OL",
+      "jersey": "70",
+      "highSchool": "Georgetown",
+      "hometown": "Georgetown, Texas"
+    },
+    {
+      "name": "Kaliq Lockett",
+      "position": "WR",
+      "jersey": "7",
+      "highSchool": "Sachse",
+      "hometown": "Dallas, Texas"
+    },
+    {
+      "name": "Karle \"KJ\" Lacey Jr.",
+      "position": "QB",
+      "jersey": "9",
+      "highSchool": "Saraland",
+      "hometown": "Saraland, Ala."
+    },
+    {
+      "name": "Kobe Black",
+      "position": "DB",
+      "jersey": "6",
+      "highSchool": "Connally",
+      "hometown": "Waco, Texas"
+    },
+    {
+      "name": "Kohen Brown",
+      "position": "WR",
+      "jersey": "13",
+      "highSchool": "Waxahachie",
+      "hometown": "Dallas, Texas"
+    },
+    {
+      "name": "Kosi Okpala",
+      "position": "LB",
+      "jersey": "18",
+      "highSchool": "Mayde Creek",
+      "hometown": "Houston, Texas"
+    },
+    {
+      "name": "Lance Jackson",
+      "position": "EDGE",
+      "jersey": "40",
+      "highSchool": "Pleasant Grove",
+      "hometown": "Texarkana, Texas"
+    },
+    {
+      "name": "Laurence Seymore III",
+      "position": "OL",
+      "jersey": "50",
+      "highSchool": "Miami Central",
+      "hometown": "Miami Gardens, Fla."
+    },
+    {
+      "name": "Luke Dunham",
+      "position": "QB",
+      "jersey": "25",
+      "highSchool": "McCallum",
+      "hometown": "Austin, Texas"
+    },
+    {
+      "name": "Mac Chiumento",
+      "position": "P",
+      "jersey": "43",
+      "highSchool": "Seabreeze",
+      "hometown": "Daytona Beach, Fla."
+    },
+    {
+      "name": "Maraad Watson",
+      "position": "DL",
+      "jersey": "88",
+      "highSchool": "Irvington",
+      "hometown": "Irvington, N.J."
+    },
+    {
+      "name": "Markus Boswell",
+      "position": "LB",
+      "jersey": "44",
+      "highSchool": "Lake Travis/Jireh Prep",
+      "hometown": "Austin, Texas"
+    },
+    {
+      "name": "McCoy Bruce",
+      "position": "DB",
+      "jersey": "35",
+      "highSchool": "Boerne",
+      "hometown": "Boerne, Texas"
+    },
+    {
+      "name": "Melvin Siani",
+      "position": "OL",
+      "jersey": "71",
+      "highSchool": "Wyoming Seminary Prep",
+      "hometown": "Hamilton, Ontario"
+    },
+    {
+      "name": "Michael Masunas",
+      "position": "TE",
+      "jersey": "15",
+      "highSchool": "Hamilton",
+      "hometown": "Tucson, Ariz."
+    },
+    {
+      "name": "Michael Terry III",
+      "position": "RB",
+      "jersey": "11",
+      "highSchool": "Alamo Heights",
+      "hometown": "San Antonio, Texas"
+    },
+    {
+      "name": "Mikey Bukauskas",
+      "position": "P",
+      "jersey": "45",
+      "highSchool": "Prosper",
+      "hometown": "Prosper, Texas"
+    },
+    {
+      "name": "MJ Morris",
+      "position": "QB",
+      "jersey": "19",
+      "highSchool": "Carrollton",
+      "hometown": "Carrollton, Ga."
+    },
+    {
+      "name": "Myron Charles",
+      "position": "DL",
+      "jersey": "33",
+      "highSchool": "Port Charlotte",
+      "hometown": "Port Charlotte, Fla."
+    },
+    {
+      "name": "Nick Hudson",
+      "position": "DB",
+      "jersey": "36",
+      "highSchool": "Shadow Creek",
+      "hometown": "Houston, Texas"
+    },
+    {
+      "name": "Nick Townsend",
+      "position": "TE",
+      "jersey": "81",
+      "highSchool": "Dekaney",
+      "hometown": "Houston, Texas"
+    },
+    {
+      "name": "Nicolas Robertson",
+      "position": "OL",
+      "jersey": "72",
+      "highSchool": "Klein",
+      "hometown": "Spring, Texas"
+    },
+    {
+      "name": "Paris Patterson",
+      "position": "OL",
+      "jersey": "68",
+      "highSchool": "East St. Louis",
+      "hometown": "East St. Louis, Ill."
+    },
+    {
+      "name": "Raleek Brown",
+      "position": "RB",
+      "jersey": "0",
+      "highSchool": "Mater Dei",
+      "hometown": "Stockton, Calif."
+    },
+    {
+      "name": "Rasheem Biles",
+      "position": "LB",
+      "jersey": "3",
+      "highSchool": "Pickerington Central",
+      "hometown": "Columbus, Ohio"
+    },
+    {
+      "name": "Rett Andersen",
+      "position": "WR",
+      "jersey": "35",
+      "highSchool": "Alamo Heights",
+      "hometown": "San Antonio, Texas"
+    },
+    {
+      "name": "Richard Wesley",
+      "position": "EDGE",
+      "jersey": "99",
+      "highSchool": "Sierra Canyon",
+      "hometown": "Sylmar, Calif."
+    },
+    {
+      "name": "Ridge Barker",
+      "position": "TE",
+      "jersey": "82",
+      "highSchool": "Lovejoy",
+      "hometown": "Lucas, Texas"
+    },
+    {
+      "name": "Robert Sweeney",
+      "position": "OL",
+      "jersey": "64",
+      "highSchool": "Highland Park",
+      "hometown": "Dallas, Texas"
+    },
+    {
+      "name": "Rocky Cummings",
+      "position": "LB",
+      "jersey": "30",
+      "highSchool": "Carlsbad",
+      "hometown": "Carlsbad, Calif."
+    },
+    {
+      "name": "Ryan Niblett",
+      "position": "RB/WR",
+      "jersey": "21",
+      "highSchool": "Eisenhower",
+      "hometown": "Houston, Texas"
+    },
+    {
+      "name": "Ryan Wingo",
+      "position": "WR",
+      "jersey": "1",
+      "highSchool": "St. Louis University",
+      "hometown": "St. Louis, Mo."
+    },
+    {
+      "name": "Samari Matthews",
+      "position": "DB",
+      "jersey": "11",
+      "highSchool": "Hough",
+      "hometown": "Charlotte, N.C."
+    },
+    {
+      "name": "Smith Orogbo",
+      "position": "EDGE",
+      "jersey": "46",
+      "highSchool": "Alief Hastings",
+      "hometown": "Houston, Texas"
+    },
+    {
+      "name": "Spencer Barnett",
+      "position": "K",
+      "jersey": "46",
+      "highSchool": "Westlake",
+      "hometown": "Austin, Texas"
+    },
+    {
+      "name": "Spencer Shannon",
+      "position": "TE",
+      "jersey": "83",
+      "highSchool": "Mater Dei",
+      "hometown": "San Clemente, Calif."
+    },
+    {
+      "name": "Sterling Berkhalter",
+      "position": "WR",
+      "jersey": "18",
+      "highSchool": "Georgia Prep",
+      "hometown": "Cincinnati, Ohio"
+    },
+    {
+      "name": "Toray Davis",
+      "position": "DB",
+      "jersey": "25",
+      "highSchool": "Fairview",
+      "hometown": "Thornton, Colo."
+    },
+    {
+      "name": "Trevor Goosby",
+      "position": "OL",
+      "jersey": "74",
+      "highSchool": "Melissa",
+      "hometown": "Melissa, Texas"
+    },
+    {
+      "name": "Trey Dubuc",
+      "position": "DS",
+      "jersey": "47",
+      "highSchool": "Cardinal Gibbons",
+      "hometown": "Fort Lauderdale, Fla."
+    },
+    {
+      "name": "Trott O'Neal",
+      "position": "DS",
+      "jersey": "42",
+      "highSchool": "Prestonwood Christian",
+      "hometown": "The Colony, Texas"
+    },
+    {
+      "name": "Ty Boatright",
+      "position": "WR",
+      "jersey": "89",
+      "highSchool": "Kingwood",
+      "hometown": "Kingwood, Texas"
+    },
+    {
+      "name": "Tyler Atkinson",
+      "position": "LB",
+      "jersey": "16",
+      "highSchool": "Grayson",
+      "hometown": "Lawrenceville, Ga."
+    },
+    {
+      "name": "Wardell Mack",
+      "position": "DB",
+      "jersey": "27",
+      "highSchool": "John Ehret",
+      "hometown": "New Orleans, La."
+    },
+    {
+      "name": "Warren Roberson",
+      "position": "DB",
+      "jersey": "24",
+      "highSchool": "Red Oak",
+      "hometown": "Red Oak, Texas"
+    },
+    {
+      "name": "Will Randle",
+      "position": "TE",
+      "jersey": "87",
+      "highSchool": "Isidore Newman",
+      "hometown": "New Orleans, La."
+    },
+    {
+      "name": "Xavier Filsaime",
+      "position": "DB",
+      "jersey": "17",
+      "highSchool": "McKinney",
+      "hometown": "McKinney, Texas"
+    },
+    {
+      "name": "Yaheim Riley",
+      "position": "DB",
+      "jersey": "31",
+      "highSchool": "Austin Anderson",
+      "hometown": "Miami, Fla."
+    },
+    {
+      "name": "Zelus Hicks",
+      "position": "DB",
+      "jersey": "13",
+      "highSchool": "Carrollton",
+      "hometown": "Atlanta, Ga."
+    },
+    {
+      "name": "Ziky Umeozulu",
+      "position": "DB",
+      "jersey": "41",
+      "highSchool": "Allen",
+      "hometown": "Allen, Texas"
+    },
+    {
+      "name": "Zina Umeozulu",
+      "position": "EDGE",
+      "jersey": "19",
+      "highSchool": "Allen",
+      "hometown": "Allen, Texas"
+    },
+    {
+      "name": "Zion Williams",
+      "position": "DL",
+      "jersey": "96",
+      "highSchool": "Lufkin",
+      "hometown": "Lufkin, Texas"
+    }
+  ],
+  "coaches": [
+    {
+      "name": "AJ Milwee",
+      "title": "Assistant Coach, Football - Co-Offensive Coordinator / QB"
+    },
+    {
+      "name": "Blake Gideon",
+      "title": "Assistant Coach, Football - Defensive Passing Game Coordinator / Secondary"
+    },
+    {
+      "name": "Chris Jackson",
+      "title": "Assistant Coach, Football - Wide Receivers"
+    },
+    {
+      "name": "Jabbar Juluke",
+      "title": "Assistant Coach, Football - Running Backs"
+    },
+    {
+      "name": "Jeff Banks",
+      "title": "Assistant Coach, Football - Special Teams Coordinator / TE"
+    },
+    {
+      "name": "Johnny Nansen",
+      "title": "Assistant Coach, Football - Co-Defensive Coordinator/Inside Linebackers"
+    },
+    {
+      "name": "Kenny Baker",
+      "title": "Assistant Coach, Football - Defensive Line"
+    },
+    {
+      "name": "Kyle Flood",
+      "title": "Assistant Coach, Football - Offensive Coordinator / OL"
+    },
+    {
+      "name": "LaAllan Clark",
+      "title": "Assistant Coach, Football - Edge"
+    },
+    {
+      "name": "Mark Orphey",
+      "title": "Assistant Coach, Football - Cornerbacks"
+    },
+    {
+      "name": "Michael Bimonte",
+      "title": "Assistant Coach, Football - Passing Game Coordinator / Assistant QB"
+    },
+    {
+      "name": "Steve Sarkisian",
+      "title": "Head Coach, Football"
+    },
+    {
+      "name": "Torre Becton",
+      "title": "Director of Football Performance"
+    },
+    {
+      "name": "Will Muschamp",
+      "title": "Assistant Coach, Football - Defensive Coordinator"
+    }
+  ],
+  "opponents": [
+    "Arkansas",
+    "Boise State",
+    "Florida",
+    "Georgia",
+    "LSU",
+    "Mississippi State",
+    "Missouri",
+    "Ohio State",
+    "Oklahoma",
+    "Ole Miss",
+    "Tennessee",
+    "Texas A&M",
+    "Texas State",
+    "UTSA"
+  ]
+}

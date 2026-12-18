@@ -1,0 +1,21 @@
+---
+import type { GetStaticPaths } from "astro";
+import QuickCard from "../../../../components/QuickCard.astro";
+import { quickPages } from "../../../../lib/quick";
+import { slugFor, STREAM_KEYS } from "../../../../lib/streams";
+
+// Page n (n >= 2) of a Quick deck for public/quick.js, which inserts the cards before the end
+// card and takes the next fragment from data-next (and the no-script page from data-page).
+export const getStaticPaths = (() =>
+  STREAM_KEYS.flatMap((key) =>
+    quickPages(key)
+      .slice(1)
+      .map((page) => ({ params: { key: slugFor(key) ?? "all", page: String(page.number) }, props: { page } })),
+  )) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+---
+
+<div class="cards" data-next={page.next?.fragment} data-page={page.next?.page}>
+  {page.cards.map((card) => <QuickCard card={card} total={page.total} />)}
+</div>

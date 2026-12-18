@@ -1,0 +1,148 @@
+---
+import "../styles/global.css";
+import { DISCLAIMER, SITE_DESCRIPTION, SITE_NAME, TAGLINE } from "../config/site";
+import { TOPICS } from "../config/topics";
+import { formatClock, formatDateline } from "../lib/dates";
+import { BUILD_TIME } from "../lib/streams";
+import { TOPIC_IDS } from "../lib/types";
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Full-page URLs of the neighbouring stream pages. */
+  prev?: string;
+  next?: string;
+  /** Whether the page renders a populated desktop rail. */
+  hasRail?: boolean;
+  /** Prevent search indexing and omit canonical/og:url (e.g. 404). */
+  noindex?: boolean;
+}
+
+const { title, description = SITE_DESCRIPTION, prev, next, hasRail = false, noindex = false } = Astro.props;
+const pageTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const section = Astro.url.pathname.split("/")[1] ?? "";
+const sections = [
+  { href: "/", label: "All", current: section === "" || section === "page" },
+  ...TOPIC_IDS.map((id) => ({
+    href: `/${TOPICS[id].slug}/`,
+    label: TOPICS[id].label,
+    current: section === TOPICS[id].slug,
+  })),
+];
+const menuNav = [
+  ...sections,
+  { href: "/quick/", label: "Quick: one story per screen", current: section === "quick" },
+  { href: "/search/", label: "Search", current: section === "search" },
+];
+const ariaCurrent = (item: { href: string; current: boolean }) =>
+  item.current ? (item.href === Astro.url.pathname ? "page" : "true") : undefined;
+const [wordStart, wordEnd] = SITE_NAME.split(" & ");
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <slot name="head-early" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={title ?? SITE_NAME} />
+    <meta property="og:description" content={description} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111112" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href="/rss.xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    {prev && <link rel="prev" href={prev} />}
+    {next && <link rel="next" href={next} />}
+    <slot name="head" />
+    <script>
+      import "../scripts/site.js";
+      import "../scripts/infinite.js";
+    </script>
+  </head>
+  <body>
+    <span class="scroll-sentinel" aria-hidden="true"></span>
+    <a class="skip-link" href="#main">Skip to headlines</a>
+    <header class="mast">
+      <div class="mast-top">
+        <p class="dateline"><time datetime={BUILD_TIME.toISOString()}>{formatDateline(BUILD_TIME)}</time></p>
+        <a class="wordmark" href="/">{wordEnd ? <>{`${wordStart} `}<i>&amp;</i>{` ${wordEnd}`}</> : SITE_NAME}</a>
+        <p class="tagline">{TAGLINE}</p>
+      </div>
+      <div class="bar">
+        <details class="menu">
+          <summary aria-label="Menu">
+            <svg class="menu-ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path class="menu-ico-top" d="M3 6h18"></path>
+              <path class="menu-ico-mid" d="M3 12h18"></path>
+              <path class="menu-ico-bot" d="M3 18h18"></path>
+            </svg>
+          </summary>
+          <nav class="menu-panel" aria-label="Menu">
+            {
+              menuNav.map((item) => (
+                <a href={item.href} aria-current={ariaCurrent(item)}>
+                  {item.href === "/" ? "Home" : item.label}
+                </a>
+              ))
+            }
+            <span class="legal">
+              <a href="/about/" aria-current={Astro.url.pathname === "/about/" ? "page" : undefined}>About</a>
+              <a href="/privacy/" aria-current={Astro.url.pathname === "/privacy/" ? "page" : undefined}>Privacy</a>
+              <a href="/rss.xml">RSS</a>
+            </span>
+            <p>{DISCLAIMER}</p>
+          </nav>
+        </details>
+        <nav class="chips" aria-label="Sections">
+          {sections.map((item) => <a href={item.href} aria-current={ariaCurrent(item)}>{item.label}</a>)}
+        </nav>
+        <a
+          class="bar-search"
+          href="/search/"
+          aria-label="Search"
+          aria-current={section === "search" ? "page" : undefined}
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-4.2-4.2"></path>
+          </svg>
+          <span class="bar-search-label">Search</span>
+          <kbd class="kbd" aria-hidden="true">/</kbd>
+        </a>
+        <span class="read-progress" aria-hidden="true"></span>
+      </div>
+    </header>
+    <div class="menu-backdrop" aria-hidden="true"></div>
+    <div class:list={["page", { "page--rail": hasRail }]}>
+      <slot name="rail" />
+      <main id="main">
+        <slot />
+      </main>
+    </div>
+    <footer class="foot">
+      <p class="foot-mark">{wordEnd ? <>{`${wordStart} `}<i>&amp;</i>{` ${wordEnd}`}</> : SITE_NAME}</p>
+      <p>{DISCLAIMER}</p>
+      <nav aria-label="Site">
+        <a href="/about/">About</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/rss.xml">RSS</a>
+      </nav>
+      <p>Updated <time datetime={BUILD_TIME.toISOString()}>{formatClock(BUILD_TIME)}</time> CT</p>
+    </footer>
+    <button type="button" class="to-top" aria-label="Back to top" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 19V5M5 12l7-7 7 7"></path>
+      </svg>
+    </button>
+  </body>
+</html>

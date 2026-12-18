@@ -1,0 +1,19 @@
+---
+import type { GetStaticPaths } from "astro";
+import QuickLayout from "../../../layouts/QuickLayout.astro";
+import { personDecks } from "../../../lib/rings";
+
+// /quick/people/<slug>/: one person's recent stories, opened from their ring. One page, no fragments.
+export const getStaticPaths = (() =>
+  personDecks().map((deck) => ({ params: { slug: deck.person.slug }, props: { deck } }))) satisfies GetStaticPaths;
+
+const { deck } = Astro.props;
+const { person, page } = deck;
+---
+
+<QuickLayout
+  page={page}
+  title={`Quick: ${person.name}`}
+  description={`Recent stories about ${person.name}, one at a time, each linked to its publisher.`}
+  person={{ name: person.name, role: person.role }}
+/>

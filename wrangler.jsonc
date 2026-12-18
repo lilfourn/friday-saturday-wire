@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "westlake-texas-football-news",
+  "account_id": "c0f96de71bdc54889c1ad27ccc90dfc0",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "newsforjohn.com", "custom_domain": true },
+    { "pattern": "www.newsforjohn.com", "custom_domain": true }
+  ]
+}

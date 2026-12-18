@@ -1,0 +1,159 @@
+---
+import { formatStamp } from "../lib/dates";
+import { imageSources } from "../lib/images";
+import { BUILD_TIME } from "../lib/streams";
+import { summaryFor } from "../lib/summarize/load";
+import type { Article } from "../lib/types";
+
+interface Props {
+  article: Article;
+  /** The page's first story: full-width 16:9 image, loaded eagerly, larger headline and the snippet on phones. */
+  lead?: boolean;
+  /** Load thumbnail eagerly for above-the-fold stories on page 1. */
+  eager?: boolean;
+  /** Use tight-margin IO hydration (+ <noscript> fallback) for far-offscreen thumbs on full stream pages. */
+  deferThumb?: boolean;
+  /** Emit data-pagefind-ignore markers only on Pagefind-indexed topic pages. */
+  indexed?: boolean;
+  /** Kicker above the headline (see storyLabel). */
+  label?: string | undefined;
+  /** One article from each other outlet covering the story. */
+  also?: Article[];
+}
+
+const { article, lead = false, eager = false, deferThumb = false, indexed = false, label, also = [] } = Astro.props;
+const ALSO_SHOWN = 2;
+const pfIgnore = indexed ? "" : undefined;
+// Box sizes are fixed in stream.css (16:9 lead, 96px / 168px / 200px thumbnails), so images never shift the layout.
+const image = article.image && imageSources(article.image.url, lead ? 720 : 200);
+const sizes = lead
+  ? "(min-width: 1280px) 430px, (min-width: 1024px) 66vw, (min-width: 600px) 720px, 100vw"
+  : "(min-width: 1024px) 200px, (min-width: 600px) 168px, 96px";
+const summary = summaryFor(article);
+const listFormat = () =>
+  ((globalThis as { __fswListFormat?: Intl.ListFormat }).__fswListFormat ??= new Intl.ListFormat("en", {
+    type: "conjunction",
+  }));
+const credit = summary && listFormat().format(summary.sources);
+const kindIcon = article.kind !== "article" ? article.kind : undefined;
+---
+
+<article class:list={["story", { "story--lead": lead, "story--group": also.length > 0 && !lead }]}>
+  {
+    image && lead && (
+      <div class="media">
+        <a href={article.url} rel="noopener" tabindex="-1" aria-hidden="true">
+          <img
+            src={image.src}
+            srcset={image.srcset}
+            sizes={image.srcset ? sizes : undefined}
+            width="720"
+            height="405"
+            alt=""
+            fetchpriority="high"
+            decoding="async"
+            referrerpolicy="no-referrer"
+          />
+        </a>
+      </div>
+    )
+  }
+  {
+    image && !lead && (
+      <a class="thumb" href={article.url} rel="noopener" tabindex="-1" aria-hidden="true">
+        {!eager && deferThumb ? (
+          <>
+            <img
+              data-src={image.src}
+              data-srcset={image.srcset}
+              sizes={image.srcset ? sizes : undefined}
+              width="200"
+              height="150"
+              alt=""
+              decoding="async"
+              fetchpriority="low"
+              referrerpolicy="no-referrer"
+            />
+            <noscript>
+              <img
+                src={image.src}
+                width="200"
+                height="150"
+                alt=""
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+            </noscript>
+          </>
+        ) : (
+          <img
+            src={image.src}
+            srcset={image.srcset}
+            sizes={image.srcset ? sizes : undefined}
+            width="200"
+            height="150"
+            alt=""
+            loading={eager ? undefined : "lazy"}
+            fetchpriority={eager ? undefined : "low"}
+            decoding="async"
+            referrerpolicy="no-referrer"
+          />
+        )}
+      </a>
+    )
+  }
+  <div class="story-text">
+    {
+      label && (
+        <p class="k" data-pagefind-ignore={pfIgnore}>
+          {kindIcon && (
+            <svg class="k-ico" viewBox="0 0 16 16" aria-hidden="true">
+              <use href={`#k-${kindIcon}`} />
+            </svg>
+          )}
+          {label}
+        </p>
+      )
+    }
+    <h2 class="h" id={`story-${article.id}`}><a href={article.url} rel="noopener">{article.title}</a></h2>
+    {article.snippet && <p class="dek">{article.snippet}</p>}
+    <div class="meta">
+      <span class="byline">
+        <span class="src">{article.source}</span>{" "}
+        <time datetime={article.publishedAt} data-pagefind-ignore={pfIgnore}>{formatStamp(article.publishedAt, BUILD_TIME)}</time>
+      </span>
+      {
+        summary && (
+          <details class="read">
+            <summary data-pagefind-ignore={pfIgnore}>30-sec read</summary>
+            <div class="read-body">
+              <p class="read-text">{summary.text}</p>
+              <p class="read-credit" data-pagefind-ignore={pfIgnore}>
+                AI summary of reporting by {credit} · may contain errors ·{" "}
+                <a href={article.url} rel="noopener">
+                  Read full story &rarr;
+                </a>
+              </p>
+            </div>
+          </details>
+        )
+      }
+    </div>
+    {
+      also.length > 0 && (
+        <p class="also" data-pagefind-ignore={pfIgnore}>
+          <span class="also-label">Also from </span>
+          {also.slice(0, ALSO_SHOWN).map((a) => (
+            <a href={a.url} rel="noopener">{a.source}</a>
+          ))}
+          {also.length > ALSO_SHOWN && (
+            <>
+              <span class="also-more"> and {also.length - ALSO_SHOWN} more</span>
+            </>
+          )}
+        </p>
+      )
+    }
+  </div>
+</article>

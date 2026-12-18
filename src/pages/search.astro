@@ -1,0 +1,154 @@
+---
+import { TOPICS } from "../config/topics";
+import SearchScript from "../components/SearchScript.astro";
+import Base from "../layouts/Base.astro";
+import "../styles/search.css";
+import { ARTICLES } from "../lib/data";
+import { BUILD_TIME } from "../lib/streams";
+import { TOPIC_IDS } from "../lib/types";
+
+const FOURTEEN_DAYS_MS = 14 * 24 * 60 * 60 * 1000;
+const cutoff = BUILD_TIME.getTime() - FOURTEEN_DAYS_MS;
+
+function countEntities(list: typeof ARTICLES): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const article of list) {
+    if (!article.entities?.length) continue;
+    for (const entity of article.entities) {
+      counts.set(entity, (counts.get(entity) ?? 0) + 1);
+    }
+  }
+  return counts;
+}
+
+const recent = ARTICLES.filter((a) => Date.parse(a.publishedAt) >= cutoff);
+let entityCounts = countEntities(recent);
+if (entityCounts.size < 5) entityCounts = countEntities(ARTICLES);
+
+const rankedEntities = [...entityCounts.entries()]
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+  .map(([name]) => name);
+
+const suggestedTerms: string[] = [];
+const seenTerms = new Set<string>();
+const addTerm = (term: string) => {
+  const key = term.toLowerCase();
+  if (seenTerms.has(key)) return;
+  seenTerms.add(key);
+  suggestedTerms.push(term);
+};
+
+for (const name of rankedEntities) {
+  if (suggestedTerms.length >= 6) break;
+  addTerm(name);
+}
+if (!seenTerms.has("westlake")) addTerm("Westlake");
+for (const name of rankedEntities) {
+  if (suggestedTerms.length >= 7) break;
+  addTerm(name);
+}
+---
+
+<Base title="Search" description="Search recent headlines about Texas Longhorns and Westlake football.">
+  <!-- Pagefind builds /pagefind/ after astro build; public/_headers allows its WebAssembly on this page only. -->
+  <SearchScript slot="head" />
+  <div class="search-head">
+    <p class="prose-kicker">Wire Archive</p>
+    <h1>Search</h1>
+  </div>
+  <search class="search-wrap" id="search" data-state="idle" role="search">
+    <div class="search-box">
+      <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="M20 20l-4.2-4.2"></path>
+      </svg>
+      <label class="visually-hidden" for="search-input">Search headlines</label>
+      <input
+        id="search-input"
+        class="search-input"
+        type="search"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder="Search players, coaches, matchups…"
+      />
+      <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>Clear</button>
+      <kbd class="kbd search-kbd" aria-hidden="true">/</kbd>
+    </div>
+
+    <div class="search-filters" role="group" aria-label="Filter by section">
+      <button type="button" class="search-filter" data-section="" aria-pressed="true">All</button>
+      {
+        TOPIC_IDS.map((id) => (
+          <button type="button" class="search-filter" data-section={TOPICS[id].label} aria-pressed="false">
+            {TOPICS[id].label}
+          </button>
+        ))
+      }
+    </div>
+
+    <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
+
+    <div id="search-idle" class="search-idle">
+      {
+        suggestedTerms.length > 0 && (
+          <div class="search-group">
+            <p class="search-label">Trending searches</p>
+            <div class="search-chips">
+              {suggestedTerms.map((term) => (
+                <button type="button" class="search-chip" data-query={term}>
+                  {term}
+                </button>
+              ))}
+            </div>
+          </div>
+        )
+      }
+      <div class="search-group">
+        <p class="search-label">Browse sections</p>
+        <nav class="search-sections" aria-label="Browse sections">
+          <a href="/">All</a>
+          {TOPIC_IDS.map((id) => <a href={`/${TOPICS[id].slug}/`}>{TOPICS[id].label}</a>)}
+        </nav>
+      </div>
+    </div>
+
+    <div id="search-skel" class="search-skel" aria-hidden="true" hidden>
+      <div class="search-skel-row"></div>
+      <div class="search-skel-row"></div>
+      <div class="search-skel-row"></div>
+    </div>
+
+    <ol id="search-results" class="search-results" hidden></ol>
+    <button id="search-more" type="button" class="more" hidden>Show more results</button>
+
+    <div id="search-empty" class="search-empty" hidden>
+      <p class="search-empty-title">No matching headlines found.</p>
+      <p class="search-empty-hint">Try another spelling, broaden the section filter, or try a recent topic:</p>
+      {
+        suggestedTerms.length > 0 && (
+          <div class="search-chips">
+            {suggestedTerms.slice(0, 5).map((term) => (
+              <button type="button" class="search-chip" data-query={term}>
+                {term}
+              </button>
+            ))}
+          </div>
+        )
+      }
+    </div>
+
+    <div id="search-error" class="search-error" hidden>
+      <p>Search couldn’t load the headline index right now.</p>
+      <button id="search-retry" type="button" class="more">Try again</button>
+    </div>
+  </search>
+  <noscript>
+    <div class="search-noscript">
+      <p>Search needs JavaScript. Browse a section directly:</p>
+      <nav class="search-sections" aria-label="Browse sections">
+        <a href="/">All</a>
+        {TOPIC_IDS.map((id) => <a href={`/${TOPICS[id].slug}/`}>{TOPICS[id].label}</a>)}
+      </nav>
+    </div>
+  </noscript>
+</Base>

@@ -1,0 +1,19 @@
+---
+import { SITE_NAME } from "../config/site";
+import Base from "../layouts/Base.astro";
+import "../styles/prose.css";
+---
+
+<Base title="Privacy" description={`${SITE_NAME} sets no cookies and runs no analytics or ads.`}>
+  <div class="prose">
+    <p class="prose-kicker">Privacy</p>
+    <h1>Privacy</h1>
+    <p class="prose-callout">No cookies. No analytics. No ads. No accounts.</p>
+    <p>
+      This site sets no cookies and runs no analytics, ads or trackers. There are no accounts or forms. Our host,
+      Cloudflare, may keep standard server logs, such as IP address, browser and pages requested, to run and protect the
+      service. Thumbnails load directly from news publishers' servers, so those publishers can see your IP address and
+      browser when you view a page with their image.
+    </p>
+  </div>
+</Base>
