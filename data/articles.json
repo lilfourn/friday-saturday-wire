@@ -1,5 +1,69 @@
 [
   {
+    "id": "790795a95d3b751c",
+    "title": "Steve Sarkisian Reveals Why Texas is Built For Another College Football Playoff Run",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-reveals-why-texas-is-built-for-another-college-football-playoff-run",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-18T20:35:37.000Z",
+    "snippet": "Can the Texas Longhorns finally break through in the CFP?",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4955,h_2787,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma56q916jzh8g59mpb.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "790795a95d3b751c"
+  },
+  {
+    "id": "61b5d873e8d34937",
+    "title": "Texas Faces Six Notable Absences Ahead Of College Football Playoff Opener",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-faces-six-notable-absences-201500577.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T20:15:00.000Z",
+    "snippet": "AUSTIN, Texas — The No. 5 Texas Longhorns (10-3) will enter Saturday’s College Football Playoff matchup against No. 12 Boise State (11-2) without several…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/87a57b6213cedf5c37ad2d0fd557ae97.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "61b5d873e8d34937"
+  },
+  {
+    "id": "37f07eaef4efca64",
+    "title": "“Not Happening”: Tensions Rise for Steve Sarkisian’s Texas as ESPN’s Paul Finebaum Takes Pointed Shot at Arch Manning",
+    "url": "https://sports.yahoo.com/college-football/articles/not-happening-tensions-rise-steve-200807733.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T20:08:07.000Z",
+    "snippet": "Steve Sarkisian’s Texas team has plenty to prove after its recent setbacks, and the spotlight on the Longhorns isn’t fading anytime soon.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/2a078f076448e3b58d7f7f7c9b8413e5.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "clusterId": "37f07eaef4efca64"
+  },
+  {
     "id": "399ab8a182a720f7",
     "title": "Tracking potential Texas transfer portal targets: Auburn LB Xavier Atkins addresses dismissal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-xavier-atkins",
@@ -120,6 +184,21 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "c0b1900fe856b252"
+  },
+  {
+    "id": "513f0f1193dd52e6",
+    "title": "\"Texans still gonna lose,\" \"Will still find a way to blow it\": NFL fans react to Quinn Ewers replacing Trevor Lawrence for Jaguars' game vs. Houston",
+    "url": "https://www.sportskeeda.com/nfl/news-texans-still-gonna-lose-will-still-find-way-blow-it-nfl-fans-react-quinn-ewers-replacing-trevor-lawrence-jaguars-game-vs-houston",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-18T18:38:32.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Quinn Ewers"
+    ],
+    "clusterId": "513f0f1193dd52e6"
   },
   {
     "id": "ee74ef98441e007e",
@@ -7255,9 +7334,8 @@
     "publishedAt": "2026-12-11T20:01:01.000Z",
     "snippet": "C.E. King punched its ticket to the state semifinals for a second straight season with a 50-10 rout of district rival Atascocita in the Region III final, the…",
     "image": {
-      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=980",
+      "width": 980
     },
     "topics": [
       "westlake"

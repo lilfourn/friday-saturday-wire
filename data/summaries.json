@@ -477,6 +477,15 @@
     ],
     "summary": "Texas hosts Boise State on Saturday in the first-round CFP showdown. Texas is looking for its second trip to the CFP quarterfinals in three years."
   },
+  "37f07eaef4efca64": {
+    "createdAt": "2026-12-18T20:37:10.304Z",
+    "inputHash": "2fefdbbc646f4f86",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Paul Finebaum said on the ESPN Big Day that he does not believe Arch Manning's Texas can beat Georgia. He predicted Georgia and Notre Dame will meet in the College Football Playoff final, with the Bulldogs winning their third national championship of the decade."
+  },
   "399ab8a182a720f7": {
     "createdAt": "2026-12-18T20:12:35.285Z",
     "inputHash": "db496468b3863874",
@@ -862,6 +871,15 @@
     ],
     "summary": "Texas coach Steve Sarkisian said Monday that the Longhorns gave players a few days off during the December break. His staff then installed the Boise State game plan, and Texas returned to its normal game-week routine this week ahead of Saturday’s matchup."
   },
+  "61b5d873e8d34937": {
+    "createdAt": "2026-12-18T20:37:10.304Z",
+    "inputHash": "fbcaf6752899a6a8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas enters Saturday’s College Football Playoff opener against No. 12 Boise State without six players. The No. 5 Longhorns (10-3) will miss Hollywood Smothers, Trevor Goosby, Laurence Seymore III, Nick Townsend, Kobe Black and Hero Kanu. Their offensive line absences add pressure to protecting quarterback Arch Manning and sustaining the rushing attack. The game starts at 3:30 p.m. ET on TNT, TBS and truTV."
+  },
   "626180fe0901b297": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "68ddbb92a1ff07e1",
@@ -1069,6 +1087,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas is tracking several players planning to enter the NCAA transfer portal before facing Boise State in the College Football Playoff’s first round. Pitt safety Cruce Brookins, a two-time All-ACC selection with 172 career tackles, four interceptions and nine pass breakups, is one of them. North Texas receiver Justin Stevenson and Oklahoma running back Tory Blaylock also plan to enter."
+  },
+  "790795a95d3b751c": {
+    "createdAt": "2026-12-18T20:37:10.304Z",
+    "inputHash": "2af12f1ba75b76b0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
   },
   "79a72176e938414c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
