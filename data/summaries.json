@@ -734,6 +734,15 @@
     ],
     "summary": "Texas safety Zelus Hicks will enter the NCAA transfer portal when it opens in January, with three seasons of eligibility remaining. Hicks appeared in just six snaps during his two seasons at Texas, all in the win over Sam Houston. He is the fourth current Longhorn intending to enter the portal, joining dismissed linebacker Ty’Anthony Smith."
   },
+  "4054131735046f58": {
+    "createdAt": "2026-12-19T23:10:15.460Z",
+    "inputHash": "7f53cb3b1c012826",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Social media debate over Group of Six playoff places intensified as No. 5 Texas built a 21-0 first-half lead over No. 12 Boise State. Boise State won the Pac-12 championship and went 11-2, but missed the selection committee’s final top 25 before earning a No. 12 seed through the group’s automatic qualifying berth."
+  },
   "41c52fa4eaef5075": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "72f5a6dc2a7ce0c0",
@@ -1929,11 +1938,13 @@
     "summary": null
   },
   "bc3ab08a7e70b1ba": {
-    "createdAt": "2026-12-19T17:08:54.878Z",
-    "inputHash": "a5c33fc3b44a4062",
+    "createdAt": "2026-12-19T23:10:15.460Z",
+    "inputHash": "1d592ef88f22a855",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation"
+      "Burnt Orange Nation",
+      "Horns247 Podcast",
+      "The Morning Kick-Off"
     ],
     "summary": null
   },
@@ -2145,20 +2156,21 @@
     "summary": "GRAMMY Award-winning country music act The Band Perry will perform on the LBJ Lawn on December 19 for Longhorn City Limits presented by Hollister. The event comes before Texas Football's College Football Playoff First Round showdown against Boise State."
   },
   "d723574bd941d285": {
-    "createdAt": "2026-12-19T17:08:54.878Z",
-    "inputHash": "7117fc6d722a1db0",
+    "createdAt": "2026-12-19T23:10:15.460Z",
+    "inputHash": "9deecc432a23eb07",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic",
       "Inside Texas",
-      "Inside Texas Football",
-      "Yardbarker",
       "SB Nation",
       "Burnt Orange Nation",
-      "Austin Horns Fan",
-      "The Sporting News"
+      "The Sporting News",
+      "Sporting News",
+      "AZCentral | The Arizona Republic",
+      "Yahoo Sports",
+      "CBS Sports"
     ],
-    "summary": "Texas hosts Boise State in the first round of the College Football Playoffs on Saturday at Darrell K. Royal-Texas Memorial Stadium. The game is set for December 19."
+    "summary": "No. 5 Texas hosts Boise State in the first round of the College Football Playoff on December 19 at Darrell K. Royal-Texas Memorial Stadium."
   },
   "d7ebfe9b01903feb": {
     "createdAt": "2026-12-18T17:47:21.824Z",

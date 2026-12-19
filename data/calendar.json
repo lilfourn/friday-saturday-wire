@@ -19501,9 +19501,31 @@
     "Softball": {
       "slug": "softball",
       "current": 557,
-      "pending": [],
+      "pending": [
+        493,
+        463,
+        451,
+        421,
+        401,
+        377,
+        334,
+        325,
+        307,
+        293,
+        290,
+        250,
+        237,
+        205,
+        176,
+        99,
+        98,
+        96,
+        94,
+        87
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 557
     },
     "Women's Basketball": {
       "slug": "womens-basketball",
