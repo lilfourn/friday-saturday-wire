@@ -6,7 +6,7 @@
     "source": "Inside Texas",
     "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
     "kind": "article",
-    "publishedAt": "2026-12-19T20:48:57.000Z",
+    "publishedAt": "2026-12-19T21:21:32.000Z",
     "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
     "image": {
       "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
@@ -20,7 +20,49 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "d96ae9c114f65092",
+    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:15:01.000Z",
+    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
+    "image": {
+      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/Arch%20Manning%20121926%20Imagn%20ftr.jpg?itok=qXHWQb31"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "708f7cd12a94faa1",
+    "title": "Texas hosts Boise State in first round of College Football Playoff",
+    "url": "https://www.fox7austin.com/sports/texas-hosts-boise-state-first-round-college-football-playoff",
+    "source": "FOX 7 Austin",
+    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:07:16.000Z",
+    "snippet": "The No. 5 Texas Longhorns will face off against No. 12 Boise State on Saturday in the first round of the College Football Playoff.",
+    "image": {
+      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/12/gettyimages-2310728896-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "fox7-longhorns-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "679e9bb946e43729",
@@ -43,28 +85,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
-  },
-  {
-    "id": "d96ae9c114f65092",
-    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:48:01.000Z",
-    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Texas%20vs.%20Boise%20State%20FTR.jpg?itok=JJ4K6d1S"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "867cbba2b8dcfa6f",
@@ -87,7 +108,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "d24deee0b0d621fb",
@@ -151,7 +172,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "33d17360fdea3e28",
@@ -176,7 +197,7 @@
   },
   {
     "id": "be39d10cc1f0d43f",
-    "title": "No. 5 Texas vs. Boise State live updates: Horns appear poised to make changes along the OL",
+    "title": "No. 5 Texas vs. Boise State live updates: Ryan Wingo shines, finishing drive with 22-yard TD catch for 7-0 lead",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -191,7 +212,11 @@
     ],
     "feedId": "bon-football",
     "entities": [
-      "Boise State"
+      "Boise State",
+      "Ryan Wingo"
+    ],
+    "athletes": [
+      "Ryan Wingo"
     ],
     "clusterId": "be39d10cc1f0d43f"
   },
@@ -233,7 +258,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "454dbea9945610cf",
@@ -369,7 +394,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "c3c606c5c7cdcd7f",
@@ -435,7 +460,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "a47eec36be246865",
@@ -456,7 +481,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2a2090170af6b6d6"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "74e97d9584c816f3",
@@ -477,7 +502,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "7af66cb9929173e1",
@@ -524,7 +549,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "a0e8750c21ef096d",
@@ -873,7 +898,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "4cebd6744d1f872f",
@@ -1000,7 +1025,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -1044,7 +1069,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2a2090170af6b6d6"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "501ed0b42520a8ea",
@@ -1157,7 +1182,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2a2090170af6b6d6"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "d26236efb441a05f",
@@ -1203,7 +1228,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2a2090170af6b6d6"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "e06d99ac19a7cb1c",
@@ -1224,7 +1249,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2a2090170af6b6d6"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "f2dc3013e7e38fb9",
@@ -1268,7 +1293,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "5e9ed1efeb54d314",
@@ -1757,7 +1782,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "76b77137ceef4001",
@@ -1927,7 +1952,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -1972,7 +1997,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "5055664256b86edf",
@@ -2121,7 +2146,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -2165,7 +2190,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2a2090170af6b6d6"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "46231507538fce1a",
@@ -2186,7 +2211,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2a2090170af6b6d6"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -2295,7 +2320,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "26a75deffb9d3343",
@@ -3020,7 +3045,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "d2ba3123282e17ab",
@@ -3244,7 +3269,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2a2090170af6b6d6"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "f845c0a2041d39e2",

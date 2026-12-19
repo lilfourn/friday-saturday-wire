@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T20:50:15.702Z",
+  "updatedAt": "2026-12-19T21:25:27.441Z",
   "threads": [
     {
       "id": "51905",
       "title": "Texas vs Boise St - 2:30pm on TNT/HBO Max/VH1",
       "url": "https://surlyhorns.com/board/topic/51905-texas-vs-boise-st-230pm-on-tnthbo-maxvh1/",
       "startedAt": "2026-12-19T15:59:14.000Z",
-      "lastPostAt": "2026-12-19T20:50:14.000Z",
-      "replies": 162,
+      "lastPostAt": "2026-12-19T21:25:29.000Z",
+      "replies": 672,
       "hot": true,
       "pinned": true,
       "forum": "Football",
@@ -26,8 +26,8 @@
       "title": "2026 CFP First Round - Iowa vs. Tennessee",
       "url": "https://surlyhorns.com/board/topic/51903-2026-cfp-first-round-iowa-vs-tennessee/",
       "startedAt": "2026-12-19T13:01:38.000Z",
-      "lastPostAt": "2026-12-19T20:49:21.000Z",
-      "replies": 718,
+      "lastPostAt": "2026-12-19T21:17:35.000Z",
+      "replies": 722,
       "hot": true,
       "pinned": false,
       "forum": "Football",
@@ -38,6 +38,106 @@
         [
           "2026-12-19T20:50:15.702Z",
           718
+        ]
+      ]
+    },
+    {
+      "id": "262",
+      "title": "Tell me about Texas Tech",
+      "url": "https://surlyhorns.com/board/topic/262-tell-me-about-texas-tech/",
+      "startedAt": "2018-03-25T20:27:28.000Z",
+      "lastPostAt": "2026-12-19T21:14:58.000Z",
+      "replies": 11500,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          11500
+        ]
+      ]
+    },
+    {
+      "id": "51833",
+      "title": "\"Whiny Hoosiers\" at \"Bed Soaking BYU\" -- CFP Playoffs Fri, 12/18 ESPN 7pm CT",
+      "url": "https://surlyhorns.com/board/topic/51833-whiny-hoosiers-at-bed-soaking-byu-cfp-playoffs-fri-1218-espn-7pm-ct/",
+      "startedAt": "2026-12-13T01:46:13.000Z",
+      "lastPostAt": "2026-12-19T21:04:25.000Z",
+      "replies": 928,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          926
+        ]
+      ]
+    },
+    {
+      "id": "51078",
+      "title": "2026 Other Games Thread",
+      "url": "https://surlyhorns.com/board/topic/51078-2026-other-games-thread/",
+      "startedAt": "2026-08-29T13:25:18.000Z",
+      "lastPostAt": "2026-12-19T21:00:02.000Z",
+      "replies": 12300,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          12300
+        ]
+      ]
+    },
+    {
+      "id": "22652",
+      "title": "[Monkeying Around] Jeff Banks…",
+      "url": "https://surlyhorns.com/board/topic/22652-monkeying-around-jeff-banks%E2%80%A6/",
+      "startedAt": "2021-10-30T20:04:37.000Z",
+      "lastPostAt": "2026-12-19T20:58:01.000Z",
+      "replies": 1200,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T21:25:27.441Z",
+          1200
+        ]
+      ]
+    },
+    {
+      "id": "50719",
+      "title": "NCAA Hoops 2026-27",
+      "url": "https://surlyhorns.com/board/topic/50719-ncaa-hoops-2026-27/",
+      "startedAt": "2026-06-05T19:48:22.000Z",
+      "lastPostAt": "2026-12-19T20:50:54.000Z",
+      "replies": 522,
+      "hot": false,
+      "pinned": false,
+      "forum": "Basketball",
+      "topics": [
+        "texas-athletics"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          521
         ]
       ]
     },
@@ -98,46 +198,6 @@
         [
           "2026-12-19T20:50:15.702Z",
           2200
-        ]
-      ]
-    },
-    {
-      "id": "50719",
-      "title": "NCAA Hoops 2026-27",
-      "url": "https://surlyhorns.com/board/topic/50719-ncaa-hoops-2026-27/",
-      "startedAt": "2026-06-05T19:48:22.000Z",
-      "lastPostAt": "2026-12-19T20:16:08.000Z",
-      "replies": 521,
-      "hot": false,
-      "pinned": false,
-      "forum": "Basketball",
-      "topics": [
-        "texas-athletics"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          521
-        ]
-      ]
-    },
-    {
-      "id": "262",
-      "title": "Tell me about Texas Tech",
-      "url": "https://surlyhorns.com/board/topic/262-tell-me-about-texas-tech/",
-      "startedAt": "2018-03-25T20:27:28.000Z",
-      "lastPostAt": "2026-12-19T20:16:05.000Z",
-      "replies": 11500,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          11500
         ]
       ]
     },
@@ -238,26 +298,6 @@
         [
           "2026-12-19T20:50:15.702Z",
           191
-        ]
-      ]
-    },
-    {
-      "id": "51833",
-      "title": "\"Whiny Hoosiers\" at \"Bed Soaking BYU\" -- CFP Playoffs Fri, 12/18 ESPN 7pm CT",
-      "url": "https://surlyhorns.com/board/topic/51833-whiny-hoosiers-at-bed-soaking-byu-cfp-playoffs-fri-1218-espn-7pm-ct/",
-      "startedAt": "2026-12-13T01:46:13.000Z",
-      "lastPostAt": "2026-12-19T18:43:09.000Z",
-      "replies": 926,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          926
         ]
       ]
     },
@@ -658,26 +698,6 @@
         [
           "2026-12-19T20:50:15.702Z",
           44
-        ]
-      ]
-    },
-    {
-      "id": "51078",
-      "title": "2026 Other Games Thread",
-      "url": "https://surlyhorns.com/board/topic/51078-2026-other-games-thread/",
-      "startedAt": "2026-08-29T13:25:18.000Z",
-      "lastPostAt": "2026-12-18T22:47:37.000Z",
-      "replies": 12300,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          12300
         ]
       ]
     },
