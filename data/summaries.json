@@ -1757,6 +1757,15 @@
     ],
     "summary": null
   },
+  "ca71020d88a99937": {
+    "createdAt": "2026-12-19T12:13:38.574Z",
+    "inputHash": "aea54dc3646d031b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Former Texas quarterback Quinn Ewers could clinch a playoff spot with the Jacksonville Jaguars while Trevor Lawrence is sidelined. Ewers previously led the Longhorns to a couple of College Football Playoffs."
+  },
   "cc2c2e5193df2c31": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "218195769fa451fd",

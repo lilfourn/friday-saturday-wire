@@ -1,5 +1,26 @@
 [
   {
+    "id": "afb0ddee602927cb",
+    "title": "Texas vs. Boise State: Final odds and prediction for 1st-round College Football Playoff game",
+    "url": "https://hookemheadlines.com/texas-vs-boise-state-final-odds-and-prediction-for-1st-round-college-football-playoff-game",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T12:00:04.000Z",
+    "snippet": "Unsurprisingly, the Texas Longhorns are heavily favored over their Group of Six opponent, the Boise State Broncos, on Saturday afternoon.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2572,h_1446,x_448,y_201/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma59y5h9bghzcascgm.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "2c271922451b0b71"
+  },
+  {
     "id": "ccb2a25c0d81568f",
     "title": "Our experts pick Players Era elite showdown winners: Notre Dame or USC? Texas or UCLA?",
     "url": "https://sports.yahoo.com/womens-college-basketball/articles/experts-pick-players-era-elite-111607648.html",
@@ -436,6 +457,27 @@
     ],
     "feedId": "cbssports-cfb",
     "clusterId": "548b388e5864139e"
+  },
+  {
+    "id": "ca71020d88a99937",
+    "title": "Former Texas QB Quinn Ewers can clinch Jaguars' playoff spot with Trevor Lawrence sidelined",
+    "url": "https://hookemheadlines.com/former-texas-qb-quinn-ewers-can-clinch-jaguars-playoff-spot-with-trevor-lawrence-sidelined",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T23:00:00.000Z",
+    "snippet": "Former Texas quarterback Quinn Ewers led the Longhorns to a couple of College Football Playoffs; now he has the chance to do the same in the NFL with the…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5566,h_3130,x_91,y_614/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma58k61k6hp61rk26z.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Quinn Ewers"
+    ],
+    "clusterId": "ca71020d88a99937"
   },
   {
     "id": "62893a5433dc5a4c",
