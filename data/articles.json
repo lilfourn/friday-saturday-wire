@@ -1,5 +1,100 @@
 [
   {
+    "id": "53074b291b71d183",
+    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
+    "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:00:13.000Z",
+    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "bd9d30a075e6378a",
+    "title": "Texas vs Boise State Live Updates and Scores From College Football Playoff",
+    "url": "https://www.si.com/college/texas/texas-vs-boise-state-live-updates-and-scores-from-college-football-playoff",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:00:00.000Z",
+    "snippet": "The Texas Longhorns host the Boise State Broncos in the first round of the College Football Playoff on Saturday.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2851,h_1603,x_699,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma7wnc24hfnpfgdesx.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "454dbea9945610cf",
+    "title": "What this ex-QB wants to see from Texas football’s Arch Manning in CFP game vs. Boise State",
+    "url": "https://sports.yahoo.com/college-football/articles/ex-qb-wants-see-texas-195651493.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T19:56:51.000Z",
+    "snippet": "With the Texas football program taking on the Boise State Broncos in a first-round College Football Playoff game on Saturday afternoon, there is no doubt that…",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/80e24beb4f50c72cca4bb0cc10309ca5.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
+    "id": "2883381c44a56bd4",
+    "title": "New Report Fuels Arch Manning Transfer Portal Speculation: 6 Potential Destinations, Including Miami & Indiana",
+    "url": "https://sports.yahoo.com/college-football/articles/report-fuels-arch-manning-transfer-193036738.html",
+    "source": "Sportsnaut",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T19:30:36.000Z",
+    "snippet": "While Texas star Arch Manning has hopes of carrying the Longhorns to the National Championship — starting with a matchup […]",
+    "image": {
+      "url": "https://media.zenfs.com/en/sportsnaut_articles_397/52cb30c78cf5b48d59b9a0a4752fcaf2.jpg",
+      "width": 2560,
+      "height": 1707
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "2883381c44a56bd4"
+  },
+  {
     "id": "95cc83dae5106072",
     "title": "Texas' Defensive Front Faces Critical Test Against Boise State's Explosive Offense",
     "url": "https://www.si.com/college/texas/football/texas-defensive-front-faces-critical-test-against-boise-states-explosive-offense",
@@ -39,7 +134,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "9d9345cd4db4b1bc",
@@ -84,7 +179,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "a47eec36be246865",
@@ -126,7 +221,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -147,7 +242,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "33d17360fdea3e28",
@@ -168,7 +263,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "7af66cb9929173e1",
@@ -215,7 +310,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "a0e8750c21ef096d",
@@ -257,7 +352,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "a74d55c1914a7997"
   },
   {
     "id": "f5a0b0f7622eed6b",
@@ -320,7 +415,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "32f05714750062c4",
@@ -415,7 +510,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "024033dd02ed094f"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -543,7 +638,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "4cebd6744d1f872f",
@@ -606,7 +701,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "6011b09abda1ea2c"
   },
   {
     "id": "57327bb448560072",
@@ -627,7 +722,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "09c876e621278eef",
@@ -670,7 +765,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -735,7 +830,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "501ed0b42520a8ea",
@@ -780,7 +875,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "ccb2a25c0d81568f",
@@ -959,7 +1054,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "5e9ed1efeb54d314",
@@ -1423,7 +1518,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "76b77137ceef4001",
@@ -1593,7 +1688,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -1638,7 +1733,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "5055664256b86edf",
@@ -1787,7 +1882,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -1961,7 +2056,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "26a75deffb9d3343",
@@ -2217,7 +2312,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "c179b4af0fde5326",
@@ -2398,7 +2493,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "ebae53a86aef0ea3",
@@ -2480,7 +2575,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "0c1e612e4fbb9896",
@@ -2686,7 +2781,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "d2ba3123282e17ab",
@@ -2805,7 +2900,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "fc0307cdfaffae0f",
@@ -3609,7 +3704,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "bc3ab08a7e70b1ba"
   },
   {
     "id": "3260f4d5933239dd",
@@ -3842,7 +3937,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "fdfb4d4b2ff5e189",
