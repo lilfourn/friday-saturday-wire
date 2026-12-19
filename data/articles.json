@@ -21,6 +21,27 @@
     "clusterId": "1b53913c506b963d"
   },
   {
+    "id": "a9b83e37add4815d",
+    "title": "No. 5 Texas vs. Boise State gamethread",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109183/no-5-texas-vs-boise-state-gamethread",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T19:30:00.000Z",
+    "snippet": "The No. 5 Texas Longhorns are hosting a College Football Playoff game at Darrell K Royal-Texas Memorial Stadium for the second time in three years with the…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2309956011.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
     "id": "9d9345cd4db4b1bc",
     "title": "How Cole Hutson's rookie scoring pace compares to Mike Green, John Carlson and more Capitals defensemen",
     "url": "https://www.sportingnews.com/us/nhl/news/cole-hutson-rookie-scoring-pace-mike-green-john-carlson-capitals-defensemen/96f783458e1fc119a24792c5",
@@ -37,6 +58,9 @@
     ],
     "feedId": "sporting-news",
     "entities": [
+      "Cole Hutson"
+    ],
+    "athletes": [
       "Cole Hutson"
     ],
     "clusterId": "9d9345cd4db4b1bc"
@@ -60,7 +84,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "a47eec36be246865",
@@ -102,7 +126,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -119,11 +143,11 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "33d17360fdea3e28",
@@ -144,7 +168,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "7af66cb9929173e1",
@@ -163,6 +187,9 @@
     ],
     "feedId": "bleacher-report",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "7af66cb9929173e1"
@@ -209,6 +236,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "a0e8750c21ef096d"
   },
   {
@@ -227,7 +257,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "f5a0b0f7622eed6b",
@@ -264,6 +294,9 @@
     ],
     "feedId": "yardbarker-texas",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "5d19509b8531dbbf"
@@ -332,6 +365,10 @@
       "Cam Coleman",
       "Maraad Watson"
     ],
+    "athletes": [
+      "Arch Manning",
+      "Maraad Watson"
+    ],
     "clusterId": "bff35de7a4c456f1"
   },
   {
@@ -354,6 +391,9 @@
       "Arch Manning",
       "Boise State"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "3bd36d07497beab7"
   },
   {
@@ -375,7 +415,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "024033dd02ed094f"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -396,7 +436,32 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "e972ff070a2b2fa9"
+  },
+  {
+    "id": "1659016dd980dec9",
+    "title": "Scottie Scheffler & Tiger Woods Have Surprising Truth Emerge Ahead of 2027 Season",
+    "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-tiger-woods-surprising-162110602.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T16:21:10.000Z",
+    "snippet": "Imagine teeing off in a tournament and already feeling like you’ve lost before it’s even over.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/e3be3c56f79c1f0f1eab64a0a670c6f1.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "1659016dd980dec9"
   },
   {
     "id": "e8d90107a41b0c96",
@@ -541,7 +606,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6011b09abda1ea2c"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "57327bb448560072",
@@ -562,7 +627,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "09c876e621278eef",
@@ -579,6 +644,9 @@
     "topics": [],
     "feedId": "yahoo-nfl",
     "entities": [
+      "Justin Tucker"
+    ],
+    "athletes": [
       "Justin Tucker"
     ],
     "clusterId": "2c4c918dc8b8a67c"
@@ -667,7 +735,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "501ed0b42520a8ea",
@@ -686,6 +754,9 @@
     ],
     "feedId": "yahoo-ncaaf",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "fec0166de1b26580"
@@ -709,7 +780,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "ccb2a25c0d81568f",
@@ -750,6 +821,9 @@
     "entities": [
       "Arch Manning",
       "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "3bd36d07497beab7"
   },
@@ -795,6 +869,9 @@
     "entities": [
       "Arch Manning",
       "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "d26236efb441a05f"
   },
@@ -904,6 +981,9 @@
       "Boise State",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "3bd36d07497beab7"
   },
   {
@@ -925,7 +1005,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "3a9d8889cd08496f",
@@ -959,6 +1039,9 @@
       "Arch Manning",
       "Steve Sarkisian"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "e199099076a56973"
   },
   {
@@ -980,6 +1063,9 @@
     "entities": [
       "Arch Manning",
       "Georgia"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "fec0166de1b26580"
   },
@@ -1021,6 +1107,9 @@
     "topics": [],
     "feedId": "yahoo-nfl",
     "entities": [
+      "Justin Tucker"
+    ],
+    "athletes": [
       "Justin Tucker"
     ],
     "clusterId": "2c4c918dc8b8a67c"
@@ -1128,6 +1217,9 @@
       "Arch Manning",
       "Arkansas"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "3bd36d07497beab7"
   },
   {
@@ -1167,6 +1259,9 @@
     "entities": [
       "Quinn Ewers"
     ],
+    "athletes": [
+      "Quinn Ewers"
+    ],
     "clusterId": "ca71020d88a99937"
   },
   {
@@ -1186,6 +1281,9 @@
     ],
     "feedId": "kxan-sports",
     "entities": [
+      "Quinn Ewers"
+    ],
+    "athletes": [
       "Quinn Ewers"
     ],
     "clusterId": "62893a5433dc5a4c"
@@ -1230,6 +1328,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "fec0166de1b26580"
   },
   {
@@ -1250,6 +1351,10 @@
     "feedId": "yahoo-ncaaf",
     "entities": [
       "Boise State",
+      "Arch Manning",
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Arch Manning",
       "Colin Simmons"
     ],
@@ -1292,6 +1397,9 @@
     ],
     "feedId": "yardbarker-texas",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "fec0166de1b26580"
@@ -1373,6 +1481,9 @@
       "texas-athletics"
     ],
     "feedId": "bon-all",
+    "athletes": [
+      "Torrey Stafford"
+    ],
     "clusterId": "0480a885ebe89382"
   },
   {
@@ -1437,6 +1548,9 @@
       "Steve Sarkisian",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "37f07eaef4efca64"
   },
   {
@@ -1496,6 +1610,9 @@
     "topics": [],
     "feedId": "yahoo-nfl",
     "entities": [
+      "Justin Tucker"
+    ],
+    "athletes": [
       "Justin Tucker"
     ],
     "clusterId": "9d0c0b818ebd17c2"
@@ -1883,6 +2000,9 @@
     "entities": [
       "Quinn Ewers"
     ],
+    "athletes": [
+      "Quinn Ewers"
+    ],
     "clusterId": "32ca6ab901bd8fc6"
   },
   {
@@ -1939,6 +2059,9 @@
     "entities": [
       "Boise State",
       "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "a6bbc8de947da187"
@@ -2011,6 +2134,9 @@
       "Boise State",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "a6bbc8de947da187"
   },
   {
@@ -2048,6 +2174,9 @@
     "entities": [
       "Quinn Ewers"
     ],
+    "athletes": [
+      "Quinn Ewers"
+    ],
     "clusterId": "32ca6ab901bd8fc6"
   },
   {
@@ -2062,6 +2191,9 @@
     "topics": [],
     "feedId": "yahoo-nfl",
     "entities": [
+      "Quinn Ewers"
+    ],
+    "athletes": [
       "Quinn Ewers"
     ],
     "clusterId": "32ca6ab901bd8fc6"
@@ -2085,7 +2217,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "255b219495bc4b6b"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "c179b4af0fde5326",
@@ -2099,6 +2231,9 @@
     "topics": [],
     "feedId": "yahoo-nfl",
     "entities": [
+      "Quinn Ewers"
+    ],
+    "athletes": [
       "Quinn Ewers"
     ],
     "clusterId": "32ca6ab901bd8fc6"
@@ -2162,6 +2297,9 @@
       "Rasheem Biles",
       "Colin Simmons"
     ],
+    "athletes": [
+      "Colin Simmons"
+    ],
     "clusterId": "1eaad60c7125cd4b"
   },
   {
@@ -2182,6 +2320,9 @@
     "feedId": "yahoo-ncaaf",
     "entities": [
       "Rasheem Biles",
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "1eaad60c7125cd4b"
@@ -2207,6 +2348,9 @@
       "Boise State",
       "Steve Sarkisian"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "3bd36d07497beab7"
   },
   {
@@ -2226,6 +2370,10 @@
     ],
     "feedId": "pod-morning-kickoff",
     "entities": [
+      "Arch Manning",
+      "Lance Jackson"
+    ],
+    "athletes": [
       "Arch Manning",
       "Lance Jackson"
     ],
@@ -2332,7 +2480,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "255b219495bc4b6b"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "0c1e612e4fbb9896",
@@ -2394,6 +2542,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "f5956bf5b609b2bf"
   },
   {
@@ -2436,6 +2587,9 @@
     "feedId": "si-longhorns",
     "entities": [
       "Boise State",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "0a93e487288a8342"
@@ -2555,6 +2709,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "d2ba3123282e17ab"
   },
   {
@@ -2623,6 +2780,10 @@
       "Jelani McDonald",
       "Colin Simmons"
     ],
+    "athletes": [
+      "Jelani McDonald",
+      "Colin Simmons"
+    ],
     "clusterId": "a391a96e0d7ea922"
   },
   {
@@ -2644,7 +2805,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "255b219495bc4b6b"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "fc0307cdfaffae0f",
@@ -2790,6 +2951,10 @@
       "Colin Simmons",
       "Jelani McDonald"
     ],
+    "athletes": [
+      "Colin Simmons",
+      "Jelani McDonald"
+    ],
     "clusterId": "a391a96e0d7ea922"
   },
   {
@@ -2811,6 +2976,9 @@
     "entities": [
       "Arch Manning",
       "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "93b09cfb26b05bf4"
   },
@@ -2883,6 +3051,9 @@
     ],
     "feedId": "hookem-headlines",
     "entities": [
+      "Cole Hutson"
+    ],
+    "athletes": [
       "Cole Hutson"
     ],
     "clusterId": "de1e82fc5d64de7c"
@@ -3123,6 +3294,9 @@
       "texas-football"
     ],
     "feedId": "hookem-headlines",
+    "athletes": [
+      "Quintrevion Wisner"
+    ],
     "clusterId": "088ede0c769b33e6"
   },
   {
@@ -3182,6 +3356,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "928c9346ec58b93a"
   },
   {
@@ -3200,6 +3377,9 @@
       "texas-athletics"
     ],
     "feedId": "cbssports-cbb",
+    "athletes": [
+      "Matas Vokietaitis"
+    ],
     "clusterId": "7791b9904dd90149"
   },
   {
@@ -3378,6 +3558,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "6808f417a1ec02d3"
   },
   {
@@ -3401,6 +3584,9 @@
     "entities": [
       "Colin Simmons",
       "Rasheem Biles"
+    ],
+    "athletes": [
+      "Colin Simmons"
     ],
     "clusterId": "024693edff99b7c0"
   },
@@ -3504,6 +3690,9 @@
     ],
     "feedId": "bleacher-report",
     "entities": [
+      "Cole Hutson"
+    ],
+    "athletes": [
       "Cole Hutson"
     ],
     "clusterId": "80bba12cdc52bb50"
@@ -3692,6 +3881,9 @@
     "entities": [
       "Trevor Goosby"
     ],
+    "athletes": [
+      "Trevor Goosby"
+    ],
     "clusterId": "672eb358329e5ae4"
   },
   {
@@ -3713,6 +3905,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "e968a987e137bb8c"
   },
   {
@@ -3729,6 +3924,9 @@
     ],
     "feedId": "yardbarker-texas",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "01dc400555d28bcd"
@@ -3892,6 +4090,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "6ee671f9c690602a"
   },
   {
@@ -3953,6 +4154,9 @@
       "texas-athletics"
     ],
     "feedId": "orangebloods",
+    "athletes": [
+      "Mikey Lewis"
+    ],
     "clusterId": "b4f4a34d53e2ec6b"
   },
   {
@@ -3969,6 +4173,9 @@
     ],
     "feedId": "yardbarker-texas",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "3a0a9e5ac4fdb911"
@@ -4005,6 +4212,9 @@
     ],
     "feedId": "pod-on-texas-football",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "0ff13a1ad88e8225"
@@ -4068,6 +4278,9 @@
     ],
     "feedId": "on3-inside-texas",
     "entities": [
+      "Trevor Goosby"
+    ],
+    "athletes": [
       "Trevor Goosby"
     ],
     "clusterId": "672eb358329e5ae4"
@@ -4240,6 +4453,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "d7ebfe9b01903feb"
   },
   {
@@ -4302,6 +4518,9 @@
     ],
     "feedId": "pod-craig-way",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "a07e1a7cbd6f635d"
@@ -4385,6 +4604,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "70dcc5d9c0b347ca"
   },
   {
@@ -4404,6 +4626,9 @@
     ],
     "feedId": "sporting-news",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "6ee671f9c690602a"
@@ -4427,6 +4652,9 @@
     ],
     "feedId": "on3-inside-texas",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "632ff7ba6d8886bc"
@@ -4488,6 +4716,12 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
     "clusterId": "5a5533a6dd99b292"
   },
   {
@@ -4575,6 +4809,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "5e1b8896a479505a"
   },
   {
@@ -4655,6 +4892,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "52b234c4f3f95c4c"
   },
   {
@@ -4671,6 +4911,9 @@
     ],
     "feedId": "yardbarker-texas",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "52b234c4f3f95c4c"
@@ -4813,6 +5056,9 @@
     "entities": [
       "Jelani McDonald"
     ],
+    "athletes": [
+      "Jelani McDonald"
+    ],
     "clusterId": "1b9e0aed12077174"
   },
   {
@@ -4915,6 +5161,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "6ee671f9c690602a"
   },
   {
@@ -4935,6 +5184,9 @@
       "texas-athletics"
     ],
     "feedId": "on3-inside-texas",
+    "athletes": [
+      "Mikey Lewis"
+    ],
     "clusterId": "af458f5aea324b42"
   },
   {
@@ -4977,6 +5229,9 @@
       "Will Muschamp",
       "Colin Simmons",
       "Florida"
+    ],
+    "athletes": [
+      "Colin Simmons"
     ],
     "clusterId": "2d65c4d4c1f4c54b"
   },
@@ -5124,6 +5379,9 @@
       "Arch Manning",
       "Steve Sarkisian"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "a6bbc8de947da187"
   },
   {
@@ -5145,6 +5403,9 @@
     ],
     "feedId": "on3-inside-texas",
     "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "94cf26494c0343f3"
@@ -5169,6 +5430,28 @@
     "clusterId": "cacd7017ed451ed9"
   },
   {
+    "id": "964b3bc01d352039",
+    "title": "Bryson DeChambeau, Jordan Spieth, Matt Fitzpatrick among superlative winners after wild 2026 season",
+    "url": "https://www.cbssports.com/golf/news/golf-superlatives-2026-bryson-dechambeau-jordan-spieth/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-16T16:40:01.000Z",
+    "snippet": "CBS Sports hands out 10 superlatives that encapsulate the year that was -- inside and outside the ropes -- across professional golf",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/9d8274f3-a7e6-4c1c-8a2f-970a0cde40de/bryson-dechambeau-joking-open-g.jpg"
+    },
+    "topics": [],
+    "feedId": "cbssports-golf",
+    "entities": [
+      "Jordan Spieth"
+    ],
+    "athletes": [
+      "Jordan Spieth"
+    ],
+    "clusterId": "964b3bc01d352039"
+  },
+  {
     "id": "1fbd2fe193b664ec",
     "title": "No. 15 Volleyball’s Stafford named AVCA All-American",
     "url": "https://texaslonghorns.com/news/2026/12/16/no-15-volleyballs-stafford-named-avca-all-american",
@@ -5184,6 +5467,9 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-wvball",
+    "athletes": [
+      "Torrey Stafford"
+    ],
     "clusterId": "1fbd2fe193b664ec"
   },
   {
@@ -5200,6 +5486,9 @@
     ],
     "feedId": "saturday-down-south",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "92ce7deea554de78"
@@ -5226,6 +5515,9 @@
       "Will Muschamp",
       "Rasheem Biles",
       "Justin Cryer",
+      "Graceson Littleton"
+    ],
+    "athletes": [
       "Graceson Littleton"
     ],
     "clusterId": "41c52fa4eaef5075"
@@ -5290,6 +5582,9 @@
     "feedId": "pod-morning-kickoff",
     "entities": [
       "Will Muschamp",
+      "Jelani McDonald"
+    ],
+    "athletes": [
       "Jelani McDonald"
     ],
     "clusterId": "f7610ab6e1a4e6ed"
@@ -5399,6 +5694,47 @@
     "clusterId": "1d6267ec94bb18df"
   },
   {
+    "id": "3146d3f2188de0d9",
+    "title": "Scottie Scheffler joins Tiger Woods with fifth straight PGA Tour Player of the Year award",
+    "url": "https://www.cbssports.com/golf/news/scottie-scheffler-tiger-woods-pga-tour-player-of-the-year/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-16T13:34:33.000Z",
+    "snippet": "Scheffler's five consecutive honors ties Woods for the longest streak all time",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/665be7ce-2dc0-4925-9f02-7832836e948b/scottie-schefflers-hands-back-g.jpg"
+    },
+    "topics": [],
+    "feedId": "cbssports-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "611bac7dc8693e40"
+  },
+  {
+    "id": "611bac7dc8693e40",
+    "title": "Scottie Scheffler Ties Tiger Woods' Record With Historic 2026 PGA Tour Player of the Year Award",
+    "url": "https://bleacherreport.com/articles/25545831-scottie-scheffler-ties-tiger-woods-record-historic-2026-pga-tour-player-year-award",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-16T13:33:56.000Z",
+    "snippet": "Scottie Scheffler has been named the PGA Tour Player of the Year (the Jack Nicklaus Award) for the fifth consecutive season, as announced by the Pat McAfee…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2308593774_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "611bac7dc8693e40"
+  },
+  {
     "id": "5a9b9384f3f5809e",
     "title": "The Plays That Won 2 Texas Longhorns Their Awards",
     "url": "https://www.si.com/college/texas/football/the-plays-that-won-2-texas-longhorns-their-awards",
@@ -5415,6 +5751,10 @@
     ],
     "feedId": "si-longhorns",
     "entities": [
+      "Colin Simmons",
+      "Jelani McDonald"
+    ],
+    "athletes": [
       "Colin Simmons",
       "Jelani McDonald"
     ],
@@ -5599,6 +5939,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "626180fe0901b297"
   },
   {
@@ -5678,6 +6021,9 @@
       "Arch Manning",
       "Boise State"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "21fd70839e23a8fe"
   },
   {
@@ -5732,6 +6078,9 @@
     ],
     "feedId": "on3-inside-texas",
     "entities": [
+      "Jelani McDonald"
+    ],
+    "athletes": [
       "Jelani McDonald"
     ],
     "clusterId": "f2ea4f844a4d6227"
@@ -5802,6 +6151,9 @@
       "Will Muschamp",
       "Colin Simmons",
       "Boise State"
+    ],
+    "athletes": [
+      "Colin Simmons"
     ],
     "clusterId": "41c52fa4eaef5075"
   },
@@ -6042,6 +6394,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "a00a181d2bce8ed5"
   },
   {
@@ -6102,6 +6457,9 @@
       "Arch Manning",
       "Boise State",
       "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "21fd70839e23a8fe"
   },
@@ -6199,6 +6557,9 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-mbball",
+    "athletes": [
+      "Elyjah Freeman"
+    ],
     "clusterId": "07b10d6c8905b437"
   },
   {
@@ -6257,6 +6618,9 @@
       "texas-athletics"
     ],
     "feedId": "on3-inside-texas",
+    "athletes": [
+      "Brett Crossland"
+    ],
     "clusterId": "e50486b811caf5d8"
   },
   {
@@ -6360,6 +6724,9 @@
       "texas-athletics"
     ],
     "feedId": "bon-all",
+    "athletes": [
+      "Brett Crossland"
+    ],
     "clusterId": "e50486b811caf5d8"
   },
   {
@@ -6440,6 +6807,12 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-wvball",
+    "athletes": [
+      "Nya Bunton",
+      "Ramsey Gary",
+      "Cari Spears",
+      "Torrey Stafford"
+    ],
     "clusterId": "49f995c915c12e7f"
   },
   {
@@ -6456,6 +6829,9 @@
     ],
     "feedId": "pod-bucky-and-bk",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "1f371a3dc698848e"
@@ -6536,6 +6912,9 @@
     "entities": [
       "Boise State",
       "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "e6836b6f55578aa8"
@@ -6752,6 +7131,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "5a909ce80e359a99"
   },
   {
@@ -6772,6 +7154,9 @@
     "feedId": "si-longhorns",
     "entities": [
       "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "1c8721499192e678"
@@ -6813,6 +7198,9 @@
     "entities": [
       "Arch Manning",
       "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "fecc661facc915fe"
   },
@@ -6981,6 +7369,9 @@
     "entities": [
       "Jonathon Brooks"
     ],
+    "athletes": [
+      "Jonathon Brooks"
+    ],
     "clusterId": "821e7d04da1be4ff"
   },
   {
@@ -7060,6 +7451,9 @@
       "Zelus Hicks",
       "Alex January"
     ],
+    "athletes": [
+      "Zelus Hicks"
+    ],
     "clusterId": "3faf22e0c34a4fca"
   },
   {
@@ -7099,6 +7493,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "91900349a029586b"
   },
   {
@@ -7120,6 +7517,9 @@
     "entities": [
       "Arch Manning",
       "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "91900349a029586b"
   },
@@ -7388,6 +7788,9 @@
     "entities": [
       "Hero Kanu"
     ],
+    "athletes": [
+      "Hero Kanu"
+    ],
     "clusterId": "24abb50c7f98d931"
   },
   {
@@ -7406,6 +7809,9 @@
     "entities": [
       "Boise State",
       "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "e6836b6f55578aa8"
@@ -7504,6 +7910,9 @@
     "entities": [
       "Hero Kanu"
     ],
+    "athletes": [
+      "Hero Kanu"
+    ],
     "clusterId": "1a90af11232c0fee"
   },
   {
@@ -7544,6 +7953,9 @@
     ],
     "feedId": "bon-football",
     "entities": [
+      "Trevor Goosby"
+    ],
+    "athletes": [
       "Trevor Goosby"
     ],
     "clusterId": "038b1809ba184d3d"
@@ -7626,6 +8038,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "89b51eed9963aa2b"
   },
   {
@@ -7677,6 +8092,9 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-wbball",
+    "athletes": [
+      "Breya Cunningham"
+    ],
     "clusterId": "519580e3f4197572"
   },
   {
@@ -7718,6 +8136,10 @@
     "entities": [
       "Sean Miller"
     ],
+    "athletes": [
+      "Matas Vokietaitis",
+      "David Punch"
+    ],
     "clusterId": "66e2477a948817a3"
   },
   {
@@ -7756,6 +8178,9 @@
     ],
     "feedId": "kcen-sports",
     "entities": [
+      "Jelani McDonald"
+    ],
+    "athletes": [
       "Jelani McDonald"
     ],
     "clusterId": "a033a52c28a45c98"
@@ -7872,6 +8297,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "c36c618deb4288bc"
   },
   {
@@ -7914,6 +8342,9 @@
     ],
     "feedId": "si-longhorns",
     "entities": [
+      "Jelani McDonald"
+    ],
+    "athletes": [
       "Jelani McDonald"
     ],
     "clusterId": "a033a52c28a45c98"
@@ -8027,6 +8458,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "1a2745a6108741d6"
   },
   {
@@ -8045,6 +8479,10 @@
       "texas-athletics"
     ],
     "feedId": "kxan-horns-report",
+    "athletes": [
+      "Torrey Stafford",
+      "Henley Anderson"
+    ],
     "clusterId": "03cd662a81fe6151"
   },
   {
@@ -8084,6 +8522,9 @@
     ],
     "feedId": "kxan-horns-report",
     "entities": [
+      "Jelani McDonald"
+    ],
+    "athletes": [
       "Jelani McDonald"
     ],
     "clusterId": "a033a52c28a45c98"
@@ -8141,6 +8582,9 @@
     ],
     "feedId": "si-longhorns",
     "entities": [
+      "Jelani McDonald"
+    ],
+    "athletes": [
       "Jelani McDonald"
     ],
     "clusterId": "a033a52c28a45c98"
@@ -8222,6 +8666,10 @@
     "entities": [
       "Colin Simmons",
       "Rasheem Biles",
+      "Jelani McDonald"
+    ],
+    "athletes": [
+      "Colin Simmons",
       "Jelani McDonald"
     ],
     "clusterId": "596b41b37dd25762"
@@ -8411,6 +8859,9 @@
     "entities": [
       "Jelani McDonald"
     ],
+    "athletes": [
+      "Jelani McDonald"
+    ],
     "clusterId": "a033a52c28a45c98"
   },
   {
@@ -8430,6 +8881,9 @@
     ],
     "feedId": "si-longhorns",
     "entities": [
+      "Jelani McDonald"
+    ],
+    "athletes": [
       "Jelani McDonald"
     ],
     "clusterId": "a033a52c28a45c98"
@@ -8560,6 +9014,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "3d118c519b167513"
   },
   {
@@ -8578,6 +9035,9 @@
     "entities": [
       "Arch Manning",
       "Hollywood Smothers"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "ed1d08541fdd76e3"
   },
@@ -8600,6 +9060,9 @@
     "entities": [
       "Arch Manning",
       "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "a744c269c5ea3285"
   },
@@ -8657,6 +9120,9 @@
     ],
     "feedId": "si-longhorns",
     "entities": [
+      "Ryan Wingo"
+    ],
+    "athletes": [
       "Ryan Wingo"
     ],
     "clusterId": "164959608b2b5718"
@@ -8782,6 +9248,10 @@
     "feedId": "orangebloods",
     "entities": [
       "Rasheem Biles",
+      "Jelani McDonald",
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Jelani McDonald",
       "Colin Simmons"
     ],
@@ -8956,6 +9426,9 @@
     "entities": [
       "Hollywood Smothers",
       "Hero Kanu",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "9e92821f931db05d"
@@ -9195,6 +9668,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "0a16a9b00650ea38"
   },
   {
@@ -9233,6 +9709,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "3d118c519b167513"
   },
   {
@@ -9251,6 +9730,9 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-wbball",
+    "athletes": [
+      "Madison Booker"
+    ],
     "clusterId": "ea7834be1ec1281d"
   },
   {
@@ -9270,6 +9752,9 @@
     ],
     "feedId": "si-longhorns",
     "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "362c6c3f57ba012e"
@@ -9294,6 +9779,10 @@
       "Jelani McDonald",
       "Jahdae Barron"
     ],
+    "athletes": [
+      "Jahdae Barron",
+      "Jelani McDonald"
+    ],
     "clusterId": "84e0f96483bffc67"
   },
   {
@@ -9313,6 +9802,9 @@
     ],
     "feedId": "bon-football",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "2ad7fc50ffb633df"
@@ -9371,6 +9863,9 @@
     "feedId": "bon-football",
     "entities": [
       "Alex January"
+    ],
+    "athletes": [
+      "Ty'Anthony Smith"
     ],
     "clusterId": "b302e25ec0b19336"
   },
@@ -9489,6 +9984,9 @@
     "entities": [
       "Colin Simmons"
     ],
+    "athletes": [
+      "Colin Simmons"
+    ],
     "clusterId": "d432753346202b3e"
   },
   {
@@ -9529,6 +10027,9 @@
     ],
     "feedId": "hookem-headlines",
     "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "528a70d53eb67e7a"
@@ -9592,6 +10093,9 @@
       "Colin Simmons",
       "Boise State"
     ],
+    "athletes": [
+      "Colin Simmons"
+    ],
     "clusterId": "63d83a6c0d621ab7"
   },
   {
@@ -9612,6 +10116,9 @@
     "feedId": "si-longhorns",
     "entities": [
       "Boise State",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "a967b7fdabf0294c"
@@ -9711,6 +10218,9 @@
       "Colin Simmons",
       "Georgia"
     ],
+    "athletes": [
+      "Colin Simmons"
+    ],
     "clusterId": "f3017c1702901215"
   },
   {
@@ -9752,6 +10262,9 @@
     ],
     "feedId": "kvue-longhorns",
     "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "44fd9eb5b2c15051"
@@ -9993,6 +10506,9 @@
     "entities": [
       "Colin Simmons"
     ],
+    "athletes": [
+      "Colin Simmons"
+    ],
     "clusterId": "e8d57ed9f4f7f375"
   },
   {
@@ -10056,6 +10572,9 @@
     "entities": [
       "Sean Miller"
     ],
+    "athletes": [
+      "Matas Vokietaitis"
+    ],
     "clusterId": "fd9a98a462621e4e"
   },
   {
@@ -10075,6 +10594,9 @@
     ],
     "feedId": "si-longhorns",
     "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "16acf43d6b0e891c"
@@ -10217,6 +10739,9 @@
       "Boise State",
       "Colin Simmons"
     ],
+    "athletes": [
+      "Colin Simmons"
+    ],
     "clusterId": "450f6b573036db02"
   },
   {
@@ -10238,6 +10763,9 @@
     "entities": [
       "Georgia",
       "Myron Charles"
+    ],
+    "athletes": [
+      "Jamaal Charles"
     ],
     "clusterId": "2e58bec6ec677dd4"
   },
@@ -10299,6 +10827,9 @@
     "entities": [
       "Colin Simmons"
     ],
+    "athletes": [
+      "Colin Simmons"
+    ],
     "clusterId": "338ba83c625074c4"
   },
   {
@@ -10318,6 +10849,9 @@
     ],
     "feedId": "hookem-headlines",
     "entities": [
+      "Jelani McDonald"
+    ],
+    "athletes": [
       "Jelani McDonald"
     ],
     "clusterId": "79f409a42991d661"
@@ -10399,6 +10933,9 @@
     "entities": [
       "Sean Miller"
     ],
+    "athletes": [
+      "Isaiah Johnson"
+    ],
     "clusterId": "2666ad98fd5995c6"
   },
   {
@@ -10478,6 +11015,9 @@
       "Georgia",
       "Vince Young"
     ],
+    "athletes": [
+      "Vince Young"
+    ],
     "clusterId": "56f348a0b277f9ce"
   },
   {
@@ -10537,6 +11077,9 @@
     ],
     "feedId": "hookem-headlines",
     "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "c93936376c1f5cb5"
@@ -10623,6 +11166,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "20e42b313686a552"
   },
   {
@@ -10642,6 +11188,9 @@
     ],
     "feedId": "si-longhorns",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "5d788c90b9dd2d79"
@@ -10726,6 +11275,9 @@
     "entities": [
       "Colin Simmons"
     ],
+    "athletes": [
+      "Colin Simmons"
+    ],
     "clusterId": "e8d57ed9f4f7f375"
   },
   {
@@ -10749,6 +11301,9 @@
     "entities": [
       "Arch Manning",
       "Georgia"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "94d6821d0252520f"
   },
@@ -10831,6 +11386,9 @@
     ],
     "feedId": "hookem-headlines",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "04db2bbbf2aac063"
@@ -10929,6 +11487,9 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-mbball",
+    "athletes": [
+      "Austin Goosby"
+    ],
     "clusterId": "f32f8b38233e107b"
   },
   {
@@ -11124,6 +11685,28 @@
     "clusterId": "954c2d7bc2835e0b"
   },
   {
+    "id": "6bc041b8b731509d",
+    "title": "Scottie Scheffler once again wins in Bahamas, Tiger Woods' return and LIV alumni dominate DP World Tour",
+    "url": "https://www.cbssports.com/golf/news/scottie-scheffler-tiger-woods-hero-world-challenge-2026-liv-golf-dp-world-tour/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-07T16:34:01.000Z",
+    "snippet": "The Monday Tee Sheet goes around the world after a spread-out weekend in golf",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/07/925dfddf-ad58-4724-a375-cc696db4c09a/tiger-woods-scottie-scheffler.jpg"
+    },
+    "topics": [],
+    "feedId": "cbssports-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "6bc041b8b731509d"
+  },
+  {
     "id": "be1d8b93b21b4964",
     "title": "What Texas' Best Drive Against Georgia Revealed About Arch Manning",
     "url": "https://www.si.com/college/texas/football/what-texas-best-drive-against-georgia-revealed-about-arch-manning",
@@ -11141,6 +11724,9 @@
     "feedId": "si-longhorns",
     "entities": [
       "Georgia",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "be1d8b93b21b4964"
@@ -11278,6 +11864,9 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-wbball",
+    "athletes": [
+      "Bryanna Preston"
+    ],
     "clusterId": "7c6717e18fdf6186"
   },
   {
@@ -11339,6 +11928,9 @@
     ],
     "feedId": "kvue-longhorns",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "45593d4ae04fb885"
@@ -11665,6 +12257,9 @@
       "Arch Manning",
       "Georgia"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "e09dba8a06e1d9e4"
   },
   {
@@ -11842,6 +12437,9 @@
       "Georgia",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "d5670974ae105897"
   },
   {
@@ -11904,6 +12502,9 @@
       "Arch Manning",
       "Justin Cryer",
       "Georgia"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "8e8aa4350c34559c"
   },
@@ -11987,6 +12588,9 @@
       "Steve Sarkisian",
       "Arch Manning",
       "Georgia"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "f6aaee9be29c957e"
   },
@@ -12073,6 +12677,9 @@
       "Georgia",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "c72de9ad77453340"
   },
   {
@@ -12095,6 +12702,9 @@
     "feedId": "audacy-talk1370-sports",
     "entities": [
       "Georgia",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "c72de9ad77453340"
@@ -12350,6 +12960,10 @@
       "Georgia",
       "Arch Manning"
     ],
+    "athletes": [
+      "Colin Simmons",
+      "Arch Manning"
+    ],
     "clusterId": "20a3bebeac4d3abf"
   },
   {
@@ -12471,6 +13085,10 @@
       "texas-athletics"
     ],
     "feedId": "kxan-horns-report",
+    "athletes": [
+      "Torrey Stafford",
+      "Henley Anderson"
+    ],
     "clusterId": "74a80b53eaf69d00"
   },
   {
@@ -12506,6 +13124,9 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
+    "athletes": [
+      "Henley Anderson"
+    ],
     "clusterId": "47951c3c7b2587e4"
   },
   {
@@ -12750,6 +13371,9 @@
     "entities": [
       "Colin Simmons",
       "Georgia"
+    ],
+    "athletes": [
+      "Colin Simmons"
     ],
     "clusterId": "20a3bebeac4d3abf"
   },
@@ -13403,6 +14027,28 @@
     "clusterId": "b985140eda0fb3e5"
   },
   {
+    "id": "b52700d73bdc6b71",
+    "title": "2026 Hero World Challenge predictions, preview, picks: Tiger Woods, Scottie Scheffler headline Bahamas field",
+    "url": "https://www.cbssports.com/golf/news/hero-world-challenge-2026-predictions-field-dates-odds-preview-tiger-woods/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-02T17:24:27.000Z",
+    "snippet": "Woods welcomes 20 players to The Bahamas for his annual event in December",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/02/64ca1b93-8003-412e-9746-7808f4c77bdf/tiger-woods-hero-world-challenge-practice.jpg"
+    },
+    "topics": [],
+    "feedId": "cbssports-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "b52700d73bdc6b71"
+  },
+  {
     "id": "783feaddb6670c61",
     "title": "5-star Texas Longhorns commit Beckham Black part of elite new Nike NIL roster",
     "url": "https://hookemheadlines.com/5-star-texas-longhorns-commit-beckham-black-part-of-elite-new-nike-nil-roster-01m8vp8q43a5",
@@ -13440,6 +14086,9 @@
       "Georgia",
       "Wardell Mack",
       "Mack Brown",
+      "Vince Young"
+    ],
+    "athletes": [
       "Vince Young"
     ],
     "clusterId": "2db78f0f6586ee45"
@@ -13654,6 +14303,9 @@
     ],
     "feedId": "hookem-headlines",
     "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "4fefc9cb45b4ef9c"
@@ -13885,6 +14537,9 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
+    "athletes": [
+      "Isaiah Johnson"
+    ],
     "clusterId": "b75f14bf6e3cf86c"
   },
   {
@@ -13990,6 +14645,9 @@
       "Texas A&M",
       "Gianni Spetic"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "6f7ce53bb2183f09"
   },
   {
@@ -14075,6 +14733,9 @@
       "Arkansas",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "31f668ee8013e9f5"
   },
   {
@@ -14091,6 +14752,9 @@
     ],
     "feedId": "pod-3rd-and-longhorn",
     "entities": [
+      "Emmett Mosley V"
+    ],
+    "athletes": [
       "Emmett Mosley V"
     ],
     "clusterId": "f9b69beedfc4d821"
@@ -14184,6 +14848,28 @@
       "Tennessee"
     ],
     "clusterId": "16bf981eaf3fcdd8"
+  },
+  {
+    "id": "959e828b286c2978",
+    "title": "Scottie Scheffler, Cameron Young and Wyndham Clark headline PGA Tour Player of the Year award nominees",
+    "url": "https://www.cbssports.com/golf/news/pga-tour-player-of-the-year-award-2026-nominees-scottie-scheffler-cameron-young-wyndham-clark/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-11-24T19:55:26.000Z",
+    "snippet": "Scheffler can join Tiger Woods as the only player to win the award in five straight seasons",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/11/24/1860d78d-6de1-4469-8ad7-a787b739e6fd/scottie-scheffler-smile-usa-hat.jpg"
+    },
+    "topics": [],
+    "feedId": "cbssports-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "959e828b286c2978"
   },
   {
     "id": "b1cb9daa1c3257f3",
@@ -14288,6 +14974,9 @@
       "Arch Manning",
       "Steve Sarkisian"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "b8c6fa5aa1fcf98c"
   },
   {
@@ -14311,6 +15000,10 @@
       "Arch Manning",
       "Jelani McDonald"
     ],
+    "athletes": [
+      "Arch Manning",
+      "Jelani McDonald"
+    ],
     "clusterId": "29d6b3e62aa08ba2"
   },
   {
@@ -14329,6 +15022,9 @@
     "entities": [
       "Arch Manning",
       "Arkansas"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "ec7e18e20d57bd5a"
   },
@@ -14352,6 +15048,9 @@
       "Arkansas",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "70ebb63cfea79407"
   },
   {
@@ -14373,6 +15072,9 @@
     "entities": [
       "Arch Manning",
       "Arkansas"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "88f39840843fc4f7"
   },
@@ -14517,6 +15219,9 @@
     "entities": [
       "Jermaine Bishop Jr."
     ],
+    "athletes": [
+      "Derrick Johnson"
+    ],
     "clusterId": "3136c0265d05c91f"
   },
   {
@@ -14557,6 +15262,9 @@
       "LSU",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "c530d1532cfe693e"
   },
   {
@@ -14576,6 +15284,9 @@
     ],
     "feedId": "kxan-horns-report",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "e6937cdc51514270"
@@ -14634,6 +15345,9 @@
     ],
     "feedId": "kxan-horns-report",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "2ca74bb566389fe7"
@@ -14770,6 +15484,9 @@
       "Arch Manning",
       "Steve Sarkisian"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "292c4f4f38547474"
   },
   {
@@ -14858,6 +15575,9 @@
       "Arch Manning",
       "LSU"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "90b5785dc026c077"
   },
   {
@@ -14880,6 +15600,9 @@
       "Arch Manning",
       "LSU"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "cade9c1969ae2423"
   },
   {
@@ -14901,6 +15624,9 @@
     "entities": [
       "Arch Manning",
       "LSU"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "32a09602a0dd79ec"
   },
@@ -14925,6 +15651,9 @@
       "Jelani McDonald",
       "LSU"
     ],
+    "athletes": [
+      "Jelani McDonald"
+    ],
     "clusterId": "b4cb1b17aeeb2f2b"
   },
   {
@@ -14943,6 +15672,9 @@
     "entities": [
       "Arch Manning",
       "LSU"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "88dce252b76a6f48"
   },
@@ -15011,6 +15743,9 @@
       "Arch Manning",
       "LSU"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "cade9c1969ae2423"
   },
   {
@@ -15033,6 +15768,9 @@
       "Arch Manning",
       "LSU"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "aad0de8f780ee36f"
   },
   {
@@ -15052,6 +15790,9 @@
       "LSU",
       "Wardell Mack",
       "Mack Brown",
+      "Vince Young"
+    ],
+    "athletes": [
       "Vince Young"
     ],
     "clusterId": "9bebada9b55be0fb"
@@ -15076,6 +15817,9 @@
     "feedId": "austin-horns-fan",
     "entities": [
       "Missouri",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "66952ad730fd7ce3"
@@ -15112,6 +15856,9 @@
     ],
     "feedId": "pod-3rd-and-longhorn",
     "entities": [
+      "Zina Umeozulu"
+    ],
+    "athletes": [
       "Zina Umeozulu"
     ],
     "clusterId": "14d36aa6c4b8b22c"
@@ -15242,6 +15989,9 @@
       "Missouri",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "29785463c41e139a"
   },
   {
@@ -15322,6 +16072,9 @@
     "feedId": "pod-3rd-and-longhorn",
     "entities": [
       "LSU",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "8b687886881d8a46"
@@ -15449,6 +16202,9 @@
       "Raleek Brown",
       "Missouri"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "9edfd4567e865843"
   },
   {
@@ -15527,6 +16283,9 @@
       "Missouri",
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "ced2baf6e7546c0a"
   },
   {
@@ -15549,6 +16308,9 @@
       "Arch Manning",
       "Missouri"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "af47f57dd6ea36d8"
   },
   {
@@ -15569,6 +16331,9 @@
     "feedId": "fox7-longhorns-football",
     "entities": [
       "Missouri",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "8c58c4d2e82c462e"
@@ -15603,6 +16368,9 @@
     "feedId": "pod-3rd-and-longhorn",
     "entities": [
       "Jonte Newman",
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "d212bc9654790565"
@@ -15759,6 +16527,10 @@
       "Arch Manning",
       "Maraad Watson"
     ],
+    "athletes": [
+      "Arch Manning",
+      "Maraad Watson"
+    ],
     "clusterId": "d0cfa93bd6855bdd"
   },
   {
@@ -15775,6 +16547,9 @@
     ],
     "feedId": "pod-on-second-thought",
     "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "57f5e55a927a59f1"
@@ -15797,6 +16572,9 @@
     "feedId": "pod-longhorn-huddle",
     "entities": [
       "Ole Miss",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "abf09df231ec028c"
@@ -15979,6 +16757,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "a5ba58b07f39393f"
   },
   {
@@ -15998,6 +16779,9 @@
     ],
     "feedId": "athletic-texas-football",
     "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "772315ff5d407d23"
@@ -16021,6 +16805,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "2333912e3d5242b8"
   },
   {
@@ -16041,6 +16828,9 @@
     "feedId": "fox7-longhorns-football",
     "entities": [
       "Ole Miss",
+      "Arch Manning"
+    ],
+    "athletes": [
       "Arch Manning"
     ],
     "clusterId": "0d637c153d2f75f9"
@@ -16084,6 +16874,9 @@
       "Arch Manning",
       "Ole Miss",
       "Tennessee"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "f1da1ba31d879ebd"
   },
@@ -16176,6 +16969,9 @@
     "entities": [
       "Arch Manning"
     ],
+    "athletes": [
+      "Arch Manning"
+    ],
     "clusterId": "855727a59f504202"
   },
   {
@@ -16197,6 +16993,9 @@
     "entities": [
       "Arch Manning",
       "Texas A&M"
+    ],
+    "athletes": [
+      "Arch Manning"
     ],
     "clusterId": "ac1ba86832cce347"
   },
@@ -16259,6 +17058,9 @@
     ],
     "feedId": "athletic-texas-football",
     "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
       "Colin Simmons"
     ],
     "clusterId": "cd3091131b3a0c39"

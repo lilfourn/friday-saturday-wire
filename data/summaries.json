@@ -233,6 +233,15 @@
     ],
     "summary": null
   },
+  "1659016dd980dec9": {
+    "createdAt": "2026-12-19T19:58:53.619Z",
+    "inputHash": "96889552513c2703",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Dottie Pepper says Scottie Scheffler and Tiger Woods leave competitors feeling beaten before tournaments are decided, with little hope of catching them. Scheffler tied Woods' record with five consecutive PGA Tour Player of the Year awards. He won three times in 20 starts in 2026, including the Tour Championship, and remained world No. 1 for 187 consecutive weeks."
+  },
   "187ec1408618f304": {
     "createdAt": "2026-12-19T16:11:39.635Z",
     "inputHash": "084971b75295f021",
@@ -592,13 +601,19 @@
     "summary": "Texas hosts Boise State on Saturday in a first-round College Football Playoff game. The Longhorns are seeking their second trip to the CFP quarterfinals in three years."
   },
   "350b4118a6ec0c9d": {
-    "createdAt": "2026-12-19T03:37:52.680Z",
-    "inputHash": "eeb26fcf11db6c1a",
+    "createdAt": "2026-12-19T19:58:53.619Z",
+    "inputHash": "17ded429bfdca978",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "FOX 7 Austin"
+      "FOX 7 Austin",
+      "Hook 'Em Headlines",
+      "Action Network",
+      "On Texas Football",
+      "CBS Sports",
+      "SB Nation",
+      "Burnt Orange Nation"
     ],
-    "summary": "Texas hosts Boise State on Saturday in the opening round of the 2026 College Football Playoff, marking the return of playoff football. Fans across the country are flooding into Austin for the game."
+    "summary": "Texas hosts Boise State on Saturday, Dec. 19, in the opening round of the 2026 College Football Playoff. The No. 5 Longhorns are heavily favored over the Group of Six Broncos. Texas is looking for its second trip to the CFP quarterfinals in three years, and Wake Forest awaits the winner in Pasadena."
   },
   "37f07eaef4efca64": {
     "createdAt": "2026-12-18T20:37:10.304Z",
@@ -1004,6 +1019,16 @@
       "Inside Texas"
     ],
     "summary": "Dan Orlovsky said Texas must reach the College Football Playoffs semifinals to avoid a disappointment. He predicted the Longhorns will beat Boise State in the first round and play Wake Forest next. Orlovsky said quarterback Arch Manning should play by reacting rather than overthinking, with help from the offensive line and two receivers."
+  },
+  "611bac7dc8693e40": {
+    "createdAt": "2026-12-19T19:58:53.619Z",
+    "inputHash": "1da055c3915ff48c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report",
+      "CBS Sports"
+    ],
+    "summary": "Scottie Scheffler was named PGA Tour Player of the Year for a fifth consecutive season, an award also known as the Jack Nicklaus Award. His five straight honors tie Tiger Woods for the longest streak in the award's history. The announcement came on the Pat McAfee Show."
   },
   "6121a3d8cbc3415f": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1563,6 +1588,15 @@
       "The Longhorn Huddle"
     ],
     "summary": "No. 5 Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday, December 19, 2026. The game kicks off at 3:30 p.m. ET at Darrell K Royal-Texas Memorial Stadium, and the winner will face No. 4 Wake Forest in the Rose Bowl on New Year’s Day. Texas enters at 10-3, and the teams will meet for the first time."
+  },
+  "964b3bc01d352039": {
+    "createdAt": "2026-12-19T19:58:53.619Z",
+    "inputHash": "cdde05aec23bb140",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": null
   },
   "98bc65ffa92b6824": {
     "createdAt": "2026-12-18T17:47:21.824Z",
