@@ -19343,7 +19343,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        470,
         414,
         370,
         339,
@@ -19363,7 +19362,8 @@
       "completed": [
         489,
         431,
-        398
+        398,
+        470
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19404,7 +19404,13 @@
         "Marcus Carr": "Montverde Academy [Fla.]",
         "Timmy Allen": "Red Mountain HS",
         "Tre Mitchell": "Woodstock Academy [Conn.]",
-        "Tristen Licon": "Americas HS"
+        "Tristen Licon": "Americas HS",
+        "Arthur Kaluma": "Dream City Christian",
+        "Jamie Vinson": "Oak Hill Academy [Va.]",
+        "Jayson Kent": "Oak Forest HS",
+        "Julian Larry": "iSchool Entrepreneurial Academy",
+        "Malik Presley": "San Marcos HS",
+        "Tre Johnson": "Link Academy [Mo.]"
       },
       "indexed": 552
     },

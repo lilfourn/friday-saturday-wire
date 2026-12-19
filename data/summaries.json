@@ -524,13 +524,14 @@
     "summary": "Fifth-seeded Texas will host No. 12 Boise State in the opening round of the 2026 College Football Playoff on Saturday. The Longhorns will play at Darrell K Royal-Texas Memorial Stadium."
   },
   "2c4c918dc8b8a67c": {
-    "createdAt": "2026-12-19T14:37:05.881Z",
-    "inputHash": "3df173a5e5f31ce9",
+    "createdAt": "2026-12-19T21:10:08.344Z",
+    "inputHash": "36d289006fa516a1",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "SB Nation"
+      "SB Nation",
+      "ProFootball Talk on NBC Sports"
     ],
-    "summary": "The New York Giants tried to sign Justin Tucker away from the Kansas City Chiefs, prompting Kansas City to add Tucker to its 53-man roster to keep him. Chiefs special teams coach Dave Toub said the move was necessary, and Tucker is 5 of 6 on field goal attempts in two games for Kansas City."
+    "summary": "The Giants tried to sign Justin Tucker, and the Chiefs added him to their 53-man roster because of that interest. Signing with the Giants would have reunited Tucker with coach John Harbaugh."
   },
   "2d65c4d4c1f4c54b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1385,6 +1386,20 @@
     ],
     "summary": "Texas finished the regular season 10-2 but could not consistently move the ball in its SEC Championship game against Georgia. The Longhorns dropped to No. 5 in the CFP rankings, missing a bye and setting up a game against Boise State in Austin and a potential Rose Bowl matchup with Wake Forest."
   },
+  "7ad7bec9038ff777": {
+    "createdAt": "2026-12-19T21:10:08.344Z",
+    "inputHash": "6051b578043b4ed1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic",
+      "On Texas Football",
+      "USA TODAY Sports",
+      "Bleacher Report",
+      "The Morning Kick-Off",
+      "ClutchPoints"
+    ],
+    "summary": "Texas opens the College Football Playoff at home Saturday against Boise State, which is by far the biggest underdog in the first round. The Longhorns are No. 5 and the Broncos No. 12, with Arch Manning set to lead Texas."
+  },
   "7af66cb9929173e1": {
     "createdAt": "2026-12-19T19:09:50.705Z",
     "inputHash": "fb6b8f445ba05664",
@@ -2025,6 +2040,15 @@
       "Inside Texas"
     ],
     "summary": "ESPN's updated BPI rankings put South Carolina at the bottom of the SEC after Week 6, despite the Gamecocks' 9-2 record. LSU is outside the conference top 10 despite going 11-0 and beating then-No. 1 Houston 76-63. Oklahoma is projected to finish under .500 even though it won Bedlam 79-75 over Oklahoma State and is 7-4."
+  },
+  "d24deee0b0d621fb": {
+    "createdAt": "2026-12-19T21:10:08.344Z",
+    "inputHash": "466a09ed12dbe8df",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Andre Cojoe appeared to be stuck on the bench as Texas warmed up for the College Football Playoff. The Longhorns' offensive lineman did not warm up with the starting five as he usually did."
   },
   "d26236efb441a05f": {
     "createdAt": "2026-12-19T10:10:53.514Z",

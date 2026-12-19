@@ -1,5 +1,138 @@
 [
   {
+    "id": "53074b291b71d183",
+    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
+    "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:48:57.000Z",
+    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "679e9bb946e43729",
+    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
+    "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-live-195948865.html",
+    "source": "On3",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:48:57.000Z",
+    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
+    "image": {
+      "url": "https://media.zenfs.com/en/on3_football_473/7cf35858746d4610e17d175370252308.png_up.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "d96ae9c114f65092",
+    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:48:01.000Z",
+    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Texas%20vs.%20Boise%20State%20FTR.jpg?itok=JJ4K6d1S"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "867cbba2b8dcfa6f",
+    "title": "LIVE UPDATES: Texas takes on Boise State in Round One of the College Football Playoff",
+    "url": "https://on3.com/teams/texas-longhorns/news/live-updates-texas-takes-on-boise-state-in-round-one-of-the-college-football-playoff/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:43:49.000Z",
+    "snippet": "Texas hosts Boise State for one final game at DKR in the first round of the College Football Playoff",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19144309/boise.jpeg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "d24deee0b0d621fb",
+    "title": "Texas OL Andre Cojoe seems to be stuck on the bench as Horns warm up for CFP",
+    "url": "https://hookemheadlines.com/texas-ol-andre-cojoe-seems-to-be-stuck-on-bench-as-longhorns-warm-up-for-cfp",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:37:20.000Z",
+    "snippet": "As the Texas Longhorns warmed up for the College Football Playoff, offensive lineman Andre Cojoe wasn't warming up with the starting five like usual.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3864,h_2173,x_0,y_403/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma7zt0dqgbyytb6q98.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Andre Cojoe"
+    ],
+    "athletes": [
+      "Andre Cojoe"
+    ],
+    "clusterId": "d24deee0b0d621fb"
+  },
+  {
+    "id": "8d701fb4e6f988c3",
+    "title": "Report: Chiefs signed Justin Tucker to 53-man roster because Giants tried to sign him",
+    "url": "https://sports.yahoo.com/nfl/articles/report-chiefs-signed-justin-tucker-203015023.html",
+    "source": "ProFootball Talk on NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:30:15.000Z",
+    "snippet": "Signing with the Giants would have reunited Tucker with coach John Harbaugh",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Justin Tucker"
+    ],
+    "athletes": [
+      "Justin Tucker"
+    ],
+    "clusterId": "2c4c918dc8b8a67c"
+  },
+  {
     "id": "f7758562b23a71e7",
     "title": "Live updates: No. 12 Boise State vs. No. 5 Texas in first round of CFP",
     "url": "https://www.kxan.com/sports-general/horns-report/live-updates-no-12-boise-state-vs-no-5-texas-in-first-round-of-cfp/",
@@ -39,74 +172,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
-  },
-  {
-    "id": "d96ae9c114f65092",
-    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:25:01.000Z",
-    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Texas%20vs.%20Boise%20State%20FTR.jpg?itok=JJ4K6d1S"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "d723574bd941d285"
-  },
-  {
-    "id": "53074b291b71d183",
-    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
-    "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:23:43.000Z",
-    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "d723574bd941d285"
-  },
-  {
-    "id": "679e9bb946e43729",
-    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
-    "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-live-195948865.html",
-    "source": "On3",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:23:43.000Z",
-    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
-    "image": {
-      "url": "https://media.zenfs.com/en/on3_football_473/7cf35858746d4610e17d175370252308.png_up.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -1191,9 +1257,9 @@
     "publishedAt": "2026-12-19T05:25:30.000Z",
     "snippet": "AUSTIN, Texas — Fifth-seeded Texas is preparing to host No. 12 Boise State in the first round of the College Football Playoff , with the Longhorns heavily…",
     "image": {
-      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -1208,6 +1274,31 @@
     "id": "5e9ed1efeb54d314",
     "title": "Texas-Boise State score predictions: The pressure is on Arch Manning and the Longhorns",
     "url": "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-result-score/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T05:01:28.000Z",
+    "snippet": "The Broncos are by far the biggest underdog in the first round of the College Football Playoff.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18101321/2026-12-05T210000Z_1254464182_MT1USATODAY30521574_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Boise State",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
+    "id": "7ad7bec9038ff777",
+    "title": "Texas-Boise State score predictions: The pressure is on Arch Manning and the Longhorns",
+    "url": "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-final-result-score/",
     "source": "The Athletic",
     "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
     "kind": "article",
@@ -4286,9 +4377,9 @@
     "publishedAt": "2026-12-17T06:03:43.000Z",
     "snippet": "The Southeastern Conference finalized Texas Football’s 2027 schedule on Wednesday afternoon, setting up a home-heavy slate with eight games inside the…",
     "image": {
-      "url": "https://www.audacy.com/media-library/image.jpg?id=68945272&width=1200&height=800&coordinates=0%2C1%2C0%2C1",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/image.jpg?id=68945272&width=1245&height=700&coordinates=0%2C261%2C0%2C262",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -8252,9 +8343,9 @@
     "publishedAt": "2026-12-14T04:32:44.000Z",
     "snippet": "AUSTIN, Texas — Ahead of the College Football Playoff matchup between the Boise State Broncos and the Texas Longhorns , Boise radio host John Mallory “Johnny…",
     "image": {
-      "url": "https://www.audacy.com/media-library/a-blue-boise-state-broncos-football-helmet-with-a-silver-horse-logo-on-the-side-resting-on-a-metal-surface.jpg?id=68922977&width=1200&height=800&coordinates=2%2C0%2C3%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/a-blue-boise-state-broncos-football-helmet-with-a-silver-horse-logo-on-the-side-resting-on-a-metal-surface.jpg?id=68922977&width=1245&height=700&coordinates=0%2C102%2C0%2C103",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -9228,9 +9319,9 @@
     "publishedAt": "2026-12-11T22:58:18.000Z",
     "snippet": "AUSTIN, Texas — Following a bruising loss to Georgia , the Texas Longhorns are using an open week to heal and recalibrate ahead of their Dec. 19 College…",
     "image": {
-      "url": "https://www.audacy.com/media-library/a-texas-longhorns-football-player-in-a-white-uniform-points-forward-on-the-field.jpg?id=68913911&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/a-texas-longhorns-football-player-in-a-white-uniform-points-forward-on-the-field.jpg?id=68913911&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -12935,9 +13026,9 @@
     "publishedAt": "2026-12-06T00:55:13.000Z",
     "snippet": "ATLANTA (AP) — What became clear during Georgia's three-hour battering of Arch Manning and his Texas teammates is that the Bulldogs have as good a chance as…",
     "image": {
-      "url": "https://www.audacy.com/media-library/sec-championship-football.jpg?id=68846389&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/sec-championship-football.jpg?id=68846389&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -13219,9 +13310,9 @@
     "publishedAt": "2026-12-05T12:10:07.000Z",
     "snippet": "Indiana, Georgia and Wake Forest won their conference championship games Saturday to earn College Football Playoff automatic bids, just as Utah did a day…",
     "image": {
-      "url": "https://www.audacy.com/media-library/big-ten-championship-football.jpg?id=68846544&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/big-ten-championship-football.jpg?id=68846544&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -13817,9 +13908,9 @@
     "publishedAt": "2026-12-03T23:06:09.000Z",
     "snippet": "AUSTIN, Texas (AP) — As the University of Texas prepares to face the University of Georgia in the final Southeastern Conference Championship Game , analysts…",
     "image": {
-      "url": "https://www.audacy.com/media-library/coach-steve-sarkisian-and-texas-players-make-hook-em-hand-signs-celebrating-a-victory.jpg?id=68826159&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/coach-steve-sarkisian-and-texas-players-make-hook-em-hand-signs-celebrating-a-victory.jpg?id=68826159&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -14875,9 +14966,9 @@
     "publishedAt": "2026-11-28T04:13:48.000Z",
     "snippet": "COLLEGE STATION, Texas (AP) — Arch Manning threw a touchdown pass early and Gianni Spetic made two second-half field goals to help No. 5 Texas beat Texas A&M…",
     "image": {
-      "url": "https://www.audacy.com/media-library/texas-texas-a-m-football.jpg?id=68788215&width=1200&height=800&coordinates=0%2C0%2C0%2C1",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/texas-texas-a-m-football.jpg?id=68788215&width=1245&height=700&coordinates=0%2C104%2C0%2C105",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
