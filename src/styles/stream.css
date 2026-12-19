@@ -1,4 +1,7 @@
-/* Stream pages (/, /<topic>/, /page/N/): Next game, Quick entry, story cards, rail, and infinite scroll. */
+/* Stream pages (/, /<topic>/, /page/N/): Next game, Quick entry, story cards, rail, and infinite scroll.
+   Cards follow the Austin American-Statesman's components: caps kickers in the accent colour,
+   Archivo headlines, Rubik abstracts and bylines, gray400 rules, a dark label tab over the lead
+   photo and bordered rail cards under a heavy section rule. */
 
 @media (hover: hover) {
   .h a:hover,
@@ -39,8 +42,7 @@
 
 .game-k,
 .game-badge {
-  font: 700 11px/1.3 var(--sans);
-  letter-spacing: 0.08em;
+  font: 700 13px/1.3 var(--sans);
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -60,13 +62,13 @@
 
 .game-m {
   display: block;
-  margin: 3px 0 1px;
-  font: 700 17px/1.25 var(--serif);
+  margin: 4px 0 2px;
+  font: 700 18px/1.2 var(--head);
 }
 
 .game-t {
   display: block;
-  font: 400 13px/1.35 var(--sans);
+  font: 400 14px/1.3 var(--sans);
   color: var(--muted);
 }
 
@@ -111,8 +113,7 @@
 .game--day .game-m {
   margin: 6px 0 3px;
   font-size: 23px;
-  line-height: 1.1;
-  letter-spacing: -0.012em;
+  line-height: 1.15;
 }
 
 .game--day .game-t {
@@ -134,14 +135,14 @@
 }
 
 .cd-n {
-  font: 700 21px/1 var(--serif);
+  font: 700 21px/1 var(--head);
   font-variant-numeric: tabular-nums;
 }
 
 .cd-u {
   margin-top: 4px;
-  font: 600 9.5px/1 var(--sans);
-  letter-spacing: 0.08em;
+  font: 500 10px/1 var(--sans);
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--banner-muted);
 }
@@ -263,7 +264,7 @@
    headline and snippet are their own formatting contexts, so they keep to the text column. */
 
 .stream > li {
-  border-bottom: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule-2);
 }
 
 .stream > li:not(:first-child) {
@@ -353,7 +354,7 @@
 .thumb[data-broken]::after,
 .media[data-broken]::after {
   content: "F&S";
-  font: italic 700 18px/1 var(--serif);
+  font: 800 18px/1 var(--head);
   letter-spacing: -0.02em;
   color: var(--rule-2);
   pointer-events: none;
@@ -378,10 +379,9 @@
   align-items: center;
   gap: 5px;
   margin-bottom: 6px;
-  font: 700 11px/1.2 var(--sans);
-  letter-spacing: 0.08em;
+  font: 700 13px/1.2 var(--sans);
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--brand);
 }
 
 .k-ico {
@@ -394,8 +394,7 @@
 
 .h {
   display: flow-root;
-  font: 700 18px/1.25 var(--serif);
-  letter-spacing: -0.008em;
+  font: 700 18px/1.2 var(--head);
   text-wrap: pretty;
   overflow-wrap: break-word;
 }
@@ -410,7 +409,8 @@
 
 .meta {
   margin-top: 8px;
-  font: 400 12.5px/1.35 var(--sans);
+  font: 400 13px/1.3 var(--sans);
+  letter-spacing: 0.02em;
   color: var(--muted);
 }
 
@@ -441,8 +441,8 @@
   min-height: 26px;
   padding: 0;
   list-style: none;
-  font: 600 12.5px/1 var(--sans);
-  color: var(--ink-2);
+  font: 500 13px/1 var(--sans);
+  color: var(--ink);
   white-space: nowrap;
   cursor: pointer;
   transition:
@@ -521,7 +521,7 @@
 }
 
 .read-text {
-  font: 400 15.5px/1.5 var(--serif);
+  font: 400 16px/1.45 var(--sans);
   color: var(--ink);
 }
 
@@ -542,7 +542,7 @@
 .also {
   display: none;
   margin-top: 6px;
-  font: 400 12.5px/1.4 var(--sans);
+  font: 400 13px/1.4 var(--sans);
   color: var(--muted);
 }
 
@@ -586,18 +586,39 @@
   height: 100%;
 }
 
+/* The kicker becomes a dark label tab that overlaps the bottom edge of the lead photo. */
+.story--lead:has(.media) .k {
+  position: relative;
+  z-index: 1;
+  width: fit-content;
+  max-width: 100%;
+  margin: -40px 0 14px;
+  padding: 12px 14px;
+  background: var(--banner-bg);
+  color: var(--banner-ink);
+  font: 500 12px/1.2 var(--sans);
+  letter-spacing: 0.22em;
+}
+
 .story--lead .h {
-  font-size: 27px;
-  line-height: 1.12;
-  letter-spacing: -0.016em;
+  font-size: 26px;
+  line-height: 1.15;
   text-wrap: balance;
 }
 
 .story--lead .dek {
   display: block;
-  margin-top: 8px;
-  font: 400 16px/1.42 var(--serif);
+  font: 400 16px/1.3 var(--sans);
   color: var(--ink-2);
+}
+
+.story--lead .dek::before {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 1px;
+  margin: 16px 0 14px;
+  background: var(--rule-2);
 }
 
 .story--lead .meta {
@@ -827,8 +848,8 @@
     overflow: hidden;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
-    font: 400 15px/1.42 var(--serif);
-    color: var(--muted);
+    font: 400 15px/1.3 var(--sans);
+    color: var(--ink-2);
   }
 
   .stream-end {
@@ -862,9 +883,30 @@
 
   .game {
     grid-template-columns: 1fr;
-    padding: 12px 0 16px;
-    border-top: 2px solid var(--strong);
-    border-bottom: 1px solid var(--rule);
+    padding: 0 20px 20px;
+    border: 1.5px solid var(--strong);
+  }
+
+  .game:not(.game--day) .game-head {
+    display: inline-flex;
+    margin-bottom: 10px;
+    padding: 11px 14px;
+    background: var(--banner-bg);
+  }
+
+  .game:not(.game--day) .game-k,
+  .game:not(.game--day) .game-badge {
+    font: 500 12px/1.2 var(--sans);
+    letter-spacing: 0.22em;
+    color: var(--banner-ink);
+  }
+
+  .game:not(.game--day) .game-badge {
+    color: var(--brand-on-dark);
+  }
+
+  .game-m {
+    font-size: 20px;
   }
 
   .rings {
@@ -876,9 +918,8 @@
   }
 
   .game--day {
-    padding: 16px 18px 18px;
-    border-top: 0;
-    border-bottom: 0;
+    padding: 16px 20px 20px;
+    border: 0;
   }
 
   .game--day .game-cta {
@@ -888,8 +929,8 @@
   .game-cta {
     display: inline-block;
     margin-top: 8px;
-    font: 600 12.5px/1 var(--sans);
-    color: var(--ink-2);
+    font: 500 14px/1 var(--sans);
+    color: var(--ink);
   }
 
   @media (hover: hover) {
@@ -915,9 +956,7 @@
   .rail-h {
     padding-top: 10px;
     border-top: 2px solid var(--strong);
-    font: 700 12px/1 var(--sans);
-    letter-spacing: 0.09em;
-    text-transform: uppercase;
+    font: 600 16px/1.2 var(--sans);
   }
 
   .rank {
@@ -926,7 +965,7 @@
   }
 
   .rank li {
-    border-bottom: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule-2);
     counter-increment: rank;
   }
 
@@ -940,9 +979,9 @@
 
   .rank a::before {
     content: counter(rank);
-    font: 700 22px/1 var(--serif);
+    font: 900 24px/1 var(--head);
     font-variant-numeric: tabular-nums;
-    color: var(--rule-2);
+    color: var(--brand);
   }
 
   .rank a::after {
@@ -975,19 +1014,20 @@
 
   .rank b {
     display: block;
-    font: 700 16px/1.25 var(--serif);
+    font: 700 16px/1.2 var(--head);
   }
 
   .rank b + span {
     display: block;
     margin-top: 4px;
-    font: 500 12.5px/1.3 var(--sans);
+    font: 400 13px/1.3 var(--sans);
+    letter-spacing: 0.02em;
     color: var(--muted);
   }
 
   .rank-outlets {
-    font-weight: 600;
-    color: var(--ink-2);
+    font-weight: 500;
+    color: var(--ink);
     font-variant-numeric: tabular-nums;
   }
 
@@ -1034,7 +1074,15 @@
   .story--lead .h {
     max-width: 30ch;
     font-size: 32px;
-    line-height: 1.1;
+    line-height: 1.12;
+  }
+
+  .story--lead:has(.media) .story-text {
+    padding: 16px 16px 0;
+  }
+
+  .story--lead .dek {
+    font-size: 17px;
   }
 
   .story--lead .dek {
@@ -1070,23 +1118,6 @@
   .rail {
     position: sticky;
     top: calc(var(--bar-h) + 24px);
-  }
-}
-
-@media (min-width: 1280px) {
-  .story--lead:has(.media) {
-    display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    gap: 24px;
-    align-items: start;
-  }
-
-  .story--lead:has(.media) .story-text {
-    padding: 0;
-  }
-
-  .story--lead:has(.media) .h {
-    font-size: 30px;
   }
 }
 
