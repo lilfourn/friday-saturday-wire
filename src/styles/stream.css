@@ -1190,11 +1190,13 @@
   }
 }
 
-/* The rail follows the stream only when it fits on screen. */
+/* Keep long rails scrollable below the sticky navigation. */
 @media (min-width: 1024px) and (min-height: 860px) {
   .rail {
     position: sticky;
     top: calc(var(--bar-h) + 24px);
+    max-height: calc(100dvh - var(--bar-h) - 48px);
+    overflow-y: auto;
   }
 }
 
