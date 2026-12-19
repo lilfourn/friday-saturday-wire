@@ -680,6 +680,69 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
   display: none;
 }
 
+/* Home Screen app: one-time offer to turn on push alerts (src/scripts/alerts.js) */
+
+.alert-prompt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px var(--pad) 0;
+  padding: 8px 6px 8px 14px;
+  border-left: 3px solid var(--brand);
+  background: var(--surface);
+  font: 500 14.5px/1.35 var(--sans);
+  color: var(--ink);
+}
+
+.alert-prompt[hidden] {
+  display: none;
+}
+
+.alert-prompt p {
+  flex: 1;
+  min-width: 0;
+}
+
+.alert-prompt-on {
+  min-height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: var(--bg);
+  font: 600 14px var(--sans);
+  cursor: pointer;
+}
+
+.alert-prompt-x {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.alert-prompt-x svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+@media (min-width: 1024px) {
+  .alert-prompt {
+    width: calc(100% - 48px);
+    max-width: 1152px;
+    margin: 16px auto 0;
+  }
+}
+
 /* Back-to-top floating button */
 
 .to-top {

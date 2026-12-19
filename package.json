@@ -8,10 +8,13 @@
   "scripts": {
     "dev": "astro dev",
     "ingest": "tsx scripts/ingest.ts",
+    "threads": "tsx scripts/threads.ts",
     "summarize": "tsx --env-file-if-exists=.env.local scripts/summarize.ts",
+    "alerts": "tsx --env-file-if-exists=.env.local scripts/alerts.ts",
+    "send-alerts": "tsx --env-file-if-exists=.env.local scripts/send-alerts.ts",
     "build:js": "node -e \"console.log('Client scripts are bundled and content-hashed by astro build.')\"",
     "build": "astro build && pagefind --site dist && node -e \"const fs=require('fs');for(const f of ['pagefind-ui.js','pagefind-ui.css','pagefind-modular-ui.js','pagefind-modular-ui.css','pagefind-component-ui.js','pagefind-component-ui.css','pagefind-highlight.js'])fs.rmSync('dist/pagefind/'+f,{force:true})\"",
-    "refresh": "npm run ingest && npm run summarize && npm run build",
+    "refresh": "npm run ingest && npm run threads && npm run summarize && npm run alerts && npm run build",
     "preview": "astro preview",
     "check": "astro check",
     "test": "vitest run"
@@ -33,6 +36,7 @@
     "tsx": "^4.23.16",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2",
+    "web-push": "^4.0.0",
     "wrangler": "^4.175.0"
   },
   "overrides": {

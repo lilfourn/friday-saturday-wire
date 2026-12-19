@@ -21,8 +21,11 @@ A fast, non-commercial fan site with news about Texas Longhorns football and Wes
 | --- | --- |
 | `npm run ingest` | Fetch all sources, merge into `data/articles.json` |
 | `npm run summarize` | Write missing "30-sec read" summaries into `data/summaries.json` (needs `OPENROUTER_API_KEY`) |
+| `npm run threads` | Read the Surly Horns forum listings into `data/threads.json` |
+| `npm run alerts` | Pick this run's push alerts into `data/alerts.json` (news alerts need `OPENROUTER_API_KEY`) |
+| `npm run send-alerts` | Send this run's alerts to subscribers (needs `VAPID_PRIVATE_KEY` and the Cloudflare token) |
 | `npm run build` | Build the site into `dist/` from the stored articles and summaries, then index it with Pagefind |
-| `npm run refresh` | `ingest`, `summarize`, then `build` |
+| `npm run refresh` | `ingest`, `threads`, `summarize`, `alerts`, then `build` |
 | `npm run dev` | Local dev server |
 | `npm test` | Unit and property tests |
 | `npm run check` | `astro check` (types for `.astro` and `.ts`) |
@@ -124,6 +127,30 @@ Per-person tag feeds were checked on 2026-12-18 (Orangebloods, Saturday Down Sou
 
 To rewrite every summary after a prompt change, bump `PROMPT_VERSION` in `src/lib/summarize/prompt.ts`; the 6-hour limit and the per-run cap still apply.
 
+## Surly Horns threads
+
+"Hot on Surly Horns" lists the most active threads on [Surly Horns](https://surlyhorns.com/board/), the Longhorns fan board that replaced Shaggy Bevo: five in the desktop rail, three after the fifth story on page 1 for phones. The home page draws on all four forums read, the Longhorns page on Football, and Texas Sports on UT Sports, Basketball and Baseball. Westlake shows none. Each thread links to the board. Its title is shown as posted, and posts are never fetched.
+
+`scripts/threads.ts` runs after the ingest and reads only the first listing page of each forum in `THREAD_FORUMS` (`src/lib/threads/threads.ts`) through the polite client, 10 s apart. robots.txt allows those pages, and the board's terms (checked 2026-12-19) say nothing about automated access. From each row it keeps the title, link, start and last-post times, reply count and the board's own Hot badge ("trending right now"). `data/threads.json` stores threads active in the last day, each with hourly reply counts. It changes on almost every run, so like `data/feed-state.json` it travels between runs in the Actions cache and is committed only alongside new articles, summaries or alerts.
+
+Ranking (`THREAD_CONFIG`): replies gained over the last 12 hours, plus 60 for the Hot badge, halved for every 3 hours since the last post. A thread idle 12 hours drops out. Until there is an hour of history, the thread's lifetime reply rate stands in. The board rounds counts from 1,000 up ("2.2k"), so growth on the largest threads is measured in hundreds. Titles with profanity are left out (`isClean`). Threads aren't limited to Texas: a Cowboys or other-bowl thread shows when it's what the board is talking about.
+
+## Push alerts
+
+Readers who add the site to their Home Screen (or use a desktop or Android browser) can turn on notifications at `/alerts/`. On iPhone and iPad, Web Push works only in the Home Screen app (iOS 16.4 and later), so Safari readers are told to add it first, and the app shows a one-time "Turn on" offer under the masthead. `public/manifest.webmanifest` makes the Home Screen app standalone; anyone who added the site before the manifest existed has to add it again.
+
+**What alerts.** `scripts/alerts.ts` runs after the summarizer (`src/lib/alerts/`):
+
+- **Final scores**, always: the first run after a Texas football game in `data/schedule.json` (or a Westlake game in `src/config/westlake-schedule.ts`) gets a result, within 18 hours of kickoff. Headline "Texas beats Boise State 38-17", winner first.
+- **Big news**, at most one per run: stories covered by 3 or more outlets (2 for Westlake), first reported within 24 hours and updated within 3, never alerted before. Up to five go to the summary model, which picks one or none and writes a headline of at most 8 words (`headline.ts`). The prompt rejects previews, game coverage, teasers, commentary and rumors; the reply passes the same grounding checks as summaries (no names, numbers or dates the material lacks) plus length, punctuation and hype checks. On the past week's 16 most-covered stories (2026-12-19), `mistralai/mistral-5-nano` alerted only "Jelani McDonald wins Jim Thorpe Award". Set `ALERTS_MODEL` to use another model.
+- **Limits** (`ALERT_CONFIG`): 3 news alerts per Central day, 2 hours apart, none from 10 p.m. to 7 a.m. Scores are exempt. Westlake stories that may concern a minor's injury, discipline, legal or medical matter are never offered.
+
+**Where they open.** Each alert has a page, `/alerts/<id>/`: our headline, then the story as the streams show it and every outlet's headline, or for a score the stories that broke after kickoff. Alerts are kept 30 days. The pages stay out of the sitemap.
+
+**How they're sent.** The refresh workflow commits `data/alerts.json`, builds and deploys, then runs `scripts/send-alerts.ts`, so every page is live before its notification arrives. Only that run's alerts (`data/alerts-outbox.json`, gitignored) are sent; a failed deploy or send is not retried later. Subscriptions live in the `PUSH_SUBSCRIPTIONS` KV namespace, written by `worker/index.ts`, which runs only for `/api/*` (`run_worker_first`) and accepts same-origin requests for known push services only. The sender reads them through the Cloudflare API with the deploy token, sends with `web-push` and deletes subscriptions the push service reports gone. `public/sw.js` shows the notification and opens its page; it has no fetch handler and caches nothing.
+
+The VAPID public key is in `src/config/push.ts`; its private half is the `VAPID_PRIVATE_KEY` secret. Replacing the pair cuts off every subscriber.
+
 ## Add a source
 
 1. Check the publisher's terms and `robots.txt`. Do not add aggregators whose terms forbid reuse (Google News). For crawling, the terms must permit automated access or be silent; robots.txt alone is not consent.
@@ -147,9 +174,11 @@ Repository settings it needs:
 - Variable `SITE_URL`: the public URL, for example `https://news.example.org`
 - Secret `OPENROUTER_API_KEY`: for the summaries; without it the site builds without them
 - Optional variable `OPENROUTER_MODEL`: overrides the summary model
+- Secret `VAPID_PRIVATE_KEY`: signs push alerts; without it they are picked but not sent
+- Optional variable `ALERTS_MODEL`: overrides the model that picks news alerts and writes their headlines (default: `OPENROUTER_MODEL`, then `mistralai/mistral-5-nano`)
 - Actions workflow permissions: read and write (to push the data commit)
 
-`wrangler.jsonc` serves `dist/` as static assets with `404.html` for unknown paths. `public/_headers` sets a 5-minute cache on pages, a one-year immutable cache on `/_astro/*`, and the security headers (CSP, `nosniff`, referrer policy), with the search page's CSP allowing WebAssembly.
+`wrangler.jsonc` serves `dist/` as static assets with `404.html` for unknown paths and runs `worker/index.ts` for `/api/*` only. `public/_headers` sets a 5-minute cache on pages, a one-year immutable cache on `/_astro/*`, and the security headers (CSP, `nosniff`, referrer policy), with the search page's CSP allowing WebAssembly.
 
 ## Before launch
 

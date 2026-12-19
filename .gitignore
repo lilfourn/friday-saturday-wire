@@ -6,3 +6,5 @@ dist/
 .DS_Store
 # Publisher feed text for the summarizer: model input only, never committed (see README).
 data/source-material.json
+# This run's new alerts, for the send step after the deploy (see scripts/alerts.ts).
+data/alerts-outbox.json

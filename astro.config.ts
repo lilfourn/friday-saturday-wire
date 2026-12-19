@@ -146,7 +146,12 @@ export default defineConfig({
     sitemap({
       filter: (page) => {
         const pathname = new URL(page).pathname;
-        return !pathname.startsWith("/feed/") && !pathname.startsWith("/quick/people/") && pathname !== "/search/";
+        return (
+          !pathname.startsWith("/feed/") &&
+          !pathname.startsWith("/quick/people/") &&
+          !/^\/alerts\/.+/.test(pathname) &&
+          pathname !== "/search/"
+        );
       },
     }),
     buildHeaders(),

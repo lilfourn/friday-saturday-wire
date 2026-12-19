@@ -1,0 +1,36 @@
+---
+import { formatReplies } from "../lib/threads/data";
+import type { TrendingThread } from "../lib/threads/threads";
+
+interface Props {
+  items: TrendingThread[];
+  /** "rail": the desktop sidebar. "inline": the phone block inside the stream. */
+  variant: "rail" | "inline";
+}
+
+const { items, variant } = Astro.props;
+const id = `h-threads-${variant}`;
+---
+
+{
+  items.length > 0 && (
+    <section class:list={["threads", `threads--${variant}`]} aria-labelledby={id} data-pagefind-ignore="all">
+      <h2 class="rail-h threads-h" id={id}>
+        Hot on <a href="https://surlyhorns.com/board/" rel="noopener">Surly Horns</a>
+      </h2>
+      <ol class="threads-list">
+        {items.map(({ thread }) => (
+          <li>
+            <a href={thread.url} rel="noopener">
+              <b>{thread.title}</b>
+              <span class="threads-meta">
+                {thread.hot && <span class="threads-hot">Hot</span>}
+                {thread.forum} · {formatReplies(thread.replies)}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}

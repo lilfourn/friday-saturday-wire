@@ -1,7 +1,9 @@
 ---
 import { TOPICS } from "../config/topics";
 import type { StreamPageData } from "../lib/streams";
+import { hotThreads } from "../lib/threads/data";
 import StreamItems from "./StreamItems.astro";
+import Threads from "./Threads.astro";
 
 interface Props {
   page: StreamPageData;
@@ -11,6 +13,10 @@ const { page } = Astro.props;
 // Topic pages are the site-search index; the home stream repeats them.
 const indexed = page.key !== "all";
 const pagefindFilter = page.key !== "all" ? `section:${TOPICS[page.key].label}` : undefined;
+// On phones the forum's hot threads sit after the first few stories of page 1 (the rail has them on desktop).
+const THREADS_AFTER = 5;
+const threads = page.number === 1 ? hotThreads(page.key, 3) : [];
+const split = threads.length > 0 && page.items.length > THREADS_AFTER;
 ---
 
 {
@@ -23,7 +29,17 @@ const pagefindFilter = page.key !== "all" ? `section:${TOPICS[page.key].label}` 
       data-pagefind-body={indexed ? "" : undefined}
       data-pagefind-filter={pagefindFilter}
     >
-      <StreamItems items={page.items} stream={page.key} leadFirst={page.number === 1} indexed={indexed} deferThumbs />
+      {split ? (
+        <>
+          <StreamItems items={page.items.slice(0, THREADS_AFTER)} stream={page.key} leadFirst indexed={indexed} deferThumbs />
+          <li class="stream-threads" data-id="surly-horns">
+            <Threads items={threads} variant="inline" />
+          </li>
+          <StreamItems items={page.items.slice(THREADS_AFTER)} stream={page.key} indexed={indexed} deferThumbs />
+        </>
+      ) : (
+        <StreamItems items={page.items} stream={page.key} leadFirst={page.number === 1} indexed={indexed} deferThumbs />
+      )}
     </ol>
   )
 }

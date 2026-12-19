@@ -260,6 +260,64 @@
   display: none;
 }
 
+/* Hot threads on Surly Horns (Threads.astro): in the desktop rail, and inside page 1 of the stream on phones. */
+.threads--rail {
+  display: none;
+}
+
+/* :not(:first-child) matches the specificity of the content-visibility rule for stream items below. */
+.stream > li.stream-threads:not(:first-child) {
+  content-visibility: visible;
+  padding: 16px var(--pad) 6px;
+  background: var(--surface);
+}
+
+.threads-h {
+  font: 600 15px/1.2 var(--sans);
+}
+
+.threads-h a {
+  color: var(--brand);
+}
+
+.threads-list li {
+  border-bottom: 1px solid var(--rule-2);
+}
+
+.threads-list li:last-child {
+  border-bottom: 0;
+}
+
+.threads-list a {
+  display: block;
+  padding: 11px 0;
+}
+
+.threads-list b {
+  display: block;
+  font: 700 16px/1.25 var(--head);
+  color: var(--ink);
+}
+
+.threads-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font: 400 13px/1.3 var(--sans);
+  color: var(--muted);
+}
+
+.threads-hot {
+  padding: 0 5px;
+  border: 1px solid var(--brand);
+  border-radius: var(--radius);
+  color: var(--brand);
+  font: 700 11px/1.4 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
 /* Stories. The thumbnail floats so an opened 30-sec read runs full width below it; the kicker,
    headline and snippet are their own formatting contexts, so they keep to the text column. */
 
@@ -951,6 +1009,25 @@
 
   .game + .most {
     margin-top: 28px;
+  }
+
+  .threads--rail {
+    display: block;
+    margin-top: 28px;
+  }
+
+  .rail > .threads--rail:first-child {
+    margin-top: 0;
+  }
+
+  .stream > li.stream-threads {
+    display: none;
+  }
+
+  .threads--rail .threads-h {
+    padding-top: 10px;
+    border-top: 2px solid var(--strong);
+    font-size: 16px;
   }
 
   .rail-h {

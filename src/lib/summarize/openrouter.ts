@@ -22,8 +22,9 @@ export interface CompletionRequest {
   model: string;
   system: string;
   user: string;
-  /** Ask for {"summary": string | null} through response_format. */
+  /** Ask for JSON through response_format: `schema`, or {"summary": string | null} by default. */
   structured: boolean;
+  schema?: { name: string; strict: boolean; schema: object };
   maxTokens: number;
   reasoningEffort?: "low" | "medium" | "high";
   /** A second try: the model's previous reply and what was wrong with it. */
@@ -115,7 +116,7 @@ export async function complete(request: CompletionRequest, config: ClientConfig)
     max_tokens: request.maxTokens,
     ...(request.reasoningEffort ? { reasoning: { effort: request.reasoningEffort } } : {}),
     ...(request.structured
-      ? { response_format: { type: "json_schema", json_schema: SUMMARY_SCHEMA }, provider: { require_parameters: true } }
+      ? { response_format: { type: "json_schema", json_schema: request.schema ?? SUMMARY_SCHEMA }, provider: { require_parameters: true } }
       : {}),
   });
 
