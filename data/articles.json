@@ -1,5 +1,49 @@
 [
   {
+    "id": "f91e1d218cb4b035",
+    "title": "What’s at Stake for Steve Sarkisian and Texas in the College Football Playoff?",
+    "url": "https://www.si.com/college/texas/football/whats-at-stake-for-steve-sarkisian-and-texas-in-the-college-football-playoff",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-19T13:00:00.000Z",
+    "snippet": "The Texas Longhorns have a lot to gain from a deep run in the postseason.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2796,h_1572,x_383,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma5s8stwwpv2z5rj0d.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "790795a95d3b751c"
+  },
+  {
+    "id": "cefe6831e903d4ee",
+    "title": "Boise State vs. Texas: How to watch the first round 2026-27 College Football Playoff game, TV channel, where to stream today and more",
+    "url": "https://sports.yahoo.com/college-football/article/boise-state-vs-texas-how-to-watch-the-first-round-2026-27-college-football-playoff-game-tv-channel-where-to-stream-today-and-more-124500095.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T12:45:00.000Z",
+    "snippet": "Here's how to watch Boise State vs. Texas in the College Football Playoff.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/212c112fa7ee50931f0fdfd93eb67b495eea3556de2025306cc498def660ef0e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1789792d-b3d5-4317-91d2-3cb627d4b9e2",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "2c271922451b0b71"
+  },
+  {
     "id": "501ed0b42520a8ea",
     "title": "Is Arch Manning the Longhorns’ CFP wildcard? Analyst says yes",
     "url": "https://sports.yahoo.com/college-football/articles/arch-manning-longhorns-cfp-wildcard-121519247.html",
