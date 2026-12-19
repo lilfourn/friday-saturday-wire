@@ -1325,6 +1325,15 @@
     ],
     "summary": "Texas finished the regular season 10-2 but could not consistently move the ball in its SEC Championship game against Georgia. The Longhorns dropped to No. 5 in the CFP rankings, missing a bye and setting up a game against Boise State in Austin and a potential Rose Bowl matchup with Wake Forest."
   },
+  "7af66cb9929173e1": {
+    "createdAt": "2026-12-19T19:09:50.705Z",
+    "inputHash": "fb6b8f445ba05664",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "NFL Network draft analyst Daniel Jeremiah suggested Notre Dame as a potential landing spot for Arch Manning if the quarterback waits another year to declare for the NFL draft."
+  },
   "7e4061697a010f6d": {
     "createdAt": "2026-12-18T18:17:35.678Z",
     "inputHash": "670f0dfcc5ed0f6d",
@@ -1647,6 +1656,15 @@
       "KCEN"
     ],
     "summary": "Texas safety Jelani McDonald was named the 2026 Jim Thorpe Award winner Friday as the nation's top defensive back. He becomes the fourth Longhorn to win the award, giving Texas the most winners in college football history."
+  },
+  "a0e8750c21ef096d": {
+    "createdAt": "2026-12-19T19:09:50.705Z",
+    "inputHash": "54e98fd091ab97d6",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Our Austin"
+    ],
+    "summary": "Arch Manning gave $100,000 to Austin's Hand to Hold for NICU families, St. David's HealthCare announced. The Dec. 15 gift follows his 2023 donation from his first trading card sale."
   },
   "a102a110724e026e": {
     "createdAt": "2026-12-18T17:47:21.824Z",

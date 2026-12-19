@@ -1,5 +1,68 @@
 [
   {
+    "id": "33d17360fdea3e28",
+    "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T19:06:14.000Z",
+    "snippet": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/95988e22-dc4a-4189-ae28-80e5c0f90865/gettyimages-2306005455-2.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "7af66cb9929173e1",
+    "title": "Daniel Jeremiah Talks Arch Manning's Future, Floats Bold Transfer Landing Spot Amid NFL Draft Buzz",
+    "url": "https://bleacherreport.com/articles/25546971-daniel-jeremiah-talks-arch-mannings-future-floats-bold-transfer-landing-spot-amid-nfl-draft-buzz",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-19T19:03:38.000Z",
+    "snippet": "NFL Network draft analyst Daniel Jeremiah floated Notre Dame as a potential landing spot for Arch Manning should the quarterback wait another year to declare…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2308394069_0_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Arch Manning"
+    ],
+    "clusterId": "7af66cb9929173e1"
+  },
+  {
+    "id": "a0e8750c21ef096d",
+    "title": "Longhorns Quarterback Arch Manning Gives $100,000 to Austin's Hand to Hold for NICU Families",
+    "url": "https://ouraustin.org/news/2026/12/19/arch-manning-hand-to-hold-donation",
+    "source": "Our Austin",
+    "sourceHomepage": "https://ouraustin.org",
+    "kind": "article",
+    "publishedAt": "2026-12-19T18:46:49.209Z",
+    "snippet": "St. David's HealthCare announced the Dec. 15 gift, which follows Manning's 2023 donation from his first trading card sale.",
+    "image": {
+      "url": "https://images.highwise.com/media/business.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "ouraustin-news",
+    "entities": [
+      "Arch Manning"
+    ],
+    "clusterId": "a0e8750c21ef096d"
+  },
+  {
     "id": "a74d55c1914a7997",
     "title": "OTF Hangout: CFP Reactions! | FINAL Boise State Preview | Latest Injury Updates | Texas Football",
     "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/e7c0e5fe-4b4c-45f6-bc20-b806a2f33016/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=e7c0e5fe-4b4c-45f6-bc20-b806a2f33016&feed=oflDcJp_",
@@ -88,27 +151,6 @@
     "snippet": "Texas will try to avoid a monumental upset when it hosts a first-round College Football Playoff home game against Boise State",
     "image": {
       "url": "https://sportshub.cbsistatic.com/i/2026/12/17/38b638b0-2e4c-47f7-8d25-f83175100df6/gettyimages-2304660296-2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "d723574bd941d285"
-  },
-  {
-    "id": "33d17360fdea3e28",
-    "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T17:04:40.000Z",
-    "snippet": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/95988e22-dc4a-4189-ae28-80e5c0f90865/gettyimages-2306005455-2.jpg"
     },
     "topics": [
       "texas-football"
