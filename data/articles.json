@@ -1,5 +1,42 @@
 [
   {
+    "id": "5e9ed1efeb54d314",
+    "title": "Texas-Boise State score predictions: Can Arch Manning and the Longhorns deliver?",
+    "url": "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-result-score/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T05:01:28.000Z",
+    "snippet": "The Broncos are by far the biggest underdog in the first round of the College Football Playoff.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18101321/2026-12-05T210000Z_1254464182_MT1USATODAY30521574_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Boise State",
+      "Arch Manning"
+    ],
+    "clusterId": "5e9ed1efeb54d314"
+  },
+  {
+    "id": "e8d90107a41b0c96",
+    "title": "College football games: Schedule of playoff action for Saturday, Dec. 19",
+    "url": "https://www.yardbarker.com/college_football/articles/college_football_games_schedule_of_playoff_action_for_saturday_dec_19/s1_13132_44733159",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-19T04:39:26.000Z",
+    "snippet": "College football is at the height of the season, and there's lots of action on TV on Saturday, Dec. 19, as several teams are fighting to keep their seasons…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "clusterId": "e8d90107a41b0c96"
+  },
+  {
     "id": "33d17360fdea3e28",
     "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
     "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
@@ -2884,9 +2921,9 @@
     "publishedAt": "2026-12-17T06:03:43.000Z",
     "snippet": "The Southeastern Conference finalized Texas Football’s 2027 schedule on Wednesday afternoon, setting up a home-heavy slate with eight games inside the…",
     "image": {
-      "url": "https://www.audacy.com/media-library/image.jpg?id=68945272&width=1245&height=700&coordinates=0%2C261%2C0%2C262",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/image.jpg?id=68945272&width=1200&height=800&coordinates=0%2C1%2C0%2C1",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -6636,9 +6673,9 @@
     "publishedAt": "2026-12-14T04:32:44.000Z",
     "snippet": "AUSTIN, Texas — Ahead of the College Football Playoff matchup between the Boise State Broncos and the Texas Longhorns , Boise radio host John Mallory “Johnny…",
     "image": {
-      "url": "https://www.audacy.com/media-library/a-blue-boise-state-broncos-football-helmet-with-a-silver-horse-logo-on-the-side-resting-on-a-metal-surface.jpg?id=68922977&width=1245&height=700&coordinates=0%2C102%2C0%2C103",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/a-blue-boise-state-broncos-football-helmet-with-a-silver-horse-logo-on-the-side-resting-on-a-metal-surface.jpg?id=68922977&width=1200&height=800&coordinates=2%2C0%2C3%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -7570,9 +7607,9 @@
     "publishedAt": "2026-12-11T22:58:18.000Z",
     "snippet": "AUSTIN, Texas — Following a bruising loss to Georgia , the Texas Longhorns are using an open week to heal and recalibrate ahead of their Dec. 19 College…",
     "image": {
-      "url": "https://www.audacy.com/media-library/a-texas-longhorns-football-player-in-a-white-uniform-points-forward-on-the-field.jpg?id=68913911&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/a-texas-longhorns-football-player-in-a-white-uniform-points-forward-on-the-field.jpg?id=68913911&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -11124,9 +11161,9 @@
     "publishedAt": "2026-12-06T00:55:13.000Z",
     "snippet": "ATLANTA (AP) — What became clear during Georgia's three-hour battering of Arch Manning and his Texas teammates is that the Bulldogs have as good a chance as…",
     "image": {
-      "url": "https://www.audacy.com/media-library/sec-championship-football.jpg?id=68846389&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/sec-championship-football.jpg?id=68846389&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -11401,9 +11438,9 @@
     "publishedAt": "2026-12-05T12:10:07.000Z",
     "snippet": "Indiana, Georgia and Wake Forest won their conference championship games Saturday to earn College Football Playoff automatic bids, just as Utah did a day…",
     "image": {
-      "url": "https://www.audacy.com/media-library/big-ten-championship-football.jpg?id=68846544&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/big-ten-championship-football.jpg?id=68846544&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -11989,9 +12026,9 @@
     "publishedAt": "2026-12-03T23:06:09.000Z",
     "snippet": "AUSTIN, Texas (AP) — As the University of Texas prepares to face the University of Georgia in the final Southeastern Conference Championship Game , analysts…",
     "image": {
-      "url": "https://www.audacy.com/media-library/coach-steve-sarkisian-and-texas-players-make-hook-em-hand-signs-celebrating-a-victory.jpg?id=68826159&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/coach-steve-sarkisian-and-texas-players-make-hook-em-hand-signs-celebrating-a-victory.jpg?id=68826159&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -13016,9 +13053,9 @@
     "publishedAt": "2026-11-28T04:13:48.000Z",
     "snippet": "COLLEGE STATION, Texas (AP) — Arch Manning threw a touchdown pass early and Gianni Spetic made two second-half field goals to help No. 5 Texas beat Texas A&M…",
     "image": {
-      "url": "https://www.audacy.com/media-library/texas-texas-a-m-football.jpg?id=68788215&width=1245&height=700&coordinates=0%2C104%2C0%2C105",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/texas-texas-a-m-football.jpg?id=68788215&width=1200&height=800&coordinates=0%2C0%2C0%2C1",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"

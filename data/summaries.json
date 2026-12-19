@@ -897,6 +897,15 @@
     ],
     "summary": "ESPN’s Field Yates released mock draft 1.0 for the 2027 NFL class, projecting four quarterbacks in the first round, all in the top 10 and two in the top five. Oklahoma State quarterback Drew Mestemaker leads his projection, followed by Ohio State receiver Jeremiah Smith and Texas EDGE Colin Simmons. The draft is set for Thursday, April 29 through Saturday, May 1 around the National Mall in Washington, D.C."
   },
+  "5e9ed1efeb54d314": {
+    "createdAt": "2026-12-19T05:11:20.931Z",
+    "inputHash": "35b2310b6fd583b9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
+    ],
+    "summary": "The Broncos are by far the biggest underdog in the first round of the College Football Playoff."
+  },
   "6026c925e2816ddf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "74f0a7bfe21d792a",
@@ -1955,6 +1964,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas has more first-team selections than any other program after the Associated Press named Rasheem Biles, Jelani McDonald and Colin Simmons first-team All-Americans on Monday. The three also earned Walter Camp first-team recognition late last week, while offensive tackle Trevor Goosby earned third-team AP honors."
+  },
+  "e8d90107a41b0c96": {
+    "createdAt": "2026-12-19T05:11:20.931Z",
+    "inputHash": "8b34becefda61ea3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": null
   },
   "e968a987e137bb8c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
