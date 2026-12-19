@@ -19443,9 +19443,30 @@
     "Men's Swimming and Diving": {
       "slug": "mens-swimming-and-diving",
       "current": 560,
-      "pending": [],
+      "pending": [
+        495,
+        461,
+        446,
+        420,
+        393,
+        353,
+        343,
+        323,
+        280,
+        255,
+        238,
+        206,
+        175,
+        71,
+        61,
+        50,
+        44,
+        41,
+        38
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 560
     },
     "Men's Tennis": {
       "slug": "mens-tennis",

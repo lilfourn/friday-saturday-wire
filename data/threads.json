@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T22:02:38.952Z",
+  "updatedAt": "2026-12-19T22:10:50.039Z",
   "threads": [
     {
       "id": "51905",
       "title": "Texas vs Boise St - 2:30pm on TNT/HBO Max/VH1",
       "url": "https://surlyhorns.com/board/topic/51905-texas-vs-boise-st-230pm-on-tnthbo-maxvh1/",
       "startedAt": "2026-12-19T15:59:14.000Z",
-      "lastPostAt": "2026-12-19T22:02:22.000Z",
-      "replies": 1300,
+      "lastPostAt": "2026-12-19T22:10:57.000Z",
+      "replies": 1400,
       "hot": true,
       "pinned": true,
       "forum": "Football",
@@ -22,6 +22,26 @@
         [
           "2026-12-19T22:02:38.952Z",
           1300
+        ]
+      ]
+    },
+    {
+      "id": "51781",
+      "title": "Tell me about Boise St.",
+      "url": "https://surlyhorns.com/board/topic/51781-tell-me-about-boise-st/",
+      "startedAt": "2026-12-07T01:19:32.000Z",
+      "lastPostAt": "2026-12-19T22:09:47.000Z",
+      "replies": 274,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T22:10:50.039Z",
+          274
         ]
       ]
     },

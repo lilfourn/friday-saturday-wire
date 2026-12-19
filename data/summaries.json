@@ -662,6 +662,15 @@
     ],
     "summary": "Paul Finebaum said on the ESPN Big Day that he does not believe Arch Manning's Texas can beat Georgia. He predicted Georgia and Notre Dame will meet in the College Football Playoff final, with the Bulldogs winning their third national championship of the decade."
   },
+  "38de5f893d2a67f0": {
+    "createdAt": "2026-12-19T22:11:34.715Z",
+    "inputHash": "fc20b54a1c442aa9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Texas took a 7-0 lead over Boise State late in the first quarter of its first-round College Football Playoff game. Arch Manning threw a 22-yard touchdown pass to Ryan Wingo with 39 seconds left, capping an 8-play, 83-yard drive and marking his first playoff touchdown pass."
+  },
   "399ab8a182a720f7": {
     "createdAt": "2026-12-18T20:12:35.285Z",
     "inputHash": "db496468b3863874",

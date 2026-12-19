@@ -1,5 +1,28 @@
 [
   {
+    "id": "53074b291b71d183",
+    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
+    "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:59:14.000Z",
+    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
     "id": "2e6df74a7a2516e6",
     "title": "Boise State quarterback Maddux Madsen ruled out after being checked out in medical tent",
     "url": "https://on3.com/news/boise-state-quarterback-maddux-madsen-ruled-out-after-being-checked-in-medical-tent/",
@@ -25,29 +48,6 @@
       "Arch Manning"
     ],
     "clusterId": "2e6df74a7a2516e6"
-  },
-  {
-    "id": "53074b291b71d183",
-    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
-    "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T21:50:59.000Z",
-    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "d96ae9c114f65092",
@@ -113,6 +113,30 @@
       "Boise State"
     ],
     "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "38de5f893d2a67f0",
+    "title": "Arch Manning finds Ryan Wingo for opening touchdown vs. Boise State",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/arch-manning-finds-ryan-wingo-for-opening-touchdown-vs-boise-state/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:33:52.000Z",
+    "snippet": "Arch Manning got things rolling late in the first quarter for Texas with a touchdown strike to Ryan Wingo to give the Longhorns a 7-0 lead.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Arch Manning",
+      "Ryan Wingo",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "38de5f893d2a67f0"
   },
   {
     "id": "679e9bb946e43729",
@@ -265,6 +289,27 @@
       "Boise State"
     ],
     "clusterId": "2f0db707aa6c0a58"
+  },
+  {
+    "id": "be39d10cc1f0d43f",
+    "title": "No. 5 Texas vs. Boise State live updates: Horns maintain 14-0 after muffed punt thanks to missed FG",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:08:28.000Z",
+    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "be39d10cc1f0d43f"
   },
   {
     "id": "e3e9bf1071645a1f",
@@ -545,27 +590,6 @@
       "texas-football"
     ],
     "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "04fcafc99df7877e"
-  },
-  {
-    "id": "be39d10cc1f0d43f",
-    "title": "No. 5 Texas vs. Boise State live updates: Horns host the Broncos in the CFP",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:08:13.000Z",
-    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
     "entities": [
       "Boise State"
     ],
@@ -1092,7 +1116,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -2301,7 +2325,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "9278ffbddbde03b9"
   },
   {
     "id": "9266b3b1b837d805",
@@ -3231,7 +3255,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "fc0307cdfaffae0f",
