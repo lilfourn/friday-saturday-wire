@@ -1,5 +1,28 @@
 [
   {
+    "id": "523e4570a17e3cf5",
+    "title": "Why Texas overlooking Boise State (at least a little) wouldn't be surprising | Hey Horka!",
+    "url": "https://on3.com/teams/texas-longhorns/news/why-texas-overlooking-boise-state-wouldnt-be-too-surprising-longhorns-broncos-playoff-cfp/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T14:33:20.000Z",
+    "snippet": "Could Texas be overlooking the Broncos considering they are, on paper, the worst team and the least battle tested squad in the playoff field?",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/17102357/texas-20.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "523e4570a17e3cf5"
+  },
+  {
     "id": "6011b09abda1ea2c",
     "title": "Texas’ Biggest CFP Threat Isn’t Boise State—It’s Itself",
     "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/65010ffa-2a7c-4e93-898d-fa0403e59f2e/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=65010ffa-2a7c-4e93-898d-fa0403e59f2e&feed=oflDcJp_",
@@ -15772,25 +15795,5 @@
       "Colin Simmons"
     ],
     "clusterId": "cd3091131b3a0c39"
-  },
-  {
-    "id": "04a1a778caacf707",
-    "title": "Football Dominates Mavericks 70-6 on Homecoming Night",
-    "url": "https://westlakefeatherduster.com/2026/10/20/football-dominates-mavericks-70-6-on-homecoming-night/",
-    "source": "The Featherduster",
-    "sourceHomepage": "https://westlakefeatherduster.com/",
-    "kind": "article",
-    "publishedAt": "2026-10-20T14:52:59.000Z",
-    "snippet": "Just minutes into the game, the Mavericks were backed up at their own 18 looking at fourth and 17.",
-    "image": {
-      "url": "https://westlakefeatherduster.com/wp-content/uploads/2026/10/45A8876.jpg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "featherduster-sports",
-    "clusterId": "04a1a778caacf707"
   }
 ]

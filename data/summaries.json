@@ -786,6 +786,15 @@
     ],
     "summary": "Texas' No. 3 women's basketball team beat UTRGV 102-51. Breya Cunningham posted her fifth double-double of the season with 25 points and 12 rebounds."
   },
+  "523e4570a17e3cf5": {
+    "createdAt": "2026-12-19T15:09:45.210Z",
+    "inputHash": "5a7bf399c1fb3cb0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "52b3d72f6ef76679": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "10e6870de80811b3",
