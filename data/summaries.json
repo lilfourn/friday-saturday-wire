@@ -946,6 +946,15 @@
     ],
     "summary": "Texas had three defensive players named Walter Camp First-Team All-Americans, the first time the program had three on defense."
   },
+  "5d19509b8531dbbf": {
+    "createdAt": "2026-12-19T18:11:29.577Z",
+    "inputHash": "8005516eb63f6268",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": "NFL scouts reportedly disagree on Arch Manning's outlook for a first-round pick in the 2027 draft. His career in Austin has been a mixed bag since he arrived there, though he has been hyped since his freshman year."
+  },
   "5d76780c1af0441f": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "d1ad0e5a2ebd79a6",
@@ -2241,6 +2250,15 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "f5a0b0f7622eed6b": {
+    "createdAt": "2026-12-19T18:11:29.577Z",
+    "inputHash": "1feb73c3650603db",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas and Boise State have faced very different schedules this season. No College Football Playoff participant has faced a tougher schedule than Texas, while none has faced an easier one than Boise State."
   },
   "f62be6359c48ada3": {
     "createdAt": "2026-12-18T17:47:21.824Z",

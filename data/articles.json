@@ -1,5 +1,44 @@
 [
   {
+    "id": "f5a0b0f7622eed6b",
+    "title": "Texas Has an Advantage Against Boise State That Goes Beyond Talent",
+    "url": "https://www.si.com/college/texas/football/texas-has-an-advantage-against-boise-state-that-goes-beyond-talent",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-19T18:00:00.000Z",
+    "snippet": "No College Football Playoff participant has faced a tougher schedule than Texas this season, while none has faced an easier one than Boise State",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6321,h_3555,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma5fazzs9grmw9j1vb.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "f5a0b0f7622eed6b"
+  },
+  {
+    "id": "5d19509b8531dbbf",
+    "title": "NFL scouts reportedly disagree on whether Arch Manning could be a first-round pick in 2027",
+    "url": "https://www.yardbarker.com/college_football/articles/nfl_scouts_reportedly_disagree_on_whether_arch_manning_could_be_a_first_round_pick_in_2027/s1_13132_44734507",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-19T17:41:17.000Z",
+    "snippet": "Manning has been hyped since his freshman year, but his career has been a mixed bag since he arrived in Austin.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning"
+    ],
+    "clusterId": "5d19509b8531dbbf"
+  },
+  {
     "id": "d96ae9c114f65092",
     "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
