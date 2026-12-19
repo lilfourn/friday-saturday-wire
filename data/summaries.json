@@ -1857,6 +1857,15 @@
     ],
     "summary": null
   },
+  "be39d10cc1f0d43f": {
+    "createdAt": "2026-12-19T20:11:08.909Z",
+    "inputHash": "9a091693a410ff34",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Boise State plays No. 5 Texas on Saturday in the first round of the College Football Playoff, trying to end an 11-game slide against power conference opponents. Texas used Cole Hutson as first-team left guard and Brandon Baker as first-team right tackle in pregame warmups, in place of Andre Cojoe. The Broncos have gone winless against power conference opponents since beating Florida State in 2019."
+  },
   "bf64f428c698e1a8": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "3e74c2d9a197c69d",

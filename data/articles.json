@@ -1,5 +1,26 @@
 [
   {
+    "id": "be39d10cc1f0d43f",
+    "title": "No. 5 Texas vs. Boise State live updates: Horns appear poised to make changes along the OL",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:08:28.000Z",
+    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "be39d10cc1f0d43f"
+  },
+  {
     "id": "53074b291b71d183",
     "title": "Boise State vs. Texas: Live updates, score for CFP first round",
     "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
@@ -283,27 +304,6 @@
       "texas-football"
     ],
     "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "8109fe27b82dd007"
-  },
-  {
-    "id": "be39d10cc1f0d43f",
-    "title": "No. 5 Texas vs. Boise State live updates: Horns host the Broncos in the CFP",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:08:13.000Z",
-    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
     "entities": [
       "Boise State"
     ],
@@ -2579,7 +2579,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bc3ab08a7e70b1ba"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "ebae53a86aef0ea3",
