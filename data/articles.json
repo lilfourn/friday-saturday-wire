@@ -1,5 +1,114 @@
 [
   {
+    "id": "f7758562b23a71e7",
+    "title": "Live updates: No. 12 Boise State vs. No. 5 Texas in first round of CFP",
+    "url": "https://www.kxan.com/sports-general/horns-report/live-updates-no-12-boise-state-vs-no-5-texas-in-first-round-of-cfp/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:30:00.000Z",
+    "snippet": "No. 5 Texas hosts No. 12 Boise State in the first round of the CFP.",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26325777607848.jpg?w=900"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "kxan-horns-report",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "33d17360fdea3e28",
+    "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:25:21.000Z",
+    "snippet": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/95988e22-dc4a-4189-ae28-80e5c0f90865/gettyimages-2306005455-2.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "d96ae9c114f65092",
+    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:25:01.000Z",
+    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Texas%20vs.%20Boise%20State%20FTR.jpg?itok=JJ4K6d1S"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "53074b291b71d183",
+    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
+    "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:23:43.000Z",
+    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "679e9bb946e43729",
+    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
+    "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-live-195948865.html",
+    "source": "On3",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:23:43.000Z",
+    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
+    "image": {
+      "url": "https://media.zenfs.com/en/on3_football_473/7cf35858746d4610e17d175370252308.png_up.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
     "id": "be39d10cc1f0d43f",
     "title": "No. 5 Texas vs. Boise State live updates: Horns appear poised to make changes along the OL",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
@@ -21,27 +130,23 @@
     "clusterId": "be39d10cc1f0d43f"
   },
   {
-    "id": "53074b291b71d183",
-    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
-    "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "id": "e3e9bf1071645a1f",
+    "title": "Mack Brown Reveals What Kept Drake Maye at UNC as $5 Million Offer Dwarfed Tar Heels’ Pay: \"People Were Trying to Buy\"",
+    "url": "https://sports.yahoo.com/college-football/articles/mack-brown-reveals-kept-drake-200744802.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
     "kind": "article",
-    "publishedAt": "2026-12-19T20:00:13.000Z",
-    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
+    "publishedAt": "2026-12-19T20:07:44.000Z",
+    "snippet": "College football changed forever once the money started flowing.",
     "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/cf1bbd16c537f78aa9e006a26d06f4c4.jpg"
     },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
+    "topics": [],
+    "feedId": "yahoo-ncaaf",
     "entities": [
-      "Boise State"
+      "Mack Brown"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "e3e9bf1071645a1f"
   },
   {
     "id": "bd9d30a075e6378a",
@@ -62,30 +167,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
-  },
-  {
-    "id": "679e9bb946e43729",
-    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
-    "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-live-195948865.html",
-    "source": "On3",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:59:48.000Z",
-    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
-    "image": {
-      "url": "https://media.zenfs.com/en/on3_football_473/7cf35858746d4610e17d175370252308.png_up.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "454dbea9945610cf",
@@ -111,6 +193,28 @@
       "Arch Manning"
     ],
     "clusterId": "3bd36d07497beab7"
+  },
+  {
+    "id": "67580c4d89b03400",
+    "title": "‘He’ll Never Be World Number One Again’: Rory McIlroy Faces Scottie Scheffler Reality Check After Bold Insider Verdict",
+    "url": "https://sports.yahoo.com/golf/articles/ll-never-world-number-one-195336646.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T19:53:36.000Z",
+    "snippet": "Rory McIlroy has repeatedly proved he can still deliver peak performances well into his late 30s. Everyone remembers how he defended his Masters title just a…",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/f828cb88d864f8f1680e05e2d58a76fc.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "67580c4d89b03400"
   },
   {
     "id": "f1df8ec23c734081",
@@ -199,7 +303,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "c3c606c5c7cdcd7f",
@@ -265,7 +369,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "a47eec36be246865",
@@ -286,7 +390,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "74e97d9584c816f3",
@@ -307,28 +411,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
-  },
-  {
-    "id": "33d17360fdea3e28",
-    "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:06:14.000Z",
-    "snippet": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/95988e22-dc4a-4189-ae28-80e5c0f90865/gettyimages-2306005455-2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "7af66cb9929173e1",
@@ -375,7 +458,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "a0e8750c21ef096d",
@@ -481,27 +564,6 @@
       "Arch Manning"
     ],
     "clusterId": "5d19509b8531dbbf"
-  },
-  {
-    "id": "d96ae9c114f65092",
-    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T17:30:01.000Z",
-    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Texas%20vs.%20Boise%20State%20FTR.jpg?itok=JJ4K6d1S"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "32f05714750062c4",
@@ -745,7 +807,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "4cebd6744d1f872f",
@@ -872,7 +934,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -916,7 +978,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "501ed0b42520a8ea",
@@ -1029,7 +1091,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "d26236efb441a05f",
@@ -1075,7 +1137,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "e06d99ac19a7cb1c",
@@ -1096,7 +1158,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "f2dc3013e7e38fb9",
@@ -1140,7 +1202,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "5e9ed1efeb54d314",
@@ -1604,7 +1666,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "76b77137ceef4001",
@@ -1774,7 +1836,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -1819,7 +1881,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "5055664256b86edf",
@@ -1968,7 +2030,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -2012,7 +2074,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "46231507538fce1a",
@@ -2033,7 +2095,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -2142,7 +2204,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "26a75deffb9d3343",
@@ -2579,7 +2641,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "bc3ab08a7e70b1ba"
   },
   {
     "id": "ebae53a86aef0ea3",
@@ -2867,7 +2929,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "d2ba3123282e17ab",
@@ -2986,7 +3048,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "fc0307cdfaffae0f",
@@ -3091,7 +3153,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "f845c0a2041d39e2",

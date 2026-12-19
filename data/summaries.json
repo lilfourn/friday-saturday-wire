@@ -492,6 +492,22 @@
     ],
     "summary": "Texas improved to 12-0 with an 88-76 win over Memphis Wednesday night at the Moody Center in Austin. Sean Miller praised the crowd and the Longhorns’ free throw shooting, noting they attempted 44, with Marcus going 4-for-4, Matas 11-for-15 and Punch 7-for-10."
   },
+  "2a2090170af6b6d6": {
+    "createdAt": "2026-12-19T20:36:37.498Z",
+    "inputHash": "9a30608852c7fac0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "SB Nation",
+      "Burnt Orange Nation",
+      "The Sporting News",
+      "Sporting News",
+      "AZCentral | The Arizona Republic",
+      "Yahoo Sports",
+      "CBS Sports"
+    ],
+    "summary": "No. 5 Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday at Darrell K. Royal-Texas Memorial Stadium. Kickoff is set for 2:40 pm (CT) on December 19th, 2026, on TNT and HBO Max. The teams have never met."
+  },
   "2c271922451b0b71": {
     "createdAt": "2026-12-19T17:37:33.118Z",
     "inputHash": "3f21279cb935b09f",
@@ -1195,6 +1211,15 @@
       "KXAN"
     ],
     "summary": "Boise State enters Saturday's first-round CFP matchup against Texas as a heavy underdog. Steve Sarkisian is not overlooking the Broncos' sustained success and experience on the national stage."
+  },
+  "67580c4d89b03400": {
+    "createdAt": "2026-12-19T20:36:37.498Z",
+    "inputHash": "b3e5874e1a5deafd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Golf commentator Greg Allen says Scottie Scheffler's dominance means Rory McIlroy will never return to world No. 1. Allen cites Scheffler's 175 weeks at No. 1, compared with McIlroy's roughly 120, but says McIlroy should focus on winning majors and making a difference at Ryder Cups."
   },
   "6808f417a1ec02d3": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2179,6 +2204,15 @@
       "Yardbarker"
     ],
     "summary": "Arch Manning’s health remains a concern for Steve Sarkisian after he has taken a beating this season. Texas has home-field advantage and a shot at advancing in the College Football Playoff as Boise State comes to Austin. The latest update on Manning offers some relief without easing those concerns."
+  },
+  "e3e9bf1071645a1f": {
+    "createdAt": "2026-12-19T20:36:37.498Z",
+    "inputHash": "ca0083032960cd86",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": null
   },
   "e499e61a92df2c07": {
     "createdAt": "2026-12-19T00:25:42.556Z",

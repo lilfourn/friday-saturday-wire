@@ -19034,7 +19034,6 @@
       "slug": "football",
       "current": 548,
       "pending": [
-        453,
         405,
         350,
         333,
@@ -19053,7 +19052,8 @@
       "completed": [
         475,
         428,
-        378
+        378,
+        453
       ],
       "schools": {
         "Aaron Butler": "Calabasas",
@@ -19321,7 +19321,21 @@
         "Turner Symonds": "Fort Worth Country Day",
         "Tyler Johnson": "Oak Ridge",
         "Tyler Owens": "Plano East",
-        "Zach Edwards": "Azle"
+        "Zach Edwards": "Azle",
+        "Amari Niblack": "Lakewood",
+        "Andrew Mukuba": "LBJ Early College",
+        "Bill Norton": "Christian Brothers",
+        "Freddie Dubose": "Smithson Valley",
+        "Isaiah Bond": "Buford",
+        "Jermayne Lole": "Long Beach Poly",
+        "Jerrick Gibson": "IMG Academy",
+        "Matthew Golden": "Klein Cain",
+        "Michael Kern": "St. Thomas Aquinas",
+        "Nik Sanders": "University",
+        "Reid Watkins": "All Saints Episcopal",
+        "Silas Bolden": "Rancho Cucamonga",
+        "Tiaoalii Savea": "Desert Pines",
+        "Velton Gardner": "Skyline"
       },
       "indexed": 548
     },
