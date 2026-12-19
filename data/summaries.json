@@ -2184,15 +2184,15 @@
     "summary": "Arch Manning has not taken a 2026 playoff snap for Texas, but people are already arguing over where he will be drafted. ESPN's Jordan Rodgers gave his bluntest answer yet, and it is not the answer Texas fans want to hear."
   },
   "fec0166de1b26580": {
-    "createdAt": "2026-12-19T03:37:52.680Z",
-    "inputHash": "62d17d6e94a7633b",
+    "createdAt": "2026-12-19T12:39:22.586Z",
+    "inputHash": "bdfc393b68f0d10a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
-      "ClutchPoints",
-      "On Texas Football"
+      "Longhorns On SI",
+      "ClutchPoints"
     ],
-    "summary": "Texas enters the College Football Playoff as the No. 5 seed after finishing 10-3. The Longhorns reached the SEC Championship Game before falling to Georgia."
+    "summary": "Texas will play in the College Football Playoff as the No. 5 seed, with quarterback Arch Manning central to the Longhorns' championship hopes. The Longhorns finished 10-3 and reached the SEC Championship Game before losing to Georgia. Manning has a chance to change the conversation after a season of uneven performances and questions about his development."
   },
   "fecc661facc915fe": {
     "createdAt": "2026-12-18T17:47:21.824Z",

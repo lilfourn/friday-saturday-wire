@@ -1,5 +1,26 @@
 [
   {
+    "id": "501ed0b42520a8ea",
+    "title": "Is Arch Manning the Longhorns’ CFP wildcard? Analyst says yes",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-longhorns-cfp-wildcard-121519247.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T12:15:19.000Z",
+    "snippet": "The Texas Longhorns enter the College Football Playoff with their championship hopes resting partly on quarterback Arch Manning.",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/838f10d566743bece712c008e9a1a7d8.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "clusterId": "fec0166de1b26580"
+  },
+  {
     "id": "afb0ddee602927cb",
     "title": "Texas vs. Boise State: Final odds and prediction for 1st-round College Football Playoff game",
     "url": "https://hookemheadlines.com/texas-vs-boise-state-final-odds-and-prediction-for-1st-round-college-football-playoff-game",
@@ -311,7 +332,7 @@
       "Arch Manning",
       "Georgia"
     ],
-    "clusterId": "0ff13a1ad88e8225"
+    "clusterId": "fec0166de1b26580"
   },
   {
     "id": "134c3152754bf4ea",
@@ -540,7 +561,7 @@
     "entities": [
       "Arch Manning"
     ],
-    "clusterId": "62ca22298b715540"
+    "clusterId": "fec0166de1b26580"
   },
   {
     "id": "1b53913c506b963d",
@@ -604,7 +625,7 @@
     "entities": [
       "Arch Manning"
     ],
-    "clusterId": "0ff13a1ad88e8225"
+    "clusterId": "fec0166de1b26580"
   },
   {
     "id": "55d8330cfe7a97d4",
