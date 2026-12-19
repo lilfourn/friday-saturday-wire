@@ -1,5 +1,26 @@
 [
   {
+    "id": "e06d99ac19a7cb1c",
+    "title": "Where to watch Texas vs. Boise State today: Channel, live stream, time, TV schedule for CFP first-round playoff game",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-texas-boise-state-channel-stream-time-schedule-cfp/09e36378438f398fb9f336b9",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-19T09:30:01.000Z",
+    "snippet": "Here's everything you need to know about Texas vs. Boise State, including TV channel and streaming options for the CFP first-round game.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Texas%20vs.%20Boise%20State%20FTR.jpg?itok=JJ4K6d1S"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "2c271922451b0b71"
+  },
+  {
     "id": "f2dc3013e7e38fb9",
     "title": "Boise State vs. Texas NIL money breakdown: How underdog Broncos compare to $50M Longhorns roster",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/boise-state-texas-nil-money-broncos-longhorns-roster/cc4b46d9881c8739a636f472",
@@ -853,7 +874,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "2c271922451b0b71"
   },
   {
     "id": "46231507538fce1a",
@@ -874,7 +895,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "2c271922451b0b71"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -1389,7 +1410,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "bc3ab08a7e70b1ba"
   },
   {
     "id": "ebae53a86aef0ea3",
@@ -1888,7 +1909,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "2c271922451b0b71"
   },
   {
     "id": "f845c0a2041d39e2",
@@ -2036,7 +2057,7 @@
     "publishedAt": "2026-12-17T21:10:26.000Z",
     "snippet": "Find out how to watch the Boise State Broncos play the Texas Longhorns, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19021058/vopneiL.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19041103/NWexvyG.jpg"
     },
     "topics": [
       "texas-football"
@@ -2045,7 +2066,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "2c271922451b0b71"
   },
   {
     "id": "4b31b8458561d2b1",
@@ -2562,7 +2583,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "bc3ab08a7e70b1ba"
   },
   {
     "id": "3260f4d5933239dd",
@@ -15421,23 +15442,5 @@
     ],
     "feedId": "featherduster-sports",
     "clusterId": "04a1a778caacf707"
-  },
-  {
-    "id": "a0b47fcb3e62b679",
-    "title": "College football midseason bowl projections: USC-Texas in Vegas? A James Franklin reunion?",
-    "url": "https://www.nytimes.com/athletic/7705582/2026/10/20/college-football-bowl-projections-midseason-matchups/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-20T09:30:59.000Z",
-    "snippet": "USC-Texas in Las Vegas, the Mike Elko Bowl and a James Franklin reunion in Charlotte highlight the non-CFP matchups in play for now.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/19205034/GettyImages-2300680619-1-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "clusterId": "a0b47fcb3e62b679"
   }
 ]

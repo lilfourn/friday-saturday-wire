@@ -1674,11 +1674,13 @@
     "summary": null
   },
   "bc3ab08a7e70b1ba": {
-    "createdAt": "2026-12-19T00:25:42.556Z",
-    "inputHash": "a5c33fc3b44a4062",
+    "createdAt": "2026-12-19T09:36:43.664Z",
+    "inputHash": "1d592ef88f22a855",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation"
+      "Burnt Orange Nation",
+      "Horns247 Podcast",
+      "The Morning Kick-Off"
     ],
     "summary": null
   },
