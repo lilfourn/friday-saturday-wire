@@ -1,5 +1,97 @@
 [
   {
+    "id": "2e6df74a7a2516e6",
+    "title": "Boise State quarterback Maddux Madsen ruled out after being checked out in medical tent",
+    "url": "https://on3.com/news/boise-state-quarterback-maddux-madsen-ruled-out-after-being-checked-in-medical-tent/",
+    "source": "On3",
+    "sourceHomepage": "https://www.on3.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:52:32.000Z",
+    "snippet": "Things went from bad to worse as Texas struck on a touchdown pass from Arch Manning to extend its lead to 14-0 over Boise State in the first round of the…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19155157/On3-afi-hookly13.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-national",
+    "entities": [
+      "Boise State",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "2e6df74a7a2516e6"
+  },
+  {
+    "id": "53074b291b71d183",
+    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
+    "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:50:59.000Z",
+    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "d96ae9c114f65092",
+    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:50:01.000Z",
+    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/Arch%20Manning%20121926%20Imagn%20ftr.jpg?itok=qXHWQb31"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "9161ac0c2dc78490",
+    "title": "Maddux Madsen injury update: Latest news on Boise State football star in CFP vs Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/maddux-madsen-injury-latest-news-213723887.html",
+    "source": "The Big Lead",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:37:23.000Z",
+    "snippet": "Boise State football star Maddux Madsen entered the medical blue tent in the CFP first-round game against Texas.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_big_lead_articles_114/756c72c863a96410cc33e7277ba5c383.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "a74d55c1914a7997"
+  },
+  {
     "id": "91f76d1a6f77d326",
     "title": "Texas Longhorns Football Photo Gallery: Texas vs. Boise State in the CFP",
     "url": "https://www.orangebloods.com/2026/12/19/texas-longhorns-vs-boise-state-cfp-photo-gallery/",
@@ -23,29 +115,6 @@
     "clusterId": "04fcafc99df7877e"
   },
   {
-    "id": "53074b291b71d183",
-    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
-    "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T21:21:32.000Z",
-    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "04fcafc99df7877e"
-  },
-  {
     "id": "679e9bb946e43729",
     "title": "Boise State vs. Texas: Live updates, score for CFP first round",
     "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-live-195948865.html",
@@ -63,27 +132,6 @@
       "texas-football"
     ],
     "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "04fcafc99df7877e"
-  },
-  {
-    "id": "d96ae9c114f65092",
-    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T21:15:01.000Z",
-    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
-    "image": {
-      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/Arch%20Manning%20121926%20Imagn%20ftr.jpg?itok=qXHWQb31"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
     "entities": [
       "Boise State"
     ],
@@ -217,31 +265,6 @@
       "Boise State"
     ],
     "clusterId": "2f0db707aa6c0a58"
-  },
-  {
-    "id": "be39d10cc1f0d43f",
-    "title": "No. 5 Texas vs. Boise State live updates: Ryan Wingo shines, finishing drive with 22-yard TD catch for 7-0 lead",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:08:28.000Z",
-    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State",
-      "Ryan Wingo"
-    ],
-    "athletes": [
-      "Ryan Wingo"
-    ],
-    "clusterId": "be39d10cc1f0d43f"
   },
   {
     "id": "e3e9bf1071645a1f",
@@ -522,6 +545,27 @@
       "texas-football"
     ],
     "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "be39d10cc1f0d43f",
+    "title": "No. 5 Texas vs. Boise State live updates: Horns host the Broncos in the CFP",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T19:08:13.000Z",
+    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
     "entities": [
       "Boise State"
     ],
@@ -1048,7 +1092,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -2257,7 +2301,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "9278ffbddbde03b9"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "9266b3b1b837d805",
@@ -3187,7 +3231,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "255b219495bc4b6b"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "fc0307cdfaffae0f",

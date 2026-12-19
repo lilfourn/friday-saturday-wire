@@ -554,6 +554,15 @@
     ],
     "summary": null
   },
+  "2e6df74a7a2516e6": {
+    "createdAt": "2026-12-19T22:03:24.814Z",
+    "inputHash": "1afe45411f8de778",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "On3"
+    ],
+    "summary": "Texas led Boise State 14-0 after Arch Manning's touchdown pass in the first round of the College Football Playoffs. Boise State quarterback Maddux Madsen was ruled out after a hard hit and a sideline medical evaluation. Madsen had thrown for 2,847 yards and 21 touchdowns, and run for 204 yards and five touchdowns this season."
+  },
   "2ed3221f6ab6bdaf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "59a14e1afe78c2eb",
@@ -1521,6 +1530,16 @@
       "Locked On Longhorns"
     ],
     "summary": "Boise State's two-headed rushing attack presents a challenge for Texas's defense. Will Muschamp must prepare his team for two different styles of running the football."
+  },
+  "9161ac0c2dc78490": {
+    "createdAt": "2026-12-19T22:03:24.814Z",
+    "inputHash": "6e0333ede0b86dde",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Big Lead",
+      "On Texas Football"
+    ],
+    "summary": "Boise State quarterback Maddux Madsen left the first-round playoff game against Texas for medical evaluation after slamming his helmet on the turf. Trainers took his helmet, and he appears to have finished for the day, though Boise State has not officially updated his status as the Broncos trail 14-0 with six minutes left in the first half."
   },
   "91900349a029586b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
