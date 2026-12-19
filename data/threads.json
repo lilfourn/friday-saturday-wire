@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T21:25:27.441Z",
+  "updatedAt": "2026-12-19T21:36:54.317Z",
   "threads": [
     {
       "id": "51905",
       "title": "Texas vs Boise St - 2:30pm on TNT/HBO Max/VH1",
       "url": "https://surlyhorns.com/board/topic/51905-texas-vs-boise-st-230pm-on-tnthbo-maxvh1/",
       "startedAt": "2026-12-19T15:59:14.000Z",
-      "lastPostAt": "2026-12-19T21:25:29.000Z",
-      "replies": 672,
+      "lastPostAt": "2026-12-19T21:37:04.000Z",
+      "replies": 846,
       "hot": true,
       "pinned": true,
       "forum": "Football",
@@ -26,8 +26,8 @@
       "title": "2026 CFP First Round - Iowa vs. Tennessee",
       "url": "https://surlyhorns.com/board/topic/51903-2026-cfp-first-round-iowa-vs-tennessee/",
       "startedAt": "2026-12-19T13:01:38.000Z",
-      "lastPostAt": "2026-12-19T21:17:35.000Z",
-      "replies": 722,
+      "lastPostAt": "2026-12-19T21:34:57.000Z",
+      "replies": 725,
       "hot": true,
       "pinned": false,
       "forum": "Football",
@@ -38,6 +38,46 @@
         [
           "2026-12-19T20:50:15.702Z",
           718
+        ]
+      ]
+    },
+    {
+      "id": "51078",
+      "title": "2026 Other Games Thread",
+      "url": "https://surlyhorns.com/board/topic/51078-2026-other-games-thread/",
+      "startedAt": "2026-08-29T13:25:18.000Z",
+      "lastPostAt": "2026-12-19T21:32:07.000Z",
+      "replies": 12300,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          12300
+        ]
+      ]
+    },
+    {
+      "id": "50907",
+      "title": "2026 Texas Volleyball",
+      "url": "https://surlyhorns.com/board/topic/50907-2026-texas-volleyball/",
+      "startedAt": "2026-07-15T19:01:51.000Z",
+      "lastPostAt": "2026-12-19T21:31:31.000Z",
+      "replies": 2200,
+      "hot": false,
+      "pinned": false,
+      "forum": "UT Sports",
+      "topics": [
+        "texas-athletics"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          2200
         ]
       ]
     },
@@ -78,26 +118,6 @@
         [
           "2026-12-19T20:50:15.702Z",
           926
-        ]
-      ]
-    },
-    {
-      "id": "51078",
-      "title": "2026 Other Games Thread",
-      "url": "https://surlyhorns.com/board/topic/51078-2026-other-games-thread/",
-      "startedAt": "2026-08-29T13:25:18.000Z",
-      "lastPostAt": "2026-12-19T21:00:02.000Z",
-      "replies": 12300,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          12300
         ]
       ]
     },
@@ -178,26 +198,6 @@
         [
           "2026-12-19T20:50:15.702Z",
           154
-        ]
-      ]
-    },
-    {
-      "id": "50907",
-      "title": "2026 Texas Volleyball",
-      "url": "https://surlyhorns.com/board/topic/50907-2026-texas-volleyball/",
-      "startedAt": "2026-07-15T19:01:51.000Z",
-      "lastPostAt": "2026-12-19T20:17:20.000Z",
-      "replies": 2200,
-      "hot": false,
-      "pinned": false,
-      "forum": "UT Sports",
-      "topics": [
-        "texas-athletics"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          2200
         ]
       ]
     },

@@ -63,17 +63,20 @@
     "summary": null
   },
   "04fcafc99df7877e": {
-    "createdAt": "2026-12-19T15:36:24.992Z",
-    "inputHash": "7a8a14d3e772da38",
+    "createdAt": "2026-12-19T21:37:39.542Z",
+    "inputHash": "bc407667e9cadf94",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
+      "Inside Texas",
       "Inside Texas Football",
-      "The Daily Texan",
       "Austin Horns Fan",
-      "Longhorns On SI"
+      "SEC Country",
+      "Talk 1370",
+      "Longhorns On SI",
+      "Longhorns Wire"
     ],
-    "summary": "Boise State clinched a College Football Playoff berth despite its loss to San Diego State. No. 5 Texas will host No. 12 Boise State in Austin on Saturday for the playoff opener. Texas enters with the talent advantage but must find offensive consistency and contain Boise State's explosive attack to advance."
+    "summary": "No. 5 Texas will host No. 12 Boise State on Saturday in the first round of the College Football Playoff. The fifth-seeded Longhorns face the game at Darrell K Royal-Texas Memorial Stadium in Austin, with Boise State returning to the playoff and Texas looking to avoid a first-round upset."
   },
   "06e93fdac7b49d50": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -446,15 +449,15 @@
     "summary": null
   },
   "255b219495bc4b6b": {
-    "createdAt": "2026-12-19T15:36:24.992Z",
-    "inputHash": "8d3ae6e73941fe01",
+    "createdAt": "2026-12-19T21:37:39.542Z",
+    "inputHash": "534f5a4f2acbc185",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Burnt Orange Nation",
       "Inside Texas Football"
     ],
-    "summary": "Texas lists six players as out for its College Football Playoff first-round game against Boise State on Saturday. Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Laurence Seymore II are ruled out. Boise State's Josiah Alanis, Carson Rasmussen and Mikaio Edward are also out, while Demetrius Freeney is questionable."
+    "summary": "Texas listed six players on its initial injury report before its College Football Playoff game against Boise State on Saturday. All five secondary starters were available, with a potential shuffle on the offensive line."
   },
   "260c02e3ef6df242": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -561,16 +564,16 @@
     "summary": null
   },
   "2f0db707aa6c0a58": {
-    "createdAt": "2026-12-19T02:14:22.135Z",
-    "inputHash": "42b9dd9714312419",
+    "createdAt": "2026-12-19T21:37:39.542Z",
+    "inputHash": "dee501fcfcb6ea5c",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
-      "SEC Country",
-      "The Morning Kick-Off",
-      "Horns247 Podcast"
+      "Action Network",
+      "Longhorns On SI",
+      "CBS Sports"
     ],
-    "summary": null
+    "summary": "Texas hosts Boise State in the first round of the College Football Playoff on Saturday, December 19. The Longhorns are heavily favored over their Group of Six opponent and are looking for their second trip to the CFP quarterfinals in three years."
   },
   "2f40b03440e73240": {
     "createdAt": "2026-12-18T17:47:21.824Z",

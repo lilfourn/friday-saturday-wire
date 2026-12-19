@@ -1,5 +1,28 @@
 [
   {
+    "id": "91f76d1a6f77d326",
+    "title": "Texas Longhorns Football Photo Gallery: Texas vs. Boise State in the CFP",
+    "url": "https://www.orangebloods.com/2026/12/19/texas-longhorns-vs-boise-state-cfp-photo-gallery/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:34:31.000Z",
+    "snippet": "The Texas Longhorns open their College Football Playoff run against Boise State today at Darrell K Royal–Texas Memorial Stadium.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/19151228/arch-manning-texas-vs-boise-state-cfp.jpg",
+      "width": 1440,
+      "height": 2160
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
     "id": "53074b291b71d183",
     "title": "Boise State vs. Texas: Live updates, score for CFP first round",
     "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
@@ -17,6 +40,29 @@
       "texas-football"
     ],
     "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "679e9bb946e43729",
+    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
+    "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-live-195948865.html",
+    "source": "On3",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T21:21:32.000Z",
+    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
+    "image": {
+      "url": "https://media.zenfs.com/en/on3_football_473/7cf35858746d4610e17d175370252308.png_up.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
     "entities": [
       "Boise State"
     ],
@@ -59,29 +105,6 @@
       "texas-football"
     ],
     "feedId": "fox7-longhorns-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "04fcafc99df7877e"
-  },
-  {
-    "id": "679e9bb946e43729",
-    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
-    "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-live-195948865.html",
-    "source": "On3",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:48:57.000Z",
-    "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
-    "image": {
-      "url": "https://media.zenfs.com/en/on3_football_473/7cf35858746d4610e17d175370252308.png_up.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
     "entities": [
       "Boise State"
     ],
@@ -193,7 +216,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -612,7 +635,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "f5a0b0f7622eed6b",
@@ -749,7 +772,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -982,7 +1005,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "09c876e621278eef",
@@ -1114,7 +1137,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "ccb2a25c0d81568f",
@@ -1952,7 +1975,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "9d0c0b818ebd17c2",

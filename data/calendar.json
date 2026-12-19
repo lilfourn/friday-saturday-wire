@@ -19417,9 +19417,29 @@
     "Men's Golf": {
       "slug": "mens-golf",
       "current": 558,
-      "pending": [],
+      "pending": [
+        485,
+        465,
+        441,
+        418,
+        384,
+        366,
+        341,
+        309,
+        278,
+        253,
+        232,
+        194,
+        169,
+        70,
+        68,
+        67,
+        65,
+        64
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 558
     },
     "Men's Swimming and Diving": {
       "slug": "mens-swimming-and-diving",
