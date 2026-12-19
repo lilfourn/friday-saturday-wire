@@ -92,7 +92,10 @@ describe("Longhorns calendar", () => {
     expect(data.events).toEqual(collegeEvents(college));
     expect(data.pros.NBA?.events[0]?.athletes).toEqual(["Jarrett Allen"]);
     const state = serializeIngestState({ calendar: cache, robots: {}, feeds: {}, failedMeta: {} }, []);
-    expect(parseIngestState(JSON.parse(state)).calendar).toMatchObject({ NBA: now.getTime(), MLB: now.getTime() });
+    // Only a downloaded player directory waits a day. The MLB download failed, so it is retried next run.
+    const polled = parseIngestState(JSON.parse(state)).calendar;
+    expect(polled).toMatchObject({ NBA: now.getTime() });
+    expect(polled).not.toHaveProperty("MLB");
     const athletes = athleteMatcher(data);
     const nba = FEEDS.find((feed) => feed.id === "yahoo-nba")!;
     const mlb = FEEDS.find((feed) => feed.id === "yahoo-mlb")!;
@@ -132,6 +135,7 @@ describe("Longhorns calendar", () => {
     expect(upcoming(data, during)).toEqual([events[0], events[2]]);
     expect(upcoming(data, new Date("2027-01-22T18:00:00Z"))).toEqual([events[0], events[2]]);
     expect(upcoming(data, new Date("2027-01-23T18:00:00Z"))).toEqual([events[2]]);
+    expect(upcoming(data, new Date("2027-01-24T18:00:00Z"))).toEqual([]);
   });
 
   it("never applies roster names to a Westlake-only story", () => {
@@ -168,6 +172,7 @@ describe("Longhorns calendar", () => {
     expect(calls.some((url) => url.includes("calendar.ics"))).toBe(false);
     expect(hosts.has("www.pgatour.com")).toBe(true);
     expect(hosts.has("api.wtatennis.com")).toBe(false);
+    expect(cache.NFL).toBe(0);
 
     const before = { ...cache, NFL: 0, "Tennis fields": 0 };
     const stopped = { ...before };

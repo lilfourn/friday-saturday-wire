@@ -154,8 +154,9 @@ function school(value: string) {
   return value.toLowerCase().replace(/\s*\([a-z]{2}\)$/, "").replace(/\b(high school|hs)$/, "").trim();
 }
 
-async function proSeason(read: Read, sport: string, today: string, data: CalendarData) {
+async function proSeason(read: Read, sport: string, today: string, data: CalendarData, downloaded: () => void) {
   const roster: Record<string, Player> = JSON.parse(await read("https://api.sleeper.app/v1/players/" + sport.toLowerCase()));
+  downloaded();
   const schools = data.history?.[collegeSport[sport] ?? ""]?.schools;
   const players = Object.entries(roster).filter(([id, p]) => {
     if (!p.full_name) return false;
@@ -217,15 +218,15 @@ export async function refreshCalendar(source: Pick<PoliteClient, "get">, data: C
       if (!stopped()) cache[key] = now.getTime();
     } catch (error) {
       if (stopped()) return;
-      // A schedule may be unpublished in the offseason. Avoid downloading the full player directory every poll.
-      if (key in PRO_TEAMS || key === "MLB" || key === "Golf") cache[key] = now.getTime();
       warn(`calendar ${key}: ${error} (keeping stored data)`);
     }
   }
   const future = (event: CalendarEvent) => (event.endDate ?? event.date) >= today;
   const leagues = Promise.all(["NFL", "NBA", "WNBA", "MLB", "Golf"].filter((sport) => due(sport)).map((sport) =>
     update(sport, async () => {
-      const season = await proSeason(read, sport, today, data);
+      // A schedule may be unpublished in the offseason, so a downloaded player directory is not
+      // fetched again every poll. A failed download stays due for the next run.
+      const season = await proSeason(read, sport, today, data, () => { if (!stopped()) cache[sport] = now.getTime(); });
       data.pros[sport] = { ...season, events: sport === "Golf" ? data.pros.Golf?.events ?? [] : season.events.filter(future) };
     })));
   // Texas Athletics allows one request every 30 seconds, shared with the official feeds.

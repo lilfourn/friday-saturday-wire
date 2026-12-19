@@ -31,13 +31,15 @@ jobs:
 
       - run: npm ci
 
-      # Persist warm feed-state (robots.txt cache, rotated ETags, poll/SIDEARM timestamps)
-      # and gitignored source-material.json across runs even when no articles change.
+      # Persist warm feed-state (robots.txt cache, rotated ETags, poll/SIDEARM timestamps),
+      # the calendar those poll times describe (with its roster-history backfill progress)
+      # and gitignored source-material.json across runs even when nothing is committed.
       - name: Restore warm ingest cache
         uses: actions/cache/restore@v4
         with:
           path: |
             ~/.cache/fsw-ingest/feed-state.json
+            ~/.cache/fsw-ingest/calendar.json
             data/source-material.json
           key: ingest-state-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
@@ -49,11 +51,14 @@ jobs:
             node -e '
               const fs = require("node:fs");
               const cachedPath = process.env.HOME + "/.cache/fsw-ingest/feed-state.json";
+              const cachedCalendar = process.env.HOME + "/.cache/fsw-ingest/calendar.json";
               const newestCheck = (obj) => Math.max(0, ...Object.values(obj || {}).map((v) => Date.parse(v?.checkedAt || "") || 0));
               const repo = JSON.parse(fs.readFileSync("data/feed-state.json", "utf8"));
               const cached = JSON.parse(fs.readFileSync(cachedPath, "utf8"));
               if (newestCheck(cached) > newestCheck(repo) || (!repo._robots && cached._robots)) {
                 fs.writeFileSync("data/feed-state.json", JSON.stringify(cached, null, 2) + "\n");
+                // The calendar poll times live in feed-state, so the two files travel together.
+                if (fs.existsSync(cachedCalendar)) fs.copyFileSync(cachedCalendar, "data/calendar.json");
               }
             '
           fi
@@ -64,12 +69,14 @@ jobs:
         run: |
           mkdir -p "$HOME/.cache/fsw-ingest"
           cp data/feed-state.json "$HOME/.cache/fsw-ingest/feed-state.json"
+          cp data/calendar.json "$HOME/.cache/fsw-ingest/calendar.json"
 
       - name: Save warm ingest cache
         uses: actions/cache/save@v4
         with:
           path: |
             ~/.cache/fsw-ingest/feed-state.json
+            ~/.cache/fsw-ingest/calendar.json
             data/source-material.json
           key: ingest-state-${{ github.run_id }}-${{ github.run_attempt }}
 
@@ -79,11 +86,20 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
 
-      # data/feed-state.json alone changes whenever a publisher rotates its ETag;
-      # it is committed only alongside new articles or summaries to avoid a commit every run.
+      # data/feed-state.json alone changes whenever a publisher rotates its ETag, and the
+      # roster-history backfill rewrites `history` in data/calendar.json on most runs. Both ride
+      # along in the cache above and are committed only alongside new articles, summaries,
+      # rosters or schedules, to avoid a commit every run.
       - name: Commit refreshed articles
         run: |
-          if git diff --quiet -- data/articles.json data/summaries.json data/entities.json data/schedule.json data/calendar.json; then
+          calendar_unchanged() {
+            node -e '
+              const published = (text) => { const { history, ...rest } = JSON.parse(text); return JSON.stringify(rest); };
+              const head = require("node:child_process").execFileSync("git", ["show", "HEAD:data/calendar.json"], { encoding: "utf8", maxBuffer: 2 ** 28 });
+              process.exit(published(head) === published(require("node:fs").readFileSync("data/calendar.json", "utf8")) ? 0 : 1);
+            '
+          }
+          if git diff --quiet -- data/articles.json data/summaries.json data/entities.json data/schedule.json && calendar_unchanged; then
             echo "No new articles, summaries, roster or schedule."
             exit 0
           fi
