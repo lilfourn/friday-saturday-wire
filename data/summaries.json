@@ -53,6 +53,19 @@
     ],
     "summary": null
   },
+  "04fcafc99df7877e": {
+    "createdAt": "2026-12-19T15:36:24.992Z",
+    "inputHash": "7a8a14d3e772da38",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker",
+      "Inside Texas Football",
+      "The Daily Texan",
+      "Austin Horns Fan",
+      "Longhorns On SI"
+    ],
+    "summary": "Boise State clinched a College Football Playoff berth despite its loss to San Diego State. No. 5 Texas will host No. 12 Boise State in Austin on Saturday for the playoff opener. Texas enters with the talent advantage but must find offensive consistency and contain Boise State's explosive attack to advance."
+  },
   "06e93fdac7b49d50": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "909b6a91df78af96",
@@ -366,6 +379,17 @@
     ],
     "summary": "Texas is back in the College Football Playoff as the No. 5 seed and will host Pac-12 champion Boise State in the first round at Darrell K Royal-Texas Memorial Stadium. The Longhorns return for the second time in three seasons after missing the bracket last year. For a run to Pasadena, Texas must improve its pass rush, quarterback Arch Manning's completion percentage and special teams."
   },
+  "23e19e1fd2cddfe0": {
+    "createdAt": "2026-12-19T15:36:24.992Z",
+    "inputHash": "0bad59ef8e469c4d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "The Craig Way Show",
+      "Inside Texas Football"
+    ],
+    "summary": "Boise State visits Texas at DKR this Saturday, with the Broncos nearly a three-touchdown underdog for the game."
+  },
   "24271f0908c662fb": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "a15e100e6801c71e",
@@ -394,15 +418,15 @@
     "summary": null
   },
   "255b219495bc4b6b": {
-    "createdAt": "2026-12-19T01:39:36.221Z",
-    "inputHash": "59ee4f343d642ebf",
+    "createdAt": "2026-12-19T15:36:24.992Z",
+    "inputHash": "8d3ae6e73941fe01",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Burnt Orange Nation",
-      "Austin Horns Fan"
+      "Inside Texas Football"
     ],
-    "summary": "Texas has six players out and Boise State has three out, with one questionable, ahead of Saturday's College Football Playoff game. Texas lists Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Laurence Seymore II. Boise State rules Josiah Alanis, Carson Rasmussen and Mikaio Edward out, with Demetrius Freeney questionable."
+    "summary": "Texas lists six players as out for its College Football Playoff first-round game against Boise State on Saturday. Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Laurence Seymore II are ruled out. Boise State's Josiah Alanis, Carson Rasmussen and Mikaio Edward are also out, while Demetrius Freeney is questionable."
   },
   "260c02e3ef6df242": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -961,16 +985,19 @@
     "summary": null
   },
   "6198ce50ddc8d333": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "53db025fdbfe1f55",
+    "createdAt": "2026-12-19T15:36:24.992Z",
+    "inputHash": "e182f9f4ab445f4e",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
+      "CBS Austin",
       "Inside Texas Football",
       "Inside Texas",
-      "Longhorns On SI"
+      "Orangebloods",
+      "Longhorns On SI",
+      "Our Austin"
     ],
-    "summary": "Texas coach Steve Sarkisian said Monday that the Longhorns gave players a few days off during the December break. His staff then installed the Boise State game plan, and Texas returned to its normal game-week routine this week ahead of Saturday’s matchup."
+    "summary": "Texas coach Steve Sarkisian said Monday that the Longhorns' December break began with a few days off for players ahead of Boise State."
   },
   "61b5d873e8d34937": {
     "createdAt": "2026-12-18T20:37:10.304Z",
@@ -1223,6 +1250,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas is tracking several players planning to enter the NCAA transfer portal before facing Boise State in the College Football Playoff’s first round. Pitt safety Cruce Brookins, a two-time All-ACC selection with 172 career tackles, four interceptions and nine pass breakups, is one of them. North Texas receiver Justin Stevenson and Oklahoma running back Tory Blaylock also plan to enter."
+  },
+  "77d2de1fae8ee57e": {
+    "createdAt": "2026-12-19T15:36:24.992Z",
+    "inputHash": "3be1ddaa1a472b38",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
   },
   "790795a95d3b751c": {
     "createdAt": "2026-12-19T13:10:49.301Z",

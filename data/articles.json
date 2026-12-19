@@ -1,5 +1,49 @@
 [
   {
+    "id": "77d2de1fae8ee57e",
+    "title": "The Texas playoff run is about one thing more than any other | The Last Word",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-playoff-run-about-one-thing-more-than-any-other-longhorns-defense-cfp/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T15:18:04.000Z",
+    "snippet": "This article isn't about Kyle Flood or the Texas offensive line, but it's necessary to get a couple thoughts on the subject out of the way before getting into…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19090932/ut_vs_tx_state-4796_simmons.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Kyle Flood"
+    ],
+    "clusterId": "77d2de1fae8ee57e"
+  },
+  {
+    "id": "dbd68ffa7c2cbc15",
+    "title": "Texas vs. Boise State: What the Longhorns Must Do to Advance in the College Football Playoff",
+    "url": "https://www.si.com/college/texas/football/texas-vs-boise-state-what-the-longhorns-must-do-to-advance-in-the-college-football-playoff",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-19T15:00:01.000Z",
+    "snippet": "Texas has the talent advantage entering Saturday's playoff opener. but the Longhorns must find offensive consistency, contain Boise State's explosive attack…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4495,h_2528,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma5fcf89gk11a58pp1.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
     "id": "523e4570a17e3cf5",
     "title": "Why Texas overlooking Boise State (at least a little) wouldn't be surprising | Hey Horka!",
     "url": "https://on3.com/teams/texas-longhorns/news/why-texas-overlooking-boise-state-wouldnt-be-too-surprising-longhorns-broncos-playoff-cfp/",
@@ -78,7 +122,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "0dd8dedf1105b3c9"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -383,7 +427,7 @@
   },
   {
     "id": "5e9ed1efeb54d314",
-    "title": "Texas-Boise State score predictions: Can Arch Manning and the Longhorns deliver?",
+    "title": "Texas-Boise State score predictions: The pressure is on Arch Manning and the Longhorns",
     "url": "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-result-score/",
     "source": "The Athletic",
     "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
@@ -1054,7 +1098,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "255b219495bc4b6b"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "5055664256b86edf",
@@ -1203,7 +1247,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -1291,7 +1335,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "9266b3b1b837d805",
@@ -1618,7 +1662,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "c179b4af0fde5326",
@@ -1865,7 +1909,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "0c1e612e4fbb9896",
@@ -1993,7 +2037,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "0e0981df5d20d031"
   },
   {
     "id": "69d47c3898f1b812",
@@ -2065,7 +2109,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "d2ba3123282e17ab",
@@ -2177,7 +2221,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "fc0307cdfaffae0f",
@@ -2430,7 +2474,7 @@
     "publishedAt": "2026-12-17T21:10:26.000Z",
     "snippet": "Find out how to watch the Boise State Broncos play the Texas Longhorns, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19081716/JcNw5mv.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19101517/IetcqCP.jpg"
     },
     "topics": [
       "texas-football"
@@ -2620,7 +2664,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "b3004bee74431731",
@@ -2754,7 +2798,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "47e8cfb6c2e74f90",
@@ -2997,7 +3041,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "66939b640a164ec6",
@@ -3147,7 +3191,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "10ed659e5d30d47e",
@@ -3466,7 +3510,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "ee7a7e95bc048ce7"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "b4f4a34d53e2ec6b",
@@ -3647,7 +3691,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "2ed3221f6ab6bdaf",
@@ -3689,7 +3733,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "e24ae1fc161bf967",
@@ -4389,7 +4433,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "2e9a40e9b01c43a0"
   },
   {
     "id": "2ff284bce59d52ff",
@@ -4595,7 +4639,7 @@
       "Wardell Mack",
       "Mack Brown"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "bc3ab08a7e70b1ba",
@@ -4637,7 +4681,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "a6bbc8de947da187",
@@ -5192,7 +5236,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "ee7a7e95bc048ce7"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "8ee5a54befac64af",
