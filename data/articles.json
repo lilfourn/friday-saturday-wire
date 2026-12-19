@@ -1,5 +1,114 @@
 [
   {
+    "id": "a47eec36be246865",
+    "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
+    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T17:05:28.000Z",
+    "snippet": "Texas will try to avoid a monumental upset when it hosts a first-round College Football Playoff home game against Boise State",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/17/38b638b0-2e4c-47f7-8d25-f83175100df6/gettyimages-2304660296-2.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "33d17360fdea3e28",
+    "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T17:04:40.000Z",
+    "snippet": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/95988e22-dc4a-4189-ae28-80e5c0f90865/gettyimages-2306005455-2.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
+    "id": "32f05714750062c4",
+    "title": "ESPN College GameDay makes picks for CFP first round",
+    "url": "https://on3.com/news/espn-college-gameday-makes-picks-cfp-first-round-playoff/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T16:59:25.000Z",
+    "snippet": "After one game on Friday, three more first-round matchups will take place Saturday as the College Football Playoff gets underway.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19075203/On3-college-gameday-hookly-1.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "32f05714750062c4"
+  },
+  {
+    "id": "bff35de7a4c456f1",
+    "title": "Every Playoff Snap Matters for the Draft Futures of Texas' Top Longhorns",
+    "url": "https://on3.com/teams/texas-longhorns/news/every-playoff-snap-matters-for-the-draft-futures-of-texas-top-longhorns/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T16:47:03.000Z",
+    "snippet": "Arch Manning, Cam Coleman and Maraad Watson all have NFL choices to make, and how deep Texas goes in the playoff could tip them.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/31213713/watson.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Arch Manning",
+      "Cam Coleman",
+      "Maraad Watson"
+    ],
+    "clusterId": "bff35de7a4c456f1"
+  },
+  {
+    "id": "c6d8466cddc2d027",
+    "title": "Arch Manning's NFL Draft Stock Evaluated by Scouts Ahead of Texas' CFP Opener vs. Boise State",
+    "url": "https://bleacherreport.com/articles/25546948-arch-mannings-nfl-draft-stock-evaluated-scouts-ahead-texas-cfp-opener-vs-boise-state",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-19T16:46:31.000Z",
+    "snippet": "As Arch Manning gets ready to lead Texas into the College Football Playoff on Saturday, the debate over his NFL draft stock remains very unsettled after an…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2308362472_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
     "id": "024033dd02ed094f",
     "title": "Texas Football and Boise State Bring Different Playoff Experiences Into Saturday’s First-Round Matchup",
     "url": "https://www.si.com/college/texas/football/texas-football-and-boise-state-bring-different-playoff-experiences-into-saturdays-first-round-matchup",
@@ -18,7 +127,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -121,7 +230,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "4cebd6744d1f872f",
@@ -205,7 +314,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "09c876e621278eef",
@@ -245,7 +354,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -289,7 +398,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "0f00430328e1fe45",
@@ -310,7 +419,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "501ed0b42520a8ea",
@@ -352,7 +461,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "ccb2a25c0d81568f",
@@ -417,7 +526,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "d26236efb441a05f",
@@ -460,7 +569,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "e06d99ac19a7cb1c",
@@ -481,7 +590,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "f2dc3013e7e38fb9",
@@ -503,27 +612,6 @@
       "Boise State"
     ],
     "clusterId": "f2dc3013e7e38fb9"
-  },
-  {
-    "id": "a47eec36be246865",
-    "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
-    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T05:26:12.000Z",
-    "snippet": "Texas will try to avoid a monumental upset when it hosts a first-round College Football Playoff home game against Boise State",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/17/38b638b0-2e4c-47f7-8d25-f83175100df6/gettyimages-2304660296-2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "2c271922451b0b71"
   },
   {
     "id": "3fe365632fb38fe3",
@@ -569,27 +657,6 @@
       "Arch Manning"
     ],
     "clusterId": "3bd36d07497beab7"
-  },
-  {
-    "id": "33d17360fdea3e28",
-    "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T04:06:55.000Z",
-    "snippet": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/95988e22-dc4a-4189-ae28-80e5c0f90865/gettyimages-2306005455-2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "350b4118a6ec0c9d",
@@ -1206,7 +1273,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "5055664256b86edf",
@@ -1355,7 +1422,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -1399,7 +1466,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "46231507538fce1a",
@@ -1420,7 +1487,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -1443,7 +1510,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "9278ffbddbde03b9"
   },
   {
     "id": "9266b3b1b837d805",
@@ -1935,7 +2002,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bc3ab08a7e70b1ba"
+    "clusterId": "2c271922451b0b71"
   },
   {
     "id": "ebae53a86aef0ea3",
@@ -2217,7 +2284,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "d2ba3123282e17ab",
@@ -2329,7 +2396,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "fc0307cdfaffae0f",
@@ -2434,7 +2501,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "f845c0a2041d39e2",
@@ -2591,7 +2658,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "4b31b8458561d2b1",
@@ -3108,7 +3175,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bc3ab08a7e70b1ba"
+    "clusterId": "2c271922451b0b71"
   },
   {
     "id": "3260f4d5933239dd",

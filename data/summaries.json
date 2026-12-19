@@ -549,6 +549,15 @@
     ],
     "summary": "Quinn Ewers will start at quarterback for the Jacksonville Jaguars on Sunday against the Houston Texans. Trevor Lawrence was ruled out Friday as he progresses through the NFL's concussion protocol. Lawrence suffered the concussion in last week's win over the Pittsburgh Steelers, and Ewers will make his first 2026 start."
   },
+  "32f05714750062c4": {
+    "createdAt": "2026-12-19T17:08:54.878Z",
+    "inputHash": "f590953647a5e77d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "ESPN's College GameDay picked Texas, Tennessee and Miami to win their College Football Playoff first-round games Saturday. Texas hosts Boise State, Tennessee hosts Iowa and Miami hosts Texas Tech. BYU beat Indiana 31-21 Friday and will face Georgia in the Peach Bowl on New Year's Day."
+  },
   "33595399ee4ca2e4": {
     "createdAt": "2026-12-18T19:36:38.358Z",
     "inputHash": "2d6860929dc367df",
@@ -1729,13 +1738,11 @@
     "summary": null
   },
   "bc3ab08a7e70b1ba": {
-    "createdAt": "2026-12-19T09:36:43.664Z",
-    "inputHash": "1d592ef88f22a855",
+    "createdAt": "2026-12-19T17:08:54.878Z",
+    "inputHash": "a5c33fc3b44a4062",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation",
-      "Horns247 Podcast",
-      "The Morning Kick-Off"
+      "Burnt Orange Nation"
     ],
     "summary": null
   },
@@ -1747,6 +1754,15 @@
       "TexasLonghorns.com"
     ],
     "summary": "Texas beat No. 16/15 Miami (Fla.) 85-80 in overtime on Saturday. Punch scored 20 points and grabbed a game-high 11 rebounds, while Freeman also posted 20 points."
+  },
+  "bff35de7a4c456f1": {
+    "createdAt": "2026-12-19T17:08:54.878Z",
+    "inputHash": "bf628ee1758ba19f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Arch Manning, Cam Coleman and Maraad Watson each have NFL choices to make, and Texas' playoff run could influence those decisions. The result will shape the Longhorns' 2027 roster."
   },
   "c0b1900fe856b252": {
     "createdAt": "2026-12-18T19:09:50.107Z",
@@ -1900,6 +1916,22 @@
       "TexasLonghorns.com"
     ],
     "summary": "GRAMMY Award-winning country music act The Band Perry will perform on the LBJ Lawn on December 19 for Longhorn City Limits presented by Hollister. The event comes before Texas Football's College Football Playoff First Round showdown against Boise State."
+  },
+  "d723574bd941d285": {
+    "createdAt": "2026-12-19T17:08:54.878Z",
+    "inputHash": "7117fc6d722a1db0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic",
+      "Inside Texas",
+      "Inside Texas Football",
+      "Yardbarker",
+      "SB Nation",
+      "Burnt Orange Nation",
+      "Austin Horns Fan",
+      "The Sporting News"
+    ],
+    "summary": "Texas hosts Boise State in the first round of the College Football Playoffs on Saturday at Darrell K. Royal-Texas Memorial Stadium. The game is set for December 19."
   },
   "d7ebfe9b01903feb": {
     "createdAt": "2026-12-18T17:47:21.824Z",
