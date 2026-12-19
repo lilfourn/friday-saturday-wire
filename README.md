@@ -138,7 +138,7 @@ Add the article URL to `REMOVED_URLS` in `src/config/removals.ts`. The next inge
 
 ## Deploy and refresh
 
-`.github/workflows/refresh.yml` runs on every push to `main`, on demand, and every 30 minutes. It installs, runs the ingest and the summarizer, commits `data/articles.json`, `data/summaries.json`, `data/entities.json`, `data/schedule.json` and the events, rosters and pro listings in `data/calendar.json` (with `data/feed-state.json` and the calendar's roster-history progress) when any changed, builds and runs `wrangler deploy`. A run takes a few minutes because of the per-host crawl gaps. Runs never overlap.
+`.github/workflows/refresh.yml` runs on every push to `main`, on demand, and every 30 minutes. It installs, runs the ingest and the summarizer, commits `data/articles.json`, `data/summaries.json`, `data/entities.json`, `data/schedule.json` and the events, rosters and pro listings in `data/calendar.json` (with `data/feed-state.json` and the calendar's roster-history progress) when any changed, builds and runs `wrangler deploy`. A run takes a few minutes because of the per-host crawl gaps. Runs never overlap, and each one starts from the latest `main`, so a run that waited in the queue builds on the data the run before it pushed.
 
 Repository settings it needs:
 
