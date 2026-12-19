@@ -1,5 +1,24 @@
 [
   {
+    "id": "2c4c918dc8b8a67c",
+    "title": "Giants tried to poach PK Justin Tucker from the Kansas City Chiefs",
+    "url": "https://sports.yahoo.com/nfl/articles/giants-tried-poach-pk-justin-010349625.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T01:03:49.000Z",
+    "snippet": "Report indicate Giants’ interest fored Chiefs to add Tucker to their 53-man roster.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/4729fea283a50824751b8ab360c1869c.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Justin Tucker"
+    ],
+    "clusterId": "2c4c918dc8b8a67c"
+  },
+  {
     "id": "50446dfb8477e5d5",
     "title": "Texas appeals court denies NCAA bid to block Castellanos from CFP game",
     "url": "https://www.fox4news.com/news/texas-appeals-court-denies-ncaa-bid-block-castellanos-from-cfp-game",
@@ -6247,15 +6266,15 @@
   },
   {
     "id": "84a55cfb505e15f2",
-    "title": "Join Bob Ballou, Vince Young, and Urban Meyer at the Athletes First Tailgate in Austin",
+    "title": "WATCH: Bob Ballou, Vince Young, and Urban Meyer at the Athletes First Tailgate in Austin",
     "url": "https://cbsaustin.com/sports/the-stampede/join-bob-ballou-vince-young-and-urban-meyer-at-the-athletes-first-tailgate-in-austin",
     "source": "CBS Austin",
     "sourceHomepage": "https://cbsaustin.com/sports",
     "kind": "article",
     "publishedAt": "2026-12-14T17:50:46.000Z",
-    "snippet": "Join Bob Ballou, Vince Young, and Urban Meyer at the Athletes First Tailgate in Austin",
+    "snippet": "WATCH: Bob Ballou, Vince Young, and Urban Meyer at the Athletes First Tailgate in Austin",
     "image": {
-      "url": "https://cbsaustin.com/resources/media2/16x9/4030/986/0x104/90/f66b92e9-3ae3-47b7-9e1c-19843491ac69-IMG_0036.jpeg"
+      "url": "https://cbsaustin.com/resources/media2/16x9/8064/986/0x756/90/c4a69d4a-f238-44bc-ab19-c719dff45b77-IMG_1569.jpeg"
     },
     "topics": [],
     "feedId": "keye-sports",

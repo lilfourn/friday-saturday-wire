@@ -420,6 +420,15 @@
     ],
     "summary": "Texas improved to 12-0 with an 88-76 win over Memphis Wednesday night at the Moody Center in Austin. Sean Miller praised the crowd and the Longhorns’ free throw shooting, noting they attempted 44, with Marcus going 4-for-4, Matas 11-for-15 and Punch 7-for-10."
   },
+  "2c4c918dc8b8a67c": {
+    "createdAt": "2026-12-19T01:10:58.789Z",
+    "inputHash": "226f0e28d9bcfbcf",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "New York Giants tried to sign Kansas City Chiefs placekicker Justin Tucker, but the Chiefs put him on their 53-man roster to keep him. Kansas City had elevated Tucker from its practice squad twice to kick in place of Harrison Butker, leaving the team with two placekickers. Tucker, who spent 13 seasons with the Baltimore Ravens, is 5 of 6 on field goal attempts in two games for Kansas City."
+  },
   "2d65c4d4c1f4c54b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "453fa61bae7dbd06",
