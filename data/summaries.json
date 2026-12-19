@@ -224,6 +224,15 @@
     ],
     "summary": null
   },
+  "187ec1408618f304": {
+    "createdAt": "2026-12-19T16:11:39.635Z",
+    "inputHash": "084971b75295f021",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas is expected to beat Boise State in the playoff opener, but advancing is not enough. The Longhorns need improved offensive line cohesion, a functional run game, better pass protection and a disciplined defense to show progress toward a championship-caliber matchup with Georgia."
+  },
   "1a90af11232c0fee": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9300fa63b10d76be",

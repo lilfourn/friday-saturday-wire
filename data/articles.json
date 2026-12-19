@@ -1,5 +1,28 @@
 [
   {
+    "id": "187ec1408618f304",
+    "title": "Beating Boise State is Expected. Showing Championship Progress is Essential",
+    "url": "https://on3.com/teams/texas-longhorns/news/beating-boise-state-is-expected-showing-championship-progress-is-essential/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T15:46:50.000Z",
+    "snippet": "Texas should handle Boise State, but the playoff opener is about more than advancing.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/17153949/2026-10-17T180702Z_1289922351_MT1USATODAY30110765_RTRMADP_3_NCAA-FOOTBALL-FLORIDA-AT-TEXAS.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "187ec1408618f304"
+  },
+  {
     "id": "77d2de1fae8ee57e",
     "title": "The Texas playoff run is about one thing more than any other | The Last Word",
     "url": "https://on3.com/teams/texas-longhorns/news/texas-playoff-run-about-one-thing-more-than-any-other-longhorns-defense-cfp/",
@@ -83,6 +106,27 @@
       "Boise State"
     ],
     "clusterId": "6011b09abda1ea2c"
+  },
+  {
+    "id": "57327bb448560072",
+    "title": "Texas vs Boise State Odds, Picks, Parlay: Our SGP for College Football Playoff Round 1",
+    "url": "https://sports.yahoo.com/betting/articles/texas-vs-boise-state-odds-140040237.html",
+    "source": "Action Network",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T14:00:40.000Z",
+    "snippet": "Check out our Texas Longhorns vs Boise State Broncos odds, picks, and same-game parlay for their College Football Playoff Round 1 game on Saturday, December 19.",
+    "image": {
+      "url": "https://media.zenfs.com/en/action_network_147/d14f0be4ebd5e002135ad8997c8a9dd0.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "09c876e621278eef",
@@ -187,7 +231,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "501ed0b42520a8ea",
@@ -229,7 +273,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "ccb2a25c0d81568f",
@@ -481,7 +525,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2c271922451b0b71"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "350b4118a6ec0c9d",
