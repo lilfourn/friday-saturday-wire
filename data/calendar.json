@@ -19471,9 +19471,32 @@
     "Men's Tennis": {
       "slug": "mens-tennis",
       "current": 567,
-      "pending": [],
+      "pending": [
+        488,
+        468,
+        438,
+        415,
+        394,
+        368,
+        342,
+        316,
+        273,
+        249,
+        228,
+        201,
+        131,
+        53,
+        52,
+        48,
+        47,
+        43,
+        211,
+        212,
+        213
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 567
     },
     "Softball": {
       "slug": "softball",

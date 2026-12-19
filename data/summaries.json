@@ -254,6 +254,15 @@
     ],
     "summary": "Texas is expected to beat Boise State in the playoff opener, but advancing is not enough. The Longhorns need improved offensive line cohesion, a functional run game, better pass protection and a disciplined defense to show progress toward a championship-caliber matchup with Georgia."
   },
+  "19a35300874aee9c": {
+    "createdAt": "2026-12-19T22:37:31.066Z",
+    "inputHash": "79a005da835ad5ed",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports"
+    ],
+    "summary": "The Baltimore Ravens added Devin Duvernay, Adisa Isaac and Rayshawn Jenkins to the active roster Saturday, Dec. 19. Placekicker Tyler Loop was activated from the reserve/injured list, while Trey Hendrickson and Devontez Walker were placed on the list, ending their seasons."
+  },
   "1a90af11232c0fee": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9300fa63b10d76be",
@@ -2116,6 +2125,15 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "d65e7e0df560bd48": {
+    "createdAt": "2026-12-19T22:37:31.066Z",
+    "inputHash": "81cc5096af6be40b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "NFL draft analyst Daniel Jeremiah said Arch Manning would not benefit from returning to Texas for another season and would be better off in the NFL or at another program. He named Notre Dame as a possible transfer fit. Jeremiah pointed to the Fighting Irish offensive line, which allowed five sacks this season, the fewest in the country, after Texas gave up 36."
   },
   "d6928059bd18cb9b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
