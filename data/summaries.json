@@ -393,6 +393,17 @@
     ],
     "summary": null
   },
+  "255b219495bc4b6b": {
+    "createdAt": "2026-12-19T01:39:36.221Z",
+    "inputHash": "59ee4f343d642ebf",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "Burnt Orange Nation",
+      "Austin Horns Fan"
+    ],
+    "summary": "Texas has six players out and Boise State has three out, with one questionable, ahead of Saturday's College Football Playoff game. Texas lists Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Laurence Seymore II. Boise State rules Josiah Alanis, Carson Rasmussen and Mikaio Edward out, with Demetrius Freeney questionable."
+  },
   "260c02e3ef6df242": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "28a62799202f6a0b",
@@ -931,6 +942,15 @@
     ],
     "summary": "Arch Manning gave $100,000 to an Austin nonprofit supporting NICU families. The gift builds on his relationship with families and patients at St. David's HealthCare hospitals."
   },
+  "62893a5433dc5a4c": {
+    "createdAt": "2026-12-19T01:39:36.221Z",
+    "inputHash": "b867151233bc7349",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "KXAN"
+    ],
+    "summary": "Former Texas quarterback Quinn Ewers will make his fourth NFL start Sunday as the Jacksonville Jaguars face the Houston Texans. Jacksonville is looking to clinch the AFC South title with a win."
+  },
   "62ca22298b715540": {
     "createdAt": "2026-12-18T22:09:40.435Z",
     "inputHash": "9e733548f2c77030",
@@ -959,8 +979,8 @@
     "summary": "Texas football players Rasheem Biles, Jelani McDonald and Colin Simmons were named to Walter Camp's First-Team All-America on Friday evening. Biles and McDonald are seniors, while Simmons is a junior, and the Walter Camp Foundation announced the honors."
   },
   "6371f29ecbd54680": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "2436bc0fe8476df0",
+    "createdAt": "2026-12-19T01:39:36.221Z",
+    "inputHash": "82826f842a9f109a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Austin",
@@ -968,10 +988,10 @@
       "Inside Texas",
       "Orangebloods",
       "Longhorns On SI",
-      "Burnt Orange Nation",
-      "Hook 'Em Headlines"
+      "Hook 'Em Headlines",
+      "The Longhorn Republic"
     ],
-    "summary": "Geoff Collins joined Mack Brown and Bob Ballou to preview Texas vs. Boise State and break down the rest of the College Football Playoff field. The former Georgia Tech head coach also discussed his experience working for Brown."
+    "summary": "Former Georgia Tech coach Geoff Collins joined Mack Brown and Bob Ballou to preview No. 5 Texas's playoff meeting with Boise State and break down the rest of the College Football Playoff field. Texas hosts Boise State Saturday at DKR in a first-round game, with the Broncos nearly a three-touchdown underdog. Collins also discussed his experience working for Brown."
   },
   "6426889c1644cb24": {
     "createdAt": "2026-12-18T17:47:21.824Z",

@@ -1,5 +1,28 @@
 [
   {
+    "id": "134c3152754bf4ea",
+    "title": "Latest from Texas on Friday's CFB Playoff's Injury Report vs Boise State",
+    "url": "https://on3.com/teams/texas-longhorns/news/latest-from-texas-on-fridays-cfb-playoffs-injury-report-vs-boise-state/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T01:16:55.000Z",
+    "snippet": "The day before No. 5 Texas hosts No. 12 Boise State Broncos in the First Round of the College Football Playoff’s on Saturday from Darrel K Royal-Texas Memorial…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/23130604/kanu-1.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "255b219495bc4b6b"
+  },
+  {
     "id": "2c4c918dc8b8a67c",
     "title": "Giants tried to poach PK Justin Tucker from the Kansas City Chiefs",
     "url": "https://sports.yahoo.com/nfl/articles/giants-tried-poach-pk-justin-010349625.html",
@@ -120,6 +143,27 @@
     ],
     "feedId": "cbssports-cfb",
     "clusterId": "548b388e5864139e"
+  },
+  {
+    "id": "62893a5433dc5a4c",
+    "title": "Former Longhorns QB Quinn Ewers to start as Jaguars look to clinch AFC South title against Texans",
+    "url": "https://www.kxan.com/news/local/former-longhorns-qb-quinn-ewers-to-start-as-jaguars-look-to-clinch-afc-south-title-against-texans/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T22:54:17.000Z",
+    "snippet": "Former Texas quarterback Quinn Ewers will make his fourth NFL start Sunday as the Jacksonville Jaguars look to clinch the AFC South title with a win over the…",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP26352146243283.jpg?w=900"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "kxan-sports",
+    "entities": [
+      "Quinn Ewers"
+    ],
+    "clusterId": "62893a5433dc5a4c"
   },
   {
     "id": "71994bc829a9a5aa",
@@ -452,7 +496,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "5055664256b86edf",
@@ -775,7 +819,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b71f6b2718460c1e"
+    "clusterId": "573936fb09694d86"
   },
   {
     "id": "26a75deffb9d3343",
@@ -1016,7 +1060,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "072d46c24d2b318a"
+    "clusterId": "573936fb09694d86"
   },
   {
     "id": "c179b4af0fde5326",
@@ -1263,7 +1307,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "072d46c24d2b318a"
+    "clusterId": "573936fb09694d86"
   },
   {
     "id": "0c1e612e4fbb9896",
@@ -1616,7 +1660,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "df0c1eec3bea899e",
@@ -1828,7 +1872,7 @@
     "publishedAt": "2026-12-17T21:10:26.000Z",
     "snippet": "Find out how to watch the Boise State Broncos play the Texas Longhorns, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18181006/o6CEzQy.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18201526/i9Ns2aT.jpg"
     },
     "topics": [
       "texas-football"
@@ -1858,7 +1902,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b71f6b2718460c1e"
+    "clusterId": "33d17360fdea3e28"
   },
   {
     "id": "4b31b8458561d2b1",
@@ -2999,7 +3043,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "3575020e3010c82e",
@@ -3045,7 +3089,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "573936fb09694d86"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "c1edafe9a791f317",
