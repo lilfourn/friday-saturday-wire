@@ -357,13 +357,14 @@
     "summary": "The Chaps beat Dripping Springs 41-22 to win the Region IV Championship. They led only 21-14 at halftime."
   },
   "229190011fac5b9a": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "b42a40ca128562ce",
+    "createdAt": "2026-12-19T00:25:42.556Z",
+    "inputHash": "7c0f53c909a84c3a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "The Daily Texan"
+      "The Daily Texan",
+      "On Texas Football"
     ],
-    "summary": "Texas returns to the College Football Playoff as the No. 5 seed for the second time in three seasons and will host Boise State in the first round at Darrell K Royal-Texas Memorial Stadium. The Longhorns need a stronger pass rush, a better completion percentage from quarterback Arch Manning and cleaner special teams to make a run. Manning has completed 64% of his passes this season."
+    "summary": "Texas returns to the College Football Playoff as the No. 5 seed and will host Boise State in the first round at Darrell K Royal-Texas Memorial Stadium. The Longhorns need a stronger pass rush, a higher completion percentage from quarterback Arch Manning and cleaner special teams play. Kicker Gianni Spetic has made 22 of 23 field goals."
   },
   "24271f0908c662fb": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -487,13 +488,18 @@
     "summary": "No. 5 Texas and No. 12 Boise State will meet for the first time Saturday in Austin’s College Football Playoff game. Kickoff is set for 2:40 p.m., and Texas opened as a 21-point favorite. Boise State is the 12th CFP seed and was not ranked in the final playoff Top 25."
   },
   "33d17360fdea3e28": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "c15355b2bd67e233",
+    "createdAt": "2026-12-19T00:25:42.556Z",
+    "inputHash": "eb59c07c4c8dc818",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "CBS Sports"
+      "CBS Sports",
+      "Horns247 Podcast",
+      "The Morning Kick-Off",
+      "Inside Texas",
+      "Hook 'Em Headlines",
+      "SEC Country"
     ],
-    "summary": "Texas hosts Boise State on Saturday in the first-round CFP showdown. Texas is looking for its second trip to the CFP quarterfinals in three years."
+    "summary": "Texas hosts Boise State on Saturday in a first-round College Football Playoff game. The Longhorns are seeking their second trip to the CFP quarterfinals in three years."
   },
   "37f07eaef4efca64": {
     "createdAt": "2026-12-18T20:37:10.304Z",
@@ -1298,6 +1304,15 @@
     ],
     "summary": "Georgia beat No. 3 Texas 34-17 in the SEC championship, leading 24-10 at halftime. Arch Manning scored on a 98-yard drive to close the half, but Texas lost its final two possessions after failing fourth downs. Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday, December 19, 2:30 p.m."
   },
+  "9266b3b1b837d805": {
+    "createdAt": "2026-12-19T00:25:42.556Z",
+    "inputHash": "436f8c04a3f93012",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": null
+  },
   "9278ffbddbde03b9": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "06fa9ca7116c2770",
@@ -1593,15 +1608,13 @@
     "summary": null
   },
   "bc3ab08a7e70b1ba": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "1d592ef88f22a855",
+    "createdAt": "2026-12-19T00:25:42.556Z",
+    "inputHash": "a5c33fc3b44a4062",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation",
-      "Horns247 Podcast",
-      "The Morning Kick-Off"
+      "Burnt Orange Nation"
     ],
-    "summary": "No. 5 Texas hosts No. 12 Boise State in Austin this Saturday for the opening round of the College Football Playoffs. The Broncos enter with an 11-2 record after beating San Diego State 28-17 in the conference championship game. It is the first matchup between the schools, and the Broncos' offense averages 470 total yards and 38 points per game."
+    "summary": null
   },
   "bf64f428c698e1a8": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1848,15 +1861,25 @@
     "summary": null
   },
   "e499e61a92df2c07": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "8f7cb0f0017b394c",
+    "createdAt": "2026-12-19T00:25:42.556Z",
+    "inputHash": "2014cf3ecb3ee145",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Burnt Orange Nation",
-      "On Texas Football"
+      "On Texas Football",
+      "Longhorns On SI"
     ],
-    "summary": "Texas coach Steve Sarkisian says Cam Coleman's best is ahead after a season in which the wide receiver ranked 31st in the SEC in receiving yards. The transfer portal's top player caught six of 15 targets in the final two games for 53 yards and one touchdown. Sarkisian wants Coleman to build chemistry with Arch Manning and become a bigger factor as Texas pursues a College Football Playoff run."
+    "summary": null
+  },
+  "e4de7e41fb83f2db": {
+    "createdAt": "2026-12-19T00:25:42.556Z",
+    "inputHash": "00e20d8ceeb2574f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": "Arch Manning appears ready for Texas's first-round playoff game despite a shoulder injury that has not fully healed. Coach Steve Sarkisian does not plan to drastically change his play-calling, and Manning is not expected to operate under different instructions because of the injury. Sarkisian does not want Manning to take unnecessary risks."
   },
   "e50486b811caf5d8": {
     "createdAt": "2026-12-18T17:47:21.824Z",

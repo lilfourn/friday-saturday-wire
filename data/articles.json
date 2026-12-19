@@ -1,5 +1,72 @@
 [
   {
+    "id": "348ce93169dd0c14",
+    "title": "Steve Sarkisian Sends Warning to Doubters of Texas WR Cam Coleman",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-sends-warning-to-doubters-of-texas-wr-cam-coleman",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-18T23:52:26.000Z",
+    "snippet": "Cam Coleman could be in line for a much-needed big day against the Boise State Broncos.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4474,h_2516,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma5p1srpjveev7g4pp.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian",
+      "Cam Coleman",
+      "Boise State"
+    ],
+    "clusterId": "7960ca05da585262"
+  },
+  {
+    "id": "e4de7e41fb83f2db",
+    "title": "Texas Longhorns Football: About Arch…",
+    "url": "https://www.orangebloods.com/2026/12/18/texas-longhorns-football-about-arch/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T23:44:53.000Z",
+    "snippet": "In this week's world-famous Orangebloods War Room, the focus is on Texas Longhorns Football's Boise State preparations and the upcoming Portal opening.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/08/06172049/Arch-Manning-1-1-scaled.jpg",
+      "width": 2560,
+      "height": 1707
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "e4de7e41fb83f2db"
+  },
+  {
+    "id": "902f86347e4b68d1",
+    "title": "CFP Picks, Texas' Expectations, Must-Win NFL Matchups",
+    "url": "https://www.spreaker.com/episode/cfp-picks-texas-expectations-must-win-nfl-matchups--77142281",
+    "source": "The Craig Way Show",
+    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-18T23:23:54.000Z",
+    "snippet": "Brad Kellner joins Jake at the beginning of the show, sharing his thoughts on Texas-Boise State and why the Longhorn offense has a good chance to get back on…",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-craig-way",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "902f86347e4b68d1"
+  },
+  {
     "id": "548b388e5864139e",
     "title": "Texas court denies NCAA's appeal in Thomas Castellanos College Football Playoff eligibility case",
     "url": "https://www.cbssports.com/college-football/news/ncaa-appeals-court-thomas-castellanos-texas-techs-cfp-miami/",
@@ -586,6 +653,30 @@
       "Boise State"
     ],
     "clusterId": "9278ffbddbde03b9"
+  },
+  {
+    "id": "9266b3b1b837d805",
+    "title": "Texas Basketball: THe War Room",
+    "url": "https://www.orangebloods.com/2026/12/18/texas-basketball-the-war-room/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-18T16:49:00.000Z",
+    "snippet": "In this week's world-famous Orangebloods War Room, the focus is on Texas Longhorns Football's Boise State preparations, the upcoming Portal opening and a…",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2025/11/18222950/Sean-Miller-7.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football",
+      "texas-athletics"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "9266b3b1b837d805"
   },
   {
     "id": "229190011fac5b9a",
