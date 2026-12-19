@@ -11,10 +11,9 @@
 
 .prose-kicker {
   margin-bottom: 6px;
-  font: 700 11px/1.2 var(--sans);
-  letter-spacing: 0.1em;
+  font: 700 13px/1.2 var(--sans);
   text-transform: uppercase;
-  color: var(--accent-ink);
+  color: var(--brand);
 }
 
 .search-head {
@@ -23,8 +22,7 @@
 
 .search-head h1 {
   margin-bottom: 14px;
-  font: 700 30px/1.15 var(--serif);
-  letter-spacing: -0.01em;
+  font: 900 clamp(32px, 8vw, 48px) / 1.05 var(--head);
 }
 
 .search-wrap {
@@ -326,16 +324,14 @@
 .search-kicker {
   display: block;
   margin-bottom: 4px;
-  font: 700 11px/1.2 var(--sans);
-  letter-spacing: 0.09em;
+  font: 700 13px/1.2 var(--sans);
   text-transform: uppercase;
-  color: var(--accent-ink);
+  color: var(--brand);
 }
 
 .search-title {
   display: block;
-  font: 700 18px/1.24 var(--serif);
-  letter-spacing: -0.006em;
+  font: 700 18px/1.2 var(--head);
   color: var(--ink);
   text-wrap: pretty;
 }
@@ -343,7 +339,7 @@
 .search-excerpt {
   display: block;
   margin-top: 6px;
-  font: 400 15px/1.44 var(--serif);
+  font: 400 15px/1.44 var(--sans);
   color: var(--ink-2);
 }
 
@@ -368,7 +364,7 @@
 }
 
 .search-empty-title {
-  font: 700 18px/1.25 var(--serif);
+  font: 700 18px/1.25 var(--head);
   color: var(--ink);
 }
 

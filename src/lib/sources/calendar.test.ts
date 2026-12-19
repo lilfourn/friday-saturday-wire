@@ -117,7 +117,6 @@ describe("Longhorns calendar", () => {
       meet(4, ":20270120T010000Z", ":20270120T040000Z", "Men's Basketball") + "END:VCALENDAR";
     const events = collegeEvents(body);
     expect(events).toEqual([
-      // Texas Athletics writes a longer meet's DTEND as its last day and a one-day event's as the next date.
       { sport: "Men's Golf", title: "Texas at Invitational", date: "2027-01-19", endDate: "2027-01-22" },
       { sport: "Men's Golf", title: "Texas at Invitational", date: "2027-01-19" },
       { sport: "Men's Swimming and Diving", title: "Texas at Invitational", date: "2027-01-22",
@@ -133,6 +132,7 @@ describe("Longhorns calendar", () => {
     await refreshCalendar({ get } as unknown as PoliteClient, data, {}, during, vi.fn());
     expect(data.events).toEqual([events[0], events[2]]);
     expect(upcoming(data, during)).toEqual([events[0], events[2]]);
+    // SIDEARM's date-only DTEND is the last day of a longer meet, not the day after it.
     expect(upcoming(data, new Date("2027-01-22T18:00:00Z"))).toEqual([events[0], events[2]]);
     expect(upcoming(data, new Date("2027-01-23T18:00:00Z"))).toEqual([events[2]]);
     expect(upcoming(data, new Date("2027-01-24T18:00:00Z"))).toEqual([]);

@@ -1,4 +1,5 @@
 ---
+import { TOPICS } from "../config/topics";
 import type { StreamItem } from "../lib/feed";
 import { storyLabel } from "../lib/labels";
 import type { StreamKey } from "../lib/streams";
@@ -16,6 +17,12 @@ interface Props {
 }
 
 const { items, stream, leadFirst = false, indexed = false, deferThumbs = false } = Astro.props;
+// The lead photo always carries a label tab (stream.css), so a lead without a kicker shows its section.
+const label = (item: StreamItem, lead: boolean) => {
+  const kicker = storyLabel(item.article, stream);
+  const topic = item.article.topics[0];
+  return kicker ?? (lead && item.article.image && topic ? TOPICS[topic].label : undefined);
+};
 ---
 
 {
@@ -27,7 +34,7 @@ const { items, stream, leadFirst = false, indexed = false, deferThumbs = false }
         eager={leadFirst && i < 2}
         deferThumb={deferThumbs}
         indexed={indexed}
-        label={storyLabel(item.article, stream)}
+        label={label(item, leadFirst && i === 0)}
         also={item.also}
       />
     </li>

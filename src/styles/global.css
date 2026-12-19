@@ -1,27 +1,28 @@
+@import "./fonts.css";
+
 :root {
   color-scheme: light dark;
-  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
-  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
+  /* Neutrals follow the Statesman's gray scale (gray100 to gray700 and #111 black). */
   --bg: #ffffff;
-  --ink: #121212;
-  --ink-2: #2e2e2e;
-  --muted: #6a6a6a;
-  --rule: #e4e4e2;
-  --rule-2: #cdcdca;
-  --strong: #121212;
-  --surface: #f3f3f1;
-  --visited: #6f6f6f;
-  --skel: #ebebe9;
+  --ink: #111111;
+  --ink-2: #444444;
+  --muted: #767676;
+  --rule: #e2e2e2;
+  --rule-2: #cccccc;
+  --strong: #111111;
+  --surface: #f7f7f7;
+  --visited: #767676;
+  --skel: #e7e7e7;
 
   /* Editorial palette: the interface is ink on paper. --brand (UT burnt orange, AA on both
-     backgrounds) is the accent, kept to a few marks: the "&" in the wordmark, the active section
-     underline, link hover underlines and the next-game countdown. The --accent* tokens drive rules,
-     buttons and tints, and are neutral on purpose. */
+     backgrounds) takes the place of the Statesman's link blue: story kickers, the "&" in the
+     wordmark, the active section underline, link hover underlines and the next-game countdown.
+     The --accent* tokens drive rules, buttons and tints, and are neutral on purpose. */
   --brand: #bf5700;
   --brand-on-dark: #f5923e;
   /* Game-day banner: dark in both schemes, lifted off the page in dark mode. */
-  --banner-bg: #141414;
+  --banner-bg: #111111;
   --banner-ink: #f4f4f2;
   --banner-muted: #a9a9a6;
   --accent: var(--ink);
@@ -33,14 +34,15 @@
   --mark-bg: rgba(255, 214, 0, 0.32);
 
   --shimmer: rgba(255, 255, 255, 0.55);
-  --shadow-bar: 0 6px 18px rgba(18, 18, 18, 0.08);
+  --shadow-bar: 0 4px 12px rgba(17, 17, 17, 0.08);
+  --radius: 4px;
   --scrim: rgba(18, 18, 18, 0.42);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --dur-fast: 140ms;
   --dur-med: 220ms;
   --dur-slow: 300ms;
 
-  --top-h: 84px;
+  --top-h: 64px;
   --bar-h: 48px;
   --pad: 16px;
 }
@@ -102,7 +104,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 16px/1.45 var(--sans);
+  font: 16px/1.4 var(--sans);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -200,21 +202,20 @@ svg {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 7px;
+  gap: 6px;
   height: var(--top-h);
   padding: 0 var(--pad);
 }
 
 .dateline {
-  font: 600 10.5px/1 var(--sans);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  display: none;
+  font: 500 13px/1 var(--sans);
   color: var(--muted);
 }
 
 .wordmark {
-  font: 700 clamp(21px, 6.8vw, 32px) / 1 var(--serif);
-  letter-spacing: -0.015em;
+  font: 800 clamp(22px, 6.6vw, 30px) / 1 var(--head);
+  letter-spacing: -0.01em;
   white-space: nowrap;
 }
 
@@ -234,7 +235,7 @@ svg {
   display: flex;
   align-items: stretch;
   height: var(--bar-h);
-  border-top: 1px solid var(--strong);
+  border-top: 1px solid var(--rule-2);
   border-bottom: 1px solid var(--rule-2);
   background: var(--bg);
 }
@@ -405,6 +406,7 @@ html[data-scrolled] .bar::before {
   min-height: 46px;
   border-bottom: 1px solid var(--rule);
   font: 500 16px var(--sans);
+  color: var(--ink);
 }
 
 .menu-panel > a[aria-current] {
@@ -480,9 +482,9 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
   display: flex;
   flex: none;
   align-items: center;
-  padding: 0 11px;
-  font: 600 15px/1 var(--sans);
-  color: var(--muted);
+  padding: 0 12px;
+  font: 500 15px/1 var(--sans);
+  color: var(--ink);
   white-space: nowrap;
   transition: color var(--dur-fast) ease, background-color var(--dur-fast) ease;
 }
@@ -490,8 +492,8 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
 .chips a::after {
   content: "";
   position: absolute;
-  left: 11px;
-  right: 11px;
+  left: 12px;
+  right: 12px;
   bottom: 0;
   height: 2px;
   background: var(--rule-2);
@@ -502,7 +504,7 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
 
 @media (hover: hover) {
   .chips a:hover {
-    color: var(--ink);
+    opacity: 0.7;
   }
 
   .chips a:hover::after {
@@ -512,6 +514,7 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
 
 .chips a[aria-current] {
   color: var(--ink);
+  font-weight: 600;
 }
 
 .chips a[aria-current]::after {
@@ -536,7 +539,7 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
   padding: 0 12px;
   border-left: 1px solid var(--rule);
   color: var(--ink-2);
-  font: 600 14px/1 var(--sans);
+  font: 500 14px/1 var(--sans);
   white-space: nowrap;
   transition: color var(--dur-fast) ease, background-color var(--dur-fast) ease;
 }
@@ -645,10 +648,10 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
   min-height: 48px;
   margin: 10px var(--pad) 0;
   border: 1.5px solid var(--accent);
-  border-radius: 2px;
+  border-radius: var(--radius);
   background: var(--bg);
   color: var(--accent-ink);
-  font: 650 15px var(--sans);
+  font: 500 15px var(--sans);
   cursor: pointer;
   transition:
     background-color var(--dur-fast) ease,
@@ -690,7 +693,7 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
   height: 42px;
   padding: 0;
   border: 1.5px solid var(--accent);
-  border-radius: 2px;
+  border-radius: var(--radius);
   background: var(--bg);
   color: var(--accent-ink);
   box-shadow: var(--shadow-bar);
@@ -745,9 +748,9 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
 
 .foot {
   margin-top: 24px;
-  padding: 22px var(--pad) 40px;
-  border-top: 1px solid var(--strong);
-  font: 400 13px/1.5 var(--sans);
+  padding: 24px var(--pad) 40px;
+  border-top: 2px solid var(--strong);
+  font: 400 14px/1.5 var(--sans);
   color: var(--muted);
   content-visibility: auto;
   contain-intrinsic-size: auto 220px;
@@ -755,7 +758,7 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
 
 .foot-mark {
   margin-bottom: 10px;
-  font: 700 19px/1 var(--serif);
+  font: 800 20px/1 var(--head);
   color: var(--ink);
 }
 
@@ -770,8 +773,8 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-weight: 600;
-  color: var(--ink-2);
+  font-weight: 500;
+  color: var(--ink);
 }
 
 /* Tablet */
@@ -801,7 +804,7 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
 
 @media (min-width: 1024px) {
   :root {
-    --top-h: 150px;
+    --top-h: 112px;
     --pad: 0px;
   }
 
@@ -810,17 +813,18 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
   }
 
   .dateline {
-    font-size: 11.5px;
+    display: block;
   }
 
   .wordmark {
-    font-size: clamp(44px, 5vw, 56px);
-    letter-spacing: -0.02em;
+    font-size: clamp(40px, 4.4vw, 48px);
+    font-weight: 900;
+    letter-spacing: -0.015em;
   }
 
   .tagline {
     display: block;
-    font: italic 400 15px/1 var(--serif);
+    font: 400 14px/1 var(--sans);
     color: var(--muted);
   }
 
@@ -831,8 +835,8 @@ html[data-js] header.mast:has(.menu[open]) + .menu-backdrop {
     width: calc(100% - 48px);
     max-width: 1152px;
     margin: 0 auto;
-    border-top: 0;
-    border-bottom-color: var(--strong);
+    border-top-color: var(--rule);
+    border-bottom: 2px solid var(--strong);
   }
 
   .menu {

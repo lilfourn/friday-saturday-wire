@@ -27,7 +27,7 @@ const pfIgnore = indexed ? "" : undefined;
 // Box sizes are fixed in stream.css (16:9 lead, 96px / 168px / 200px thumbnails), so images never shift the layout.
 const image = article.image && imageSources(article.image.url, lead ? 720 : 200);
 const sizes = lead
-  ? "(min-width: 1280px) 430px, (min-width: 1024px) 66vw, (min-width: 600px) 720px, 100vw"
+  ? "(min-width: 1280px) 776px, (min-width: 1024px) 66vw, (min-width: 600px) 720px, 100vw"
   : "(min-width: 1024px) 200px, (min-width: 600px) 168px, 96px";
 const summary = summaryFor(article);
 const listFormat = () =>
