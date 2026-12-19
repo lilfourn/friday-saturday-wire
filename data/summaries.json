@@ -261,13 +261,14 @@
     "summary": "Kevin Durant apologized to Houston Rockets fans and teammates after a difficult shooting night played a major role in Monday's loss to the New York Knicks."
   },
   "1b53913c506b963d": {
-    "createdAt": "2026-12-18T22:09:40.435Z",
-    "inputHash": "d0ddf135c7a9ad07",
+    "createdAt": "2026-12-19T19:36:38.730Z",
+    "inputHash": "ec28c34c1e6369b8",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "SEC Country"
+      "SEC Country",
+      "Longhorns On SI"
     ],
-    "summary": "Texas edge rusher Colin Simmons could play a key role against Boise State, one of college football's more effective pass-protecting offenses, in Saturday's game. Simmons has 10.5 sacks and first-team All-SEC recognition, while the Broncos have allowed just 10 sacks and Maddux Madsen has thrown for 2,847 yards and 21 touchdowns. The winner advances to face Wake Forest in the Rose Bowl."
+    "summary": "Texas edge rusher Colin Simmons faces a test against Boise State’s pass protection Saturday, with the Longhorns’ postseason fate possibly hinging on his performance. Simmons enters the College Football Playoff with 10.5 sacks and first-team All-SEC honors, while Boise State has allowed only 10 sacks. The winner will face Wake Forest in the Rose Bowl."
   },
   "1b9e0aed12077174": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1617,6 +1618,15 @@
     ],
     "summary": "Kansas City signed Justin Tucker off the practice squad, putting Tucker and Harrison Butker on the 53-man roster. Tucker has handled kicking duties for the last two games. Special teams coordinator Dave Toub said the Chiefs cannot use both kickers on game day and plan to return to Butker if Tucker fails, with four regular-season games left."
   },
+  "9d9345cd4db4b1bc": {
+    "createdAt": "2026-12-19T19:36:38.730Z",
+    "inputHash": "a11999a0c2cbe839",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
+  },
   "9e68a8e5a0cf0fd2": {
     "createdAt": "2026-12-18T21:37:45.855Z",
     "inputHash": "7efaddfbc27d8fd7",
@@ -1756,6 +1766,17 @@
       "Inside Texas"
     ],
     "summary": "On3's experts picked Indiana, Tennessee and Texas to win their College Football Playoff first-round games. The panel leaned toward Indiana in a 5-4 split, picked Tennessee 7-2 over Iowa and Texas 9-0 over Boise State. No. 9 Indiana opens the playoff Friday night at No. 8 BYU, and the winner will face No. 1 Georgia in the Peach Bowl."
+  },
+  "afb0ddee602927cb": {
+    "createdAt": "2026-12-19T19:36:38.730Z",
+    "inputHash": "8f5a02b50bd94c61",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines",
+      "Action Network",
+      "Longhorns On SI"
+    ],
+    "summary": "Texas is heavily favored against Boise State in the College Football Playoff first round on Dec. 19."
   },
   "b3004bee74431731": {
     "createdAt": "2026-12-18T17:47:21.824Z",
