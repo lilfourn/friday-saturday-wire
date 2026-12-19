@@ -6,7 +6,7 @@
     "source": "Inside Texas",
     "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
     "kind": "article",
-    "publishedAt": "2026-12-19T23:00:39.000Z",
+    "publishedAt": "2026-12-19T23:32:49.000Z",
     "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
     "image": {
       "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
@@ -29,7 +29,7 @@
     "source": "Sporting News",
     "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
     "kind": "article",
-    "publishedAt": "2026-12-19T23:00:01.000Z",
+    "publishedAt": "2026-12-19T23:20:01.000Z",
     "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
     "image": {
       "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/Arch%20Manning%20121926%20Imagn%20ftr.jpg?itok=qXHWQb31"
@@ -375,7 +375,7 @@
   },
   {
     "id": "be39d10cc1f0d43f",
-    "title": "No. 5 Texas vs. Boise State live updates: Gianni Spetic kicks 53-yard FG for 27-6 lead",
+    "title": "No. 5 Texas vs. Boise State live updates: Derrek Cooper’s 49-yard TD run came at an important time",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -391,7 +391,7 @@
     "feedId": "bon-football",
     "entities": [
       "Boise State",
-      "Gianni Spetic"
+      "Derrek Cooper"
     ],
     "clusterId": "be39d10cc1f0d43f"
   },

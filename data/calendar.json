@@ -19531,7 +19531,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        477,
         457,
         430,
         406,
@@ -19584,8 +19583,24 @@
         186,
         185
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        477
+      ],
+      "schools": {
+        "Aaliyah Crump": "Minnetonka",
+        "Ashton Judd": "West Plains",
+        "Breya Cunningham": "La Jolla Country Day School",
+        "Bryanna Preston": "Wesleyan",
+        "Grace Prenter": "Mount Anville Secondary School",
+        "Jordan Lee": "Saint Mary’s",
+        "Justice Carlton": "Seven Lakes",
+        "Kyla Oldacre": "William Mason",
+        "Lovisa Asbrink Hose": "Lulea Gymnasieskola",
+        "Madison Booker": "Germantown HS",
+        "Rori Harmon": "Cypress Creek HS",
+        "Sarah Graves": "Keller",
+        "Teya Sidberry": "Judge Memorial"
+      },
       "indexed": 550
     },
     "Women's Golf": {
