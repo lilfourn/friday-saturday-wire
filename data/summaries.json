@@ -432,20 +432,19 @@
     "summary": "Texas improved to 12-0 with an 88-76 win over Memphis Wednesday night at the Moody Center in Austin. Sean Miller praised the crowd and the Longhorns’ free throw shooting, noting they attempted 44, with Marcus going 4-for-4, Matas 11-for-15 and Punch 7-for-10."
   },
   "2c271922451b0b71": {
-    "createdAt": "2026-12-19T05:36:35.291Z",
-    "inputHash": "3ec5d4f5f2af87f8",
+    "createdAt": "2026-12-19T11:37:07.246Z",
+    "inputHash": "a7fba28d8ff34cf7",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
-      "Horns247 Podcast",
-      "The Morning Kick-Off",
+      "The Athletic",
       "Inside Texas",
+      "SB Nation",
+      "Burnt Orange Nation",
       "SEC Country",
-      "FOX 7 Austin",
-      "CBS Sports",
-      "Talk 1370"
+      "FOX 7 Austin"
     ],
-    "summary": "Texas will host Boise State on Saturday in the opening round of the 2026 College Football Playoff. The fifth-seeded Longhorns welcome No. 12 Broncos to Darrell K Royal-Texas Memorial Stadium as Texas looks for its second trip to the CFP quarterfinals in three years."
+    "summary": "No. 5 Texas hosts Boise State on Saturday for the opening round of the 2026 College Football Playoff at Darrell K. Royal-Texas Memorial Stadium. The game is set for December 19."
   },
   "2c4c918dc8b8a67c": {
     "createdAt": "2026-12-19T01:10:58.789Z",
@@ -915,13 +914,15 @@
     "summary": "ESPN’s Field Yates released mock draft 1.0 for the 2027 NFL class, projecting four quarterbacks in the first round, all in the top 10 and two in the top five. Oklahoma State quarterback Drew Mestemaker leads his projection, followed by Ohio State receiver Jeremiah Smith and Texas EDGE Colin Simmons. The draft is set for Thursday, April 29 through Saturday, May 1 around the National Mall in Washington, D.C."
   },
   "5e9ed1efeb54d314": {
-    "createdAt": "2026-12-19T05:11:20.931Z",
-    "inputHash": "35b2310b6fd583b9",
+    "createdAt": "2026-12-19T11:37:07.246Z",
+    "inputHash": "11a06bffd9a22ae4",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "The Athletic"
+      "The Athletic",
+      "USA TODAY Sports",
+      "The Morning Kick-Off"
     ],
-    "summary": "The Broncos are by far the biggest underdog in the first round of the College Football Playoff."
+    "summary": "Texas and Arch Manning open the College Football Playoff with a first-round home game against Boise State. The Broncos are by far the biggest underdog."
   },
   "6026c925e2816ddf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1764,6 +1765,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "ccb2a25c0d81568f": {
+    "createdAt": "2026-12-19T11:37:07.246Z",
+    "inputHash": "ee6e072a34e4091b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
+    ],
+    "summary": "Six of the nation’s top women’s college basketball programs are in Las Vegas for Saturday’s Players Era round-robin, including Notre Dame against USC and Texas against UCLA. No trophy is at stake, but the games can boost resumes when the NCAA Tournament selection committee decides seeding in March."
   },
   "cde616ebf626cf28": {
     "createdAt": "2026-12-18T17:47:21.824Z",

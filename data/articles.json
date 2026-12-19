@@ -1,5 +1,70 @@
 [
   {
+    "id": "ccb2a25c0d81568f",
+    "title": "Our experts pick Players Era elite showdown winners: Notre Dame or USC? Texas or UCLA?",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/experts-pick-players-era-elite-111607648.html",
+    "source": "The Athletic",
+    "sourceHomepage": "https://sports.yahoo.com/college-womens-basketball/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T11:16:07.000Z",
+    "snippet": "The nonconference season crests in Las Vegas this weekend as six of the nation’s top women’s college basketball programs, including four ranked in the top five…",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_athletic_articles_169/3b8a6dad8b0fd95412db20b92fb92039.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yahoo-ncaaw",
+    "clusterId": "ccb2a25c0d81568f"
+  },
+  {
+    "id": "f7639c33f8500a53",
+    "title": "Arch Manning injury update: Is Texas QB playing vs Boise State in CFP?",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-injury-texas-qb-110314375.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T11:03:14.000Z",
+    "snippet": "Texas and Arch Manning open the College Football Playoff with a first-round home game against Boise State.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/6837f6e4f455d7867250d430280eea5678d1b9e7a3f2fd5d798077ece02b3690/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F65d0487208d14abb688653db247d333b.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
+    "id": "18c139d3d7b1837f",
+    "title": "Boise State vs Texas TV channel, time, schedule, how to watch CFP game",
+    "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-tv-110107339.html",
+    "source": "AZCentral | The Arizona Republic",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T11:01:07.000Z",
+    "snippet": "College Football Playoff schedule, TV channel, time, streaming information for Texas Longhorns vs Boise State Broncos CFP game today.",
+    "image": {
+      "url": "https://media.zenfs.com/en/azcentral-the-arizona-republic/d07b8e8fce5245410907d0aab690743d.jpg",
+      "width": 8640,
+      "height": 5760
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "2c271922451b0b71"
+  },
+  {
     "id": "d26236efb441a05f",
     "title": "Will Arch Manning declare for NFL Draft? What Texas QB has said about 2027 future",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/arch-manning-declare-nfl-draft-2027/e0778415fe4a61c78688388a",
@@ -127,7 +192,7 @@
       "Boise State",
       "Arch Manning"
     ],
-    "clusterId": "5e9ed1efeb54d314"
+    "clusterId": "3bd36d07497beab7"
   },
   {
     "id": "e8d90107a41b0c96",
@@ -1410,7 +1475,7 @@
       "Boise State",
       "Steve Sarkisian"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "3bd36d07497beab7"
   },
   {
     "id": "52edeffe1ec184ca",
@@ -2100,7 +2165,7 @@
     "publishedAt": "2026-12-17T21:10:26.000Z",
     "snippet": "Find out how to watch the Boise State Broncos play the Texas Longhorns, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19041103/NWexvyG.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19061156/mge2Hgd.jpg"
     },
     "topics": [
       "texas-football"
