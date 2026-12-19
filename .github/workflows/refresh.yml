@@ -22,7 +22,13 @@ jobs:
       SITE_URL: ${{ vars.SITE_URL }}
       ASTRO_TELEMETRY_DISABLED: "1"
     steps:
+      # Runs queue one at a time, and the run ahead may push a data refresh. Without `ref`, a
+      # queued run checks out the commit that triggered it, ingests on top of stale data and
+      # then conflicts with that refresh at `git pull --rebase`. Naming the branch checks out
+      # its tip when the run starts.
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-node@v7
         with:
