@@ -1,5 +1,63 @@
 [
   {
+    "id": "6011b09abda1ea2c",
+    "title": "Texas’ Biggest CFP Threat Isn’t Boise State—It’s Itself",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/65010ffa-2a7c-4e93-898d-fa0403e59f2e/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=65010ffa-2a7c-4e93-898d-fa0403e59f2e&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-19T14:17:31.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "6011b09abda1ea2c"
+  },
+  {
+    "id": "09c876e621278eef",
+    "title": "Chiefs News: Giants tried to poach Justin Tucker from Chiefs",
+    "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-giants-tried-poach-140000947.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T14:00:00.000Z",
+    "snippet": "The latest Chiefs news, brought fresh to you every morning!",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/4a7852fefb8f6910d0c365439fb43f69.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Justin Tucker"
+    ],
+    "clusterId": "2c4c918dc8b8a67c"
+  },
+  {
+    "id": "0dd8dedf1105b3c9",
+    "title": "Texas Will Overwhelm Boise State With These 5 Keys",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/b7aa5826-dd17-4a3a-8af6-22e4eed0e1cf/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=b7aa5826-dd17-4a3a-8af6-22e4eed0e1cf&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-19T14:00:00.000Z",
+    "snippet": "These are the keys to a smooth win over Boise State.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/c1e54849-a6db-4195-bf86-9649e3309685/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "0dd8dedf1105b3c9"
+  },
+  {
     "id": "f91e1d218cb4b035",
     "title": "What’s at Stake for Steve Sarkisian and Texas in the College Football Playoff?",
     "url": "https://www.si.com/college/texas/football/whats-at-stake-for-steve-sarkisian-and-texas-in-the-college-football-playoff",
@@ -33,6 +91,27 @@
       "url": "https://s.yimg.com/lo/mysterio/api/212c112fa7ee50931f0fdfd93eb67b495eea3556de2025306cc498def660ef0e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1789792d-b3d5-4317-91d2-3cb627d4b9e2",
       "width": 1200,
       "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "2c271922451b0b71"
+  },
+  {
+    "id": "0f00430328e1fe45",
+    "title": "Texas vs. Boise State Picks, Predictions, Odds: Our Best Bets for 2026 College Football Playoff",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-boise-state-picks-121522398.html",
+    "source": "Action Network",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T12:15:22.000Z",
+    "snippet": "Read Texas Longhorns vs. Boise State Broncos picks, predictions, odds and best bets for the College Football Playoff on Dec. 19.",
+    "image": {
+      "url": "https://media.zenfs.com/en/action_network_147/4a9e3b773c0c699f568bc70b7ea940b9.png_up.jpg"
     },
     "topics": [
       "texas-football"
@@ -359,6 +438,21 @@
     "clusterId": "2c271922451b0b71"
   },
   {
+    "id": "3a9d8889cd08496f",
+    "title": "Who is the Texas Offensive MVP for the Playoff Run? | Our Picks",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/7ae21874-ff4c-468b-8c47-e7c03368d596/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=7ae21874-ff4c-468b-8c47-e7c03368d596&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-19T02:00:00.000Z",
+    "snippet": "Texas enters the College Football Playoff with three consensus All-Americans capable of taking over a game.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "229190011fac5b9a"
+  },
+  {
     "id": "e199099076a56973",
     "title": "ESPN Insider Shares Concerning Arch Manning Injury Update Before Texas’ CFP Opener",
     "url": "https://www.yardbarker.com/college_football/articles/espn_insider_shares_concerning_arch_manning_injury_update_before_texas_cfp_opener/s1_17730_44733305",
@@ -525,6 +619,26 @@
       "Boise State"
     ],
     "clusterId": "902f86347e4b68d1"
+  },
+  {
+    "id": "711b97f77d4d4930",
+    "title": "OTF LIVE From The Co-Op: #5 Texas vs #12 Boise State PREDICTIONS | Arch Manning | CFP",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/5c114ed4-6f65-4bdc-bb81-2487182372df/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=5c114ed4-6f65-4bdc-bb81-2487182372df&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-18T23:15:00.000Z",
+    "snippet": "OTF Clubhouse is LIVE from The Co-Op reacting to the latest Texas football news, previewing Arkansas and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Boise State",
+      "Arch Manning",
+      "Arkansas"
+    ],
+    "clusterId": "3bd36d07497beab7"
   },
   {
     "id": "548b388e5864139e",

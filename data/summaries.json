@@ -357,14 +357,14 @@
     "summary": "The Chaps beat Dripping Springs 41-22 to win the Region IV Championship. They led only 21-14 at halftime."
   },
   "229190011fac5b9a": {
-    "createdAt": "2026-12-19T00:25:42.556Z",
-    "inputHash": "7c0f53c909a84c3a",
+    "createdAt": "2026-12-19T14:37:05.881Z",
+    "inputHash": "f44b16e3c1b738c0",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Daily Texan",
       "On Texas Football"
     ],
-    "summary": "Texas returns to the College Football Playoff as the No. 5 seed and will host Boise State in the first round at Darrell K Royal-Texas Memorial Stadium. The Longhorns need a stronger pass rush, a higher completion percentage from quarterback Arch Manning and cleaner special teams play. Kicker Gianni Spetic has made 22 of 23 field goals."
+    "summary": "Texas is back in the College Football Playoff as the No. 5 seed and will host Pac-12 champion Boise State in the first round at Darrell K Royal-Texas Memorial Stadium. The Longhorns return for the second time in three seasons after missing the bracket last year. For a run to Pasadena, Texas must improve its pass rush, quarterback Arch Manning's completion percentage and special teams."
   },
   "24271f0908c662fb": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -447,13 +447,13 @@
     "summary": "No. 5 Texas hosts Boise State on Saturday for the opening round of the 2026 College Football Playoff at Darrell K. Royal-Texas Memorial Stadium. The game is set for December 19."
   },
   "2c4c918dc8b8a67c": {
-    "createdAt": "2026-12-19T01:10:58.789Z",
-    "inputHash": "226f0e28d9bcfbcf",
+    "createdAt": "2026-12-19T14:37:05.881Z",
+    "inputHash": "3df173a5e5f31ce9",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "SB Nation"
     ],
-    "summary": "New York Giants tried to sign Kansas City Chiefs placekicker Justin Tucker, but the Chiefs put him on their 53-man roster to keep him. Kansas City had elevated Tucker from its practice squad twice to kick in place of Harrison Butker, leaving the team with two placekickers. Tucker, who spent 13 seasons with the Baltimore Ravens, is 5 of 6 on field goal attempts in two games for Kansas City."
+    "summary": "The New York Giants tried to sign Justin Tucker away from the Kansas City Chiefs, prompting Kansas City to add Tucker to its 53-man roster to keep him. Chiefs special teams coach Dave Toub said the move was necessary, and Tucker is 5 of 6 on field goal attempts in two games for Kansas City."
   },
   "2d65c4d4c1f4c54b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
