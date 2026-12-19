@@ -2092,6 +2092,15 @@
     ],
     "summary": "Arch Manning and the Texas offense must improve for a deep Playoff run. Manning’s 16 turnovers are the third-most among FBS quarterbacks this season, but not all the problems have been his."
   },
+  "e972ff070a2b2fa9": {
+    "createdAt": "2026-12-19T16:37:04.236Z",
+    "inputHash": "74f941612a1ad267",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
+  },
   "ea5f1912ebff8119": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "cab733355d5472db",

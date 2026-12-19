@@ -1,5 +1,62 @@
 [
   {
+    "id": "024033dd02ed094f",
+    "title": "Texas Football and Boise State Bring Different Playoff Experiences Into Saturday’s First-Round Matchup",
+    "url": "https://www.si.com/college/texas/football/texas-football-and-boise-state-bring-different-playoff-experiences-into-saturdays-first-round-matchup",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-19T16:30:00.000Z",
+    "snippet": "Texas takes on Boise State in the first round of the College Football Playoff on Saturday Afternoon.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4074,h_2291,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma6a09fwxtxchap2ph.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "e972ff070a2b2fa9",
+    "title": "Nick Saban hits the nail on the head on how Texas needs to play for Arch Manning to succeed",
+    "url": "https://hookemheadlines.com/nick-saban-hits-the-nail-on-the-head-on-how-texas-needs-to-play-for-arch-manning-to-succeed",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T16:30:00.000Z",
+    "snippet": "Nick Saban hits the nail on the head on how Texas needs to play for Arch Manning to succeed, and the greatest coach of all time, Nick Saban, knows it.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5000,h_2812,x_0,y_359/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma7gpvwghk38wg52t7.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Arch Manning"
+    ],
+    "clusterId": "e972ff070a2b2fa9"
+  },
+  {
+    "id": "e8d90107a41b0c96",
+    "title": "College football games: Schedule of playoff action for Saturday, Dec. 19",
+    "url": "https://www.yardbarker.com/college_football/articles/college_football_games_schedule_of_playoff_action_for_saturday_dec_19/s1_13132_44733159",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-19T16:19:06.000Z",
+    "snippet": "College football is at the height of the season, and there's lots of action on TV on Saturday, Dec. 19, as several teams are fighting to keep their seasons…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "clusterId": "e8d90107a41b0c96"
+  },
+  {
     "id": "187ec1408618f304",
     "title": "Beating Boise State is Expected. Showing Championship Progress is Essential",
     "url": "https://on3.com/teams/texas-longhorns/news/beating-boise-state-is-expected-showing-championship-progress-is-essential/",
@@ -65,6 +122,28 @@
       "Boise State"
     ],
     "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "4cebd6744d1f872f",
+    "title": "PROVE IT: Texas NEEDS a STATEMENT Win Against Boise State - Can Sark, Arch Deliver? | Texas Football",
+    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/ad28cfc3-f9f1-4bbb-b490-7cfc664e4c7f/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=ad28cfc3-f9f1-4bbb-b490-7cfc664e4c7f&feed=S6lYsUlD",
+    "source": "Locked On Longhorns",
+    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-19T14:48:38.000Z",
+    "snippet": "Texas Longhorns gear up for a must-win clash against Boise State with playoff hopes on the line.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/d67c86b6-48f0-4145-ae15-02c06f1260a8/3000x3000/photo_cutout_version_logo_right_2026_12_19t084623046.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-locked-on-longhorns",
+    "entities": [
+      "Boise State",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "4cebd6744d1f872f"
   },
   {
     "id": "523e4570a17e3cf5",
@@ -490,21 +569,6 @@
       "Arch Manning"
     ],
     "clusterId": "3bd36d07497beab7"
-  },
-  {
-    "id": "e8d90107a41b0c96",
-    "title": "College football games: Schedule of playoff action for Saturday, Dec. 19",
-    "url": "https://www.yardbarker.com/college_football/articles/college_football_games_schedule_of_playoff_action_for_saturday_dec_19/s1_13132_44733159",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-19T04:39:26.000Z",
-    "snippet": "College football is at the height of the season, and there's lots of action on TV on Saturday, Dec. 19, as several teams are fighting to keep their seasons…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "clusterId": "e8d90107a41b0c96"
   },
   {
     "id": "33d17360fdea3e28",
