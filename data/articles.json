@@ -1,5 +1,26 @@
 [
   {
+    "id": "d96ae9c114f65092",
+    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-19T17:30:01.000Z",
+    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Texas%20vs.%20Boise%20State%20FTR.jpg?itok=JJ4K6d1S"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d723574bd941d285"
+  },
+  {
     "id": "a47eec36be246865",
     "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
     "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
@@ -127,7 +148,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "024033dd02ed094f"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -2649,7 +2670,7 @@
     "publishedAt": "2026-12-17T21:10:26.000Z",
     "snippet": "Find out how to watch the Boise State Broncos play the Texas Longhorns, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19101517/IetcqCP.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19120939/o1jKZ2H.jpg"
     },
     "topics": [
       "texas-football"

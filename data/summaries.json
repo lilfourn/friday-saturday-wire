@@ -8,6 +8,15 @@
     ],
     "summary": "Tony Kornheiser says Arch Manning has not shown enough to be ready for the NFL yet and could use an extra college year. Manning joined the Texas Longhorns two years ago as one of the top quarterback prospects, with the expectation that his standout play would lead to a top draft pick."
   },
+  "024033dd02ed094f": {
+    "createdAt": "2026-12-19T17:37:33.118Z",
+    "inputHash": "8174f661e7fd0b37",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "024693edff99b7c0": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "c6070a86eea4ed7a",
@@ -465,19 +474,19 @@
     "summary": "Texas improved to 12-0 with an 88-76 win over Memphis Wednesday night at the Moody Center in Austin. Sean Miller praised the crowd and the Longhorns’ free throw shooting, noting they attempted 44, with Marcus going 4-for-4, Matas 11-for-15 and Punch 7-for-10."
   },
   "2c271922451b0b71": {
-    "createdAt": "2026-12-19T11:37:07.246Z",
-    "inputHash": "a7fba28d8ff34cf7",
+    "createdAt": "2026-12-19T17:37:33.118Z",
+    "inputHash": "3f21279cb935b09f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
-      "The Athletic",
+      "Horns247 Podcast",
+      "The Morning Kick-Off",
       "Inside Texas",
-      "SB Nation",
-      "Burnt Orange Nation",
       "SEC Country",
-      "FOX 7 Austin"
+      "FOX 7 Austin",
+      "Talk 1370"
     ],
-    "summary": "No. 5 Texas hosts Boise State on Saturday for the opening round of the 2026 College Football Playoff at Darrell K. Royal-Texas Memorial Stadium. The game is set for December 19."
+    "summary": "Fifth-seeded Texas will host No. 12 Boise State in the opening round of the 2026 College Football Playoff on Saturday. The Longhorns will play at Darrell K Royal-Texas Memorial Stadium."
   },
   "2c4c918dc8b8a67c": {
     "createdAt": "2026-12-19T14:37:05.881Z",
@@ -965,15 +974,17 @@
     "summary": "ESPN’s Field Yates released mock draft 1.0 for the 2027 NFL class, projecting four quarterbacks in the first round, all in the top 10 and two in the top five. Oklahoma State quarterback Drew Mestemaker leads his projection, followed by Ohio State receiver Jeremiah Smith and Texas EDGE Colin Simmons. The draft is set for Thursday, April 29 through Saturday, May 1 around the National Mall in Washington, D.C."
   },
   "5e9ed1efeb54d314": {
-    "createdAt": "2026-12-19T11:37:07.246Z",
-    "inputHash": "11a06bffd9a22ae4",
+    "createdAt": "2026-12-19T17:37:33.118Z",
+    "inputHash": "056c32325cb0cf12",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic",
+      "On Texas Football",
       "USA TODAY Sports",
+      "Bleacher Report",
       "The Morning Kick-Off"
     ],
-    "summary": "Texas and Arch Manning open the College Football Playoff with a first-round home game against Boise State. The Broncos are by far the biggest underdog."
+    "summary": "Texas opens its College Football Playoff run Saturday with a first-round home game against Boise State. The Broncos are by far the biggest underdog, and Texas quarterback Arch Manning faces pressure for the Longhorns."
   },
   "6026c925e2816ddf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
