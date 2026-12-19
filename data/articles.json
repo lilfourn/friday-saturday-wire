@@ -1,5 +1,26 @@
 [
   {
+    "id": "33d17360fdea3e28",
+    "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T04:06:55.000Z",
+    "snippet": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/95988e22-dc4a-4189-ae28-80e5c0f90865/gettyimages-2306005455-2.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33d17360fdea3e28"
+  },
+  {
     "id": "350b4118a6ec0c9d",
     "title": "Texas vs Boise State: Fans across the country flood into Austin for CFP game",
     "url": "https://www.fox7austin.com/news/texas-vs-boise-state-fans-across-country-flood-austin-cfp-game",
@@ -1925,27 +1946,6 @@
       "Boise State"
     ],
     "clusterId": "573936fb09694d86"
-  },
-  {
-    "id": "33d17360fdea3e28",
-    "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T21:04:52.000Z",
-    "snippet": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/95988e22-dc4a-4189-ae28-80e5c0f90865/gettyimages-2306005455-2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "33d17360fdea3e28"
   },
   {
     "id": "4b31b8458561d2b1",
