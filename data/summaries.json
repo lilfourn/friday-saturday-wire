@@ -1783,6 +1783,15 @@
     ],
     "summary": "ESPN's updated BPI rankings put South Carolina at the bottom of the SEC after Week 6, despite the Gamecocks' 9-2 record. LSU is outside the conference top 10 despite going 11-0 and beating then-No. 1 Houston 76-63. Oklahoma is projected to finish under .500 even though it won Bedlam 79-75 over Oklahoma State and is 7-4."
   },
+  "d26236efb441a05f": {
+    "createdAt": "2026-12-19T10:10:53.514Z",
+    "inputHash": "f22bc6e07df0c1de",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
+  },
   "d2ba3123282e17ab": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "3f1ad6f0d0cad697",
