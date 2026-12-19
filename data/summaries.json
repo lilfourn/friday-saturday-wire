@@ -1756,6 +1756,15 @@
     ],
     "summary": "Rasheem Biles and Colin Simmons earned unanimous All-American honors, becoming the 26th and 27th players in Texas history, while Jelani McDonald earned consensus recognition."
   },
+  "a4fb9839c8ba8912": {
+    "createdAt": "2026-12-19T20:09:44.527Z",
+    "inputHash": "8defdbda347eff15",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ESPN"
+    ],
+    "summary": "NFL scouts are divided over whether Texas quarterback Arch Manning would be a first-round draft pick if he turned pro. Manning has not yet decided where he will play next year."
+  },
   "a8e53dc834ebebcd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "5f3cd772356de4e7",
@@ -1890,6 +1899,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Longhorns On SI"
+    ],
+    "summary": null
+  },
+  "c3c606c5c7cdcd7f": {
+    "createdAt": "2026-12-19T20:09:44.527Z",
+    "inputHash": "9bed10e4547ba410",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
     ],
     "summary": null
   },
@@ -2390,15 +2408,15 @@
     "summary": "Arch Manning has not taken a 2026 playoff snap for Texas, but people are already arguing over where he will be drafted. ESPN's Jordan Rodgers gave his bluntest answer yet, and it is not the answer Texas fans want to hear."
   },
   "fec0166de1b26580": {
-    "createdAt": "2026-12-19T12:39:22.586Z",
-    "inputHash": "bdfc393b68f0d10a",
+    "createdAt": "2026-12-19T20:09:44.527Z",
+    "inputHash": "b94c64c620f949e4",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
-      "Longhorns On SI",
-      "ClutchPoints"
+      "ClutchPoints",
+      "Saturday Down South"
     ],
-    "summary": "Texas will play in the College Football Playoff as the No. 5 seed, with quarterback Arch Manning central to the Longhorns' championship hopes. The Longhorns finished 10-3 and reached the SEC Championship Game before losing to Georgia. Manning has a chance to change the conversation after a season of uneven performances and questions about his development."
+    "summary": "Texas enters the College Football Playoff as the No. 5 seed, with its championship hopes resting partly on quarterback Arch Manning. Desmond Howard believes Manning can quiet his doubters with a dominant College Football Playoff run."
   },
   "fecc661facc915fe": {
     "createdAt": "2026-12-18T17:47:21.824Z",
