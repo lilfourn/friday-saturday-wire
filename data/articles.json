@@ -1,5 +1,26 @@
 [
   {
+    "id": "350b4118a6ec0c9d",
+    "title": "Texas vs Boise State: Fans across the country flood into Austin for CFP game",
+    "url": "https://www.fox7austin.com/news/texas-vs-boise-state-fans-across-country-flood-austin-cfp-game",
+    "source": "FOX 7 Austin",
+    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
+    "kind": "article",
+    "publishedAt": "2026-12-19T03:14:20.000Z",
+    "snippet": "Playoff football returns Saturday as the Texas Longhorns host the Boise State Broncos in the opening round of the 2026 College Football Playoff at Darrell K…",
+    "image": {
+      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/12/gettyimages-2306277665.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "fox7-longhorns-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "350b4118a6ec0c9d"
+  },
+  {
     "id": "09898ed1f76c721c",
     "title": "Why Arch Manning is the ‘wildcard’ for Texas’ CFP chances",
     "url": "https://sports.yahoo.com/college-football/articles/why-arch-manning-wildcard-texas-013320023.html",
@@ -1894,7 +1915,7 @@
     "publishedAt": "2026-12-17T21:10:26.000Z",
     "snippet": "Find out how to watch the Boise State Broncos play the Texas Longhorns, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18201526/i9Ns2aT.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18221804/e5nSClC.jpg"
     },
     "topics": [
       "texas-football"

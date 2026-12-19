@@ -524,6 +524,15 @@
     ],
     "summary": "Texas hosts Boise State on Saturday in a first-round College Football Playoff game. The Longhorns are seeking their second trip to the CFP quarterfinals in three years."
   },
+  "350b4118a6ec0c9d": {
+    "createdAt": "2026-12-19T03:37:52.680Z",
+    "inputHash": "eeb26fcf11db6c1a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "FOX 7 Austin"
+    ],
+    "summary": "Texas hosts Boise State on Saturday in the opening round of the 2026 College Football Playoff, marking the return of playoff football. Fans across the country are flooding into Austin for the game."
+  },
   "37f07eaef4efca64": {
     "createdAt": "2026-12-18T20:37:10.304Z",
     "inputHash": "2fefdbbc646f4f86",
@@ -2093,14 +2102,15 @@
     "summary": "Arch Manning has not taken a 2026 playoff snap for Texas, but people are already arguing over where he will be drafted. ESPN's Jordan Rodgers gave his bluntest answer yet, and it is not the answer Texas fans want to hear."
   },
   "fec0166de1b26580": {
-    "createdAt": "2026-12-18T21:37:45.855Z",
-    "inputHash": "5346fe991a4cf482",
+    "createdAt": "2026-12-19T03:37:52.680Z",
+    "inputHash": "62d17d6e94a7633b",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
+      "ClutchPoints",
       "On Texas Football"
     ],
-    "summary": null
+    "summary": "Texas enters the College Football Playoff as the No. 5 seed after finishing 10-3. The Longhorns reached the SEC Championship Game before falling to Georgia."
   },
   "fecc661facc915fe": {
     "createdAt": "2026-12-18T17:47:21.824Z",
