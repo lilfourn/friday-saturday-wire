@@ -2,6 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { FEEDS } from "../src/config/feeds";
 import { REMOVED_URLS } from "../src/config/removals";
 import { DEFAULT_SITE_URL } from "../src/config/site";
+import type { CalendarData } from "../src/lib/calendar";
 import { serializeArticles } from "../src/lib/articles";
 import { TEXAS_SCHEDULE, TEXAS_TEAM, westlakeEntities } from "../src/lib/entity-data";
 import { PoliteClient } from "../src/lib/sources";
@@ -19,6 +20,7 @@ import { TOPIC_IDS } from "../src/lib/types";
 const ARTICLES_PATH = new URL("../data/articles.json", import.meta.url);
 const STATE_PATH = new URL("../data/feed-state.json", import.meta.url);
 const ENTITIES_PATH = new URL("../data/entities.json", import.meta.url);
+const CALENDAR_PATH = new URL("../data/calendar.json", import.meta.url);
 const SCHEDULE_PATH = new URL("../data/schedule.json", import.meta.url);
 /** Gitignored model input for scripts/summarize.ts: the publisher's own feed text, never page bodies. */
 const MATERIAL_PATH = new URL("../data/source-material.json", import.meta.url);
@@ -69,7 +71,9 @@ async function main(): Promise<void> {
     now: () => Date.now(),
   });
 
+  const calendar = await readJson<CalendarData>(CALENDAR_PATH, { events: [], rosters: {}, pros: {} });
   const result = await runIngest({
+    existingCalendar: calendar,
     feeds: FEEDS,
     existing,
     previousState,
@@ -84,6 +88,11 @@ async function main(): Promise<void> {
     warn,
   });
 
+  if (result.calendar) {
+    const { events, rosters, pros } = result.calendar;
+    const games = Object.values(pros).reduce((total, league) => total + league.events.length, 0);
+    console.log(`calendar: ${Object.keys(rosters).length} additional Texas rosters, ${events.length} Texas events, ${games} pro events`);
+  }
   if (result.teamChanged) {
     await Promise.all([
       writeIfChanged(ENTITIES_PATH, json(result.team)),
@@ -103,6 +112,7 @@ async function main(): Promise<void> {
 
   const [articlesChanged] = await Promise.all([
     writeIfChanged(ARTICLES_PATH, serializeArticles(result.merged)),
+    writeIfChanged(CALENDAR_PATH, json(result.calendar ?? calendar)),
     writeIfChanged(STATE_PATH, serializeIngestState(result.nextState, FEEDS.map((f) => f.id))),
     writeIfChanged(MATERIAL_PATH, json(result.material)),
   ]);

@@ -161,6 +161,8 @@ export interface Article {
   feedId: string;
   /** Players, coaches, opponents and tracked people (src/config/people.ts) named in the title or snippet. */
   entities?: string[];
+  /** Current and former UT athletes named in the story. Only the calendar's Alumni news tab reads it. */
+  athletes?: string[];
   /** Id of the earliest article about the same story (src/lib/cluster.ts). */
   clusterId?: string;
 }

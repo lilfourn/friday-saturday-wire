@@ -39,6 +39,8 @@ export interface GetOptions extends Omit<FetchOptions, "userAgent"> {
   purpose: Purpose;
   /** A host-specific floor, e.g. a publisher's documented crawl delay. */
   minGapMs?: number;
+  /** Once aborted, the request is dropped when it reaches the front of the host queue. */
+  signal?: AbortSignal;
 }
 
 export class RobotsDisallowedError extends Error {
@@ -274,7 +276,8 @@ export class PoliteClient {
 
   /** GET through robots.txt and the host queue. Throws RobotsDisallowedError without sending a request. */
   async get(url: string, accept: string, options: GetOptions): Promise<TextResult> {
-    const { purpose, minGapMs = 0, onResponse, ...fetchOptions } = options;
+    const { purpose, minGapMs = 0, onResponse, signal, ...fetchOptions } = options;
+    signal?.throwIfAborted();
     const parsed = new URL(url);
     const robots = await this.robotsFor(parsed.origin, parsed.host);
     if (!robots.isAllowed(url)) throw new RobotsDisallowedError(url);
@@ -289,6 +292,7 @@ export class PoliteClient {
           onResponse?.(stats);
         },
       }),
+      signal,
     );
   }
 
@@ -423,9 +427,10 @@ export class PoliteClient {
   }
 
   /** Runs `task` after the host's previous request has finished plus `gapMs`, within the global limit. */
-  private schedule<T>(host: string, gapMs: number, task: () => Promise<T>): Promise<T> {
+  private schedule<T>(host: string, gapMs: number, task: () => Promise<T>, signal?: AbortSignal): Promise<T> {
     const previous = this.hostTail.get(host) ?? Promise.resolve();
     const run = previous.then(async () => {
+      signal?.throwIfAborted();
       const last = this.lastDone.get(host);
       let waited = 0;
       if (last !== undefined) {

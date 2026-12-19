@@ -29,6 +29,7 @@ const sections = [
     label: TOPICS[id].label,
     current: section === TOPICS[id].slug,
   })),
+  { href: "/calendar/", label: "Calendar", current: section === "calendar" },
 ];
 const menuNav = [
   ...sections,

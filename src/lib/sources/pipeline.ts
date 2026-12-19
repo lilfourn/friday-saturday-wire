@@ -1,6 +1,8 @@
 import { createHash } from "node:crypto";
 import { pollIntervalMs } from "../../config/feeds";
 import { buildTopics } from "../../config/topics";
+import { athleteMatcher, type CalendarData } from "../calendar";
+import { refreshCalendar, type CalendarCache } from "./calendar";
 import { mergeArticles, toArticle } from "../articles";
 import { buildEntityIndex, type ScheduleGame, type TeamEntities, type WestlakeEntities } from "../entities";
 import { deniedImage } from "../images";
@@ -28,6 +30,11 @@ export const META_HOST_BUDGET_MS = 60_000;
 export const MAX_META_PER_HOST = 6;
 /** Max early-pipelined article-meta fetches per host while slower hosts are still finishing feeds. */
 const EARLY_META_HOST_CAP = 4;
+/**
+ * Wall-clock limit for the calendar refresh, measured from the start of the run. The refresh job
+ * has 15 minutes for install, ingest, summaries, build, tests and deploy.
+ */
+export const CALENDAR_BUDGET_MS = 6 * 60_000;
 /** Failed/unusable article-meta URLs are not retried for this long. */
 export const FAILED_META_TTL_MS = 6 * 60 * 60 * 1000;
 /** Matches mergeArticles default 60-day retention: never fetch article-meta for items guaranteed to be dropped. */
@@ -40,6 +47,7 @@ export interface IngestState {
   robots: Record<string, RobotsCacheEntry>;
   robotsAgent?: string;
   sidearm?: SidearmCache;
+  calendar?: CalendarCache;
   /** Canonical article URL -> ISO expiry timestamp for URLs whose article-meta recently failed. */
   failedMeta: Record<string, string>;
 }
@@ -89,6 +97,7 @@ export function parseIngestState(raw: unknown, currentAgentToken?: string): Inge
     feeds,
     robots,
     ...(robotsAgent ? { robotsAgent } : {}),
+    ...(isObject(raw._calendar) ? { calendar: raw._calendar as CalendarCache } : {}),
     ...(sidearm ? { sidearm } : {}),
     failedMeta,
   };
@@ -114,6 +123,7 @@ export function serializeIngestState(state: IngestState, feedOrder: readonly str
   if (state.sidearm && (state.sidearm.sports || state.sidearm.schedule || state.sidearm.roster)) {
     out._sidearm = state.sidearm;
   }
+  if (state.calendar) out._calendar = state.calendar;
   if (Object.keys(state.failedMeta).length > 0) {
     out._failedMeta = Object.fromEntries(Object.keys(state.failedMeta).sort().map((k) => [k, state.failedMeta[k]]));
   }
@@ -241,6 +251,7 @@ export interface RunIngestOptions {
   previousState: IngestState;
   previousMaterial: MaterialStore;
   existingTeam: TeamEntities;
+  existingCalendar?: CalendarData;
   existingSchedule: ScheduleGame[];
   westlake: WestlakeEntities;
   removedUrls: string[];
@@ -253,10 +264,13 @@ export interface RunIngestOptions {
   getPollIntervalMs?: (feed: Feed) => number;
   /** Override per-host article-meta wall-clock budget (defaults to META_HOST_BUDGET_MS). */
   metaHostBudgetMs?: number;
+  /** Override the calendar refresh's wall-clock budget (defaults to CALENDAR_BUDGET_MS). */
+  calendarBudgetMs?: number;
   warn?: (message: string) => void;
 }
 
 export interface RunIngestResult {
+  calendar?: CalendarData;
   team: TeamEntities;
   schedule: ScheduleGame[];
   teamChanged: boolean;
@@ -301,6 +315,7 @@ export async function runIngest(options: RunIngestOptions): Promise<RunIngestRes
     sidearmBaseUrl,
     getPollIntervalMs = pollIntervalMs,
     metaHostBudgetMs = META_HOST_BUDGET_MS,
+    calendarBudgetMs = CALENDAR_BUDGET_MS,
     warn = () => undefined,
   } = options;
 
@@ -343,6 +358,12 @@ export async function runIngest(options: RunIngestOptions): Promise<RunIngestRes
       warn(`entities: ${reason(error)} (keeping data/entities.json)`);
     },
   );
+
+  const calendarCache = force ? {} : { ...previousState.calendar };
+  // The refresh updates this copy source by source, so step 4 never has to wait for slow hosts.
+  const calendarData = options.existingCalendar && structuredClone(options.existingCalendar);
+  const calendarPromise = calendarData &&
+    refreshCalendar(client, calendarData, calendarCache, now, warn, AbortSignal.timeout(calendarBudgetMs));
 
   // Build speculative topics immediately from stored roster/schedule so fast hosts can pipeline article-meta.
   const speculativeTopics: Record<TopicId, Topic> | undefined = hasStoredTeam
@@ -579,7 +600,10 @@ export async function runIngest(options: RunIngestOptions): Promise<RunIngestRes
   await scheduleMetaBatch(deferredCandidates, true);
   await Promise.all(metaPromises);
 
-  // 4. Normalize, filter and merge.
+  // 4. Normalize, filter and merge. Athlete names come from the calendar as refreshed so far:
+  // the pro directories are quick, and a roster still queued behind Texas Athletics' crawl delay
+  // uses its stored names until the next run.
+  const athletes = calendarData && athleteMatcher(calendarData);
   const incoming: Article[] = [];
   const freshMaterial: MaterialStore = {};
   for (const { feed, items } of fetched) {
@@ -588,7 +612,7 @@ export async function runIngest(options: RunIngestOptions): Promise<RunIngestRes
         const url = canonicalizeUrl(item.url, feed.homepage);
         const meta = url ? metaByUrl.get(url) : undefined;
         const filled = meta ? fillFromMeta(feed, item, meta) : item;
-        const article = toArticle(feed, filled, now, topics);
+        const article = toArticle(feed, filled, now, topics, athletes);
         if (article) {
           const material = materialFor(feed, filled);
           if (material) freshMaterial[article.id] = material;
@@ -600,7 +624,7 @@ export async function runIngest(options: RunIngestOptions): Promise<RunIngestRes
     incoming.push(...articles);
   }
 
-  const merged = mergeArticles(existing, incoming, { now, feeds: [...feeds], removedUrls, topics, entityIndex });
+  const merged = mergeArticles(existing, incoming, { now, feeds: [...feeds], removedUrls, topics, entityIndex, athletes });
   const mergedIds = new Set(merged.map((a) => a.id));
 
   // Negative-cache article-meta URLs that failed OR were dropped by filtering/age retention
@@ -619,8 +643,12 @@ export async function runIngest(options: RunIngestOptions): Promise<RunIngestRes
     if (entry) material[id] = entry;
   }
 
+  // The calendar may still be working through slow hosts. Its budget bounds this wait.
+  const calendar = await calendarPromise;
+
   const nextState: IngestState = {
     feeds: nextFeedsState,
+    ...(calendar ? { calendar: calendarCache } : {}),
     robots: client.exportRobotsCache(),
     robotsAgent: client.userAgent.split("/")[0]!,
     ...(nextSidearm ? { sidearm: nextSidearm } : {}),
@@ -628,6 +656,7 @@ export async function runIngest(options: RunIngestOptions): Promise<RunIngestRes
   };
 
   return {
+    ...(calendar ? { calendar } : {}),
     team,
     schedule,
     teamChanged,

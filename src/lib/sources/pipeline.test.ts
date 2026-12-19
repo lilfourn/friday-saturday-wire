@@ -1,6 +1,7 @@
 import { createServer, type Server } from "node:http";
 import type { AddressInfo } from "node:net";
 import { afterEach, describe, expect, it } from "vitest";
+import type { CalendarData } from "../calendar";
 import type { ScheduleGame, TeamEntities, WestlakeEntities } from "../entities";
 import type { Feed } from "../types";
 import {
@@ -10,7 +11,7 @@ import {
   runIngest,
   serializeIngestState,
 } from "./pipeline";
-import { PoliteClient } from "./polite";
+import { PoliteClient, type GetOptions } from "./polite";
 
 const servers: Server[] = [];
 
@@ -455,5 +456,63 @@ describe("runIngest end-to-end efficiency", () => {
     // /ancient (>60d old) was NEVER fetched for article-meta; /excluded-by-meta was fetched once and negative-cached!
     expect(requestedMeta).toEqual(["/excluded-by-meta"]);
     expect(res.nextState.failedMeta[`${srv.base}/excluded-by-meta`]).toBeDefined();
+  });
+
+  it("merges articles without waiting for the calendar and stops the calendar at its budget", async () => {
+    const srv = await startServer((req, res) => {
+      if (req.url === "/robots.txt") return void res.writeHead(404).end();
+      if (req.url === "/feed.xml") {
+        return void res.writeHead(200).end(`<?xml version="1.0"?><rss version="2.0"><channel><title>UT</title>
+          <item><title>Texas golf: Sam Student wins the invitational</title><link>${srv.base}/golf</link><pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate></item>
+        </channel></rss>`);
+      }
+      if (req.url === "/api/v2/sports") return void res.writeHead(200).end(JSON.stringify([{ globalSportShortName: "football", scheduleId: 1, rosterId: 2 }]));
+      if (req.url === "/api/v2/Schedule/1") return void res.writeHead(200).end(JSON.stringify({ games: [] }));
+      res.writeHead(200).end(JSON.stringify({ players: [], coaches: [] }));
+    });
+    // Every calendar host stalls until the budget aborts its request.
+    const stalled: string[] = [];
+    class StalledCalendar extends PoliteClient {
+      override get(url: string, accept: string, options: GetOptions) {
+        if (url.startsWith(srv.base)) return super.get(url, accept, options);
+        stalled.push(new URL(url).host);
+        const signal = options.signal!;
+        return new Promise<never>((_, reject) => {
+          if (signal.aborted) reject(signal.reason);
+          else signal.addEventListener("abort", () => reject(signal.reason));
+        });
+      }
+    }
+    const now = new Date("2026-12-17T12:00:00Z");
+    const calendar: CalendarData = {
+      events: [{ sport: "Men's Golf", title: "Texas at Invitational", date: "2026-12-18" }],
+      rosters: { "Men's Golf": ["Sam Student"] },
+      pros: {},
+    };
+    const warnings: string[] = [];
+    const res = await runIngest({
+      feeds: [makeFeed({ id: "ut-test", url: `${srv.base}/feed.xml`, homepage: `${srv.base}/`, topics: ["texas-athletics"] })],
+      existing: [],
+      previousState: parseIngestState({}),
+      previousMaterial: {},
+      existingTeam: TEAM,
+      existingCalendar: calendar,
+      existingSchedule: SCHEDULE,
+      westlake: WESTLAKE,
+      removedUrls: [],
+      client: new StalledCalendar({ userAgent: "FridaySaturdayWire/1.0", feedGapMs: 0, crawlGapMs: 0, now: () => now.getTime() }),
+      now,
+      sidearmBaseUrl: srv.base,
+      calendarBudgetMs: 100,
+      warn: (message) => warnings.push(message),
+    });
+    expect(stalled).toContain("texaslonghorns.com");
+    expect(stalled).toContain("api.sleeper.app");
+    // The stored roster still names the athlete, in the calendar-only field.
+    expect(res.merged).toMatchObject([{ title: "Texas golf: Sam Student wins the invitational", athletes: ["Sam Student"] }]);
+    expect(res.merged[0]).not.toHaveProperty("entities");
+    expect(res.calendar).toEqual(calendar);
+    expect(res.nextState.calendar).toEqual({});
+    expect(warnings).toEqual([expect.stringContaining("calendar: time budget spent")]);
   });
 });
