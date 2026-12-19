@@ -38,8 +38,9 @@ jobs:
       - run: npm ci
 
       # Persist warm feed-state (robots.txt cache, rotated ETags, poll/SIDEARM timestamps),
-      # the calendar those poll times describe (with its roster-history backfill progress)
-      # and gitignored source-material.json across runs even when nothing is committed.
+      # the calendar those poll times describe (with its roster-history backfill progress),
+      # gitignored source-material.json and the Surly Horns reply history (threads.json)
+      # across runs even when nothing is committed.
       - name: Restore warm ingest cache
         uses: actions/cache/restore@v4
         with:
@@ -47,6 +48,7 @@ jobs:
             ~/.cache/fsw-ingest/feed-state.json
             ~/.cache/fsw-ingest/calendar.json
             data/source-material.json
+            data/threads.json
           key: ingest-state-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             ingest-state-
@@ -71,6 +73,9 @@ jobs:
 
       - run: npm run ingest
 
+      # Hot threads on the Surly Horns fan board: four listing pages, 10 s apart.
+      - run: npm run threads
+
       - name: Stage warm ingest cache
         run: |
           mkdir -p "$HOME/.cache/fsw-ingest"
@@ -84,6 +89,7 @@ jobs:
             ~/.cache/fsw-ingest/feed-state.json
             ~/.cache/fsw-ingest/calendar.json
             data/source-material.json
+            data/threads.json
           key: ingest-state-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Without the secret the step logs that it skipped and the build goes on.
@@ -92,10 +98,19 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
 
-      # data/feed-state.json alone changes whenever a publisher rotates its ETag, and the
-      # roster-history backfill rewrites `history` in data/calendar.json on most runs. Both ride
-      # along in the cache above and are committed only alongside new articles, summaries,
-      # rosters or schedules, to avoid a commit every run.
+      # Picks this run's push alerts (final scores, at most one big story) into data/alerts.json.
+      # They are sent after the deploy, so each alert's page is live when the notification lands.
+      - run: npm run alerts
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          ALERTS_MODEL: ${{ vars.ALERTS_MODEL }}
+
+      # data/feed-state.json alone changes whenever a publisher rotates its ETag, the
+      # roster-history backfill rewrites `history` in data/calendar.json on most runs, and
+      # data/threads.json changes with every new forum reply. All three ride along in the cache
+      # above and are committed only alongside new articles, summaries, alerts, rosters or
+      # schedules, to avoid a commit every run.
       - name: Commit refreshed articles
         run: |
           calendar_unchanged() {
@@ -105,13 +120,13 @@ jobs:
               process.exit(published(head) === published(require("node:fs").readFileSync("data/calendar.json", "utf8")) ? 0 : 1);
             '
           }
-          if git diff --quiet -- data/articles.json data/summaries.json data/entities.json data/schedule.json && calendar_unchanged; then
+          if git diff --quiet -- data/articles.json data/summaries.json data/entities.json data/schedule.json data/alerts.json && calendar_unchanged; then
             echo "No new articles, summaries, roster or schedule."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/articles.json data/feed-state.json data/summaries.json data/entities.json data/schedule.json data/calendar.json
+          git add data/articles.json data/feed-state.json data/summaries.json data/entities.json data/schedule.json data/calendar.json data/alerts.json data/threads.json
           git commit -m "Refresh articles"
           git pull --rebase
           git push
@@ -129,3 +144,10 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           WRANGLER_SEND_METRICS: "false"
+
+      # Without VAPID_PRIVATE_KEY the step logs that alerts are not configured and exits 0.
+      - run: npm run send-alerts
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

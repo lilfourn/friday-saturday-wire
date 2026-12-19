@@ -1,0 +1,43 @@
+---
+import Base from "../../layouts/Base.astro";
+import { ALERTS } from "../../lib/alerts/pages";
+import { alertPath } from "../../lib/alerts/types";
+import { formatStamp } from "../../lib/dates";
+import { BUILD_TIME } from "../../lib/streams";
+import "../../styles/prose.css";
+import "../../styles/alerts.css";
+---
+
+<Base title="Alerts" description="Phone alerts for Texas Longhorns and Westlake final scores and the biggest stories.">
+  <div class="prose alerts">
+    <p class="prose-kicker">Alerts</p>
+    <h1>Alerts</h1>
+    <p>
+      Get a notification for final scores and the day's biggest Texas and Westlake stories, a few a day at most and none
+      overnight. Tap one to open the story here.
+    </p>
+    <div class="alerts-control" data-alerts data-state="loading">
+      <button type="button" class="alerts-toggle" data-alerts-toggle hidden>Turn on alerts</button>
+      <p class="alerts-status" data-alerts-status role="status">
+        On iPhone or iPad, add this site to your Home Screen first, then open it from there.
+      </p>
+    </div>
+    <h2>Recent alerts</h2>
+    {
+      ALERTS.length > 0 ? (
+        <ol class="alerts-list">
+          {ALERTS.map((alert) => (
+            <li>
+              <a href={alertPath(alert)}>{alert.title}</a>
+              <span class="alerts-meta">
+                {alert.body} · <time datetime={alert.createdAt}>{formatStamp(alert.createdAt, BUILD_TIME)}</time>
+              </span>
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <p class="alerts-empty">No alerts in the last 30 days.</p>
+      )
+    }
+  </div>
+</Base>

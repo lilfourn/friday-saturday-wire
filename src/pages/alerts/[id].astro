@@ -1,0 +1,90 @@
+---
+import type { GetStaticPaths } from "astro";
+import Story from "../../components/Story.astro";
+import { TOPICS } from "../../config/topics";
+import Base from "../../layouts/Base.astro";
+import { ALERTS, alertStories } from "../../lib/alerts/pages";
+import { alertPath } from "../../lib/alerts/types";
+import { formatStamp } from "../../lib/dates";
+import { BUILD_TIME } from "../../lib/streams";
+import "../../styles/stream.css";
+import "../../styles/alerts.css";
+
+// /alerts/<id>/: where a notification opens. Our alert headline, then the story as the streams
+// show it (publisher headline, snippet, 30-sec read, other outlets), each linked to its publisher.
+export const getStaticPaths = (() => ALERTS.map((alert) => ({ params: { id: alert.id }, props: { alert } }))) satisfies GetStaticPaths;
+
+const { alert } = Astro.props;
+const stories = alertStories(alert);
+const topic = TOPICS[alert.topic];
+const more = ALERTS.filter((a) => a.id !== alert.id).slice(0, 5);
+---
+
+<Base title={alert.title} description={`${alert.body}: ${alert.title}.`}>
+  <article class="alert-page">
+    <header class="alert-head">
+      <p class="alert-kicker">
+        {alert.body} · <time datetime={alert.createdAt}>{formatStamp(alert.createdAt, BUILD_TIME)}</time>
+      </p>
+      <h1>{alert.title}</h1>
+    </header>
+    {
+      stories.length > 0 ? (
+        <>
+          {alert.kind === "score" && <h2 class="alert-section">Coverage</h2>}
+          <ol class="stream alert-stream">
+            {stories.map((s, i) => (
+              <li class="stream-item" data-id={s.cluster.id}>
+                <Story article={s.article} lead={i === 0} eager={i < 2} also={s.also} />
+              </li>
+            ))}
+          </ol>
+          {alert.kind === "news" && stories[0]!.also.length > 0 && (
+            <section class="alert-more" aria-labelledby="alert-more-h">
+              <h2 class="alert-section" id="alert-more-h">
+                All coverage
+              </h2>
+              <ul>
+                {stories[0]!.cluster.articles.map((a) => (
+                  <li>
+                    <a href={a.url} rel="noopener">
+                      {a.title}
+                    </a>
+                    <span class="alerts-meta">
+                      {a.source} · <time datetime={a.publishedAt}>{formatStamp(a.publishedAt, BUILD_TIME)}</time>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </>
+      ) : (
+        <p class="alert-empty">
+          {alert.kind === "score" ? "Stories about this game will appear here as outlets publish them." : "This story is no longer in our list."}{" "}
+          <a href={`/${topic.slug}/`}>Latest {topic.label} news</a>
+        </p>
+      )
+    }
+    <nav class="alert-nav" aria-label="Alerts">
+      {
+        more.length > 0 && (
+          <>
+            <h2 class="alert-section">Recent alerts</h2>
+            <ul>
+              {more.map((a) => (
+                <li>
+                  <a href={alertPath(a)}>{a.title}</a>
+                  <span class="alerts-meta">
+                    <time datetime={a.createdAt}>{formatStamp(a.createdAt, BUILD_TIME)}</time>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </>
+        )
+      }
+      <p><a class="alert-settings" href="/alerts/">Alert settings</a></p>
+    </nav>
+  </article>
+</Base>

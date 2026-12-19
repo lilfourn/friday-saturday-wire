@@ -38,13 +38,9 @@ const addTerm = (term: string) => {
   suggestedTerms.push(term);
 };
 
+// Sections are already one tap away in the filter row, so suggestions are people and opponents only.
 for (const name of rankedEntities) {
   if (suggestedTerms.length >= 6) break;
-  addTerm(name);
-}
-if (!seenTerms.has("westlake")) addTerm("Westlake");
-for (const name of rankedEntities) {
-  if (suggestedTerms.length >= 7) break;
   addTerm(name);
 }
 ---
@@ -53,8 +49,8 @@ for (const name of rankedEntities) {
   <!-- Pagefind builds /pagefind/ after astro build; public/_headers allows its WebAssembly on this page only. -->
   <SearchScript slot="head" />
   <div class="search-head">
-    <p class="prose-kicker">Wire Archive</p>
     <h1>Search</h1>
+    <p class="search-sub">Headlines from the last 60 days.</p>
   </div>
   <search class="search-wrap" id="search" data-state="idle" role="search">
     <div class="search-box">
@@ -71,8 +67,9 @@ for (const name of rankedEntities) {
         spellcheck="false"
         placeholder="Search players, coaches, matchups…"
       />
-      <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>Clear</button>
-      <kbd class="kbd search-kbd" aria-hidden="true">/</kbd>
+      <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
     </div>
 
     <div class="search-filters" role="group" aria-label="Filter by section">
@@ -91,8 +88,8 @@ for (const name of rankedEntities) {
     <div id="search-idle" class="search-idle">
       {
         suggestedTerms.length > 0 && (
-          <div class="search-group">
-            <p class="search-label">Trending searches</p>
+          <>
+            <p class="search-label">In the news</p>
             <div class="search-chips">
               {suggestedTerms.map((term) => (
                 <button type="button" class="search-chip" data-query={term}>
@@ -100,16 +97,9 @@ for (const name of rankedEntities) {
                 </button>
               ))}
             </div>
-          </div>
+          </>
         )
       }
-      <div class="search-group">
-        <p class="search-label">Browse sections</p>
-        <nav class="search-sections" aria-label="Browse sections">
-          <a href="/">All</a>
-          {TOPIC_IDS.map((id) => <a href={`/${TOPICS[id].slug}/`}>{TOPICS[id].label}</a>)}
-        </nav>
-      </div>
     </div>
 
     <div id="search-skel" class="search-skel" aria-hidden="true" hidden>

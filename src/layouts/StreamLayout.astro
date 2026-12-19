@@ -2,10 +2,12 @@
 import NextGame from "../components/NextGame.astro";
 import Stream from "../components/Stream.astro";
 import StoryRings from "../components/StoryRings.astro";
+import Threads from "../components/Threads.astro";
 import Trending from "../components/Trending.astro";
 import { imageSources, preconnectOrigins } from "../lib/images";
 import { storyRings } from "../lib/rings";
 import { type StreamPageData, trending, upcomingGame } from "../lib/streams";
+import { hotThreads } from "../lib/threads/data";
 import Base from "./Base.astro";
 import "../styles/stream.css";
 
@@ -21,7 +23,8 @@ const { page, heading, title, description } = Astro.props;
 const game = upcomingGame(page.key);
 const most = trending(page.key);
 const rings = page.number === 1 ? storyRings(page.key) : undefined;
-const hasRail = Boolean(game || most.length > 0);
+const threads = hotThreads(page.key);
+const hasRail = Boolean(game || most.length > 0 || threads.length > 0);
 const leadImage =
   page.number === 1 && page.items[0]?.article.image ? imageSources(page.items[0].article.image.url, 720) : undefined;
 const preconnects =
@@ -68,6 +71,7 @@ const leadSizes = "(min-width: 1280px) 776px, (min-width: 1024px) 66vw, (min-wid
       <aside class="rail" slot="rail">
         {game && <NextGame {...game} />}
         <Trending items={most} />
+        <Threads items={threads} variant="rail" />
       </aside>
     )
   }
