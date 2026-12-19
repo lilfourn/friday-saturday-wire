@@ -9,6 +9,9 @@ import { matchTopics } from "./topic-match";
 import type { Article, Feed, RawItem, Topic, TopicId } from "./types";
 import { articleId, canonicalizeUrl } from "./url";
 
+/** Current and former UT athletes named in a story. `topics` is empty when deciding whether to keep a people-only story. */
+export type AthleteMatcher = (feed: Feed, title: string, snippet: string | undefined, topics: readonly TopicId[]) => string[];
+
 const DAY_MS = 24 * 60 * 60 * 1000;
 /** Tolerated publisher clock skew. Items dated further ahead are skipped until their time comes. */
 const MAX_FUTURE_MS = 60 * 60 * 1000;
@@ -26,6 +29,7 @@ export function toArticle(
   item: RawItem,
   now: Date,
   topics: Record<TopicId, Topic> = TOPICS,
+  athletes?: AthleteMatcher,
 ): Article | null {
   const publishedAt = item.publishedAt ?? item.updatedAt;
   if (!item.title || !publishedAt) return null;
@@ -34,7 +38,8 @@ export function toArticle(
   if (!url) return null;
   const snippet = makeSnippet(item.snippet);
   const matched = matchTopics(feed, item.title, snippet, topics, url);
-  if (matched.length === 0 && matchTrackedPeople(item.title, snippet, false).length === 0) return null;
+  if (matched.length === 0 && matchTrackedPeople(item.title, snippet, false).length === 0 &&
+    !athletes?.(feed, item.title, snippet, []).length) return null;
 
   const article: Article = {
     id: articleId(url),
@@ -65,6 +70,7 @@ export interface MergeOptions {
   limit?: number;
   topics?: Record<TopicId, Topic>;
   entityIndex?: EntityIndex;
+  athletes?: AthleteMatcher;
 }
 
 function byNewest(a: Article, b: Article): number {
@@ -125,7 +131,8 @@ export function mergeArticles(existing: Article[], incoming: Article[], options:
     const feed = feedsById.get(article.feedId);
     if (!feed || removed.has(article.id) || Date.parse(article.publishedAt) < cutoff) continue;
     const matched = matchTopics(feed, article.title, article.snippet, topics, article.url);
-    if (matched.length === 0 && matchTrackedPeople(article.title, article.snippet, false).length === 0) continue;
+    if (matched.length === 0 && matchTrackedPeople(article.title, article.snippet, false).length === 0 &&
+      !options.athletes?.(feed, article.title, article.snippet, []).length) continue;
 
     const snippet = !feed.headlineOnly && article.snippet ? article.snippet : undefined;
     const image =
@@ -158,6 +165,9 @@ export function mergeArticles(existing: Article[], incoming: Article[], options:
     const people = matchTrackedPeople(article.title, article.snippet, article.topics.length > 0);
     for (let p = 0; p < people.length; p++) if (!entities.includes(people[p]!)) entities.push(people[p]!);
     if (entities.length > 0) article.entities = entities;
+    // Kept apart from `entities`, which drives clustering, ranking, ring captions and search.
+    const athletes = options.athletes?.(feedsById.get(article.feedId)!, article.title, article.snippet, article.topics);
+    if (athletes?.length) article.athletes = athletes;
   }
 
   const clusters = assignClusters(limited);

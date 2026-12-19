@@ -288,6 +288,26 @@ describe("PoliteClient pacing", () => {
     }
   });
 
+  it("drops queued requests once their signal aborts, without sending them or stalling the host", async () => {
+    const server = await startServer({ robots: { status: 404 }, delayMs: 40 });
+    const polite = client({ feedGapMs: 30 });
+    const abort = new AbortController();
+    const get = (path: string, signal?: AbortSignal) =>
+      polite.get(`${server.base}${path}`, "*/*", { purpose: "feed", ...(signal && { signal }) });
+
+    const first = get("/1", abort.signal);
+    const dropped = [get("/2", abort.signal), get("/3", abort.signal)];
+    const other = get("/4");
+    // Abort while the first request is in flight: it completes, and the two behind it never start.
+    while (!server.paths().includes("/1")) await new Promise((resolve) => setTimeout(resolve, 2));
+    abort.abort();
+    expect((await first).status).toBe("ok");
+
+    for (const result of await Promise.allSettled(dropped)) expect(result.status).toBe("rejected");
+    expect((await other).status).toBe("ok");
+    expect(server.paths().filter((path) => path !== "/robots.txt")).toEqual(["/1", "/4"]);
+  });
+
   it("lets different hosts overlap, but never beyond the global concurrency", async () => {
     // Host includes the port, so three servers on 127.0.0.1 are three hosts.
     const shared: InFlight = { now: 0, max: 0 };

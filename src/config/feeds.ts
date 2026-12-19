@@ -211,11 +211,23 @@ const RSS_FEEDS: Feed[] = [
   rss({ id: "pod-westlake-nation", name: "The Westlake Nation Podcast", url: "https://radio.securenetsystems.net/dx/get_podcasts_connect.cfm?stationCallSign=WLATX", homepage: "https://westlakechaps.com/", topics: ["westlake"], needsFilter: true, scope: "team", kind: "podcast", hasImages: true, weight: 0.4, terms: NO_TERMS("Westlake football program's podcast; SecureNet hosting terms silent on feeds") }),
   rss({ id: "pod-texas-hs-football", name: "Texas HS Football Podcast", url: "https://rss.buzzsprout.com/2022857.rss", homepage: "https://texashsfootball.com/", topics: ["westlake"], needsFilter: true, scope: "broad", kind: "podcast", hasImages: false, weight: 0.35, terms: NO_TERMS("Buzzsprout-hosted") }),
   rss({ id: "pod-4th-and-var", name: "4th and Var", url: "https://waterloo-rss.streamguys1.com/4th-and-var/4th-and-var-itunes.xml", homepage: "https://www.1027espnaustin.com/", topics: ["westlake"], needsFilter: true, scope: "broad", kind: "podcast", hasImages: true, weight: 0.4, terms: NO_TERMS("station terms page empty when fetched") }),
-  // People-only NFL feeds (2026-12-18). No topic: an item is kept only when it names a tracked
+  // People-only pro feeds (2026-12-18). No topic: an item is kept only when it names a tracked
   // person (src/config/people.ts), such as a former Longhorn. Same publishers and terms as their
   // college feeds above. Listed last so a topical copy of the same URL always wins the merge.
-  rss({ id: "cbssports-nfl", name: "CBS Sports", url: "https://www.cbssports.com/rss/headlines/nfl/", homepage: "https://www.cbssports.com/nfl/", topics: [], peopleOnly: true, needsFilter: true, scope: "broad", kind: "article", hasImages: true, weight: 0.6, terms: CBS }),
-  rss({ id: "yahoo-nfl", name: "Yahoo Sports", url: "https://sports.yahoo.com/nfl/rss/", homepage: "https://sports.yahoo.com/nfl/", topics: [], peopleOnly: true, needsFilter: true, scope: "broad", kind: "article", hasImages: true, weight: 0.55, terms: YAHOO, itemSource: true }),
+  ...["nfl", "nba", "mlb", "golf"].map((sport) =>
+    rss({
+      id: `cbssports-${sport}`, name: "CBS Sports", url: `https://www.cbssports.com/rss/headlines/${sport}/`,
+      homepage: `https://www.cbssports.com/${sport}/`, topics: [], peopleOnly: true, needsFilter: true,
+      scope: "broad", kind: "article", hasImages: true, weight: 0.6, terms: CBS,
+    }),
+  ),
+  ...["nfl", "nba", "wnba", "mlb", "golf", "tennis", "soccer"].map((sport) =>
+    rss({
+      id: `yahoo-${sport}`, name: "Yahoo Sports", url: `https://sports.yahoo.com/${sport}/rss/`,
+      homepage: `https://sports.yahoo.com/${sport}/`, topics: [], peopleOnly: true, needsFilter: true,
+      scope: "broad", kind: "article", hasImages: true, weight: 0.55, terms: YAHOO, itemSource: true,
+    }),
+  ),
 ];
 
 /** Ranking weight for crawled sources, by id; others get the default. */

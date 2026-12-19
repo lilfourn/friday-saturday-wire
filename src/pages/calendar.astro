@@ -1,0 +1,172 @@
+---
+import Base from "../layouts/Base.astro";
+import raw from "../../data/calendar.json";
+import { alumniNames, centralDate, upcoming, type CalendarData } from "../lib/calendar";
+import { TEXAS_TEAM } from "../lib/entity-data";
+import { ALL_ARTICLES } from "../lib/data";
+import { formatClock, formatStamp } from "../lib/dates";
+import { BUILD_TIME } from "../lib/streams";
+
+// The JSON import widens `tour` to string, so it needs a cast once a tour event is stored.
+const data = raw as CalendarData;
+const events = upcoming(data, BUILD_TIME);
+const today = centralDate(BUILD_TIME);
+const rosters = { ...data.rosters, Football: TEXAS_TEAM.players.map((p) => p.name) };
+const days = Map.groupBy(events, (event) => event.date < today ? today : event.date);
+const range = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+const months = [...new Set(events.flatMap((event) => [event.date, event.endDate ?? event.date])
+  .map((date) => date.slice(0, 7)).filter((month) => month >= today.slice(0, 7)))].sort();
+const sports = [...new Set(events.map((event) => event.sport))].sort();
+const dateLabel = new Intl.DateTimeFormat("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
+const monthLabel = new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+const current = Object.values(rosters).flat();
+const alumni = alumniNames(data, current);
+const athletes = [...new Set([...current, ...events.flatMap((event) => event.athletes ?? [])])].sort();
+const stories = ALL_ARTICLES.map((story) => ({
+  story,
+  names: [...new Set([...(story.entities ?? []), ...(story.athletes ?? [])])].filter((name) => alumni.has(name)),
+})).filter(({ names }) => names.length);
+---
+<Base title="Longhorns calendar" description="Texas team schedules, pro games, golf and tennis tournaments and the latest alumni news.">
+  <div class="calendar">
+    <h1>Longhorns calendar</h1>
+    <nav aria-label="Calendar views">
+      <a href="#schedule">Schedule</a>
+      <a href="#news">Alumni news</a>
+    </nav>
+    <section id="news" aria-label="Alumni news">
+      {!stories.length && <p>No recent alumni stories.</p>}
+      {stories.map(({ story, names }) => (
+        <article>
+          <small>{names.join(" · ")}</small>
+          <h3><a href={story.url}>{story.title}</a></h3>
+          <p>{story.source} · <time datetime={story.publishedAt}>{formatStamp(story.publishedAt, BUILD_TIME)}</time></p>
+        </article>
+      ))}
+    </section>
+    <section id="schedule" aria-label="Schedule">
+      <p>Times are Central. Team games follow rosters. Tournament dates cover the full event, and entries can change.</p>
+      <form hidden>
+        <input type="search" list="athletes" placeholder="Find an athlete or team" aria-label="Find an athlete or team" />
+        <datalist id="athletes">{athletes.map((name) => <option value={name} />)}</datalist>
+        <select aria-label="Sport or league">
+          <option value="">All sports</option>
+          <option value="college">Texas teams</option>
+          <option value="pro">In the pros</option>
+          <option value="tournaments">Tournaments</option>
+          {sports.map((sport) => <option>{sport}</option>)}
+        </select>
+        <select aria-label="Month">
+          <option value="">All months</option>
+          {months.map((month) => <option value={month}>{monthLabel.format(new Date(month + "-01"))}</option>)}
+        </select>
+      </form>
+      <p role="status" hidden={events.length > 0}>No scheduled events match. Try another athlete, sport or month.</p>
+      <div id="days" data-rosters={JSON.stringify(rosters)}>
+        {[...days].map(([date, items]) => (
+          <section data-date={date}>
+            <h2>{date === today && <b>Today · </b>}<time datetime={date}>{dateLabel.format(new Date(date))}</time></h2>
+            {items.map((event) => (
+              <article data-sport={event.sport} data-end={event.endDate} data-level={event.athletes ? "pro" : "college"}>
+                <time datetime={event.start ?? event.date}>
+                  {event.endDate ? range.formatRange(new Date(event.date), new Date(event.endDate))
+                    : event.start ? formatClock(new Date(event.start)) : "TBA"}
+                </time>
+                <div>
+                  <small>{event.tour ? event.tour + " · " : ""}{event.sport}</small>
+                  <h3>{event.fieldUrl ? <a href={event.fieldUrl}>{event.title}</a> : event.title}</h3>
+                  {event.athletes && <p class="names">{event.athletes.map((name) => event.qualifying?.includes(name) ? name + " (qualifying)" : name).join(" · ")}</p>}
+                  {(event.venue || event.tv) && <p>{[event.venue, event.tv].filter(Boolean).join(" · ")}</p>}
+                </div>
+              </article>
+            ))}
+          </section>
+        ))}
+      </div>
+      <button hidden type="button">More dates</button>
+      <p class="sources">Schedules from <a href="https://texaslonghorns.com/calendar">Texas Athletics</a>,
+        <a href="https://nflverse.nflverse.com/">nflverse</a>, <a href="https://fixturedownload.com/">Fixture Download</a> and <a href="https://www.mlb.com/schedule">MLB</a>.
+        Tournament fields from <a href="https://www.pgatour.com/schedule">PGA TOUR</a>,
+        <a href="https://www.lpga.com/tournaments">LPGA</a>, <a href="https://www.tennis.com/tournaments">Tennis.com (ATP)</a> and
+        <a href="https://www.wtatennis.com/tournaments">WTA</a>. Pro roster data from <a href="https://sleeper.com/">Sleeper</a> and MLB.</p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("#schedule form")!;
+  const input = form.querySelector("input")!;
+  const [sport, month] = form.querySelectorAll("select");
+  const list = document.querySelector<HTMLElement>("#days")!;
+  const rosters: Record<string, string[]> = JSON.parse(list.dataset.rosters!);
+  const more = document.querySelector<HTMLButtonElement>("#schedule button")!;
+  const empty = document.querySelector<HTMLElement>("#schedule [role=status]")!;
+  const normalize = (text: string) => text.toLowerCase().normalize("NFD").replace(/[\p{M}’'.]/gu, "");
+  const names = new Map(Object.entries(rosters).map(([key, players]) => [key, normalize(players.join("|"))]));
+  const days = Array.from(list.querySelectorAll("section"), (day) => ({
+    day,
+    rows: Array.from(day.querySelectorAll("article"), (row) => ({ row, text: normalize(row.textContent!) })),
+  }));
+  let limit = 14;
+  function filter() {
+    const query = normalize(input.value.trim());
+    const chosen = sport!.value;
+    let count = 0;
+    for (const { day, rows } of days) {
+      let found = false;
+      const inMonth = day.dataset.date!.startsWith(month!.value);
+      for (const { row, text } of rows) {
+        const key = row.dataset.sport!;
+        const typeMatches = chosen === "tournaments" ? !!row.dataset.end :
+          !chosen || chosen === key || chosen === row.dataset.level;
+        row.hidden = !typeMatches || !(inMonth || row.dataset.end?.startsWith(month!.value)) ||
+          !(text.includes(query) || names.get(key)?.includes(query));
+        if (!row.hidden) found = true;
+      }
+      day.hidden = !found || ++count > limit;
+    }
+    more.hidden = count <= limit;
+    empty.hidden = count > 0;
+  }
+  form.hidden = false;
+  form.addEventListener("submit", (event) => event.preventDefault());
+  form.addEventListener("input", () => { limit = 14; filter(); });
+  more.addEventListener("click", () => { limit += 14; filter(); });
+  filter();
+</script>
+
+<style>
+  .calendar { padding: 16px var(--pad); }
+  h1 { font: bold clamp(30px, 7vw, 44px)/1.08 var(--serif); letter-spacing: -.03em; }
+  nav { display: flex; gap: 24px; border-bottom: 1px solid var(--rule-2); margin-bottom: 16px; }
+  nav a { padding: 16px 0 10px; font-weight: 650; color: var(--muted); }
+  .calendar:not(:has(#news:target)) [href="#schedule"], .calendar:has(#news:target) [href="#news"] {
+    color: var(--ink); box-shadow: inset 0 -3px var(--brand);
+  }
+  #news:not(:target), #news:target + #schedule, [hidden] { display: none; }
+  #news, #schedule { scroll-margin-top: 115px; }
+  p { font-size: 14px; color: var(--muted); }
+  form { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 16px 0 22px; }
+  input, select, button { min-width: 0; border: 1px solid var(--rule-2); background: var(--bg); color: var(--ink);
+    padding: 10px; border-radius: 6px; font: 16px var(--sans); }
+  input { grid-column: 1 / -1; }
+  button { width: 100%; margin: 20px 0; cursor: pointer; font-weight: 600; }
+  h2 { font: 700 17px var(--sans); padding: 10px 0; border-top: 2px solid var(--strong); border-bottom: 1px solid var(--rule); }
+  article { padding: 15px 0; }
+  article + article { border-top: 1px solid var(--rule); }
+  #days article:not([hidden]) { display: grid; grid-template-columns: 84px 1fr; gap: 6px; }
+  article time { font-variant-numeric: tabular-nums; font-size: 14px; }
+  article > time { font-weight: 600; }
+  small, b { color: var(--brand); }
+  small { display: block; font: 700 12px/1.6 var(--sans); text-transform: uppercase; letter-spacing: .055em; }
+  h3 { font: bold 21px/1.15 var(--serif); margin: 3px 0; }
+  .names { color: var(--ink-2); margin: 6px 0 2px; }
+  .sources { margin-top: 18px; }
+  #days h3 a, .sources a, h3 a:hover { text-decoration: underline; }
+  @media (min-width: 640px) {
+    form { grid-template-columns: 1.4fr 1fr 1fr; }
+    input { grid-column: auto; }
+    #days article:not([hidden]) { grid-template-columns: 110px 1fr; }
+    h3 { font-size: 24px; }
+  }
+</style>

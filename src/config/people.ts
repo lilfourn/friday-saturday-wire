@@ -52,6 +52,17 @@ export const TRACKED_PEOPLE: readonly TrackedPerson[] = [
   { name: "Colt McCoy", role: "Former Texas QB", group: "texas-legend", topic: "texas-football" },
   { name: "Earl Campbell", role: "Texas Heisman winner, 1977", group: "texas-legend", topic: "texas-football", notWhen: ["Earl Campbell Tyler Rose Award", "Earl Campbell Award"] },
   { name: "Ricky Williams", role: "Texas Heisman winner, 1998", group: "texas-legend", topic: "texas-football", ambiguous: true },
+  ...[
+    ["Scottie Scheffler", "golf"], ["Jordan Spieth", "golf"], ["Ben Crenshaw", "golf"], ["Tom Kite", "golf"],
+    ["Roger Clemens", "baseball"], ["Huston Street", "baseball"], ["Cat Osterman", "softball"],
+    ["Clarissa Davis", "basketball"], ["LaMarcus Aldridge", "basketball"],
+    ["Sanya Richards-Ross", "track"], ["Ryan Crouser", "shot put"], ["Tara Davis-Woodhall", "long jump"],
+    ["Townley Haas", "swimming"], ["Carson Foster", "swimming"],
+    ["Lulu Sun", "tennis"], ["Peyton Stearns", "tennis"], ["Julia Grosso", "soccer"],
+    ["Trinity Byars", "soccer"], ["Madisen Skinner", "volleyball"], ["Logan Eggleston", "volleyball"],
+  ].map(([name, sport]): TrackedPerson => ({
+    name: name!, role: `Former Texas ${sport} athlete`, group: "texas-legend", topic: "texas-athletics",
+  })),
   { name: "Kevin Durant", role: "Former Texas basketball star", group: "texas-legend", topic: "texas-athletics" },
   { name: "Justin Tucker", role: "Former Texas kicker", group: "texas-legend", topic: "texas-football" },
   { name: "Sam Ehlinger", role: "Former Texas QB", group: "texas-legend", topic: "texas-football" },
