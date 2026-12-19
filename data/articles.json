@@ -1,5 +1,26 @@
 [
   {
+    "id": "f2dc3013e7e38fb9",
+    "title": "Boise State vs. Texas NIL money breakdown: How underdog Broncos compare to $50M Longhorns roster",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/boise-state-texas-nil-money-broncos-longhorns-roster/cc4b46d9881c8739a636f472",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-19T08:50:01.000Z",
+    "snippet": "The 2026 College Football Playoff first-round matchup will feature one of the highest NIL spenders facing one of the lowest.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/Split%20%287%29.png?itok=YOCWnweZ"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "f2dc3013e7e38fb9"
+  },
+  {
     "id": "3fe365632fb38fe3",
     "title": "Texas Faces Boise State in CFP Opening Round",
     "url": "https://www.audacy.com/talk1370/sports/local/texas-faces-boise-state-in-cfp-opening-round",
@@ -15418,23 +15439,5 @@
     ],
     "feedId": "athletic-texas-football",
     "clusterId": "a0b47fcb3e62b679"
-  },
-  {
-    "id": "6feca0eef1899e68",
-    "title": "College Football Playoff odds: Why Alabama is still favored to get in, but Texas isn't",
-    "url": "https://www.nytimes.com/athletic/7705316/2026/10/20/college-football-playoff-odds-alabama-texas-byu-ole-miss/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-20T09:00:59.000Z",
-    "snippet": "After several top teams went down in Week 7, the race to make the College Football Playoff looks different.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/19164051/GettyImages-2300207819-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "clusterId": "6feca0eef1899e68"
   }
 ]
