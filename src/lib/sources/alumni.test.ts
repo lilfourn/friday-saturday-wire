@@ -82,4 +82,6 @@ it("keeps new alumni searchable when the schedule fails without losing stored ga
     .map((key) => [key, now.getTime()]));
   await refreshCalendar({ get } as unknown as PoliteClient, data, cache, now, vi.fn());
   expect(data.pros.NBA).toEqual({ names: ["Dillon Mitchell"], events });
+  // The directory arrived, so an unpublished schedule waits a day instead of downloading it again.
+  expect(cache.NBA).toBe(now.getTime());
 });
