@@ -797,13 +797,14 @@
     "summary": null
   },
   "548b388e5864139e": {
-    "createdAt": "2026-12-18T23:40:37.889Z",
-    "inputHash": "57d5e3b2934a370e",
+    "createdAt": "2026-12-19T06:20:12.769Z",
+    "inputHash": "c8264a2e84f0ee19",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "CBS Sports"
+      "CBS Sports",
+      "FOX 4 Dallas-Fort Worth"
     ],
-    "summary": "A Texas court rejected the NCAA's appeal in Thomas Castellanos' College Football Playoff eligibility case. The ruling shut down the NCAA's latest effort to deny the Texas Tech quarterback his CFP eligibility."
+    "summary": "A Texas appeals court denied the NCAA's emergency motion to block Texas Tech quarterback Thomas Castellanos from playing in the team's College Football Playoff."
   },
   "5669ea9725da9fea": {
     "createdAt": "2026-12-18T17:47:21.824Z",
