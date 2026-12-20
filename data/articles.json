@@ -1,5 +1,120 @@
 [
   {
+    "id": "bf84166966407f0a",
+    "title": "Steve Sarkisian Speaks After Boise State Win | Texas Postgame Press Conference",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/a23c5b47-61b9-4597-8ed2-1912220a4ed0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=a23c5b47-61b9-4597-8ed2-1912220a4ed0&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T04:06:00.000Z",
+    "snippet": "Steve Sarkisian speaks to media after beating Boise State in First Round of CFP.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/1323a36a-b96c-4f0b-9eb4-64a4392c0b25/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Steve Sarkisian",
+      "Boise State"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "13ee50bfe7974dad",
+    "title": "ROSE BOWL BOUND | Texas Rolls Boise State 44-18 in the CFP | 3rd & Longhorn Postgame LIVE from DKR",
+    "url": "https://www.buzzsprout.com/2270061/episodes/20301047-rose-bowl-bound-texas-rolls-boise-state-44-18-in-the-cfp-3rd-longhorn-postgame-live-from-dkr.mp3",
+    "source": "3rd & Longhorn",
+    "sourceHomepage": "https://www.buzzsprout.com/2270061",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T04:00:00.000Z",
+    "snippet": "The Longhorns are headed to Pasadena.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-3rd-and-longhorn",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "13ee50bfe7974dad"
+  },
+  {
+    "id": "75f90036fea625f6",
+    "title": "TEXAS-Boise State Postgame LIVE",
+    "url": "https://bleav.com/shows/texas-at-the-voice-of-college-football/episodes/texas-boise-state-postgame-live/",
+    "source": "Texas at The Voice of College Football",
+    "sourceHomepage": "https://bleav.com/shows/texas-at-the-voice-of-college-football/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T03:55:00.000Z",
+    "snippet": "TexasVOCFB Postgame LIVE – Texas 44, Boise State 18 (CFP First Round) Hosts: Matthew Miller & Thomas Bresee Date: December 19, 2026 Final: Texas 44, Boise…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-voice-of-cfb-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "32f4223f7988c689",
+    "title": "Texas didn’t bury the Group of 6. College football has been doing that for years",
+    "url": "https://www.nytimes.com/athletic/7875973/2026/12/19/boise-state-group-of-6-texas-college-football-playoff/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:48:30.000Z",
+    "snippet": "It was impossible to watch a blue blood batter the boys from the blue turf and not acknowledge the obvious chasm between the two programs.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19223056/2026-12-19T222332Z_1712451645_MT1USATODAY30629211_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "clusterId": "32f4223f7988c689"
+  },
+  {
+    "id": "b2d6eb21c24514d5",
+    "title": "Texas-Boise State Pregame Show w/ Bucky & BK - LIVE from Tapville Social - 12/19/26",
+    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/78b8f60c-fd63-46dc-8702-a3293ccb4420/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=78b8f60c-fd63-46dc-8702-a3293ccb4420&feed=geZ_6X0f",
+    "source": "Bucky & BK",
+    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T03:43:11.000Z",
+    "snippet": "The College Football Playoff is here!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-bucky-and-bk",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "b2d6eb21c24514d5"
+  },
+  {
+    "id": "c3b0e1ee0e52b2b5",
+    "title": "No. 3 Women’s Basketball opens Players Era Showcase with 84-80 win over No. 16 Duke",
+    "url": "https://texaslonghorns.com/news/2026/12/19/womens-basketball-no-3-womens-basketball-opens-players-era-showcase-with-84-80-win-over-no-16-duke",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:37:00.000Z",
+    "snippet": "Madison Booker leads Texas with 37 points in the victory.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/19/AOL01979.jpeg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "athletes": [
+      "Madison Booker"
+    ],
+    "clusterId": "dde209c0871abae3"
+  },
+  {
     "id": "bc3511fbc516b7cc",
     "title": "Winners and Losers From Texas' Win Over Boise State",
     "url": "https://www.si.com/college/texas/football/winners-and-losers-from-texas-win-over-boise-state",
@@ -19,6 +134,113 @@
       "Boise State"
     ],
     "clusterId": "33595399ee4ca2e4"
+  },
+  {
+    "id": "27a00d79fe0a36a3",
+    "title": "Winners and Losers from Seahawks vs. Eagles: Byron Murphy II is gonna get paid",
+    "url": "https://sports.yahoo.com/nfl/articles/winners-losers-seahawks-vs-eagles-032808290.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:28:08.000Z",
+    "snippet": "It was a tougher day than expected for the Seahawks, but they still got the job done.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/e86afd06882a65efb6ace581437885bf.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Byron Murphy II"
+    ],
+    "athletes": [
+      "Byron Murphy II"
+    ],
+    "clusterId": "27a00d79fe0a36a3"
+  },
+  {
+    "id": "c8afbfbdcd407954",
+    "title": "Steve Sarkisian Breaks Silence on Arch Manning's Health Concern After CFP Win",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-breaks-silence-arch-031231211.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:12:31.000Z",
+    "snippet": "Georgia had already dealt Texas a crushing blow in the SEC Championship Game, but the damage extended beyond the scoreboard.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/80695e71daa6e2ae38f71129e83691b0.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning",
+      "Georgia"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "c8afbfbdcd407954"
+  },
+  {
+    "id": "e74222236f83c43b",
+    "title": "Did Texas Find Their CFP Formula? | From the Field",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/e7764971-0ddb-426d-9882-9da40f225e25/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=e7764971-0ddb-426d-9882-9da40f225e25&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T03:10:16.000Z",
+    "snippet": "Texas is Rose Bowl bound after defeating Boise State 44–18 in the opening round of the College Football Playoff.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "e74222236f83c43b"
+  },
+  {
+    "id": "87ed6b9886c3c920",
+    "title": "Steve Sarkisian POSTGAME PRESS CONFERENCE | Texas def. Boise State, 44-18",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/d611cba6-3574-42f8-9c42-531d5101768f/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=d611cba6-3574-42f8-9c42-531d5101768f&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T03:09:16.000Z",
+    "snippet": "Steve Sarkisian POSTGAME PRESS CONFERENCE | Texas def.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Steve Sarkisian",
+      "Boise State"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "d5955069ada2f7d2",
+    "title": "Ryan Wingo joins elite company with 3-TD performance vs. Boise State",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/ryan-wingo-joins-elite-company-with-3-td-performance-vs-boise-state/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:02:09.000Z",
+    "snippet": "Ryan Wingo was on fire for Texas, joining a short list of players who have caught 3 touchdowns in a College Football Playoff game.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Ryan Wingo",
+      "Boise State"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "d5955069ada2f7d2"
   },
   {
     "id": "9d4b3161c2b66892",
@@ -139,6 +361,44 @@
     "clusterId": "c08cb0a4115f900d"
   },
   {
+    "id": "54194553b1d6eb58",
+    "title": "LIVE POSTGAME: Cooper & Manning Lead Texas to Rose Bowl, def. Boise State 44-18 | Steve Sarkisian",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/f37364a3-6f2e-41b4-b063-40087eb703c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=f37364a3-6f2e-41b4-b063-40087eb703c0&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T01:58:21.000Z",
+    "snippet": "OTF Postgame is LIVE reacting to Texas vs. Boise State in the College Football Playoff!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Arch Manning",
+      "Boise State",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "550afead621bcaf2",
+    "title": "[LIVE] Texas vs Boise State | College Football 2026 | LIVE 4K NCAAF | Watch With Us!",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/a5e413ff-8a5f-46c7-87e3-efa7dfd79980/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=a5e413ff-8a5f-46c7-87e3-efa7dfd79980&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T01:57:24.000Z",
+    "snippet": "Watch With Us is LIVE reacting to #5 Texas taking on #12 Boise State in the College Football Playoffs!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "550afead621bcaf2"
+  },
+  {
     "id": "9f4683dfa78f2423",
     "title": "Texas football’s Steve Sarkisian makes ‘sloppy’ claim despite crushing Boise State",
     "url": "https://sports.yahoo.com/college-football/articles/texas-football-steve-sarkisian-makes-015229284.html",
@@ -165,6 +425,27 @@
     "clusterId": "290480d73651afdb"
   },
   {
+    "id": "c4cfc532d189418c",
+    "title": "POSTGAME: Texas Rolls Past Boise State 44-18 in Playoff Opener",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/22863b90-35cd-4608-b571-08876b6a1cc9/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=22863b90-35cd-4608-b571-08876b6a1cc9&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T01:50:48.000Z",
+    "snippet": "Let's talk about the Texas vs. Boise State game.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/e3574980-47ae-471f-aedf-ed96f20cbbe8/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33595399ee4ca2e4"
+  },
+  {
     "id": "1def633253971478",
     "title": "Three Boise State players most to blame for brutal CFP loss to Texas",
     "url": "https://sports.yahoo.com/college-football/articles/three-boise-state-players-most-014905190.html",
@@ -183,7 +464,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "3999faecadcbf4d7",
@@ -202,7 +483,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "14853e1790c70cae",
@@ -267,7 +548,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "710de55ace487c07"
   },
   {
     "id": "dcd122343ec1e801",
@@ -513,7 +794,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "87bd11a8ffa870c1"
   },
   {
     "id": "70477243e32cbe75",
@@ -537,7 +818,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -561,7 +842,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "1ff8e58d8f1dea25",
@@ -759,7 +1040,7 @@
     "publishedAt": "2026-12-20T00:24:35.000Z",
     "snippet": "While the College Football Playoff has made a point of featuring lesser-known schools, it hasn't yet resulted in competitive games.",
     "image": {
-      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/2026-12-19T224121Z_1601898326_MT1USATODAY30629188_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS.JPG?itok=wXYtdzWk"
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/2026-12-19T224121Z_1601898326_MT1USATODAY30629188_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS.JPG?itok=wXYtdzWk"
     },
     "topics": [
       "texas-football"
@@ -792,7 +1073,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -967,7 +1248,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "74dd451f2304489b",
@@ -988,7 +1269,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "d9f40a9cc0280d0a",
@@ -1354,7 +1635,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "38de5f893d2a67f0",
@@ -1509,28 +1790,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
-  },
-  {
-    "id": "be39d10cc1f0d43f",
-    "title": "No. 5 Texas vs. Boise State live updates: Broncos drop would-be TD, miss FG on opening drive",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:08:28.000Z",
-    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "be39d10cc1f0d43f"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "e3e9bf1071645a1f",
@@ -1685,7 +1945,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "1b53913c506b963d"
   },
   {
     "id": "a9b83e37add4815d",
@@ -1706,7 +1966,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "c3c606c5c7cdcd7f",
@@ -1772,7 +2032,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "a47eec36be246865",
@@ -1815,7 +2075,28 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "33595399ee4ca2e4"
+  },
+  {
+    "id": "be39d10cc1f0d43f",
+    "title": "No. 5 Texas vs. Boise State live updates: Horns host the Broncos in the CFP",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T19:08:13.000Z",
+    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "7af66cb9929173e1",
@@ -1925,7 +2206,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "f5a0b0f7622eed6b",
@@ -1946,7 +2227,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "f5a0b0f7622eed6b"
   },
   {
     "id": "5d19509b8531dbbf",
@@ -2062,7 +2343,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "024033dd02ed094f"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -2274,7 +2555,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "57327bb448560072",
@@ -2295,7 +2576,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "09c876e621278eef",
@@ -2338,7 +2619,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -2427,7 +2708,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "ccb2a25c0d81568f",
@@ -2680,7 +2961,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "3a9d8889cd08496f",
@@ -3033,7 +3314,7 @@
       "Arch Manning",
       "Colin Simmons"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "1b53913c506b963d"
   },
   {
     "id": "9e68a8e5a0cf0fd2",
@@ -3098,7 +3379,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "b71f6b2718460c1e"
   },
   {
     "id": "76b77137ceef4001",
@@ -3268,7 +3549,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "b71f6b2718460c1e"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -3441,7 +3722,7 @@
       "Boise State",
       "Will Muschamp"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "accf8cf9266247da"
   },
   {
     "id": "4db216b695e4c5ff",
@@ -3462,7 +3743,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "23e19e1fd2cddfe0"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -3550,7 +3831,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "9278ffbddbde03b9"
   },
   {
     "id": "9266b3b1b837d805",
@@ -3892,7 +4173,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "c179b4af0fde5326",
@@ -4073,7 +4354,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bc3ab08a7e70b1ba"
+    "clusterId": "b71f6b2718460c1e"
   },
   {
     "id": "ebae53a86aef0ea3",
@@ -4155,7 +4436,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "0c1e612e4fbb9896",
@@ -4289,7 +4570,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "0e0981df5d20d031"
   },
   {
     "id": "69d47c3898f1b812",
@@ -4480,7 +4761,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "255b219495bc4b6b"
   },
   {
     "id": "fc0307cdfaffae0f",
@@ -5284,7 +5565,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bc3ab08a7e70b1ba"
+    "clusterId": "b71f6b2718460c1e"
   },
   {
     "id": "3260f4d5933239dd",
@@ -6777,7 +7058,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2e9a40e9b01c43a0"
+    "clusterId": "23e19e1fd2cddfe0"
   },
   {
     "id": "2ff284bce59d52ff",
@@ -16580,6 +16861,22 @@
     "clusterId": "b1cb9daa1c3257f3"
   },
   {
+    "id": "188d38f636a538bb",
+    "title": "Texas Crushes Arkansas 45-3: Arch's Best Game & Sark Peaking in November | 3rd & Longhorn",
+    "url": "https://www.buzzsprout.com/2270061/episodes/20169868-texas-crushes-arkansas-45-3-arch-s-best-game-sark-peaking-in-november-3rd-longhorn.mp3",
+    "source": "3rd & Longhorn",
+    "sourceHomepage": "https://www.buzzsprout.com/2270061",
+    "kind": "podcast",
+    "publishedAt": "2026-11-23T23:00:00.000Z",
+    "snippet": "From the opening drive to the fourth-quarter backups, Texas dominated Arkansas 45-3.",
+    "topics": [],
+    "feedId": "pod-3rd-and-longhorn",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "188d38f636a538bb"
+  },
+  {
     "id": "fe41d63bb481ef86",
     "title": "Sark previews Texas A&M | SEC title game outlook | Horns247 Podcast",
     "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592199/8592199_2026-08-13-215339.192.mp3?rssID=6016",
@@ -18757,5 +19054,21 @@
       "Colin Simmons"
     ],
     "clusterId": "cd3091131b3a0c39"
+  },
+  {
+    "id": "f7d7e647fd91141e",
+    "title": "The End Of The Sark ERA!!??/ Texas Longhorns LIVE 124",
+    "url": "https://bleav.com/shows/texas-at-the-voice-of-college-football/episodes/the-end-of-the-sark-era-texas-longhorns-live-124/",
+    "source": "Texas at The Voice of College Football",
+    "sourceHomepage": "https://bleav.com/shows/texas-at-the-voice-of-college-football/",
+    "kind": "podcast",
+    "publishedAt": "2026-10-21T07:28:00.000Z",
+    "snippet": "Texas Longhorns LIVE 124 — “The End Of The Sark ERA!!??”",
+    "topics": [],
+    "feedId": "pod-voice-of-cfb-texas",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "f7d7e647fd91141e"
   }
 ]

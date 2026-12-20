@@ -467,15 +467,14 @@
     "summary": null
   },
   "23e19e1fd2cddfe0": {
-    "createdAt": "2026-12-19T15:36:24.992Z",
-    "inputHash": "0bad59ef8e469c4d",
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "68670ae6513de898",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
-      "The Craig Way Show",
       "Inside Texas Football"
     ],
-    "summary": "Boise State visits Texas at DKR this Saturday, with the Broncos nearly a three-touchdown underdog for the game."
+    "summary": "Boise State is nearly a three-touchdown underdog when it faces Texas this Saturday."
   },
   "24271f0908c662fb": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -531,6 +530,15 @@
       "The Daily Texan"
     ],
     "summary": "Texas finished 10-3 and will host No. 12 Boise State on Saturday after the College Football Playoff selection committee placed the Longhorns fifth, giving them no first-round bye. A 34-17 loss to Georgia left Texas with three losses. The Longhorns would play Wake Forest in a potential Rose Bowl quarterfinal."
+  },
+  "27a00d79fe0a36a3": {
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "73fde1aaadd86edd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Seattle overcame an eight-point deficit to beat the Philadelphia Eagles 25-17 on the road, improving to 9-5. Byron Murphy II recorded two sacks and has nine this season. Sam Darnold went 21-of-28 for 221 yards and two touchdowns in his first game-winning drive of the season."
   },
   "2883381c44a56bd4": {
     "createdAt": "2026-12-19T20:04:45.300Z",
@@ -637,16 +645,16 @@
     "summary": null
   },
   "2f0db707aa6c0a58": {
-    "createdAt": "2026-12-19T21:37:39.542Z",
-    "inputHash": "dee501fcfcb6ea5c",
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "42b9dd9714312419",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
-      "Action Network",
-      "Longhorns On SI",
-      "CBS Sports"
+      "SEC Country",
+      "The Morning Kick-Off",
+      "Horns247 Podcast"
     ],
-    "summary": "Texas hosts Boise State in the first round of the College Football Playoff on Saturday, December 19. The Longhorns are heavily favored over their Group of Six opponent and are looking for their second trip to the CFP quarterfinals in three years."
+    "summary": null
   },
   "2f40b03440e73240": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -678,6 +686,15 @@
       "Inside Texas"
     ],
     "summary": "ESPN's College GameDay picked Texas, Tennessee and Miami to win their College Football Playoff first-round games Saturday. Texas hosts Boise State, Tennessee hosts Iowa and Miami hosts Texas Tech. BYU beat Indiana 31-21 Friday and will face Georgia in the Peach Bowl on New Year's Day."
+  },
+  "32f4223f7988c689": {
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "1fbb5afb7d0e4b42",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
+    ],
+    "summary": null
   },
   "33595399ee4ca2e4": {
     "createdAt": "2026-12-20T03:38:09.502Z",
@@ -1429,6 +1446,15 @@
     ],
     "summary": null
   },
+  "710de55ace487c07": {
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "b11813d2d0309548",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "FOX 7 Austin"
+    ],
+    "summary": "Texas beat Boise State 44-18 Saturday and advanced in the College Football Playoff. The victory puts the University of Texas one step closer to a national championship."
+  },
   "71994bc829a9a5aa": {
     "createdAt": "2026-12-18T22:36:47.252Z",
     "inputHash": "c27970885ae3a428",
@@ -1627,6 +1653,15 @@
       "CBS Sports"
     ],
     "summary": null
+  },
+  "87bd11a8ffa870c1": {
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "8edc3570ca546bd7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas rolled past Boise State 44-18 in Austin in a playoff game. The Longhorns established a running game with Derrek Cooper and helped Arch Manning find open receivers. Boise State also dealt with bad injury luck in the loss."
   },
   "8c8bf9ff9085b9ce": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1980,6 +2015,17 @@
     ],
     "summary": "Rasheem Biles and Colin Simmons earned unanimous All-American honors, becoming the 26th and 27th players in Texas history, while Jelani McDonald earned consensus recognition."
   },
+  "a4fb55460d323e50": {
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "00ce25844e5e75aa",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "On3",
+      "Saturday Down South"
+    ],
+    "summary": "Texas beat Boise State 44-18 Saturday in the first round of the College Football Playoff. Freshman running back Derrek Cooper rushed for 143 yards and a touchdown on 20 carries, both career highs, including a 49-yard run that was Texas' longest of the season. It was the second 100-yard performance by a freshman in a CFP game, breaking Dalvin Cook's record from 2014."
+  },
   "a4fb9839c8ba8912": {
     "createdAt": "2026-12-19T20:09:44.527Z",
     "inputHash": "8defdbda347eff15",
@@ -2212,6 +2258,15 @@
     ],
     "summary": null
   },
+  "c8afbfbdcd407954": {
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "90a33c312b7d7407",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Steve Sarkisian said Arch Manning took only mental reps during the first week after Texas' 34-17 loss to Georgia in the SEC Championship Game. Manning missed no practice reps that week before completing 22 of 31 passes for 248 yards and three touchdowns in Texas' 44-18 win over Boise State on December 19."
+  },
   "ca71020d88a99937": {
     "createdAt": "2026-12-19T12:13:38.574Z",
     "inputHash": "aea54dc3646d031b",
@@ -2293,6 +2348,15 @@
       "TexasLonghorns.com"
     ],
     "summary": "Texas beat Memphis 88-76 on Wednesday night in men's basketball. Vokietaitis recorded his seventh double-double of the season, with 27 points and 13 rebounds."
+  },
+  "d5955069ada2f7d2": {
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "54c0d18e51b35002",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Ryan Wingo caught three touchdown passes as No. 5 seed Texas beat No. 12 seed Boise State 44-18 Saturday and advanced to the College Football Playoff quarterfinals. He finished with seven catches for 105 yards, including a three-yard touchdown from Arch Manning. Wingo joined DeVonta Smith and Justin Jefferson as the only players with three receiving touchdowns in a Playoff game."
   },
   "d615ec14baa65dd2": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2394,13 +2458,13 @@
     "summary": "Texas dropped from the No. 3 playoff seed to No. 5 after its Southeastern Conference Championship loss, giving up a first-round bye and automatic quarterfinal entry. The Longhorns will host No. 12 Boise State Saturday and could meet No. 4 Wake Forest in the Rose Bowl if they advance."
   },
   "dde209c0871abae3": {
-    "createdAt": "2026-12-18T23:40:37.889Z",
-    "inputHash": "59b2822325c11335",
+    "createdAt": "2026-12-20T04:16:14.669Z",
+    "inputHash": "b2a608605db0b48b",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "TexasLonghorns.com"
     ],
-    "summary": null
+    "summary": "Texas returned to Las Vegas and opened the Players Era Showcase with an 84-80 win over No. 16 Duke. Madison Booker led the No. 3 Longhorns with 37 points."
   },
   "de1e82fc5d64de7c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
