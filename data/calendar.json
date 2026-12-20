@@ -19518,7 +19518,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        465,
         441,
         418,
         384,
@@ -19537,7 +19536,8 @@
         64
       ],
       "completed": [
-        485
+        485,
+        465
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19548,7 +19548,8 @@
         "Jack Gilbert": "Cypress Creek",
         "Luke Potter": "La Costa Canyon",
         "Matt Comegys": "Plano West Senior",
-        "Tommy Morrison": ""
+        "Tommy Morrison": "",
+        "Ben DeLaRosa": ""
       },
       "indexed": 558
     },

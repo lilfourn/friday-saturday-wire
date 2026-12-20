@@ -395,6 +395,15 @@
     ],
     "summary": "Will Muschamp returned to Texas as defensive coordinator after spending a year away from football in Tennessee, closer to his youngest son. He missed developing players and was ready to come back when Steve Sarkisian called about replacing Pete Kwiatkowski. Sarkisian said he came to appreciate Muschamp's connection with players, who respect and love him."
   },
+  "1d924c2f4c6ef3e2": {
+    "createdAt": "2026-12-20T18:15:55.715Z",
+    "inputHash": "d8805e2948a661b0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ESPN"
+    ],
+    "summary": "Texas and Miami won first-round matchups Saturday and are favored in the CFP quarterfinals, along with Georgia and Notre Dame."
+  },
   "1d9c3318615c4ff9": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "355ef6dc0d3dcb67",
@@ -1867,6 +1876,16 @@
       "Austin Horns Fan"
     ],
     "summary": "Georgia beat No. 3 Texas 34-17 in the SEC championship, leading 24-10 at halftime. Arch Manning scored on a 98-yard drive to close the half, but Texas lost its final two possessions after failing fourth downs. Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday, December 19, 2:30 p.m."
+  },
+  "91d293f0ea996067": {
+    "createdAt": "2026-12-20T18:15:55.715Z",
+    "inputHash": "44db5cdc2661067e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "SB Nation"
+    ],
+    "summary": "Texas beat Boise State 44-18 on Saturday in the College Football Playoff First Round, with the Longhorns advancing to the Rose Bowl. Ryan Wingo scored three touchdowns on two carries and seven catches for 127 yards, joining DeVonta Smith and Justin Jefferson as the only wide receivers to score three touchdowns in a CFP game."
   },
   "91ddeb808572a83a": {
     "createdAt": "2026-12-20T17:15:25.458Z",

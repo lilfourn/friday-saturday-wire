@@ -1,5 +1,112 @@
 [
   {
+    "id": "703a94e0fc4e69d0",
+    "title": "No. 5 Texas 44, Boise State 18: Five observations and Sunday Chat",
+    "url": "https://sports.yahoo.com/college-football/articles/no-5-texas-44-boise-180356914.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T18:03:56.000Z",
+    "snippet": "Let’s talk about Saturday’s playoff win.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/ad18f74295e840e360d747c77a291362.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "703a94e0fc4e69d0"
+  },
+  {
+    "id": "91d293f0ea996067",
+    "title": "No. 5 Texas 44, Boise State 18: Five observations and Sunday Chat",
+    "url": "https://www.burntorangenation.com/general/109277/texas-longhorns-44-boise-state-broncos-18-observations-chat",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T18:03:56.000Z",
+    "snippet": "A blowout and a cover to kick start the playoff run.",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758197.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "703a94e0fc4e69d0"
+  },
+  {
+    "id": "0902b94cd79b7fdd",
+    "title": "Sarkisian: QB Manning's toughness personified in win over Boise State",
+    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T17:13:25.000Z",
+    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State",
+      "Arch Manning",
+      "Ryan Wingo",
+      "Derrek Cooper"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "1d924c2f4c6ef3e2",
+    "title": "Lower-seeded Texas, Miami favored in CFP quarterfinal games",
+    "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T17:13:24.000Z",
+    "snippet": "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "1d924c2f4c6ef3e2"
+  },
+  {
+    "id": "50f27936732a3b6e",
+    "title": "No. 5 Texas opens as slim favorite over No. 4 Wake Forest",
+    "url": "https://www.burntorangenation.com/general/109278/texas-longhorns-wake-forest-demon-deacons-odds",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T16:46:30.000Z",
+    "snippet": "After taking care of business against the Boise State Broncos on Saturday, the No. 5 Texas Longhorns open as 3.5-point favorites over the Wake Forest Demon…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758269.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest",
+      "Boise State"
+    ],
+    "clusterId": "50f27936732a3b6e"
+  },
+  {
     "id": "91ddeb808572a83a",
     "title": "No. 5 Texas opens as slim favorite over No. 4 Wake Forest",
     "url": "https://www.burntorangenation.com/general/109278/no-5-texas-opens-as-slim-favorite-over-no-4-wake-forest",
@@ -19,7 +126,7 @@
       "Wake Forest",
       "Boise State"
     ],
-    "clusterId": "91ddeb808572a83a"
+    "clusterId": "50f27936732a3b6e"
   },
   {
     "id": "c251a8e0e7e28f8c",
@@ -65,31 +172,6 @@
       "Boise State"
     ],
     "clusterId": "33595399ee4ca2e4"
-  },
-  {
-    "id": "0902b94cd79b7fdd",
-    "title": "Sarkisian: QB Manning's toughness personified in win over Boise State",
-    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T16:37:45.000Z",
-    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Boise State",
-      "Arch Manning",
-      "Ryan Wingo",
-      "Derrek Cooper"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Ryan Wingo"
-    ],
-    "clusterId": "290480d73651afdb"
   },
   {
     "id": "248ac57113e2dd8e",
