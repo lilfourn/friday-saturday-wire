@@ -523,6 +523,15 @@
     ],
     "summary": null
   },
+  "248ac57113e2dd8e": {
+    "createdAt": "2026-12-20T16:40:09.717Z",
+    "inputHash": "90897b0201dd1b6e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "On3"
+    ],
+    "summary": "Texas defeated Boise State 44-18 to open the College Football Playoff and advance to the Rose Bowl against Wake Forest on New Year's Day. Quarterback Arch Manning threw for 248 yards and three touchdowns, all caught by Ryan Wingo, who had seven receptions, 105 yards and three touchdowns. Manning played through injuries and said he would use the extra time to recover."
+  },
   "24abb50c7f98d931": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "718ac173f0d04656",
