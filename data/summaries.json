@@ -456,6 +456,15 @@
     ],
     "summary": null
   },
+  "207a01b8bc24d644": {
+    "createdAt": "2026-12-20T06:19:01.605Z",
+    "inputHash": "99e3e7cb536450e0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Texas beat Boise State 44-18 in the College Football Playoff on Saturday. Steve Sarkisian said his players see betting lines and media predictions, and warned they can fall prey to expectations about how a game should go. He stressed respecting Boise State and playing with physicality from the opening kickoff."
+  },
   "217ca381645039d4": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4f41e319f4b7a945",

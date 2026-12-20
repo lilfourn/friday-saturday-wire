@@ -420,22 +420,6 @@
   },
   "events": [
     {
-      "sport": "Football",
-      "title": "Texas vs Boise State",
-      "start": "2026-12-19T20:30:00.000Z",
-      "date": "2026-12-19",
-      "venue": "Austin, Texas, DKR-Texas Memorial Stadium",
-      "tv": "TNT/HBO Max"
-    },
-    {
-      "sport": "Women's Basketball",
-      "title": "Texas vs No. 16 Duke",
-      "start": "2026-12-19T23:00:00.000Z",
-      "date": "2026-12-19",
-      "venue": "Las Vegas, Nev. , Michelob Ultra Arena",
-      "tv": "ESPN2"
-    },
-    {
       "sport": "Women's Basketball",
       "title": "Texas vs No. 10 UCLA",
       "start": "2026-12-20T22:00:00.000Z",
@@ -1022,14 +1006,14 @@
       "venue": "Palm Desert, Calif."
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-15T18:00:00.000Z",
       "date": "2027-02-15",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-15T18:00:00.000Z",
       "date": "2027-02-15",
@@ -1408,25 +1392,25 @@
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
+      "sport": "Women's Swimming and Diving",
+      "title": "Texas vs NCAA Zone D Diving",
+      "date": "2027-03-09",
+      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
+    },
+    {
       "sport": "Men's Swimming and Diving",
       "title": "Texas vs NCAA Zone D Diving",
       "date": "2027-03-09",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
-      "title": "Texas vs NCAA Zone D Diving",
-      "date": "2027-03-09",
-      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
-    },
-    {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs NCAA Zone D Diving",
       "date": "2027-03-10",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs NCAA Zone D Diving",
       "date": "2027-03-10",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
@@ -1730,16 +1714,16 @@
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Softball",
-      "title": "Texas vs Alabama",
-      "date": "2027-03-27",
-      "venue": "Austin, Texas, Red & Charline McCombs Field"
-    },
-    {
       "sport": "Baseball",
       "title": "Texas vs South Carolina",
       "date": "2027-03-27",
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas vs Alabama",
+      "date": "2027-03-27",
+      "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "sport": "Men's Swimming and Diving",
@@ -1963,16 +1947,16 @@
       "venue": "Gainesville, Fla., Condron Family Ballpark"
     },
     {
-      "sport": "Softball",
-      "title": "Texas at LSU",
-      "date": "2027-04-16",
-      "venue": "Baton Rouge, La., Tiger Park"
-    },
-    {
       "sport": "Women's Golf",
       "title": "Texas vs SEC Championship Stroke Play",
       "date": "2027-04-16",
       "venue": "Belleair, Fla."
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas at LSU",
+      "date": "2027-04-16",
+      "venue": "Baton Rouge, La., Tiger Park"
     },
     {
       "sport": "Women's Tennis",
@@ -1982,6 +1966,12 @@
       "venue": "Austin, Texas, Billingsley Tennis Center"
     },
     {
+      "sport": "Women's Golf",
+      "title": "Texas vs SEC Championship Stroke Play",
+      "date": "2027-04-17",
+      "venue": "Belleair, Fla."
+    },
+    {
       "sport": "Baseball",
       "title": "Texas at Florida",
       "date": "2027-04-17",
@@ -1994,18 +1984,6 @@
       "venue": "Baton Rouge, La., Tiger Park"
     },
     {
-      "sport": "Women's Golf",
-      "title": "Texas vs SEC Championship Stroke Play",
-      "date": "2027-04-17",
-      "venue": "Belleair, Fla."
-    },
-    {
-      "sport": "Women's Golf",
-      "title": "Texas vs SEC Championship Stroke Play",
-      "date": "2027-04-18",
-      "venue": "Belleair, Fla."
-    },
-    {
       "sport": "Softball",
       "title": "Texas at LSU",
       "date": "2027-04-18",
@@ -2016,6 +1994,12 @@
       "title": "Texas at Florida",
       "date": "2027-04-18",
       "venue": "Gainesville, Fla., Condron Family Ballpark"
+    },
+    {
+      "sport": "Women's Golf",
+      "title": "Texas vs SEC Championship Stroke Play",
+      "date": "2027-04-18",
+      "venue": "Belleair, Fla."
     },
     {
       "sport": "Men's Tennis",
@@ -2184,16 +2168,16 @@
       "venue": "Norman, Okla., Kimrey Family Stadium"
     },
     {
-      "sport": "Women's Tennis",
-      "title": "Texas vs NCAA First and Second Rounds",
-      "date": "2027-05-07",
-      "venue": "TBA"
-    },
-    {
       "sport": "Men's Tennis",
       "title": "Texas vs NCAA First and Second Rounds",
       "date": "2027-05-07",
       "endDate": "2027-05-09",
+      "venue": "TBA"
+    },
+    {
+      "sport": "Women's Tennis",
+      "title": "Texas vs NCAA First and Second Rounds",
+      "date": "2027-05-07",
       "venue": "TBA"
     },
     {
@@ -2239,16 +2223,16 @@
       "venue": "TBA"
     },
     {
+      "sport": "Women's Tennis",
+      "title": "Texas vs NCAA Super Regionals",
+      "date": "2027-05-14",
+      "venue": "TBA"
+    },
+    {
       "sport": "Men's Tennis",
       "title": "Texas vs NCAA Super Regionals",
       "date": "2027-05-14",
       "endDate": "2027-05-16",
-      "venue": "TBA"
-    },
-    {
-      "sport": "Women's Tennis",
-      "title": "Texas vs NCAA Super Regionals",
-      "date": "2027-05-14",
       "venue": "TBA"
     },
     {
@@ -19065,7 +19049,6 @@
       "slug": "football",
       "current": 548,
       "pending": [
-        405,
         350,
         333,
         296,
@@ -19084,7 +19067,8 @@
         475,
         428,
         378,
-        453
+        453,
+        405
       ],
       "schools": {
         "Aaron Butler": "Calabasas",
@@ -19366,7 +19350,21 @@
         "Reid Watkins": "All Saints Episcopal",
         "Silas Bolden": "Rancho Cucamonga",
         "Tiaoalii Savea": "Desert Pines",
-        "Velton Gardner": "Skyline"
+        "Velton Gardner": "Skyline",
+        "Agiye Hall": "Bloomingdale",
+        "Brenen Thompson": "Spearman",
+        "Daniel Trejo": "Castleberry",
+        "Derrick Brown": "Texas",
+        "Diamonte Tucker-Dorsey": "Lake Taylor",
+        "Gabe Sulser": "Billings Senior",
+        "Jahleel Billingsley": "Phillips Academy",
+        "Joshua Egbuna": "Lake Ridge",
+        "Koby Kidd": "Weatherford",
+        "Kristopher Ross": "North Shore",
+        "Myles Hill": "Martin",
+        "Tarique Milton": "Manatee",
+        "Trevell Johnson": "Martin",
+        "Will Pliska": "Lake Washington"
       },
       "indexed": 548
     },
