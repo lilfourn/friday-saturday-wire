@@ -258,6 +258,15 @@
     ],
     "summary": null
   },
+  "1595aef792fd4890": {
+    "createdAt": "2026-12-20T15:11:30.177Z",
+    "inputHash": "9b2dd8d002933a16",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": "Texas heads to the Rose Bowl after its playoff victory, with Steve Sarkisian eyeing another national semifinal appearance."
+  },
   "164959608b2b5718": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "7ff0a0c468be3d5a",
@@ -578,6 +587,15 @@
       "Sportsnaut"
     ],
     "summary": "Arch Manning could enter January's transfer portal if Texas disappoints in the college football playoffs, with six programs he might consider joining in 2027. The destinations include Miami and Indiana, while eight of 15 NFL scouts questioned by ESPN believed Manning had first-round value."
+  },
+  "289fbf73840c5bd0": {
+    "createdAt": "2026-12-20T15:11:30.177Z",
+    "inputHash": "af7314b252e6e114",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas beat Boise State 44-18 in the College Football Playoff opening round, but Fox Sports analyst Joel Klatt said the Longhorns still had more to show. Texas rushed for 205 yards and Arch Manning threw three touchdown passes without an interception, though the team committed two turnovers. Texas faces Wake Forest in the Rose Bowl on New Year’s Day."
   },
   "290480d73651afdb": {
     "createdAt": "2026-12-20T08:16:16.607Z",

@@ -20168,13 +20168,35 @@
       "slug": "wbvball",
       "current": 562,
       "pending": [
-        492,
         454,
         443,
         425
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        492
+      ],
+      "schools": {
+        "Anna Pavelkova": "Gymnázium Postupicka - Prague",
+        "Ava Patton": "Regents School",
+        "Brecht Piersma": "PSG Magister Alvinus",
+        "Caroline Mackechnie": "Mater Dei",
+        "Carys Patton": "Regents School",
+        "Chloe Charles": "Vandegrift",
+        "Devin Kahahawai": "Kamehameha Kapalama",
+        "Ella Keeven": "Marquette High School",
+        "Emma Grace Robertson": "Westlake",
+        "Eva Liisa Kuivonen": "Audentes Sports Gymnasium",
+        "Hannah Ogden": "Reedy",
+        "Kacka Pavelkova": "Gymnázium Postupicka - Prague",
+        "Karin Zolnercikova": "TJ Ostrava",
+        "Katie Hashman": "Westlake",
+        "Lily Davis": "Westlake",
+        "Macey Butler": "Westlake",
+        "Noa Sonneville": "Arasmus College",
+        "Presley Wright": "Highland Park",
+        "Savannah Thomas": "Rancho Christian High school",
+        "Vivian Johnson": "Highland Park"
+      },
       "indexed": 562
     }
   }

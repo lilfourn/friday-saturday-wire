@@ -1,5 +1,49 @@
 [
   {
+    "id": "1595aef792fd4890",
+    "title": "Texas Longhorn football: California Dreamin’ after playoff victory",
+    "url": "https://www.orangebloods.com/2026/12/20/texas-longhorn-football-rose-bowl-playoff-victory/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T14:48:34.000Z",
+    "snippet": "Texas Longhorn football heads to the Rose Bowl with Steve Sarkisian eyeing another national semifinal appearance.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/19151242/steve-sarkisian-texas-vs-boise-state-cfp.jpg",
+      "width": 1440,
+      "height": 2160
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "1595aef792fd4890"
+  },
+  {
+    "id": "289fbf73840c5bd0",
+    "title": "Joel Klatt Still Has Questions About Texas Despite Dominant College Football Playoff Victory",
+    "url": "https://sports.yahoo.com/college-football/articles/joel-klatt-still-questions-texas-143117962.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T14:31:17.000Z",
+    "snippet": "Texas delivered a convincing 44-18 victory over Boise State on Saturday afternoon, but Fox Sports college football analyst Joel Klatt remains interested in…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/c124f50f0df5f3bd7674329d741bf501.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "289fbf73840c5bd0"
+  },
+  {
     "id": "7824b4cc490b46e2",
     "title": "Texas’ Will Muschamp explains Colin Simmons’ impact even when he’s not racking up sacks",
     "url": "https://sports.yahoo.com/college-football/articles/texas-muschamp-explains-colin-simmons-133605034.html",
