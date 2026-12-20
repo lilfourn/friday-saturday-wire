@@ -20024,7 +20024,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        466,
         447,
         419,
         390,
@@ -20043,7 +20042,8 @@
         76
       ],
       "completed": [
-        494
+        494,
+        466
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -20074,7 +20074,20 @@
         "Sarah Carruthers": "Havergal College / Toronto Diving Academy",
         "Sarah Rodrigues": "Wayne Valley HS",
         "Sienna Schellenger": "Independence / Lakeside Aquatic Club",
-        "Taylor Fox": "San Juan Hills HS / Mission Viejo Nadadores"
+        "Taylor Fox": "San Juan Hills HS / Mission Viejo Nadadores",
+        "Abby Arens": "Saint Mary's School",
+        "Ava Longi": "Liberal Arts & Science Academy / Western Hills Athletic Club",
+        "Berit Berglund": "Carmel / Carmel Swim Club",
+        "Channing Hanley": "Campolindo / Orinda Aquatics",
+        "Ella Myers": "Holton-Arms / Nation's Capital Swim Club",
+        "Ellie Andrews": "Coffman / Dublin Community Swim Team",
+        "Emma Sticklen": "Taylor / Katy Aquatics Team",
+        "Grace Cooper": "Oswego East / Delta Aquatics",
+        "Hailey Hernandez": "Carroll Senior",
+        "Morgan Robson": "The John Cooper School",
+        "Olivia Bray": "Lord Botetourt / Virginia Gators",
+        "Olivia McMurray": "Fort Myers / Swim Florida",
+        "Riley Courtney": "Chaparral / Scottsdale Aquatic Club"
       },
       "indexed": 559
     },

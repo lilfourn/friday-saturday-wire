@@ -1,5 +1,64 @@
 [
   {
+    "id": "5babd089aa00f10a",
+    "title": "College Basketball Rankings: Predicting the AP Poll Top 25 after Week 7 results",
+    "url": "https://on3.com/news/college-basketball-rankings-predicting-the-ap-poll-top-25-after-week-7-results/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T22:26:43.000Z",
+    "snippet": "The latest AP Poll Top 25 will release on Monday, showcasing the latest movement across college basketball in Week 7 of the season.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/08134717/cbb-coaches-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "5babd089aa00f10a"
+  },
+  {
+    "id": "9654b029d39a4786",
+    "title": "Matthew Golden catches four passes in Week 15",
+    "url": "https://sports.yahoo.com/nfl/articles/matthew-golden-catches-four-passes-221815277.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T22:18:15.000Z",
+    "snippet": "Packers WR Matthew Golden was able to catch four of his five targets but was held to only 38 yards",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Matthew Golden"
+    ],
+    "athletes": [
+      "Matthew Golden"
+    ],
+    "clusterId": "9654b029d39a4786"
+  },
+  {
+    "id": "5210791b0b6b647c",
+    "title": "Ketch’s 10 Thoughts From The Weekend (Finding Peace)",
+    "url": "https://www.orangebloods.com/2026/12/20/ketchs-10-thoughts-from-the-weekend-17/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T22:13:38.000Z",
+    "snippet": "I'm so at peace with the 2026 edition of Texas Longhorns Football.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/uploads/2025/06/29180157/sark.webp",
+      "width": 768,
+      "height": 599
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "5210791b0b6b647c"
+  },
+  {
     "id": "5f1b1e16de5ab99a",
     "title": "Bijan Robinson Injured, Latest Updates on Falcons Star After Missing End of Win vs. Commanders",
     "url": "https://bleacherreport.com/articles/25547522-bijan-robinson-injured-latest-updates-falcons-star-after-missing-end-win-vs-commanders",
@@ -45,6 +104,24 @@
       "Ryan Wingo"
     ],
     "clusterId": "04d3b4d091a38fc2"
+  },
+  {
+    "id": "bf5d055fe8e9ad4c",
+    "title": "New OLine Success & Same Special Teams Concerns | Burning Questions | Texas Football",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/c21d3a07-0929-4756-9658-458cceba1095/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=c21d3a07-0929-4756-9658-458cceba1095&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T21:24:14.000Z",
+    "snippet": "Texas advanced with a 44–18 playoff victory over Boise State, but did the Longhorns finally discover an offensive identity they can trust?",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "bf5d055fe8e9ad4c"
   },
   {
     "id": "9fe0ee3a58c041aa",
@@ -132,7 +209,7 @@
     "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
     "kind": "article",
     "publishedAt": "2026-12-20T19:51:02.000Z",
-    "snippet": "Top performers include USC, Baylor, Ole Miss, and North Texas recruits",
+    "snippet": "Top performers include USC, Baylor, Ole Miss and North Texas recruits.",
     "image": {
       "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20123608/tx_hs_afi_2_480.png",
       "width": 1200,
@@ -805,6 +882,24 @@
       "Boise State"
     ],
     "clusterId": "289fbf73840c5bd0"
+  },
+  {
+    "id": "22db9f97f350dbcc",
+    "title": "Texas Rolls Boise State 44–18 | What Can Be Taken Away?",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/2eaf732e-91cb-4f6f-a075-87f4ff104c78/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=2eaf732e-91cb-4f6f-a075-87f4ff104c78&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T14:00:00.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -2636,9 +2731,9 @@
     "publishedAt": "2026-12-20T00:22:43.000Z",
     "snippet": "AUSTIN, Texas (AP) — Two weeks ago, Arch Manning wore a sling on his throwing arm after taking a beating in a loss in the Southeastern Conference title game.",
     "image": {
-      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -4416,9 +4511,9 @@
     "publishedAt": "2026-12-19T05:25:30.000Z",
     "snippet": "AUSTIN, Texas — Fifth-seeded Texas is preparing to host No. 12 Boise State in the first round of the College Football Playoff , with the Longhorns heavily…",
     "image": {
-      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -7533,9 +7628,9 @@
     "publishedAt": "2026-12-17T06:03:43.000Z",
     "snippet": "The Southeastern Conference finalized Texas Football’s 2027 schedule on Wednesday afternoon, setting up a home-heavy slate with eight games inside the…",
     "image": {
-      "url": "https://www.audacy.com/media-library/image.jpg?id=68945272&width=1200&height=800&coordinates=0%2C1%2C0%2C1",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/image.jpg?id=68945272&width=1245&height=700&coordinates=0%2C261%2C0%2C262",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -11506,9 +11601,9 @@
     "publishedAt": "2026-12-14T04:32:44.000Z",
     "snippet": "AUSTIN, Texas — Ahead of the College Football Playoff matchup between the Boise State Broncos and the Texas Longhorns , Boise radio host John Mallory “Johnny…",
     "image": {
-      "url": "https://www.audacy.com/media-library/a-blue-boise-state-broncos-football-helmet-with-a-silver-horse-logo-on-the-side-resting-on-a-metal-surface.jpg?id=68922977&width=1200&height=800&coordinates=2%2C0%2C3%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/a-blue-boise-state-broncos-football-helmet-with-a-silver-horse-logo-on-the-side-resting-on-a-metal-surface.jpg?id=68922977&width=1245&height=700&coordinates=0%2C102%2C0%2C103",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -12482,9 +12577,9 @@
     "publishedAt": "2026-12-11T22:58:18.000Z",
     "snippet": "AUSTIN, Texas — Following a bruising loss to Georgia , the Texas Longhorns are using an open week to heal and recalibrate ahead of their Dec. 19 College…",
     "image": {
-      "url": "https://www.audacy.com/media-library/a-texas-longhorns-football-player-in-a-white-uniform-points-forward-on-the-field.jpg?id=68913911&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/a-texas-longhorns-football-player-in-a-white-uniform-points-forward-on-the-field.jpg?id=68913911&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -16193,9 +16288,9 @@
     "publishedAt": "2026-12-06T00:55:13.000Z",
     "snippet": "ATLANTA (AP) — What became clear during Georgia's three-hour battering of Arch Manning and his Texas teammates is that the Bulldogs have as good a chance as…",
     "image": {
-      "url": "https://www.audacy.com/media-library/sec-championship-football.jpg?id=68846389&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/sec-championship-football.jpg?id=68846389&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -16477,9 +16572,9 @@
     "publishedAt": "2026-12-05T12:10:07.000Z",
     "snippet": "Indiana, Georgia and Wake Forest won their conference championship games Saturday to earn College Football Playoff automatic bids, just as Utah did a day…",
     "image": {
-      "url": "https://www.audacy.com/media-library/big-ten-championship-football.jpg?id=68846544&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/big-ten-championship-football.jpg?id=68846544&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -17076,9 +17171,9 @@
     "publishedAt": "2026-12-03T23:06:09.000Z",
     "snippet": "AUSTIN, Texas (AP) — As the University of Texas prepares to face the University of Georgia in the final Southeastern Conference Championship Game , analysts…",
     "image": {
-      "url": "https://www.audacy.com/media-library/coach-steve-sarkisian-and-texas-players-make-hook-em-hand-signs-celebrating-a-victory.jpg?id=68826159&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/coach-steve-sarkisian-and-texas-players-make-hook-em-hand-signs-celebrating-a-victory.jpg?id=68826159&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -18134,9 +18229,9 @@
     "publishedAt": "2026-11-28T04:13:48.000Z",
     "snippet": "COLLEGE STATION, Texas (AP) — Arch Manning threw a touchdown pass early and Gianni Spetic made two second-half field goals to help No. 5 Texas beat Texas A&M…",
     "image": {
-      "url": "https://www.audacy.com/media-library/texas-texas-a-m-football.jpg?id=68788215&width=1200&height=800&coordinates=0%2C0%2C0%2C1",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/texas-texas-a-m-football.jpg?id=68788215&width=1245&height=700&coordinates=0%2C104%2C0%2C105",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"

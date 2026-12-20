@@ -551,13 +551,13 @@
     "summary": null
   },
   "248ac57113e2dd8e": {
-    "createdAt": "2026-12-20T16:40:09.717Z",
-    "inputHash": "90897b0201dd1b6e",
+    "createdAt": "2026-12-20T22:42:16.468Z",
+    "inputHash": "5ffb2993289c83a5",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "On3"
+      "Inside Texas"
     ],
-    "summary": "Texas defeated Boise State 44-18 to open the College Football Playoff and advance to the Rose Bowl against Wake Forest on New Year's Day. Quarterback Arch Manning threw for 248 yards and three touchdowns, all caught by Ryan Wingo, who had seven receptions, 105 yards and three touchdowns. Manning played through injuries and said he would use the extra time to recover."
+    "summary": "Texas beat Boise State 44-18 in the College Football Playoff opener, with Arch Manning throwing for 248 yards and three touchdowns while dealing with an injury. Ryan Wingo caught all three touchdown passes as Texas advanced to the Rose Bowl quarterfinal against Wake Forest on New Year's Day. Steve Sarkisian praised Manning's toughness."
   },
   "249293712a0fb0aa": {
     "createdAt": "2026-12-20T19:38:11.247Z",
@@ -1159,6 +1159,15 @@
     ],
     "summary": "Texas' No. 3 women's basketball team beat UTRGV 102-51. Breya Cunningham posted her fifth double-double of the season with 25 points and 12 rebounds."
   },
+  "5210791b0b6b647c": {
+    "createdAt": "2026-12-20T22:42:16.468Z",
+    "inputHash": "8306bf734047ffb9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": "Ketch says he is at peace with the 2026 Texas Longhorns football team after its 44-18 playoff win over Boise State."
+  },
   "523e4570a17e3cf5": {
     "createdAt": "2026-12-19T15:09:45.210Z",
     "inputHash": "5a7bf399c1fb3cb0",
@@ -1269,6 +1278,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "5babd089aa00f10a": {
+    "createdAt": "2026-12-20T22:42:16.468Z",
+    "inputHash": "bedebfe3ae906b51",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Monday's AP Poll Top 25 will follow Week 7, and an early projection includes Kentucky. Kentucky beat North Carolina in the CBS Sports Classic and could return to the Top 25. Michigan State beat Gonzaga in a close contest, Arizona held on for a win over Arkansas, and remaining Sunday games could prompt ranking updates."
   },
   "5c63651aa96ca7ce": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2069,6 +2087,15 @@
     ],
     "summary": null
   },
+  "9654b029d39a4786": {
+    "createdAt": "2026-12-20T22:42:16.468Z",
+    "inputHash": "56cac3461bda2842",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports"
+    ],
+    "summary": "Green Bay's Matthew Golden caught four of five targets for 38 yards against the Miami Dolphins in Week 15. He also rushed for six yards on one carry."
+  },
   "98bc65ffa92b6824": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "b6f80012e9f81990",
@@ -2294,15 +2321,16 @@
     "summary": "NFL scouts are divided over whether Texas quarterback Arch Manning would be a first-round draft pick if he turned pro. Manning has not yet decided where he will play next year."
   },
   "a5767b0284a6f317": {
-    "createdAt": "2026-12-20T13:11:34.324Z",
-    "inputHash": "20629c858688c6d7",
+    "createdAt": "2026-12-20T22:42:16.468Z",
+    "inputHash": "934b21fc3ac89b22",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Spun",
       "Inside Texas Football",
-      "HEAVY"
+      "HEAVY",
+      "On Texas Football"
     ],
-    "summary": "Texas beat Boise State 44-18 in the College Football Playoff opener, leaving the Broncos down 24-0 at halftime. Boise State lost several players to injury, including starting quarterback Maddux Madsen. Boise State had earned the final Group of Six bid over USC and Alabama, but the loss drew fan criticism of the playoff committee and questions about whether such teams deserve a playoff spot."
+    "summary": "Texas beat Boise State 44-18 in the College Football Playoff opener, prompting criticism of the automatic Group of Six berth. The Broncos trailed 24-0 at halftime after earning the final Group of Six bid over USC and Alabama, and lost several players to injury, including starting quarterback Maddux Madsen."
   },
   "a8e53dc834ebebcd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
