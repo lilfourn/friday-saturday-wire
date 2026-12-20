@@ -1,5 +1,31 @@
 [
   {
+    "id": "7824b4cc490b46e2",
+    "title": "Texas’ Will Muschamp explains Colin Simmons’ impact even when he’s not racking up sacks",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-muschamp-explains-colin-simmons-133605034.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T13:36:05.000Z",
+    "snippet": "Texas football punched its ticket to the Rose Bowl on Saturday after defeating Boise State 44-18 in the opening round of the College Football Playoff.",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/d9e75b0459382865d267c561ef6159c2.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Will Muschamp",
+      "Colin Simmons",
+      "Boise State"
+    ],
+    "athletes": [
+      "Colin Simmons"
+    ],
+    "clusterId": "7824b4cc490b46e2"
+  },
+  {
     "id": "f206454a5180ce35",
     "title": "Texas vs. Wake Forest Polymarket odds: Early point spread revealed, how to watch Rose Bowl",
     "url": "https://on3.com/pro/news/texas-vs-wake-forest-polymarket-odds-early-point-spread-revealed-how-to-watch-rose-bowl/",
@@ -2175,14 +2201,13 @@
     "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
     "kind": "article",
     "publishedAt": "2026-12-19T23:33:55.000Z",
-    "snippet": "Texas quarterback Arch Manning let the Boise State Broncos back into Saturday’s College Football Playoff game with one of his more baffling mistakes.",
+    "snippet": "Plays like this one are what make Manning so tremendously frustrating as a young quarterback.",
     "topics": [
       "texas-football"
     ],
     "feedId": "yardbarker-texas",
     "entities": [
-      "Arch Manning",
-      "Boise State"
+      "Arch Manning"
     ],
     "athletes": [
       "Arch Manning"

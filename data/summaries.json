@@ -1598,6 +1598,15 @@
     ],
     "summary": null
   },
+  "7824b4cc490b46e2": {
+    "createdAt": "2026-12-20T14:17:07.822Z",
+    "inputHash": "90e51f40f3ed07c0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "Texas beat Boise State 44-18 Saturday to reach the Rose Bowl, where it will face No. 4-seeded Wake Forest on January 1. Defensive coordinator Will Muschamp said Colin Simmons affects games in ways that do not show up on the stat sheet, with opponents adjusting their protections around him. Simmons entered the playoff with 10.5 sacks and 16.5 tackles for loss despite missing four games with an ankle injury."
+  },
   "790795a95d3b751c": {
     "createdAt": "2026-12-19T13:10:49.301Z",
     "inputHash": "e757d96e7faffe6d",
