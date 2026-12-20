@@ -19813,9 +19813,15 @@
     "Beach Volleyball": {
       "slug": "wbvball",
       "current": 562,
-      "pending": [],
+      "pending": [
+        492,
+        454,
+        443,
+        425
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 562
     }
   }
 }

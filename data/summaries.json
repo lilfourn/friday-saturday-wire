@@ -220,6 +220,15 @@
     ],
     "summary": "Texas and Nebraska met again in the NCAA Tournament three years after the Longhorns swept the Cornhuskers for a second consecutive national championship. Nebraska entered Friday's regional semifinal undefeated, while Texas lost in four sets and finished its season at 17-10. The defeat ended Texas's run at the Sweet 16 and marked its most losses in a season since 2003."
   },
+  "12a23223d66d5308": {
+    "createdAt": "2026-12-20T05:12:24.031Z",
+    "inputHash": "23d9e489100b3218",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns Wire"
+    ],
+    "summary": "Texas will make its fourth Rose Bowl appearance after a 44-18 win over Boise State in the first round of the College Football Playoff. Players, coaches and mascot Bevo celebrated the qualification with long-stem roses, a tradition for Longhorns teams heading to Pasadena."
+  },
   "14ea12af018b36b0": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "b8b652181a3979be",
@@ -273,6 +282,15 @@
       "HEAVY"
     ],
     "summary": "Dottie Pepper says Scottie Scheffler and Tiger Woods leave competitors feeling beaten before tournaments are decided, with little hope of catching them. Scheffler tied Woods' record with five consecutive PGA Tour Player of the Year awards. He won three times in 20 starts in 2026, including the Tour Championship, and remained world No. 1 for 187 consecutive weeks."
+  },
+  "16b644cf2bf933c3": {
+    "createdAt": "2026-12-20T05:12:24.031Z",
+    "inputHash": "ecffc954c7294d89",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Fly War Eagle"
+    ],
+    "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the CFP First Round, with former Auburn wide receiver Cam Coleman catching one pass for four yards on three targets. Ryan Wingo caught all seven of his targets for 105 yards and three touchdowns as the Longhorns advanced."
   },
   "187ec1408618f304": {
     "createdAt": "2026-12-19T16:11:39.635Z",
@@ -591,6 +609,15 @@
       "CBS Sports"
     ],
     "summary": "No. 5 Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday at Darrell K. Royal-Texas Memorial Stadium. Kickoff is set for 2:40 pm (CT) on December 19th, 2026, on TNT and HBO Max. The teams have never met."
+  },
+  "2a91d3edd7504325": {
+    "createdAt": "2026-12-20T05:12:24.031Z",
+    "inputHash": "45da2aaba63a872c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "Texas beat Boise State 44-18 to reach the College Football Playoff's second round. Arch Manning threw three touchdown passes, and Derek Cooper added a 49-yard touchdown run for the No. 5 Longhorns. Texas will face No. 4 Wake Forest at the Rose Bowl Jan. 1."
   },
   "2c271922451b0b71": {
     "createdAt": "2026-12-19T17:37:33.118Z",
@@ -2146,13 +2173,11 @@
     "summary": null
   },
   "bc3ab08a7e70b1ba": {
-    "createdAt": "2026-12-19T23:10:15.460Z",
-    "inputHash": "1d592ef88f22a855",
+    "createdAt": "2026-12-20T05:12:24.031Z",
+    "inputHash": "a5c33fc3b44a4062",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation",
-      "Horns247 Podcast",
-      "The Morning Kick-Off"
+      "Burnt Orange Nation"
     ],
     "summary": null
   },
@@ -2176,6 +2201,15 @@
       "TexasLonghorns.com"
     ],
     "summary": "Texas beat No. 16/15 Miami (Fla.) 85-80 in overtime on Saturday. Punch scored 20 points and grabbed a game-high 11 rebounds, while Freeman also posted 20 points."
+  },
+  "bf7b6fc1bba1a523": {
+    "createdAt": "2026-12-20T05:12:24.031Z",
+    "inputHash": "f671b92c74152ed7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas beat Boise State 44-18 on Saturday in the opening round of the College Football Playoff, limiting the Broncos' ground attack. Texas held Boise State to 51 rushing yards on 18 carries, with a long run of seven yards. The Longhorns allowed just three rushing yards in the first half."
   },
   "bff35de7a4c456f1": {
     "createdAt": "2026-12-19T17:08:54.878Z",
@@ -2689,6 +2723,15 @@
       "Our Austin"
     ],
     "summary": "Tickets for the Texas-Boise State playoff game are cheaper ahead of the Dec. 26 kickoff."
+  },
+  "efe83c637128fd9a": {
+    "createdAt": "2026-12-20T05:12:24.031Z",
+    "inputHash": "35f0df6f0ee5fdc2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas beat Boise State in the first round, and an imperfect victory still showed the Longhorns developing the offensive balance they will need to contend for a national championship."
   },
   "f18454d616fc0c12": {
     "createdAt": "2026-12-18T17:47:21.824Z",

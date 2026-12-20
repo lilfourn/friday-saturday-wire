@@ -1,5 +1,67 @@
 [
   {
+    "id": "bf7b6fc1bba1a523",
+    "title": "Texas took Boise State’s ‘Run the d*** ball’ hats personally",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109239/texas-longhorns-run-defense-boise-state-broncos",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T05:09:32.000Z",
+    "snippet": "AUSTIN — The Boise State Broncos boarded their plan to Austin with a plan written across their hats — “Run the damn ball.”",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310749154.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "bf7b6fc1bba1a523"
+  },
+  {
+    "id": "efe83c637128fd9a",
+    "title": "Texas' Offense Showed Signs of Life Against Boise State at the Perfect Time",
+    "url": "https://www.si.com/college/texas/football/texas-offense-showed-signs-of-life-against-boise-state-at-the-perfect-time",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-20T04:58:01.000Z",
+    "snippet": "Texas’ first-round victory wasn’t flawless, but the Longhorns showed signs of developing the offensive balance they’ll need to contend for a national…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3290,h_1850,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma8m4xdetryr869kyn.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "efe83c637128fd9a"
+  },
+  {
+    "id": "12a23223d66d5308",
+    "title": "Social Reaction: See Texas Longhorns celebrate CFP win with roses",
+    "url": "https://sports.yahoo.com/college-football/articles/social-reaction-see-texas-longhorns-042748336.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T04:27:48.000Z",
+    "snippet": "For the fourth time in program history, the Texas Longhorns are going to the Rose Bowl.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/5e8d107c6fbbca80ea4bc07acb9fae68cb9675ffedc764bff7d0767f80f51988/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2Ff14c994aa3df1dc39b14aa4e77e8a893.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "12a23223d66d5308"
+  },
+  {
     "id": "bf84166966407f0a",
     "title": "Steve Sarkisian Speaks After Boise State Win | Texas Postgame Press Conference",
     "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/a23c5b47-61b9-4597-8ed2-1912220a4ed0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=a23c5b47-61b9-4597-8ed2-1912220a4ed0&feed=RDJ7SGEI",
@@ -397,6 +459,54 @@
       "Ryan Wingo"
     ],
     "clusterId": "4c885f7884d39186"
+  },
+  {
+    "id": "2a91d3edd7504325",
+    "title": "Of course Matthew McConaughey had something to say after Texas’ big CFP win over Boise State",
+    "url": "https://sports.yahoo.com/college-football/articles/course-matthew-mcconaughey-had-something-022212242.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T02:22:12.000Z",
+    "snippet": "It was a huge day for the No. 5 Texas Longhorns as they rolled to a huge 44-18 victory over the Boise State Broncos.",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/b952db1eb00c7475ff217aac0e563cad.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "2a91d3edd7504325"
+  },
+  {
+    "id": "abe5742441549856",
+    "title": "Texas football’s Ryan Wingo shares honest thoughts on Arch Manning after massive win over Boise State",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-football-ryan-wingo-shares-021958809.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T02:19:58.000Z",
+    "snippet": "With the No. 5 Texas football team crushing the No. 12 Boise State Broncos in the College Football Playoff (CFP) first-round clash, all eyes are on the…",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/4409c216cb7ce9b1c537fe0011369679.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Ryan Wingo",
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Ryan Wingo",
+      "Arch Manning"
+    ],
+    "clusterId": "3bd36d07497beab7"
   },
   {
     "id": "a7f8e810f2da4635",
@@ -812,6 +922,27 @@
     "clusterId": "9a1d636f352679dc"
   },
   {
+    "id": "d5a506d43d80f9b3",
+    "title": "Texas Punches Its Ticket to the Rose Bowl With Playoff Win Over Boise State",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-punches-ticket-rose-bowl-010002610.html",
+    "source": "Texas Longhorns On SI videos",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T01:00:02.000Z",
+    "snippet": "Breaking down the Texas Longhorns next opponent and remaining path in the College Football Playoff after defeating the Boise State Broncos",
+    "image": {
+      "url": "https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/4492b14c2d5dd46f79499083499287fc.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33595399ee4ca2e4"
+  },
+  {
     "id": "fa79b9df4e85291e",
     "title": "Boise State-Texas CFP takeaways: Arch Manning, Ryan Wingo throw all over Broncos in win",
     "url": "https://www.yardbarker.com/college_football/articles/boise_state_texas_cfp_takeaways_arch_manning_ryan_wingo_throw_all_over_broncos_in_win/s1_13132_44736443",
@@ -925,6 +1056,28 @@
       "Boise State"
     ],
     "clusterId": "a4fb55460d323e50"
+  },
+  {
+    "id": "16b644cf2bf933c3",
+    "title": "Ex-Auburn WR Cam Coleman is an afterthought as Texas Longhorns cruise past Boise State in CFP",
+    "url": "https://sports.yahoo.com/college-football/articles/ex-auburn-wr-cam-coleman-004212597.html",
+    "source": "Fly War Eagle",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:42:12.000Z",
+    "snippet": "Former Auburn wideout Cam Coleman caught just one pass for four yards as the Texas Longhorns cruised past Boise State 44-18 in Saturday's CFP First Round.",
+    "image": {
+      "url": "https://media.zenfs.com/en/fly_war_eagle_977/fc993d00657e5bb4df688f046c35bd88.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Cam Coleman",
+      "Boise State"
+    ],
+    "clusterId": "16b644cf2bf933c3"
   },
   {
     "id": "1ff8e58d8f1dea25",
@@ -1490,7 +1643,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "7ad7bec9038ff777"
   },
   {
     "id": "376555b45adcd208",

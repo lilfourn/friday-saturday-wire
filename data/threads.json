@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T04:38:01.275Z",
+  "updatedAt": "2026-12-20T05:11:39.242Z",
   "threads": [
     {
       "id": "51909",
       "title": "2026 CFP First Round - Texas Tech vs. Miami",
       "url": "https://surlyhorns.com/board/topic/51909-2026-cfp-first-round-texas-tech-vs-miami/",
       "startedAt": "2026-12-19T23:38:42.000Z",
-      "lastPostAt": "2026-12-20T04:38:11.000Z",
-      "replies": 1100,
+      "lastPostAt": "2026-12-20T05:11:41.000Z",
+      "replies": 1500,
       "hot": true,
       "pinned": false,
       "forum": "Football",
@@ -42,7 +42,7 @@
       "title": "Texas vs Boise St - 2:30pm on TNT/HBO Max/VH1",
       "url": "https://surlyhorns.com/board/topic/51905-texas-vs-boise-st-230pm-on-tnthbo-maxvh1/",
       "startedAt": "2026-12-19T15:59:14.000Z",
-      "lastPostAt": "2026-12-20T04:33:16.000Z",
+      "lastPostAt": "2026-12-20T05:11:10.000Z",
       "replies": 3000,
       "hot": true,
       "pinned": true,
@@ -86,13 +86,73 @@
       ]
     },
     {
+      "id": "51911",
+      "title": "Rose Bowl Roll Call",
+      "url": "https://surlyhorns.com/board/topic/51911-rose-bowl-roll-call/",
+      "startedAt": "2026-12-20T02:14:22.000Z",
+      "lastPostAt": "2026-12-20T04:55:59.000Z",
+      "replies": 12,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-20T02:17:38.614Z",
+          0
+        ],
+        [
+          "2026-12-20T03:14:06.154Z",
+          6
+        ],
+        [
+          "2026-12-20T04:15:30.047Z",
+          11
+        ],
+        [
+          "2026-12-20T05:11:39.242Z",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "51414",
+      "title": "SEC Hoops 2026-27",
+      "url": "https://surlyhorns.com/board/topic/51414-sec-hoops-2026-27/",
+      "startedAt": "2026-10-12T21:28:51.000Z",
+      "lastPostAt": "2026-12-20T04:54:00.000Z",
+      "replies": 20,
+      "hot": false,
+      "pinned": false,
+      "forum": "Basketball",
+      "topics": [
+        "texas-athletics"
+      ],
+      "samples": [
+        [
+          "2026-12-20T02:37:15.845Z",
+          19
+        ],
+        [
+          "2026-12-20T03:37:25.404Z",
+          19
+        ],
+        [
+          "2026-12-20T04:38:01.275Z",
+          19
+        ]
+      ]
+    },
+    {
       "id": "51886",
       "title": "NFL Week 15",
       "url": "https://surlyhorns.com/board/topic/51886-nfl-week-15/",
       "startedAt": "2026-12-18T00:55:13.000Z",
       "lastPostAt": "2026-12-20T04:17:14.000Z",
       "replies": 76,
-      "hot": true,
+      "hot": false,
       "pinned": false,
       "forum": "Football",
       "topics": [
@@ -140,7 +200,7 @@
       "startedAt": "2026-08-29T13:25:18.000Z",
       "lastPostAt": "2026-12-20T04:12:18.000Z",
       "replies": 12300,
-      "hot": true,
+      "hot": false,
       "pinned": false,
       "forum": "Football",
       "topics": [
@@ -294,6 +354,10 @@
         [
           "2026-12-20T04:15:30.047Z",
           1400
+        ],
+        [
+          "2026-12-20T05:11:39.242Z",
+          1400
         ]
       ]
     },
@@ -342,34 +406,6 @@
         [
           "2026-12-20T04:38:01.275Z",
           21100
-        ]
-      ]
-    },
-    {
-      "id": "51911",
-      "title": "Rose Bowl Roll Call",
-      "url": "https://surlyhorns.com/board/topic/51911-rose-bowl-roll-call/",
-      "startedAt": "2026-12-20T02:14:22.000Z",
-      "lastPostAt": "2026-12-20T03:41:47.000Z",
-      "replies": 11,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-20T02:17:38.614Z",
-          0
-        ],
-        [
-          "2026-12-20T03:14:06.154Z",
-          6
-        ],
-        [
-          "2026-12-20T04:15:30.047Z",
-          11
         ]
       ]
     },
@@ -486,6 +522,10 @@
         [
           "2026-12-20T04:15:30.047Z",
           677
+        ],
+        [
+          "2026-12-20T05:11:39.242Z",
+          677
         ]
       ]
     },
@@ -529,6 +569,10 @@
         ],
         [
           "2026-12-20T04:15:30.047Z",
+          1200
+        ],
+        [
+          "2026-12-20T05:11:39.242Z",
           1200
         ]
       ]
@@ -574,34 +618,6 @@
         [
           "2026-12-20T04:38:01.275Z",
           275
-        ]
-      ]
-    },
-    {
-      "id": "51414",
-      "title": "SEC Hoops 2026-27",
-      "url": "https://surlyhorns.com/board/topic/51414-sec-hoops-2026-27/",
-      "startedAt": "2026-10-12T21:28:51.000Z",
-      "lastPostAt": "2026-12-20T02:22:16.000Z",
-      "replies": 19,
-      "hot": false,
-      "pinned": false,
-      "forum": "Basketball",
-      "topics": [
-        "texas-athletics"
-      ],
-      "samples": [
-        [
-          "2026-12-20T02:37:15.845Z",
-          19
-        ],
-        [
-          "2026-12-20T03:37:25.404Z",
-          19
-        ],
-        [
-          "2026-12-20T04:38:01.275Z",
-          19
         ]
       ]
     },
@@ -786,6 +802,10 @@
         [
           "2026-12-20T04:15:30.047Z",
           8400
+        ],
+        [
+          "2026-12-20T05:11:39.242Z",
+          8400
         ]
       ]
     },
@@ -817,6 +837,10 @@
         ],
         [
           "2026-12-20T04:15:30.047Z",
+          22
+        ],
+        [
+          "2026-12-20T05:11:39.242Z",
           22
         ]
       ]
@@ -1538,54 +1562,6 @@
         [
           "2026-12-20T04:38:01.275Z",
           354
-        ]
-      ]
-    },
-    {
-      "id": "202",
-      "title": "Fuck you Chip Brown!!!!",
-      "url": "https://surlyhorns.com/board/topic/202-fuck-you-chip-brown/",
-      "startedAt": "2018-03-25T18:53:27.000Z",
-      "lastPostAt": "2026-12-19T04:40:23.000Z",
-      "replies": 673,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          673
-        ],
-        [
-          "2026-12-19T22:02:38.952Z",
-          673
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          673
-        ],
-        [
-          "2026-12-20T00:30:54.945Z",
-          673
-        ],
-        [
-          "2026-12-20T01:39:04.238Z",
-          673
-        ],
-        [
-          "2026-12-20T02:37:15.845Z",
-          673
-        ],
-        [
-          "2026-12-20T03:37:25.404Z",
-          673
-        ],
-        [
-          "2026-12-20T04:38:01.275Z",
-          673
         ]
       ]
     }
