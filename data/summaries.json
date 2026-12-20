@@ -947,6 +947,15 @@
     ],
     "summary": "Texas safety Zelus Hicks will enter the NCAA transfer portal when it opens in January, with three seasons of eligibility remaining. Hicks appeared in just six snaps during his two seasons at Texas, all in the win over Sam Houston. He is the fourth current Longhorn intending to enter the portal, joining dismissed linebacker Ty’Anthony Smith."
   },
+  "4043c328ecb16e00": {
+    "createdAt": "2026-12-20T23:13:13.447Z",
+    "inputHash": "4260fea12164a569",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
+  },
   "4054131735046f58": {
     "createdAt": "2026-12-19T23:10:15.460Z",
     "inputHash": "7f53cb3b1c012826",
@@ -1789,6 +1798,15 @@
     ],
     "summary": "NFL Network draft analyst Daniel Jeremiah suggested Notre Dame as a potential landing spot for Arch Manning if the quarterback waits another year to declare for the NFL draft."
   },
+  "7d42dad0b96c82ee": {
+    "createdAt": "2026-12-20T23:13:13.447Z",
+    "inputHash": "fbf60032bc9edeb7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ProFootball Talk on NBC Sports"
+    ],
+    "summary": "The Falcons pulled off a 22-21 comeback win over the Commanders on Sunday without wide receiver Drake London and running back Bijan Robinson. London left with a concussion, and Robinson exited with a knee injury late in the game. Coach Kevin Stefanski said Robinson felt he could keep going, but he did not want to risk it."
+  },
   "7e4061697a010f6d": {
     "createdAt": "2026-12-18T18:17:35.678Z",
     "inputHash": "670f0dfcc5ed0f6d",
@@ -1808,16 +1826,17 @@
     "summary": null
   },
   "805b517b6078993a": {
-    "createdAt": "2026-12-20T13:44:47.796Z",
-    "inputHash": "334353a4b6345bc6",
+    "createdAt": "2026-12-20T23:13:13.447Z",
+    "inputHash": "c31d0ea9f1b887e3",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
       "CBS Sports",
       "Inside Texas",
-      "On3"
+      "On3",
+      "KVUE"
     ],
-    "summary": "The opening odds project Texas to beat Wake Forest by a narrow margin in the Rose Bowl. No. 5 Texas and No. 4 Wake Forest are set for a College Football Playoff quarterfinal, with the winner advancing to the semifinals. Interim coach Justin Kramer will lead Wake Forest after Jake Dickert's exit to Michigan."
+    "summary": "Texas is projected to beat Wake Forest by a narrow margin in the Rose Bowl. The game will match No. 5 Texas against No. 4 Wake Forest in the College Football Playoff. Interim coach Justin Kramer will lead Wake Forest after Jake Dickert's exit to Michigan."
   },
   "80bba12cdc52bb50": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2244,6 +2263,16 @@
     ],
     "summary": "Will Muschamp is leading Texas’ defense as the Longhorns prepare for their College Football Playoff run. They will face Boise State on Saturday and enter with the nation’s No. 3 defense in FEI ratings. Muschamp said the players are the reason he coaches, naming 2026 AP First Team All-Americans Colin Simmons, Rasheem Biles and Jelani McDonald."
   },
+  "a16a6966cc2580af": {
+    "createdAt": "2026-12-20T23:13:13.447Z",
+    "inputHash": "ca8c43d056a37c6b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas kicker Gianni Spetic made three field goals against Boise State, including attempts from 53 and 51 yards, as the Longhorns reached the playoff quarterfinals. He is 25-of-26 this season (96.2 percent), with 17 consecutive makes and five field goals of 50-plus yards. His accuracy could break Jeff Ward's school record of 93.8 percent if he maintains it through the end of the season."
+  },
   "a2b006ac04f35b83": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9fdffb48534f580b",
@@ -2450,6 +2479,15 @@
       "Burnt Orange Nation"
     ],
     "summary": null
+  },
+  "bd93953a524727b4": {
+    "createdAt": "2026-12-20T23:13:13.447Z",
+    "inputHash": "cca20d3caa802199",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Golf.com"
+    ],
+    "summary": "Scottie Scheffler tied Tiger Woods' record for consecutive PGA Tour Player of the Year awards with his fifth straight honor. He won three tournaments in 2026, including the Tour Championship, but did not win a major."
   },
   "be39d10cc1f0d43f": {
     "createdAt": "2026-12-20T08:37:26.963Z",

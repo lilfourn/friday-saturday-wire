@@ -1,5 +1,110 @@
 [
   {
+    "id": "4043c328ecb16e00",
+    "title": "C.J. Stroud left ‘embarrassed’ after Texans loss to Quinn Ewers and the Trevor Lawrence-less Jaguars",
+    "url": "https://www.sportingnews.com/us/nfl/houston-texans/news/cj-stroud-texans-loss-jaguars/824dc9fe1fd5c3a59dc3246d",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-20T23:04:21.000Z",
+    "snippet": "The Texans' inexplicable season continued with a forgettable loss on Sunday.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-11/2026-09-27T200412Z_1171655400_MT1USATODAY29934163_RTRMADP_3_HOUSTON-TEXANS-QUARTERBACK-C-J-STROUD-7-LOOKS-DOWNFIELD.JPG?itok=BWBy_VyE"
+    },
+    "topics": [],
+    "feedId": "sporting-news",
+    "entities": [
+      "Quinn Ewers"
+    ],
+    "clusterId": "4043c328ecb16e00"
+  },
+  {
+    "id": "2621c031864c5056",
+    "title": "Gianni Spetic continues to be a weapon for Texas",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109314/gianni-spetic-weapon-texas-longhorns",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T22:57:00.000Z",
+    "snippet": "AUSTIN — Two years ago, the Texas Longhorns entered the College Football Playoff with a questionable kicking situation as Bert Auburn suffered a late-season…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310050158.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Gianni Spetic"
+    ],
+    "athletes": [
+      "Bert Auburn"
+    ],
+    "clusterId": "2621c031864c5056"
+  },
+  {
+    "id": "a16a6966cc2580af",
+    "title": "Gianni Spetic continues to be a weapon for Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/gianni-spetic-continues-weapon-texas-225700546.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T22:57:00.000Z",
+    "snippet": "The senior remains in the midst of one of the best place-kicking seasons in school history.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/e0178426958e5186791f8a8ceb0eb04d.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Gianni Spetic"
+    ],
+    "clusterId": "2621c031864c5056"
+  },
+  {
+    "id": "7d42dad0b96c82ee",
+    "title": "Kevin Stefanski: Bijan Robinson could have returned after hurting knee, didn't want to risk it",
+    "url": "https://sports.yahoo.com/nfl/articles/kevin-stefanski-bijan-robinson-could-225504090.html",
+    "source": "ProFootball Talk on NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T22:55:04.000Z",
+    "snippet": "The Falcons pulled off a comeback win over the Commanders without the help of two of their top offensive players on Sunday.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "7d42dad0b96c82ee"
+  },
+  {
+    "id": "bd93953a524727b4",
+    "title": "Tour Confidential: Who can dethrone Scottie Scheffler in 2027?",
+    "url": "https://sports.yahoo.com/golf/articles/tour-confidential-dethrone-scottie-scheffler-224816970.html",
+    "source": "Golf.com",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T22:48:16.000Z",
+    "snippet": "We discuss Scottie Scheffler's Player of the Year streak, his potential challengers and surprise additions to the 2028 Championship Series.",
+    "image": {
+      "url": "https://media.zenfs.com/en/golf_articles_613/9e802ba440a3bfda305ed6f37385b6b2"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "bd93953a524727b4"
+  },
+  {
     "id": "5babd089aa00f10a",
     "title": "College Basketball Rankings: Predicting the AP Poll Top 25 after Week 7 results",
     "url": "https://on3.com/news/college-basketball-rankings-predicting-the-ap-poll-top-25-after-week-7-results/",
@@ -522,6 +627,27 @@
       "Boise State"
     ],
     "clusterId": "703a94e0fc4e69d0"
+  },
+  {
+    "id": "9be832c2df17b888",
+    "title": "Rose Bowl matchup with Wake Forest a return to site of historic win for the Texas Longhorns",
+    "url": "https://www.kvue.com/article/syndication/associatedpress/rose-bowl-matchup-with-wake-forest-a-return-to-site-of-historic-win-for-the-texas-longhorns/616-c1ca263f-d635-48be-8e09-bb3f09d26f8b",
+    "source": "KVUE",
+    "sourceHomepage": "https://www.kvue.com/longhorns",
+    "kind": "article",
+    "publishedAt": "2026-12-20T18:01:53.000Z",
+    "snippet": "Texas is heading back to the Rose Bowl for the College Football Playoff quarterfinals, a venue where they won their last national title two decades ago.",
+    "image": {
+      "url": "https://media.tegna-media.com/assets/AssociatedPress/images/bf6b1578-491c-4e53-acfa-3fa8b5f5066a/20261220T180510/bf6b1578-491c-4e53-acfa-3fa8b5f5066a_750x422.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "kvue-longhorns",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "805b517b6078993a"
   },
   {
     "id": "6a70db4a6d912dda",

@@ -20095,7 +20095,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        469,
         433,
         413,
         388,
@@ -20116,7 +20115,8 @@
         55
       ],
       "completed": [
-        491
+        491,
+        469
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -20129,7 +20129,13 @@
         "Kate Mansfield": "",
         "Lucy Schmeil": "",
         "Mathilde Ngijol-Carré": "",
-        "Salma Drugdova": ""
+        "Salma Drugdova": "",
+        "Ashton Bowers": "",
+        "Charlotte Kempenaers-Pocz": "",
+        "Maddy MacNeille": "",
+        "Sabina Zeynalova": "",
+        "Shachf Lieberman": "",
+        "Vivian Ovrootsky": "Eagle Fustar Academy"
       },
       "indexed": 568
     },
