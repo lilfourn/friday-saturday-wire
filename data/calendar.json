@@ -19646,7 +19646,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        457,
         430,
         406,
         380,
@@ -19699,7 +19698,8 @@
         185
       ],
       "completed": [
-        477
+        477,
+        457
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -19714,7 +19714,14 @@
         "Madison Booker": "Germantown HS",
         "Rori Harmon": "Cypress Creek HS",
         "Sarah Graves": "Keller",
-        "Teya Sidberry": "Judge Memorial"
+        "Teya Sidberry": "Judge Memorial",
+        "Aaliyah Moore": "Moore HS",
+        "Abbie Boutilier": "Flower Mound HS",
+        "Jordana Codio": "Montverde Academy [Fla.]",
+        "Laila Phelia": "Mount Notre Dame",
+        "Ndjakalenga Mwenentanda": "Washington HS",
+        "Shay Holle": "Westlake HS",
+        "Taylor Jones": "Dallas Christian School"
       },
       "indexed": 550
     },

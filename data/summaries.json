@@ -690,16 +690,20 @@
     "summary": null
   },
   "2f0db707aa6c0a58": {
-    "createdAt": "2026-12-20T04:16:14.669Z",
-    "inputHash": "42b9dd9714312419",
+    "createdAt": "2026-12-20T10:37:38.706Z",
+    "inputHash": "4a614d2dde455fea",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
-      "SEC Country",
+      "On Texas Football",
       "The Morning Kick-Off",
-      "Horns247 Podcast"
+      "The Athletic",
+      "USA TODAY Sports",
+      "Bleacher Report",
+      "ClutchPoints",
+      "Saturday Down South"
     ],
-    "summary": null
+    "summary": "Texas opens its College Football Playoff run Saturday at home against Boise State. The Longhorns should be fine, but nobody can afford to look past the first-round game. The Broncos are by far the biggest underdog."
   },
   "2f40b03440e73240": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2350,13 +2354,14 @@
     "summary": "Will Muschamp says Arch Manning's toughness shapes the entire Texas team after a 44-18 College Football Playoff win over Boise State. Manning completed 22 of 31 passes for 248 yards and three touchdowns without an interception, and Steve Sarkisian called the quarterback tougher than any player he has coached."
   },
   "c8afbfbdcd407954": {
-    "createdAt": "2026-12-20T04:16:14.669Z",
-    "inputHash": "90a33c312b7d7407",
+    "createdAt": "2026-12-20T10:37:38.706Z",
+    "inputHash": "46e6b1974c99eecd",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "EssentiallySports"
+      "EssentiallySports",
+      "Yardbarker"
     ],
-    "summary": "Steve Sarkisian said Arch Manning took only mental reps during the first week after Texas' 34-17 loss to Georgia in the SEC Championship Game. Manning missed no practice reps that week before completing 22 of 31 passes for 248 yards and three touchdowns in Texas' 44-18 win over Boise State on December 19."
+    "summary": "Texas beat Boise State 44-18 on December 19, advancing to face No. 4 Wake Forest in the Rose Bowl on January 1. Arch Manning returned after Texas shut him down for a week following the SEC Championship Game, and Steve Sarkisian said he missed no reps. Manning threw for 248 yards and three touchdowns."
   },
   "ca71020d88a99937": {
     "createdAt": "2026-12-19T12:13:38.574Z",
