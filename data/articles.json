@@ -746,6 +746,47 @@
     "clusterId": "27a00d79fe0a36a3"
   },
   {
+    "id": "9a1d636f352679dc",
+    "title": "Wild Braylon Staley stat makes Tennessee’s CFP loss to Iowa even more painful",
+    "url": "https://www.yardbarker.com/college_football/articles/wild_braylon_staley_stat_makes_tennessees_cfp_loss_to_iowa_even_more_painful/s1_13132_44736303",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:27:00.000Z",
+    "snippet": "Braylon Staley had gone all season without a fourth-quarter drop before a pass slipped through his hands with the Tennessee Volunteers a catch away from taking…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Tennessee"
+    ],
+    "clusterId": "9a1d636f352679dc"
+  },
+  {
+    "id": "fa79b9df4e85291e",
+    "title": "Boise State-Texas CFP takeaways: Arch Manning, Ryan Wingo throw all over Broncos in win",
+    "url": "https://www.yardbarker.com/college_football/articles/boise_state_texas_cfp_takeaways_arch_manning_ryan_wingo_throw_all_over_broncos_in_win/s1_13132_44736443",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:27:00.000Z",
+    "snippet": "After falling short of the College Football Playoff in 2025, the No. 5 Texas Longhorns delivered an emphatic statement in their return this season.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
     "id": "7bae9731d4845f11",
     "title": "Steve Sarkisian Breaks Silence on Arch Manning’s Health Concern After CFP Win",
     "url": "https://www.yardbarker.com/college_football/articles/steve_sarkisian_breaks_silence_on_arch_mannings_health_concern_after_cfp_win/s1_17730_44737717",
@@ -1389,24 +1430,6 @@
     "clusterId": "290480d73651afdb"
   },
   {
-    "id": "9a1d636f352679dc",
-    "title": "Wild Braylon Staley stat makes Tennessee’s CFP loss to Iowa even more painful",
-    "url": "https://www.yardbarker.com/college_football/articles/wild_braylon_staley_stat_makes_tennessees_cfp_loss_to_iowa_even_more_painful/s1_13132_44736303",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-20T01:00:02.000Z",
-    "snippet": "Braylon Staley had gone all season without a fourth-quarter drop before a pass slipped through his hands with the Tennessee Volunteers a catch away from taking…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Tennessee"
-    ],
-    "clusterId": "9a1d636f352679dc"
-  },
-  {
     "id": "d5a506d43d80f9b3",
     "title": "Texas Punches Its Ticket to the Rose Bowl With Playoff Win Over Boise State",
     "url": "https://sports.yahoo.com/college-football/articles/texas-punches-ticket-rose-bowl-010002610.html",
@@ -1426,29 +1449,6 @@
       "Boise State"
     ],
     "clusterId": "33595399ee4ca2e4"
-  },
-  {
-    "id": "fa79b9df4e85291e",
-    "title": "Boise State-Texas CFP takeaways: Arch Manning, Ryan Wingo throw all over Broncos in win",
-    "url": "https://www.yardbarker.com/college_football/articles/boise_state_texas_cfp_takeaways_arch_manning_ryan_wingo_throw_all_over_broncos_in_win/s1_13132_44736443",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-20T01:00:02.000Z",
-    "snippet": "After falling short of the College Football Playoff in 2025, the No. 5 Texas Longhorns delivered an emphatic statement in their return this season.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning",
-      "Ryan Wingo"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Ryan Wingo"
-    ],
-    "clusterId": "3bd36d07497beab7"
   },
   {
     "id": "cbcff0291a650bdd",
