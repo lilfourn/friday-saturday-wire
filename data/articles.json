@@ -1,5 +1,51 @@
 [
   {
+    "id": "4c885f7884d39186",
+    "title": "Texas HC Steve Sarkisian attempts to put Ryan Wingo’s significant impact into words",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-hc-steve-sarkisian-attempts-022223294.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T02:22:23.000Z",
+    "snippet": "Texas football put together the most dominating College Football Playoff performance of 2026.",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/a8b99525d29635238360e9960a6b405c.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Ryan Wingo"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "4c885f7884d39186"
+  },
+  {
+    "id": "a7f8e810f2da4635",
+    "title": "Video: Steve Sarkisian postgame press conference (Boise State)",
+    "url": "https://texaslonghorns.com/news/2026/12/19/football-video-steve-sarkisian-postgame-press-conference-boise-state",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/football",
+    "kind": "article",
+    "publishedAt": "2026-12-20T02:12:00.000Z",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/19/Screenshot_2026-12-19_at_8.10.44_PM.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "texaslonghorns-football",
+    "entities": [
+      "Steve Sarkisian",
+      "Boise State"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
     "id": "c08cb0a4115f900d",
     "title": "No. 3 Texas Women's Basketball Survives No. 16 Duke's Late Game Rally",
     "url": "https://on3.com/teams/texas-longhorns/news/no-3-texas-womens-basketball-survives-no-16-dukes-late-game-rally/",
@@ -46,7 +92,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "9f4683dfa78f2423"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "1def633253971478",
@@ -67,7 +113,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "1def633253971478"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "3999faecadcbf4d7",
@@ -105,7 +151,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "eb5862531439b4a5",
@@ -197,7 +243,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "a2e1151e55ef54f6",
@@ -476,7 +522,7 @@
     "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
     "kind": "article",
     "publishedAt": "2026-12-20T00:36:47.000Z",
-    "snippet": "Texas was not perfect but Texas won a College Football Playoff game by 24 points.",
+    "snippet": "Texas was not perfect but Texas won a College Football Playoff game by 26 points.",
     "image": {
       "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19180023/biles.png",
       "width": 1200,
@@ -719,6 +765,34 @@
       "Boise State"
     ],
     "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "2e99721dec39f724",
+    "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
+    "url": "https://www.audacy.com/knss/sports/boise-state-texas-football-score-25c2bb38336acdc2bcd573ca5bbee86f",
+    "source": "Talk 1370",
+    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:22:43.000Z",
+    "snippet": "AUSTIN, Texas (AP) — Two weeks ago, Arch Manning wore a sling on his throwing arm after taking a beating in a loss in the Southeastern Conference title game.",
+    "image": {
+      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
+      "width": 1245,
+      "height": 700
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "audacy-talk1370-sports",
+    "entities": [
+      "Ryan Wingo",
+      "Boise State",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "3bd36d07497beab7"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -2108,7 +2182,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6011b09abda1ea2c"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "57327bb448560072",
@@ -2265,13 +2339,13 @@
   },
   {
     "id": "ccb2a25c0d81568f",
-    "title": "Our experts pick Players Era elite showdown winners: Notre Dame or USC? Texas or UCLA?",
+    "title": "Players Era elite showdown takeaways: Texas' Madison Booker makes player of year case",
     "url": "https://sports.yahoo.com/womens-college-basketball/articles/experts-pick-players-era-elite-111607648.html",
     "source": "The Athletic",
     "sourceHomepage": "https://sports.yahoo.com/college-womens-basketball/",
     "kind": "article",
     "publishedAt": "2026-12-19T11:16:07.000Z",
-    "snippet": "The nonconference season crests in Las Vegas this weekend as six of the nation’s top women’s college basketball programs, including four ranked in the top five…",
+    "snippet": "LAS VEGAS — Texas coach Vic Schaefer is an avid hunter and fisherman.",
     "image": {
       "url": "https://media.zenfs.com/en/the_athletic_articles_169/3b8a6dad8b0fd95412db20b92fb92039.jpg_up.jpg"
     },
@@ -2279,6 +2353,12 @@
       "texas-athletics"
     ],
     "feedId": "yahoo-ncaaw",
+    "entities": [
+      "Vic Schaefer"
+    ],
+    "athletes": [
+      "Madison Booker"
+    ],
     "clusterId": "ccb2a25c0d81568f"
   },
   {

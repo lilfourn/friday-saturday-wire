@@ -946,6 +946,15 @@
     ],
     "summary": "Texas has added Illinois prep star Brock Williams, a tight end in the 2027 recruiting class. He is the highest-rated tight end prospect Texas has signed under Steve Sarkisian and Jeff Banks."
   },
+  "4c885f7884d39186": {
+    "createdAt": "2026-12-20T02:38:01.009Z",
+    "inputHash": "0a4ba23e345a8af1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "Texas beat Boise State 44-18, and coach Steve Sarkisian praised Ryan Wingo after the receiver had seven catches for 105 yards and three touchdowns. Sarkisian cited Wingo’s blocking, leadership and football IQ, saying he could be counted on in critical places. Texas will face Wake Forest on Jan. 1 in Pasadena in the Rose Bowl."
+  },
   "4e05ef39d17c01ab": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "a10c242e68fc5821",
@@ -2226,13 +2235,13 @@
     "summary": null
   },
   "ccb2a25c0d81568f": {
-    "createdAt": "2026-12-19T11:37:07.246Z",
-    "inputHash": "ee6e072a34e4091b",
+    "createdAt": "2026-12-20T02:38:01.009Z",
+    "inputHash": "5aca7aeee64f22ff",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic"
     ],
-    "summary": "Six of the nation’s top women’s college basketball programs are in Las Vegas for Saturday’s Players Era round-robin, including Notre Dame against USC and Texas against UCLA. No trophy is at stake, but the games can boost resumes when the NCAA Tournament selection committee decides seeding in March."
+    "summary": "No. 3 Texas beat No. 16 Duke 84-80 Saturday at the Players Era Women’s Basketball Showcase. Madison Booker led the Longhorns with a game-high 37 points and took over the third quarter, scoring 16 points on 6-of-8 shooting while outscoring Duke’s entire lineup. She went 4-for-4 at the free-throw line in the final 26 seconds as Texas held on after Duke cut the lead to one."
   },
   "cde616ebf626cf28": {
     "createdAt": "2026-12-18T17:47:21.824Z",
