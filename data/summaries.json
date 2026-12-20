@@ -122,13 +122,13 @@
     "summary": "Texas will host Boise State in a first-round College Football Playoff game on Saturday afternoon. The Longhorns will welcome a 12-seed to Austin for the second time in three years and have a path through the first two rounds."
   },
   "076148992e415e99": {
-    "createdAt": "2026-12-20T00:50:09.673Z",
-    "inputHash": "918e2374b8eb45db",
+    "createdAt": "2026-12-20T07:17:08.285Z",
+    "inputHash": "c63c83957845b6fa",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
     ],
-    "summary": "Texas was not perfect but defeated Boise State by 24 points in a first-round College Football Playoff game."
+    "summary": "Texas beat Boise State by 26 points in the College Football Playoff's first round, though its performance was not perfect."
   },
   "07b10d6c8905b437": {
     "createdAt": "2026-12-18T17:47:21.824Z",

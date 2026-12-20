@@ -19372,7 +19372,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        414,
         370,
         339,
         324,
@@ -19392,7 +19391,8 @@
         489,
         431,
         398,
-        470
+        470,
+        414
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19439,7 +19439,10 @@
         "Jayson Kent": "Oak Forest HS",
         "Julian Larry": "iSchool Entrepreneurial Academy",
         "Malik Presley": "San Marcos HS",
-        "Tre Johnson": "Link Academy [Mo.]"
+        "Tre Johnson": "Link Academy [Mo.]",
+        "Arterio Morris": "Kimball HS",
+        "Rowan Brumbaugh": "Northfield Mount Hermon School [Mass.]",
+        "Sir'Jabari Rice": "Fort Bend Marshall HS"
       },
       "indexed": 552
     },

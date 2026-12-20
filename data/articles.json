@@ -74,6 +74,70 @@
     "clusterId": "3bd36d07497beab7"
   },
   {
+    "id": "0355bdce0aa5040a",
+    "title": "Boise State quarterback Madsen injured in first half of CFP game at Texas",
+    "url": "https://www.espn.com/college-football/story/_/id/50831216/boise-state-quarterback-maddux-madsen-injured-texas",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T05:59:32.000Z",
+    "snippet": "Boise State quarterback Maddux Madsen, a fifth-year senior who threw for 2,847 yards and 21 touchdowns this year, suffered an apparent head injury in the…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33595399ee4ca2e4"
+  },
+  {
+    "id": "0902b94cd79b7fdd",
+    "title": "Sarkisian: Manning's toughness personified in win over Boise, sets tone for CFP run",
+    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T05:59:32.000Z",
+    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Arch Manning",
+      "Ryan Wingo",
+      "Derrek Cooper",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "0902b94cd79b7fdd"
+  },
+  {
+    "id": "a4fb9839c8ba8912",
+    "title": "Poll: NFL scouts split on Manning as first-rounder if Texas QB opts to go pro",
+    "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T05:59:32.000Z",
+    "snippet": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "a4fb9839c8ba8912"
+  },
+  {
     "id": "0e62e6b75caf98a5",
     "title": "USC Fans Fuming After Texas Humiliates Boise State in College Football Playoff",
     "url": "https://sports.yahoo.com/college-football/articles/usc-fans-fuming-texas-humiliates-052644960.html",
@@ -315,7 +379,7 @@
     "title": "No. 3 Women’s Basketball opens Players Era Showcase with 84-80 win over No. 16 Duke",
     "url": "https://texaslonghorns.com/news/2026/12/19/womens-basketball-no-3-womens-basketball-opens-players-era-showcase-with-84-80-win-over-no-16-duke",
     "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
+    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
     "kind": "article",
     "publishedAt": "2026-12-20T03:37:00.000Z",
     "snippet": "Madison Booker leads Texas with 37 points in the victory.",
@@ -325,7 +389,7 @@
     "topics": [
       "texas-athletics"
     ],
-    "feedId": "texaslonghorns-all",
+    "feedId": "texaslonghorns-wbball",
     "athletes": [
       "Madison Booker"
     ],
@@ -375,6 +439,29 @@
     "clusterId": "27a00d79fe0a36a3"
   },
   {
+    "id": "7bae9731d4845f11",
+    "title": "Steve Sarkisian Breaks Silence on Arch Manning’s Health Concern After CFP Win",
+    "url": "https://www.yardbarker.com/college_football/articles/steve_sarkisian_breaks_silence_on_arch_mannings_health_concern_after_cfp_win/s1_17730_44737717",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:12:31.000Z",
+    "snippet": "Georgia had already dealt Texas a crushing blow in the SEC Championship Game, but the damage extended beyond the scoreboard.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning",
+      "Georgia"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "7bae9731d4845f11"
+  },
+  {
     "id": "c8afbfbdcd407954",
     "title": "Steve Sarkisian Breaks Silence on Arch Manning's Health Concern After CFP Win",
     "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-breaks-silence-arch-031231211.html",
@@ -398,7 +485,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "c8afbfbdcd407954"
+    "clusterId": "7bae9731d4845f11"
   },
   {
     "id": "e74222236f83c43b",
@@ -482,70 +569,6 @@
       "Arch Manning"
     ],
     "clusterId": "d26236efb441a05f"
-  },
-  {
-    "id": "0355bdce0aa5040a",
-    "title": "Boise State quarterback Madsen injured in first half of CFP game at Texas",
-    "url": "https://www.espn.com/college-football/story/_/id/50831216/boise-state-quarterback-maddux-madsen-injured-texas",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T02:48:06.000Z",
-    "snippet": "Boise State quarterback Maddux Madsen, a fifth-year senior who threw for 2,847 yards and 21 touchdowns this year, suffered an apparent head injury in the…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "33595399ee4ca2e4"
-  },
-  {
-    "id": "0902b94cd79b7fdd",
-    "title": "Sarkisian: Manning's toughness personified in win over Boise, sets tone for CFP run",
-    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T02:48:06.000Z",
-    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Arch Manning",
-      "Ryan Wingo",
-      "Derrek Cooper",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Ryan Wingo"
-    ],
-    "clusterId": "0902b94cd79b7fdd"
-  },
-  {
-    "id": "a4fb9839c8ba8912",
-    "title": "Poll: NFL scouts split on Manning as first-rounder if Texas QB opts to go pro",
-    "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T02:48:06.000Z",
-    "snippet": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "a4fb9839c8ba8912"
   },
   {
     "id": "53d81205b53c4d25",

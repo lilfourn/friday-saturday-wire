@@ -1,96 +1,12 @@
 {
-  "updatedAt": "2026-12-20T06:40:17.562Z",
+  "updatedAt": "2026-12-20T07:16:22.621Z",
   "threads": [
-    {
-      "id": "51914",
-      "title": "Rose Bowl Game Week(s) Thread - #5 Texas vs. #4 Wake Forest",
-      "url": "https://surlyhorns.com/board/topic/51914-rose-bowl-game-weeks-thread-5-texas-vs-4-wake-forest/",
-      "startedAt": "2026-12-20T05:58:13.000Z",
-      "lastPostAt": "2026-12-20T06:40:07.000Z",
-      "replies": 4,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-20T06:18:15.787Z",
-          2
-        ]
-      ]
-    },
-    {
-      "id": "51915",
-      "title": "Derek Cooper may turn out to be pretty good",
-      "url": "https://surlyhorns.com/board/topic/51915-derek-cooper-may-turn-out-to-be-pretty-good/",
-      "startedAt": "2026-12-20T06:12:08.000Z",
-      "lastPostAt": "2026-12-20T06:38:48.000Z",
-      "replies": 1,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-20T06:18:15.787Z",
-          0
-        ]
-      ]
-    },
-    {
-      "id": "51909",
-      "title": "2026 CFP First Round - Texas Tech vs. Miami",
-      "url": "https://surlyhorns.com/board/topic/51909-2026-cfp-first-round-texas-tech-vs-miami/",
-      "startedAt": "2026-12-19T23:38:42.000Z",
-      "lastPostAt": "2026-12-20T06:37:11.000Z",
-      "replies": 1700,
-      "hot": true,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-20T00:30:54.945Z",
-          5
-        ],
-        [
-          "2026-12-20T01:39:04.238Z",
-          77
-        ],
-        [
-          "2026-12-20T02:37:15.845Z",
-          182
-        ],
-        [
-          "2026-12-20T03:37:25.404Z",
-          323
-        ],
-        [
-          "2026-12-20T04:38:01.275Z",
-          1100
-        ],
-        [
-          "2026-12-20T05:38:29.201Z",
-          1700
-        ],
-        [
-          "2026-12-20T06:40:17.562Z",
-          1700
-        ]
-      ]
-    },
     {
       "id": "51905",
       "title": "Texas vs Boise St - 2:30pm on TNT/HBO Max/VH1",
       "url": "https://surlyhorns.com/board/topic/51905-texas-vs-boise-st-230pm-on-tnthbo-maxvh1/",
       "startedAt": "2026-12-19T15:59:14.000Z",
-      "lastPostAt": "2026-12-20T06:36:44.000Z",
+      "lastPostAt": "2026-12-20T07:10:40.000Z",
       "replies": 3000,
       "hot": true,
       "pinned": true,
@@ -138,6 +54,154 @@
         [
           "2026-12-20T06:40:17.562Z",
           3000
+        ]
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Tell Me About Texas a&m",
+      "url": "https://surlyhorns.com/board/topic/23-tell-me-about-texas-am/",
+      "startedAt": "2018-03-25T07:06:42.000Z",
+      "lastPostAt": "2026-12-20T07:08:56.000Z",
+      "replies": 97600,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          97600
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          97600
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          97600
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          97600
+        ],
+        [
+          "2026-12-20T01:39:04.238Z",
+          97600
+        ],
+        [
+          "2026-12-20T02:37:15.845Z",
+          97600
+        ],
+        [
+          "2026-12-20T03:37:25.404Z",
+          97600
+        ],
+        [
+          "2026-12-20T04:38:01.275Z",
+          97600
+        ],
+        [
+          "2026-12-20T05:38:29.201Z",
+          97600
+        ],
+        [
+          "2026-12-20T06:40:17.562Z",
+          97600
+        ]
+      ]
+    },
+    {
+      "id": "51909",
+      "title": "2026 CFP First Round - Texas Tech vs. Miami",
+      "url": "https://surlyhorns.com/board/topic/51909-2026-cfp-first-round-texas-tech-vs-miami/",
+      "startedAt": "2026-12-19T23:38:42.000Z",
+      "lastPostAt": "2026-12-20T07:06:17.000Z",
+      "replies": 1700,
+      "hot": true,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-20T00:30:54.945Z",
+          5
+        ],
+        [
+          "2026-12-20T01:39:04.238Z",
+          77
+        ],
+        [
+          "2026-12-20T02:37:15.845Z",
+          182
+        ],
+        [
+          "2026-12-20T03:37:25.404Z",
+          323
+        ],
+        [
+          "2026-12-20T04:38:01.275Z",
+          1100
+        ],
+        [
+          "2026-12-20T05:38:29.201Z",
+          1700
+        ],
+        [
+          "2026-12-20T06:40:17.562Z",
+          1700
+        ]
+      ]
+    },
+    {
+      "id": "51915",
+      "title": "Derek Cooper may turn out to be pretty good",
+      "url": "https://surlyhorns.com/board/topic/51915-derek-cooper-may-turn-out-to-be-pretty-good/",
+      "startedAt": "2026-12-20T06:12:08.000Z",
+      "lastPostAt": "2026-12-20T06:55:55.000Z",
+      "replies": 2,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-20T06:18:15.787Z",
+          0
+        ],
+        [
+          "2026-12-20T07:16:22.621Z",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "51914",
+      "title": "Rose Bowl Game Week(s) Thread - #5 Texas vs. #4 Wake Forest",
+      "url": "https://surlyhorns.com/board/topic/51914-rose-bowl-game-weeks-thread-5-texas-vs-4-wake-forest/",
+      "startedAt": "2026-12-20T05:58:13.000Z",
+      "lastPostAt": "2026-12-20T06:52:44.000Z",
+      "replies": 6,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-20T06:18:15.787Z",
+          2
+        ],
+        [
+          "2026-12-20T07:16:22.621Z",
+          6
         ]
       ]
     },
@@ -194,6 +258,10 @@
         [
           "2026-12-20T06:18:15.787Z",
           14
+        ],
+        [
+          "2026-12-20T07:16:22.621Z",
+          14
         ]
       ]
     },
@@ -241,6 +309,10 @@
         ],
         [
           "2026-12-20T06:18:15.787Z",
+          8400
+        ],
+        [
+          "2026-12-20T07:16:22.621Z",
           8400
         ]
       ]
@@ -394,6 +466,10 @@
         [
           "2026-12-20T06:18:15.787Z",
           26
+        ],
+        [
+          "2026-12-20T07:16:22.621Z",
+          26
         ]
       ]
     },
@@ -450,62 +526,6 @@
         [
           "2026-12-20T06:40:17.562Z",
           12300
-        ]
-      ]
-    },
-    {
-      "id": "23",
-      "title": "Tell Me About Texas a&m",
-      "url": "https://surlyhorns.com/board/topic/23-tell-me-about-texas-am/",
-      "startedAt": "2018-03-25T07:06:42.000Z",
-      "lastPostAt": "2026-12-20T05:27:25.000Z",
-      "replies": 97600,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          97600
-        ],
-        [
-          "2026-12-19T22:02:38.952Z",
-          97600
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          97600
-        ],
-        [
-          "2026-12-20T00:30:54.945Z",
-          97600
-        ],
-        [
-          "2026-12-20T01:39:04.238Z",
-          97600
-        ],
-        [
-          "2026-12-20T02:37:15.845Z",
-          97600
-        ],
-        [
-          "2026-12-20T03:37:25.404Z",
-          97600
-        ],
-        [
-          "2026-12-20T04:38:01.275Z",
-          97600
-        ],
-        [
-          "2026-12-20T05:38:29.201Z",
-          97600
-        ],
-        [
-          "2026-12-20T06:40:17.562Z",
-          97600
         ]
       ]
     },
@@ -738,6 +758,10 @@
         [
           "2026-12-20T06:18:15.787Z",
           1400
+        ],
+        [
+          "2026-12-20T07:16:22.621Z",
+          1400
         ]
       ]
     },
@@ -878,6 +902,10 @@
         [
           "2026-12-20T06:18:15.787Z",
           677
+        ],
+        [
+          "2026-12-20T07:16:22.621Z",
+          677
         ]
       ]
     },
@@ -929,6 +957,10 @@
         ],
         [
           "2026-12-20T06:18:15.787Z",
+          1200
+        ],
+        [
+          "2026-12-20T07:16:22.621Z",
           1200
         ]
       ]
