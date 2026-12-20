@@ -1390,6 +1390,15 @@
     ],
     "summary": "Texas enters Saturday’s College Football Playoff opener against No. 12 Boise State without six players. The No. 5 Longhorns (10-3) will miss Hollywood Smothers, Trevor Goosby, Laurence Seymore III, Nick Townsend, Kobe Black and Hero Kanu. Their offensive line absences add pressure to protecting quarterback Arch Manning and sustaining the rushing attack. The game starts at 3:30 p.m. ET on TNT, TBS and truTV."
   },
+  "624e6833a8683fc7": {
+    "createdAt": "2026-12-20T20:21:14.160Z",
+    "inputHash": "6af290c3d1e85ee1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "626180fe0901b297": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "68ddbb92a1ff07e1",
@@ -2826,6 +2835,16 @@
       "Yardbarker"
     ],
     "summary": "Arch Manning’s health remains a concern for Steve Sarkisian after he has taken a beating this season. Texas has home-field advantage and a shot at advancing in the College Football Playoff as Boise State comes to Austin. The latest update on Manning offers some relief without easing those concerns."
+  },
+  "e1d65beb52e2be7c": {
+    "createdAt": "2026-12-20T20:21:14.160Z",
+    "inputHash": "b0afc0626e63a1e2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas steadied its offensive line against Boise State by moving Brandon Baker back to right tackle and returning Cole Hutson to right guard, part of a 44-18 win. Baker earned a 76.1 run-blocking grade and an 82.0 pass-blocking grade, while Hutson allowed no pressures."
   },
   "e3d9fae011be688b": {
     "createdAt": "2026-12-20T12:39:19.937Z",

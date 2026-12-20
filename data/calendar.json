@@ -2553,6 +2553,7 @@
         "Tres Barrera",
         "Trey Faltine",
         "Ty Madden",
+        "Will Gasparino",
         "Zane Morehouse"
       ],
       "events": [
@@ -13533,36 +13534,6 @@
       "events": [
         {
           "sport": "NBA",
-          "start": "2026-12-19T23:00:00.000Z",
-          "date": "2026-12-19",
-          "title": "Portland Trail Blazers at Charlotte Hornets",
-          "athletes": [
-            "Jayson Kent"
-          ],
-          "venue": "Spectrum Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-20T01:00:00.000Z",
-          "date": "2026-12-19",
-          "title": "Chicago Bulls at Dallas Mavericks",
-          "athletes": [
-            "Dailyn Swain"
-          ],
-          "venue": "American Airlines Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-20T02:00:00.000Z",
-          "date": "2026-12-19",
-          "title": "Los Angeles Lakers at Denver Nuggets",
-          "athletes": [
-            "Arthur Kaluma"
-          ],
-          "venue": "Ball Arena"
-        },
-        {
-          "sport": "NBA",
           "start": "2026-12-20T20:00:00.000Z",
           "date": "2026-12-20",
           "title": "Washington Wizards at Brooklyn Nets",
@@ -18052,6 +18023,7 @@
         "Holton Hill",
         "Isaiah Bond",
         "Isaiah Neyor",
+        "Ja'Quinden Jackson",
         "Ja'Tavion Sanders",
         "Jack Bouwmeester",
         "Jack Endries",
@@ -18075,6 +18047,7 @@
         "Joseph Ossai",
         "Josh Thompson",
         "Justin Tucker",
+        "Keaontay Ingram",
         "Keenan Robinson",
         "Keilan Robinson",
         "Kelvin Banks Jr.",
@@ -18133,36 +18106,12 @@
         "Tyrone Swoopes",
         "Vernon Broughton",
         "Vince Young",
+        "Willie Tyler",
         "Xavier Worthy",
         "Zach Shackelford",
         "Zuri Henry"
       ],
       "events": [
-        {
-          "sport": "NFL",
-          "title": "Seattle Seahawks at Philadelphia Eagles",
-          "athletes": [
-            "Byron Murphy II",
-            "Cole Brevard",
-            "Michael Dickson",
-            "Andrew Mukuba",
-            "Jake Majors",
-            "Moro Ojomo"
-          ],
-          "start": "2026-12-19T22:00:00.000Z",
-          "date": "2026-12-19"
-        },
-        {
-          "sport": "NFL",
-          "title": "Chicago Bears at Buffalo Bills",
-          "athletes": [
-            "Christian Jones",
-            "Malik Muhammad II",
-            "Roschon Johnson"
-          ],
-          "start": "2026-12-20T01:20:00.000Z",
-          "date": "2026-12-19"
-        },
         {
           "sport": "NFL",
           "title": "Cincinnati Bengals at Carolina Panthers",
@@ -18896,6 +18845,8 @@
         "Joyner Holmes",
         "Kyla Oldacre",
         "Kyra Lambert",
+        "Laila Phelia",
+        "Ndjakalenga Mwenentanda",
         "Rori Harmon",
         "Sug Sutton",
         "Tiffany Jackson",
