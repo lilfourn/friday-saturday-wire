@@ -2333,6 +2333,15 @@
     ],
     "summary": null
   },
+  "c7beae7a04afdb07": {
+    "createdAt": "2026-12-20T07:37:25.801Z",
+    "inputHash": "942f44205e14b63e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "Will Muschamp says Arch Manning's toughness shapes the entire Texas team after a 44-18 College Football Playoff win over Boise State. Manning completed 22 of 31 passes for 248 yards and three touchdowns without an interception, and Steve Sarkisian called the quarterback tougher than any player he has coached."
+  },
   "c8afbfbdcd407954": {
     "createdAt": "2026-12-20T04:16:14.669Z",
     "inputHash": "90a33c312b7d7407",

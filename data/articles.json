@@ -138,6 +138,32 @@
     "clusterId": "a4fb9839c8ba8912"
   },
   {
+    "id": "c7beae7a04afdb07",
+    "title": "Will Muschamp reveals Arch Manning quality that Texas take after",
+    "url": "https://sports.yahoo.com/college-football/articles/muschamp-reveals-arch-manning-quality-055029262.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T05:50:29.000Z",
+    "snippet": "Texas football started its College Football Playoff journey with a 44-18 win over the Boise State Broncos, and Arch Manning played his role in the win.",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/b7854455cad8622c89397ababab5eb9a.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Will Muschamp",
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "c7beae7a04afdb07"
+  },
+  {
     "id": "0e62e6b75caf98a5",
     "title": "USC Fans Fuming After Texas Humiliates Boise State in College Football Playoff",
     "url": "https://sports.yahoo.com/college-football/articles/usc-fans-fuming-texas-humiliates-052644960.html",
@@ -19518,21 +19544,5 @@
       "Colin Simmons"
     ],
     "clusterId": "cd3091131b3a0c39"
-  },
-  {
-    "id": "f7d7e647fd91141e",
-    "title": "The End Of The Sark ERA!!??/ Texas Longhorns LIVE 124",
-    "url": "https://bleav.com/shows/texas-at-the-voice-of-college-football/episodes/the-end-of-the-sark-era-texas-longhorns-live-124/",
-    "source": "Texas at The Voice of College Football",
-    "sourceHomepage": "https://bleav.com/shows/texas-at-the-voice-of-college-football/",
-    "kind": "podcast",
-    "publishedAt": "2026-10-21T07:28:00.000Z",
-    "snippet": "Texas Longhorns LIVE 124 — “The End Of The Sark ERA!!??”",
-    "topics": [],
-    "feedId": "pod-voice-of-cfb-texas",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "f7d7e647fd91141e"
   }
 ]
