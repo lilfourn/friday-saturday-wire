@@ -1,5 +1,26 @@
 [
   {
+    "id": "75f914d72bf2e006",
+    "title": "The Rose Bowl Has a Special Place in Steve Sarkisian's Heart",
+    "url": "https://www.si.com/college/texas/football/the-rose-bowl-has-special-place-in-steve-sarkisian-heart",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-20T23:21:33.000Z",
+    "snippet": "For Texas' Steve Sarkisian, returning to Pasadena is about more than a chance to reach the College Football Playoff semifinals.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4176,h_2349,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maatxypwrw1p02m8zj.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "75f914d72bf2e006"
+  },
+  {
     "id": "4043c328ecb16e00",
     "title": "C.J. Stroud left ‘embarrassed’ after Texans loss to Quinn Ewers and the Trevor Lawrence-less Jaguars",
     "url": "https://www.sportingnews.com/us/nfl/houston-texans/news/cj-stroud-texans-loss-jaguars/824dc9fe1fd5c3a59dc3246d",
@@ -103,6 +124,21 @@
       "Scottie Scheffler"
     ],
     "clusterId": "bd93953a524727b4"
+  },
+  {
+    "id": "760f25e645865e88",
+    "title": "“They need to fire and then re-fire the GM”: Bill Simmons rips Texans leadership as Quinn Ewers-led Jaguars lead in Week 15",
+    "url": "https://www.sportskeeda.com/nfl/news-they-need-fire-re-fire-gm-bill-simmons-rips-texans-leadership-quinn-ewers-led-jaguars-lead-week-15",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-20T22:44:39.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Quinn Ewers"
+    ],
+    "clusterId": "760f25e645865e88"
   },
   {
     "id": "5babd089aa00f10a",
@@ -20764,26 +20800,5 @@
       "LSU"
     ],
     "clusterId": "19c6a05d31a80a97"
-  },
-  {
-    "id": "ee79ca44642ecb50",
-    "title": "Texas football fan seen taunting Florida players on camera banned from DKR",
-    "url": "https://www.kvue.com/article/sports/ncaa/longhorns/texas-football-fan-taunting-florida-gators-players-banned-dkr-stadium/269-7146c581-2825-40db-891d-d40e861a4b27",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-10-21T23:21:43.000Z",
-    "snippet": "Video showed the fan flipping off Florida football players following the Longhorns' 27-24 loss on Saturday.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KVUE/images/dcb023f1-803b-48ff-985a-d0beb0de3e3d/dcb023f1-803b-48ff-985a-d0beb0de3e3d_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-longhorns",
-    "entities": [
-      "Florida"
-    ],
-    "clusterId": "ee79ca44642ecb50"
   }
 ]

@@ -20143,7 +20143,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        452,
         436,
         404,
         382,
@@ -20166,7 +20165,8 @@
         102
       ],
       "completed": [
-        474
+        474,
+        452
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -20184,7 +20184,19 @@
         "Rella Binney": "Punahou",
         "Taylor Harvey": "Bountiful HS",
         "Torrey Stafford": "Marymount",
-        "Whitney Lauenstein": "Waverly"
+        "Whitney Lauenstein": "Waverly",
+        "Auburn Tomkinson": "Carlsbad",
+        "Averi Carlson": "Lovejoy",
+        "Brennan Ramirez": "Waxahachie",
+        "Jenna Wenaas": "Liberty",
+        "Jordyn Byrd": "Cardinal Mooney Catholic",
+        "Keonilei Akana": "Kamehameha Kapalama",
+        "Madisen Skinner": "Faith West Academy",
+        "Marianna Singletary": "Porter-Gaud",
+        "Reagan Rutherford": "Ridge Point",
+        "Reese Emerick": "Westlake",
+        "Soah Franklin": "Crossroads School",
+        "Sydney Helmers": "Assumption"
       },
       "indexed": 554
     },

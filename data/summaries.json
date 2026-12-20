@@ -1707,6 +1707,15 @@
     ],
     "summary": "Texas volleyball's season ended in the NCAA Tournament Sweet 16 after the Longhorns could not keep pace with the No. 1 Nebraska Cornhuskers, though they gave Nebraska one of its biggest challenges this year."
   },
+  "75f914d72bf2e006": {
+    "createdAt": "2026-12-20T23:39:35.884Z",
+    "inputHash": "227d07d020f69cb1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas' Steve Sarkisian is returning to Pasadena for the Rose Bowl, with a chance to reach the College Football Playoff semifinals. The trip is a homecoming decades in the making."
+  },
   "76b77137ceef4001": {
     "createdAt": "2026-12-18T21:09:28.655Z",
     "inputHash": "2ced62cf395a7402",
