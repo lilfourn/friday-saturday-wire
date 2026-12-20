@@ -19635,9 +19635,36 @@
     "Rowing": {
       "slug": "womens-rowing",
       "current": 564,
-      "pending": [],
+      "pending": [
+        496,
+        471,
+        449,
+        422,
+        400,
+        365,
+        345,
+        319,
+        281,
+        260,
+        239,
+        199,
+        177,
+        178,
+        179,
+        128,
+        120,
+        119,
+        127,
+        118,
+        124,
+        123,
+        117,
+        116,
+        122
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 564
     },
     "Soccer": {
       "slug": "womens-soccer",

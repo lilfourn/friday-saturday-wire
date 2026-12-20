@@ -1528,6 +1528,16 @@
     ],
     "summary": null
   },
+  "805b517b6078993a": {
+    "createdAt": "2026-12-20T01:12:28.973Z",
+    "inputHash": "a2adb6e6ffe4eeac",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines",
+      "CBS Sports"
+    ],
+    "summary": "The Texas Longhorns are projected to narrowly beat the Wake Forest Demon Deacons in the Rose Bowl. Interim Wake Forest coach Justin Kramer will lead Wake Forest after Jake Dickert's exit to Michigan."
+  },
   "80bba12cdc52bb50": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "29eb8452a5fc308a",
@@ -2452,6 +2462,15 @@
     ],
     "summary": null
   },
+  "e8e4cb4ab42548a8": {
+    "createdAt": "2026-12-20T01:12:28.973Z",
+    "inputHash": "70dd5b2c35f8be89",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": null
+  },
   "e968a987e137bb8c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "1af8a4d56688c253",
@@ -2585,6 +2604,16 @@
       "The Athletic"
     ],
     "summary": null
+  },
+  "f7f120cfbc83e5e0": {
+    "createdAt": "2026-12-20T01:12:28.973Z",
+    "inputHash": "5be7320d881821db",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Sporting News",
+      "Sporting News"
+    ],
+    "summary": "Texas easily advanced to the College Football Playoff quarterfinals with a 44-18 win over Boise State on Saturday. The Longhorns will face No. 4 Wake Forest in the Rose Bowl in Pasadena on Jan. 1 at 8 p.m. ET."
   },
   "fa5f427a79e973d1": {
     "createdAt": "2026-12-18T17:47:21.824Z",

@@ -1,12 +1,88 @@
 {
-  "updatedAt": "2026-12-20T00:49:24.016Z",
+  "updatedAt": "2026-12-20T01:11:44.772Z",
   "threads": [
+    {
+      "id": "51909",
+      "title": "2026 CFP First Round - Texas Tech vs. Miami",
+      "url": "https://surlyhorns.com/board/topic/51909-2026-cfp-first-round-texas-tech-vs-miami/",
+      "startedAt": "2026-12-19T23:38:42.000Z",
+      "lastPostAt": "2026-12-20T01:11:53.000Z",
+      "replies": 37,
+      "hot": true,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-20T00:30:54.945Z",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "51114",
+      "title": "2026-27 Texas WBB - Rebuild for the Future",
+      "url": "https://surlyhorns.com/board/topic/51114-2026-27-texas-wbb-rebuild-for-the-future/",
+      "startedAt": "2026-09-03T15:35:23.000Z",
+      "lastPostAt": "2026-12-20T01:11:17.000Z",
+      "replies": 665,
+      "hot": true,
+      "pinned": false,
+      "forum": "UT Sports",
+      "topics": [
+        "texas-athletics"
+      ],
+      "samples": [
+        [
+          "2026-12-19T23:37:15.259Z",
+          599
+        ],
+        [
+          "2026-12-20T00:49:24.016Z",
+          638
+        ]
+      ]
+    },
+    {
+      "id": "22304",
+      "title": "This is who Steve Sarkisian is.",
+      "url": "https://surlyhorns.com/board/topic/22304-this-is-who-steve-sarkisian-is/",
+      "startedAt": "2021-10-09T20:05:12.000Z",
+      "lastPostAt": "2026-12-20T01:10:47.000Z",
+      "replies": 21100,
+      "hot": true,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          21000
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          21000
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          21000
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          21100
+        ]
+      ]
+    },
     {
       "id": "51905",
       "title": "Texas vs Boise St - 2:30pm on TNT/HBO Max/VH1",
       "url": "https://surlyhorns.com/board/topic/51905-texas-vs-boise-st-230pm-on-tnthbo-maxvh1/",
       "startedAt": "2026-12-19T15:59:14.000Z",
-      "lastPostAt": "2026-12-20T00:49:28.000Z",
+      "lastPostAt": "2026-12-20T01:08:55.000Z",
       "replies": 2800,
       "hot": true,
       "pinned": true,
@@ -34,13 +110,13 @@
       ]
     },
     {
-      "id": "51909",
-      "title": "2026 CFP First Round - Texas Tech vs. Miami",
-      "url": "https://surlyhorns.com/board/topic/51909-2026-cfp-first-round-texas-tech-vs-miami/",
-      "startedAt": "2026-12-19T23:38:42.000Z",
-      "lastPostAt": "2026-12-20T00:49:19.000Z",
-      "replies": 18,
-      "hot": true,
+      "id": "51886",
+      "title": "NFL Week 15",
+      "url": "https://surlyhorns.com/board/topic/51886-nfl-week-15/",
+      "startedAt": "2026-12-18T00:55:13.000Z",
+      "lastPostAt": "2026-12-20T01:06:33.000Z",
+      "replies": 55,
+      "hot": false,
       "pinned": false,
       "forum": "Football",
       "topics": [
@@ -48,96 +124,48 @@
       ],
       "samples": [
         [
+          "2026-12-19T20:50:15.702Z",
+          38
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          39
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          43
+        ],
+        [
           "2026-12-20T00:30:54.945Z",
-          5
+          53
         ]
       ]
     },
     {
-      "id": "51114",
-      "title": "2026-27 Texas WBB - Rebuild for the Future",
-      "url": "https://surlyhorns.com/board/topic/51114-2026-27-texas-wbb-rebuild-for-the-future/",
-      "startedAt": "2026-09-03T15:35:23.000Z",
-      "lastPostAt": "2026-12-20T00:49:17.000Z",
-      "replies": 638,
-      "hot": true,
+      "id": "51091",
+      "title": "Texas Football Season 2026 - We’re Going To Beat Georgia ... Next Time",
+      "url": "https://surlyhorns.com/board/topic/51091-texas-football-season-2026-were-going-to-beat-georgia-next-time/",
+      "startedAt": "2026-08-30T23:16:42.000Z",
+      "lastPostAt": "2026-12-20T01:02:49.000Z",
+      "replies": 8400,
+      "hot": false,
       "pinned": false,
-      "forum": "UT Sports",
+      "forum": "Football",
       "topics": [
-        "texas-athletics"
+        "texas-football"
       ],
       "samples": [
         [
+          "2026-12-19T22:36:46.045Z",
+          8400
+        ],
+        [
           "2026-12-19T23:37:15.259Z",
-          599
+          8400
         ],
         [
           "2026-12-20T00:49:24.016Z",
-          638
-        ]
-      ]
-    },
-    {
-      "id": "47997",
-      "title": "Indiana Football (WTF is a \"Hoosier?)",
-      "url": "https://surlyhorns.com/board/topic/47997-indiana-football-wtf-is-a-hoosier/",
-      "startedAt": "2025-10-17T13:03:05.000Z",
-      "lastPostAt": "2026-12-20T00:46:21.000Z",
-      "replies": 155,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          154
-        ],
-        [
-          "2026-12-19T22:02:38.952Z",
-          154
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          154
-        ],
-        [
-          "2026-12-20T00:30:54.945Z",
-          154
-        ]
-      ]
-    },
-    {
-      "id": "22304",
-      "title": "This is who Steve Sarkisian is.",
-      "url": "https://surlyhorns.com/board/topic/22304-this-is-who-steve-sarkisian-is/",
-      "startedAt": "2021-10-09T20:05:12.000Z",
-      "lastPostAt": "2026-12-20T00:44:01.000Z",
-      "replies": 21100,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          21000
-        ],
-        [
-          "2026-12-19T22:02:38.952Z",
-          21000
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          21000
-        ],
-        [
-          "2026-12-20T00:30:54.945Z",
-          21100
+          8400
         ]
       ]
     },
@@ -146,8 +174,8 @@
       "title": "2027 CFB Catch-all Thread",
       "url": "https://surlyhorns.com/board/topic/51852-2027-cfb-catch-all-thread/",
       "startedAt": "2026-12-15T00:53:20.000Z",
-      "lastPostAt": "2026-12-20T00:42:14.000Z",
-      "replies": 21,
+      "lastPostAt": "2026-12-20T01:00:25.000Z",
+      "replies": 22,
       "hot": false,
       "pinned": false,
       "forum": "Football",
@@ -158,6 +186,70 @@
         [
           "2026-12-20T00:49:24.016Z",
           21
+        ]
+      ]
+    },
+    {
+      "id": "51078",
+      "title": "2026 Other Games Thread",
+      "url": "https://surlyhorns.com/board/topic/51078-2026-other-games-thread/",
+      "startedAt": "2026-08-29T13:25:18.000Z",
+      "lastPostAt": "2026-12-20T00:59:37.000Z",
+      "replies": 12300,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          12300
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          12300
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          12300
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          12300
+        ]
+      ]
+    },
+    {
+      "id": "47997",
+      "title": "Indiana Football (WTF is a \"Hoosier?)",
+      "url": "https://surlyhorns.com/board/topic/47997-indiana-football-wtf-is-a-hoosier/",
+      "startedAt": "2025-10-17T13:03:05.000Z",
+      "lastPostAt": "2026-12-20T00:59:27.000Z",
+      "replies": 156,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          154
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          154
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          154
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          154
         ]
       ]
     },
@@ -222,38 +314,6 @@
         [
           "2026-12-20T00:30:54.945Z",
           97600
-        ]
-      ]
-    },
-    {
-      "id": "51886",
-      "title": "NFL Week 15",
-      "url": "https://surlyhorns.com/board/topic/51886-nfl-week-15/",
-      "startedAt": "2026-12-18T00:55:13.000Z",
-      "lastPostAt": "2026-12-20T00:28:31.000Z",
-      "replies": 53,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          38
-        ],
-        [
-          "2026-12-19T22:02:38.952Z",
-          39
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          43
-        ],
-        [
-          "2026-12-20T00:30:54.945Z",
-          53
         ]
       ]
     },
@@ -354,38 +414,6 @@
       ]
     },
     {
-      "id": "51078",
-      "title": "2026 Other Games Thread",
-      "url": "https://surlyhorns.com/board/topic/51078-2026-other-games-thread/",
-      "startedAt": "2026-08-29T13:25:18.000Z",
-      "lastPostAt": "2026-12-19T23:15:14.000Z",
-      "replies": 12300,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          12300
-        ],
-        [
-          "2026-12-19T22:02:38.952Z",
-          12300
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          12300
-        ],
-        [
-          "2026-12-20T00:30:54.945Z",
-          12300
-        ]
-      ]
-    },
-    {
       "id": "51327",
       "title": "26 / 27 Houston Astros Offseason",
       "url": "https://surlyhorns.com/board/topic/51327-26-27-houston-astros-offseason/",
@@ -446,34 +474,6 @@
         [
           "2026-12-20T00:30:54.945Z",
           11500
-        ]
-      ]
-    },
-    {
-      "id": "51091",
-      "title": "Texas Football Season 2026 - We’re Going To Beat Georgia ... Next Time",
-      "url": "https://surlyhorns.com/board/topic/51091-texas-football-season-2026-were-going-to-beat-georgia-next-time/",
-      "startedAt": "2026-08-30T23:16:42.000Z",
-      "lastPostAt": "2026-12-19T22:18:18.000Z",
-      "replies": 8400,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T22:36:46.045Z",
-          8400
-        ],
-        [
-          "2026-12-19T23:37:15.259Z",
-          8400
-        ],
-        [
-          "2026-12-20T00:49:24.016Z",
-          8400
         ]
       ]
     },
