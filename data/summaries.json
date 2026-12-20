@@ -580,13 +580,19 @@
     "summary": "Arch Manning could enter January's transfer portal if Texas disappoints in the college football playoffs, with six programs he might consider joining in 2027. The destinations include Miami and Indiana, while eight of 15 NFL scouts questioned by ESPN believed Manning had first-round value."
   },
   "290480d73651afdb": {
-    "createdAt": "2026-12-20T01:39:49.505Z",
-    "inputHash": "60fbe3dd3fc76a39",
+    "createdAt": "2026-12-20T08:16:16.607Z",
+    "inputHash": "53c5a463278e13ef",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Saturday Down South"
+      "Saturday Down South",
+      "Inside Texas",
+      "Yardbarker",
+      "ClutchPoints",
+      "On Texas Football",
+      "TexasLonghorns.com",
+      "Inside Texas Football"
     ],
-    "summary": "Texas beat Boise State 44-18 in a first-round College Football Playoff game Saturday to advance to a quarterfinal against Wake Forest. Taylor McGregor gave coach Steve Sarkisian a rose during a postgame interview, a reminder of the team's trip to the Rose Bowl. The matchup is set for New Year's Day night at 8 p.m. ET on ESPN."
+    "summary": "Texas beat Boise State 44-18 in a College Football Playoff first-round game to reach the Rose Bowl. The No. 5 Longhorns will face No. 4 Wake Forest on New Year's Day night at 8 p.m. ET on ESPN. Interviewer Taylor McGregor gave coach Steve Sarkisian a rose after the game, a reminder of Texas's trip to Pasadena."
   },
   "29321e04832671ff": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1761,14 +1767,15 @@
     "summary": "Boise State's two-headed rushing attack presents a challenge for Texas's defense. Will Muschamp must prepare his team for two different styles of running the football."
   },
   "9161ac0c2dc78490": {
-    "createdAt": "2026-12-19T22:03:24.814Z",
-    "inputHash": "6e0333ede0b86dde",
+    "createdAt": "2026-12-20T08:16:16.607Z",
+    "inputHash": "7c77c48acf7b64ab",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Big Lead",
-      "On Texas Football"
+      "On Texas Football",
+      "ESPN"
     ],
-    "summary": "Boise State quarterback Maddux Madsen left the first-round playoff game against Texas for medical evaluation after slamming his helmet on the turf. Trainers took his helmet, and he appears to have finished for the day, though Boise State has not officially updated his status as the Broncos trail 14-0 with six minutes left in the first half."
+    "summary": "Boise State quarterback Maddux Madsen went to the medical tent after slamming his helmet on the turf in the College Football Playoff game against Texas. He was being evaluated for a concussion, and trainers later took his helmet as he appeared to be done for the day. Boise State trailed 14-0 with six minutes remaining in the first half."
   },
   "91900349a029586b": {
     "createdAt": "2026-12-18T17:47:21.824Z",

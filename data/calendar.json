@@ -19450,7 +19450,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        485,
         465,
         441,
         418,
@@ -19469,8 +19468,20 @@
         65,
         64
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        485
+      ],
+      "schools": {
+        "Adam Villanueva": "Westlake",
+        "Brooks Simmons": "Highland Park",
+        "Christiaan Maas": "",
+        "Daniel Bennett": "",
+        "Eduardo Derbez Torres": "",
+        "Jack Gilbert": "Cypress Creek",
+        "Luke Potter": "La Costa Canyon",
+        "Matt Comegys": "Plano West Senior",
+        "Tommy Morrison": ""
+      },
       "indexed": 558
     },
     "Men's Swimming and Diving": {

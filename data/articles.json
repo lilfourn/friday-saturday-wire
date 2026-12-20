@@ -1,5 +1,30 @@
 [
   {
+    "id": "27aa36272949c2dd",
+    "title": "Arch Manning Gives 3-Word Response on Texas Future After CFP Win",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-gives-3-word-064435016.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T06:44:35.000Z",
+    "snippet": "Texas Longhorns QB Arch Manning didn’t allow his uncertain future to cloud his focus as his team secured a convincing 44-18 win over the Boise State Broncos in…",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/0ababa60d566c65247968c9a05c04666.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "fec0166de1b26580"
+  },
+  {
     "id": "26b4af6136d8350f",
     "title": "Ryan Wingo powers Texas past Boise State in first round of CFP",
     "url": "https://thedailytexan.com/2026/12/20/ryan-wingo-powers-texas-past-boise-state-in-first-round-of-cfp/",
@@ -89,7 +114,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a74d55c1914a7997"
   },
   {
     "id": "0902b94cd79b7fdd",
@@ -162,6 +187,30 @@
       "Arch Manning"
     ],
     "clusterId": "c7beae7a04afdb07"
+  },
+  {
+    "id": "15033b11824b4701",
+    "title": "Texas’ Arch Manning Gets Striking Words After CFP Win",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-arch-manning-gets-striking-054057203.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T05:40:57.000Z",
+    "snippet": "The Texas Longhorns are two weeks removed from a physical SEC championship game that left quarterback Arch Manning with questions about his health.Manning…",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/d076b3d89acc511bb536e1a0b6a8767a.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "fec0166de1b26580"
   },
   {
     "id": "0e62e6b75caf98a5",
@@ -879,7 +928,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "14853e1790c70cae",
@@ -1235,7 +1284,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -1259,7 +1308,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "16b644cf2bf933c3",
@@ -1537,7 +1586,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -2123,7 +2172,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a74d55c1914a7997"
   },
   {
     "id": "91f76d1a6f77d326",
@@ -2302,6 +2351,27 @@
       "Boise State"
     ],
     "clusterId": "33595399ee4ca2e4"
+  },
+  {
+    "id": "be39d10cc1f0d43f",
+    "title": "No. 5 Texas vs. Boise State live updates: Horns maintain 14-0 after muffed punt thanks to missed FG",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T20:08:28.000Z",
+    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "be39d10cc1f0d43f"
   },
   {
     "id": "e3e9bf1071645a1f",
@@ -2589,27 +2659,6 @@
     "clusterId": "33595399ee4ca2e4"
   },
   {
-    "id": "be39d10cc1f0d43f",
-    "title": "No. 5 Texas vs. Boise State live updates: Horns host the Broncos in the CFP",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:08:13.000Z",
-    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "33595399ee4ca2e4"
-  },
-  {
     "id": "7af66cb9929173e1",
     "title": "Daniel Jeremiah Talks Arch Manning's Future, Floats Bold Transfer Landing Spot Amid NFL Draft Buzz",
     "url": "https://bleacherreport.com/articles/25546971-daniel-jeremiah-talks-arch-mannings-future-floats-bold-transfer-landing-spot-amid-nfl-draft-buzz",
@@ -2696,7 +2745,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a74d55c1914a7997"
   },
   {
     "id": "0f00430328e1fe45",
