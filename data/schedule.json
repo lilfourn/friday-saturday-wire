@@ -140,5 +140,15 @@
     "result": "W 44-18",
     "tv": "TNT/HBO Max",
     "event": "CFP First Round"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "7 p.m. CT / 5 p.m. PT",
+    "kickoff": "2027-01-02T01:00:00.000Z",
+    "opponent": "Wake Forest",
+    "location": "N",
+    "venue": "Pasadena, Calif.",
+    "tv": "ESPN",
+    "event": "CFP Quarterfinal / Rose Bowl"
   }
 ]

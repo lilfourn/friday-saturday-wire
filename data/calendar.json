@@ -476,6 +476,14 @@
       "tv": "SECN+"
     },
     {
+      "sport": "Football",
+      "title": "Texas vs Wake Forest",
+      "start": "2027-01-02T01:00:00.000Z",
+      "date": "2027-01-01",
+      "venue": "Pasadena, Calif. , Rose Bowl Stadium",
+      "tv": "ESPN"
+    },
+    {
       "sport": "Men's Basketball",
       "title": "Texas vs Florida",
       "start": "2027-01-02T23:00:00.000Z",
@@ -796,14 +804,14 @@
       "tv": "Longhorn Network"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs The Sterkel Classic",
       "start": "2027-01-30T17:00:00.000Z",
       "date": "2027-01-30",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs The Sterkel Classic",
       "start": "2027-01-30T17:00:00.000Z",
       "date": "2027-01-30",
@@ -1014,24 +1022,17 @@
       "venue": "Palm Desert, Calif."
     },
     {
+      "sport": "Women's Swimming and Diving",
+      "title": "Texas vs SEC Championship",
+      "start": "2027-02-15T18:00:00.000Z",
+      "date": "2027-02-15",
+      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
+    },
+    {
       "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-15T18:00:00.000Z",
       "date": "2027-02-15",
-      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
-    },
-    {
-      "sport": "Women's Swimming and Diving",
-      "title": "Texas vs SEC Championship",
-      "start": "2027-02-15T18:00:00.000Z",
-      "date": "2027-02-15",
-      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
-    },
-    {
-      "sport": "Women's Swimming and Diving",
-      "title": "Texas vs SEC Championship",
-      "start": "2027-02-16T16:30:00.000Z",
-      "date": "2027-02-16",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
@@ -1042,14 +1043,21 @@
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
+      "title": "Texas vs SEC Championship",
+      "start": "2027-02-16T16:30:00.000Z",
+      "date": "2027-02-16",
+      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
+    },
+    {
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-17T15:30:00.000Z",
       "date": "2027-02-17",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-17T15:30:00.000Z",
       "date": "2027-02-17",
@@ -1064,14 +1072,14 @@
       "tv": "ESPN2 or ESPNU"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-18T15:30:00.000Z",
       "date": "2027-02-18",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-18T15:30:00.000Z",
       "date": "2027-02-18",
@@ -1090,14 +1098,14 @@
       "venue": "Orlando, Fla."
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-19T15:30:00.000Z",
       "date": "2027-02-19",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-19T15:30:00.000Z",
       "date": "2027-02-19",
@@ -1124,14 +1132,14 @@
       "venue": "Orlando, Fla."
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-20T15:30:00.000Z",
       "date": "2027-02-20",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-20T15:30:00.000Z",
       "date": "2027-02-20",
@@ -1400,25 +1408,25 @@
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
+      "sport": "Men's Swimming and Diving",
+      "title": "Texas vs NCAA Zone D Diving",
+      "date": "2027-03-09",
+      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
+    },
+    {
       "sport": "Women's Swimming and Diving",
       "title": "Texas vs NCAA Zone D Diving",
       "date": "2027-03-09",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
-      "title": "Texas vs NCAA Zone D Diving",
-      "date": "2027-03-09",
-      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
-    },
-    {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs NCAA Zone D Diving",
       "date": "2027-03-10",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs NCAA Zone D Diving",
       "date": "2027-03-10",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
@@ -1588,16 +1596,16 @@
       "venue": "Knoxville, Tenn., Sherri Parker Lee Stadium"
     },
     {
-      "sport": "Baseball",
-      "title": "Texas at LSU",
-      "date": "2027-03-20",
-      "venue": "Baton Rouge, La., Alex Box Stadium, Skip Bertman Field"
-    },
-    {
       "sport": "Rowing",
       "title": "Texas vs San Diego Crew Classic",
       "date": "2027-03-20",
       "venue": "San Diego, Calif., Crown Point on Mission Bay"
+    },
+    {
+      "sport": "Baseball",
+      "title": "Texas at LSU",
+      "date": "2027-03-20",
+      "venue": "Baton Rouge, La., Alex Box Stadium, Skip Bertman Field"
     },
     {
       "sport": "Women's Swimming and Diving",
@@ -1620,16 +1628,16 @@
       "venue": "Baton Rouge, La., Alex Box Stadium, Skip Bertman Field"
     },
     {
-      "sport": "Softball",
-      "title": "Texas at Tennessee Lady Volunteers",
-      "date": "2027-03-21",
-      "venue": "Knoxville, Tenn., Sherri Parker Lee Stadium"
-    },
-    {
       "sport": "Rowing",
       "title": "Texas vs San Diego Crew Classic",
       "date": "2027-03-21",
       "venue": "San Diego, Calif., Crown Point on Mission Bay"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas at Tennessee Lady Volunteers",
+      "date": "2027-03-21",
+      "venue": "Knoxville, Tenn., Sherri Parker Lee Stadium"
     },
     {
       "sport": "Women's Tennis",
@@ -2152,16 +2160,22 @@
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
+      "sport": "Baseball",
+      "title": "Texas at Oklahoma",
+      "date": "2027-05-06",
+      "venue": "Norman, Okla., Kimrey Family Stadium"
+    },
+    {
       "sport": "Softball",
       "title": "Texas at Auburn",
       "date": "2027-05-06",
       "venue": "Auburn, Ala., Jane B. Moore Field"
     },
     {
-      "sport": "Baseball",
-      "title": "Texas at Oklahoma",
-      "date": "2027-05-06",
-      "venue": "Norman, Okla., Kimrey Family Stadium"
+      "sport": "Softball",
+      "title": "Texas at Auburn",
+      "date": "2027-05-07",
+      "venue": "Auburn, Ala., Jane B. Moore Field"
     },
     {
       "sport": "Baseball",
@@ -2170,10 +2184,10 @@
       "venue": "Norman, Okla., Kimrey Family Stadium"
     },
     {
-      "sport": "Softball",
-      "title": "Texas at Auburn",
+      "sport": "Women's Tennis",
+      "title": "Texas vs NCAA First and Second Rounds",
       "date": "2027-05-07",
-      "venue": "Auburn, Ala., Jane B. Moore Field"
+      "venue": "TBA"
     },
     {
       "sport": "Men's Tennis",
@@ -2183,22 +2197,16 @@
       "venue": "TBA"
     },
     {
-      "sport": "Women's Tennis",
-      "title": "Texas vs NCAA First and Second Rounds",
-      "date": "2027-05-07",
-      "venue": "TBA"
+      "sport": "Baseball",
+      "title": "Texas at Oklahoma",
+      "date": "2027-05-08",
+      "venue": "Norman, Okla., Kimrey Family Stadium"
     },
     {
       "sport": "Softball",
       "title": "Texas at Auburn",
       "date": "2027-05-08",
       "venue": "Auburn, Ala., Jane B. Moore Field"
-    },
-    {
-      "sport": "Baseball",
-      "title": "Texas at Oklahoma",
-      "date": "2027-05-08",
-      "venue": "Norman, Okla., Kimrey Family Stadium"
     },
     {
       "sport": "Rowing",
@@ -2231,16 +2239,16 @@
       "venue": "TBA"
     },
     {
-      "sport": "Women's Tennis",
-      "title": "Texas vs NCAA Super Regionals",
-      "date": "2027-05-14",
-      "venue": "TBA"
-    },
-    {
       "sport": "Men's Tennis",
       "title": "Texas vs NCAA Super Regionals",
       "date": "2027-05-14",
       "endDate": "2027-05-16",
+      "venue": "TBA"
+    },
+    {
+      "sport": "Women's Tennis",
+      "title": "Texas vs NCAA Super Regionals",
+      "date": "2027-05-14",
       "venue": "TBA"
     },
     {
@@ -19696,9 +19704,29 @@
     "Women's Swimming and Diving": {
       "slug": "womens-swimming-and-diving",
       "current": 559,
-      "pending": [],
+      "pending": [
+        494,
+        466,
+        447,
+        419,
+        390,
+        352,
+        344,
+        322,
+        279,
+        254,
+        235,
+        204,
+        174,
+        85,
+        84,
+        83,
+        80,
+        76
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 559
     },
     "Women's Tennis": {
       "slug": "womens-tennis",
