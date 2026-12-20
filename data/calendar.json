@@ -19873,7 +19873,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        478,
         459,
         434,
         409,
@@ -19892,8 +19891,36 @@
         56,
         45
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        478
+      ],
+      "schools": {
+        "Amalia Villarreal": "J.W. Sexton",
+        "Amaya Haley": "Plano West",
+        "Annie Gnidula": "Hopkins",
+        "Arianna Brothers": "Tahoma",
+        "Audrey Bryant": "Ursuline Academy of Dallas",
+        "Ava Cashman": "Trabuco Hills",
+        "Ava McDonald": "Allen",
+        "Breana Thompson": "John Horn",
+        "Brooke Martinez": "Alamo Heights",
+        "Cambry Patrick": "Lovejoy",
+        "Cameron Byrd": "Mansfield",
+        "Carly Montgomery": "Ardrey Kell",
+        "Chloe Shimkin": "IMG Academy",
+        "EmJ Witt": "Highland Park",
+        "Kendall Sproat": "Independence",
+        "Kendell Williams": "Adlai E. Stevenson",
+        "Lola Foley": "Frisco Memorial",
+        "Mateya Dessieux": "Farragut",
+        "Molly MacMillan": "Santa Margarita Catholic",
+        "Olivia Ahern": "Burnaby Central",
+        "Pearce Groer": "Webb School of Knoxville",
+        "Rosa Maalouf": "John McCrae Secondary",
+        "Sadie Hoch": "Newport Harbor",
+        "Toni Lopez": "IMG Academy",
+        "Vivian Geesbreght": "Southwest Christian"
+      },
       "indexed": 553
     },
     "Women's Swimming and Diving": {

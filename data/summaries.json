@@ -2089,6 +2089,15 @@
     ],
     "summary": "Texas coach Sarkisian called a 24-team College Football Playoff calendar flawed and said he hates it. He also discussed Dickert's move from Wake Forest to Michigan and the transfer portal. Wake Forest could next appear in the Rose Bowl."
   },
+  "a316456bef6088ad": {
+    "createdAt": "2026-12-20T12:16:19.098Z",
+    "inputHash": "1ee2738bcdf2484b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
+  },
   "a391a96e0d7ea922": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "3cb6d1f60b39e4ad",
