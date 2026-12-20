@@ -1,5 +1,51 @@
 [
   {
+    "id": "f206454a5180ce35",
+    "title": "Texas vs. Wake Forest Polymarket odds: Early point spread revealed, how to watch Rose Bowl",
+    "url": "https://on3.com/pro/news/texas-vs-wake-forest-polymarket-odds-early-point-spread-revealed-how-to-watch-rose-bowl/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T13:10:22.000Z",
+    "snippet": "The Rose Bowl is set, and No. 5 Texas will face No. 4 Wake Forest in the College Football Playoff quarterfinals.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19201718/Gio-Lopez-and-Arch-Manning-cfp-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "805b517b6078993a"
+  },
+  {
+    "id": "f59a022cb44739b3",
+    "title": "Texas vs. Wake Forest Polymarket odds: Early point spread revealed, how to watch Rose Bowl",
+    "url": "https://sports.yahoo.com/betting/articles/texas-vs-wake-forest-polymarket-131022543.html",
+    "source": "On3",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T13:10:22.000Z",
+    "snippet": "The Rose Bowl is set, and No. 5 Texas will face No. 4 Wake Forest in the College Football Playoff quarterfinals.",
+    "image": {
+      "url": "https://media.zenfs.com/en/on3_football_473/4e0f7511938f6e197503888d3599404c.png_up.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "805b517b6078993a"
+  },
+  {
     "id": "ed12d3c7e1b8522a",
     "title": "Texas Beat Boise State, but Wake Forest Will Demand More in the Rose Bowl",
     "url": "https://www.si.com/college/texas/football/texas-beat-boise-state-but-wake-forest-will-demand-more-in-the-rose-bowl",
@@ -70,6 +116,31 @@
       "Arch Manning"
     ],
     "clusterId": "e3d9fae011be688b"
+  },
+  {
+    "id": "0902b94cd79b7fdd",
+    "title": "Sarkisian: Manning's toughness personified in win over Boise, sets tone for CFP run",
+    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T12:10:22.000Z",
+    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Arch Manning",
+      "Ryan Wingo",
+      "Derrek Cooper",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "0902b94cd79b7fdd"
   },
   {
     "id": "a316456bef6088ad",
@@ -176,31 +247,6 @@
       "Boise State"
     ],
     "clusterId": "a74d55c1914a7997"
-  },
-  {
-    "id": "0902b94cd79b7fdd",
-    "title": "Sarkisian: Manning's toughness personified in win over Boise, sets tone for CFP run",
-    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T07:28:40.000Z",
-    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Arch Manning",
-      "Ryan Wingo",
-      "Derrek Cooper",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Ryan Wingo"
-    ],
-    "clusterId": "0902b94cd79b7fdd"
   },
   {
     "id": "27aa36272949c2dd",

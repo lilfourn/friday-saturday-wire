@@ -1665,14 +1665,16 @@
     "summary": null
   },
   "805b517b6078993a": {
-    "createdAt": "2026-12-20T01:12:28.973Z",
-    "inputHash": "a2adb6e6ffe4eeac",
+    "createdAt": "2026-12-20T13:44:47.796Z",
+    "inputHash": "334353a4b6345bc6",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
-      "CBS Sports"
+      "CBS Sports",
+      "Inside Texas",
+      "On3"
     ],
-    "summary": "The Texas Longhorns are projected to narrowly beat the Wake Forest Demon Deacons in the Rose Bowl. Interim Wake Forest coach Justin Kramer will lead Wake Forest after Jake Dickert's exit to Michigan."
+    "summary": "The opening odds project Texas to beat Wake Forest by a narrow margin in the Rose Bowl. No. 5 Texas and No. 4 Wake Forest are set for a College Football Playoff quarterfinal, with the winner advancing to the semifinals. Interim coach Justin Kramer will lead Wake Forest after Jake Dickert's exit to Michigan."
   },
   "80bba12cdc52bb50": {
     "createdAt": "2026-12-18T17:47:21.824Z",
