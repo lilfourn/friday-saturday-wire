@@ -116,6 +116,15 @@
     ],
     "summary": "Texas will host Boise State in a first-round College Football Playoff game on Saturday afternoon. The Longhorns will welcome a 12-seed to Austin for the second time in three years and have a path through the first two rounds."
   },
+  "076148992e415e99": {
+    "createdAt": "2026-12-20T00:50:09.673Z",
+    "inputHash": "918e2374b8eb45db",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas was not perfect but defeated Boise State by 24 points in a first-round College Football Playoff game."
+  },
   "07b10d6c8905b437": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "f7cd087a4d2ecd95",
@@ -388,6 +397,15 @@
     ],
     "summary": "Torrey Stafford earned a fourth career AVCA All-America honor, marking a first second-team selection."
   },
+  "1ff8e58d8f1dea25": {
+    "createdAt": "2026-12-20T00:50:09.673Z",
+    "inputHash": "1068998c42219327",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": "Texas will face Wake Forest in the Rose Bowl after the Longhorns advanced to the College Football Playoff quarterfinals. Wake Forest interim coach Justin Kramer will lead the team in the game after Jake Dickert’s exit to Michigan."
+  },
   "203ee9239a58b03e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "181dc70dd3bb3ade",
@@ -424,6 +442,15 @@
       "On Texas Football"
     ],
     "summary": "Texas is back in the College Football Playoff as the No. 5 seed and will host Pac-12 champion Boise State in the first round at Darrell K Royal-Texas Memorial Stadium. The Longhorns return for the second time in three seasons after missing the bracket last year. For a run to Pasadena, Texas must improve its pass rush, quarterback Arch Manning's completion percentage and special teams."
+  },
+  "22b0a9996d466f8a": {
+    "createdAt": "2026-12-20T00:50:09.673Z",
+    "inputHash": "4c2360459bbc82c2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
   },
   "23e19e1fd2cddfe0": {
     "createdAt": "2026-12-19T15:36:24.992Z",
@@ -796,6 +823,15 @@
     ],
     "summary": null
   },
+  "47848d4d8fdb80f2": {
+    "createdAt": "2026-12-20T00:50:09.673Z",
+    "inputHash": "d4c9aa36e6bd85fc",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Texas hosts Prairie View A&M on Monday at 7 p.m. CT at Moody Center. The game airs on SEC Network+."
+  },
   "47e8cfb6c2e74f90": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9b9a3307b3e93c3a",
@@ -923,6 +959,15 @@
       "CBS Sports"
     ],
     "summary": null
+  },
+  "5143f1a578970634": {
+    "createdAt": "2026-12-20T00:50:09.673Z",
+    "inputHash": "a1acadc52ec67ecc",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas will face No. 4 Wake Forest in the Rose Bowl on January 1 after beating Boise State 44-18 in the playoff's first round. The Longhorns will play in Pasadena at 8 p.m. ET, with the winner advancing to the College Football Playoff semifinals. Wake Forest enters on a 12-1 record after winning the ACC championship and making its first Rose Bowl appearance."
   },
   "519580e3f4197572": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1897,6 +1942,15 @@
       "Bleacher Report"
     ],
     "summary": null
+  },
+  "aba9ec66fb859e3b": {
+    "createdAt": "2026-12-20T00:50:09.673Z",
+    "inputHash": "2c349abf4d35a5fd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas beat Boise State 44-18 in the first round of the College Football Playoff and advanced to the Rose Bowl. The No. 5 seeded Longhorns improved to 11-3, and Arch Manning threw three touchdown passes to Ryan Wingo. Texas will face No. 4 Wake Forest in Pasadena on January 1."
   },
   "accf8cf9266247da": {
     "createdAt": "2026-12-18T18:17:35.678Z",

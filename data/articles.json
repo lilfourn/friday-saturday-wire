@@ -1,5 +1,107 @@
 [
   {
+    "id": "1ff8e58d8f1dea25",
+    "title": "Texas vs. Wake Forest: Rose Bowl preview, odds as Longhorns advance to College Football Playoff quarterfinals",
+    "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-rose-bowl-2027-preview-odds-college-football-playoff/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:39:19.000Z",
+    "snippet": "Interim coach Justin Kramer will lead Wake Forest in the Granddaddy of Them All after Jake Dickert's exit to Michigan",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/20/349db088-f795-48d6-849c-46e079b3c4b8/wake-forest.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "clusterId": "1ff8e58d8f1dea25"
+  },
+  {
+    "id": "076148992e415e99",
+    "title": "Grading all areas of Texas football in first-round CFP win over Boise State | Report Card",
+    "url": "https://on3.com/teams/texas-longhorns/news/grading-all-areas-of-texas-football-firsy-round-playoff-cfp-win-boise-state-report-card/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:36:47.000Z",
+    "snippet": "Texas was not perfect but Texas won a College Football Playoff game by 24 points.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19180023/biles.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "076148992e415e99"
+  },
+  {
+    "id": "5143f1a578970634",
+    "title": "Texas Rose Bowl Matchup Is Officially Set",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-rose-bowl-matchup-officially-003532277.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:35:32.000Z",
+    "snippet": "Texas football officially knows its next College Football Playoff opponent.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/156a3251b0aac2aeaa3e370066facafa.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "5143f1a578970634"
+  },
+  {
+    "id": "22b0a9996d466f8a",
+    "title": "Who will Texas play next? Explaining the 2026 CFP bracket opponent for Round 2",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-next-opponent-cfp-bracket/d476a8a1ead4d3b66ae2865a",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:27:00.000Z",
+    "snippet": "Here's what you need to know about the next opponent for Texas.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-11/2026-11-15T015332Z_527849519_MT1USATODAY30356738_RTRMADP_3_NCAA-FOOTBALL-TEXAS-AT-LOUISIANA-STATE.JPG?itok=2Be9tQjG"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "clusterId": "22b0a9996d466f8a"
+  },
+  {
+    "id": "4c519dcaa4eb1cd0",
+    "title": "Arch Manning, Texas Eliminate Boise State, Box Score Player Stats & Highlights from CFP Playoffs",
+    "url": "https://bleacherreport.com/articles/25547064-arch-manning-texas-eliminate-boise-state-box-score-player-stats-highlights-cfp-playoffs",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:24:53.000Z",
+    "snippet": "Arch Manning and the Texas Longhorns are heading to the College Football Playoff quarterfinal.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310754794_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
     "id": "dfd50fcf7f40d70d",
     "title": "G6 teams in CFP: Boise State’s blowout loss to Texas continues alarming trend for little guys",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/g6-teams-cfp-boise-state-loss-texas-trend/d6c8543151d1ac8ccd7dd09b",
@@ -43,6 +145,27 @@
       "Boise State"
     ],
     "clusterId": "be39d10cc1f0d43f"
+  },
+  {
+    "id": "aba9ec66fb859e3b",
+    "title": "Texas Is Headed to the Rose Bowl After Dominant CFP Victory",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-headed-rose-bowl-dominant-002316896.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:23:16.000Z",
+    "snippet": "Texas football is officially headed to the Rose Bowl after delivering a convincing 44-18 victory over Boise State in the first round of the College Football…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/443f007e96778fc13099a5697904dd40.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "aba9ec66fb859e3b"
   },
   {
     "id": "b4cc5b50510d462a",
@@ -164,6 +287,50 @@
       "texas-football"
     ],
     "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "74dd451f2304489b",
+    "title": "No. 5 Texas 44, Boise State 18: Three things we learned",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109222/texas-longhorns-44-boise-state-broncos-18-takeaways",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:19:37.000Z",
+    "snippet": "The No. 5 Texas Longhorns beat the Boise State Broncos in their College Football Playoff opener, cruising past the outmatched Group of 6 opponent on Saturday…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310742001.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "d9f40a9cc0280d0a",
+    "title": "Boise State vs Texas: Winners, Losers from Longhorns’ Up-and-Down 44-18 Win Over Broncos",
+    "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-winners-001931151.html",
+    "source": "Sportsnaut",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:19:31.000Z",
+    "snippet": "The Boise State Broncos took the field at DKR-Texas Memorial Stadium on Saturday as a massive underdog against the Texas […]",
+    "image": {
+      "url": "https://media.zenfs.com/en/sportsnaut_articles_397/3ea5d58bc35e0a20d82d1b302fbdbb09.jpg",
+      "width": 2560,
+      "height": 1706
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
     "entities": [
       "Boise State"
     ],
@@ -347,6 +514,24 @@
       "Devin Duvernay"
     ],
     "clusterId": "19a35300874aee9c"
+  },
+  {
+    "id": "47848d4d8fdb80f2",
+    "title": "No. 2/2 Men's Basketball preview: Prairie View A&M",
+    "url": "https://texaslonghorns.com/news/2026/12/19/no-2-2-mens-basketball-preview-prairie-view-am",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
+    "kind": "article",
+    "publishedAt": "2026-12-19T22:01:00.000Z",
+    "snippet": "The Longhorns host the Panthers on Monday (7 p.m. CT/SEC Network+) in Moody Center.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/14/Marcus_Spears_Jr.__David_Punch__Isaiah_Johnson_Men_s_Basketball_at_the_Texas_Children_s_Hoopfest_BH3271.JPG"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-mbball",
+    "clusterId": "47848d4d8fdb80f2"
   },
   {
     "id": "2e6df74a7a2516e6",
