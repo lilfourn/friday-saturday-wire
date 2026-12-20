@@ -1,5 +1,26 @@
 [
   {
+    "id": "632d4dcd9d5c81f1",
+    "title": "Playoff Reaction: Tech’s Collapse vs Miami, Iowa Stuns Tennessee, BYU beats Indiana & Texas Rolls",
+    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM4622755482.mp3",
+    "source": "The Joel Klatt Show",
+    "sourceHomepage": "https://www.foxsports.com/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T10:00:00.000Z",
+    "snippet": "Fox Sports’ lead College Football analyst Joel Klatt reacts to the First Round of the College Football Playoff.",
+    "image": {
+      "url": "https://megaphone-images.spotifycdn.com/podcasts/324057f4-fc4c-11f1-be8c-b7d58840ac53/image/00bfb2067fa131fbccba1c2b84d3a6fc.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-joel-klatt",
+    "entities": [
+      "Tennessee"
+    ],
+    "clusterId": "632d4dcd9d5c81f1"
+  },
+  {
     "id": "0355bdce0aa5040a",
     "title": "Boise State quarterback Madsen injured in first half of CFP game at Texas",
     "url": "https://www.espn.com/college-football/story/_/id/50831216/boise-state-quarterback-maddux-madsen-injured-texas",

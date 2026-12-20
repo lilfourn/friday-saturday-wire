@@ -19729,7 +19729,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        481,
         456,
         445,
         417,
@@ -19750,8 +19749,20 @@
         28,
         25
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        481
+      ],
+      "schools": {
+        "Alisa Inprasit": "",
+        "Angela Heo": "Murrieta Mesa",
+        "Cindy Hsu": "CTBC International Academy",
+        "Emma von Hoffmann": "Lake Travis",
+        "Farah O'Keefe": "Anderson",
+        "Lauren Kim": "Earl Marriott Secondary",
+        "Selina Liao": "",
+        "Shyla Brown": "",
+        "Vivian Lu": ""
+      },
       "indexed": 555
     },
     "Rowing": {
