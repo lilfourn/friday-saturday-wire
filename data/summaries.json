@@ -813,6 +813,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 on Saturday in the opening round of the 2026 College Football Playoff. The Longhorns moved one step closer to a national championship with the win."
   },
+  "36e053e5f4338a94": {
+    "createdAt": "2026-12-20T17:15:25.458Z",
+    "inputHash": "3f0eca683593e369",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Texas quarterback Arch Manning said he felt fine after leading the Longhorns to a 44-18 College Football Playoff win over Boise State, despite playing with bumps and bruises from the SEC Championship Game against Georgia. Manning threw for 248 yards and three touchdowns, and said Texas has two weeks to rest and recover. The Longhorns next face Wake Forest in the Rose Bowl."
+  },
   "376555b45adcd208": {
     "createdAt": "2026-12-20T00:31:40.430Z",
     "inputHash": "630e08c0994687db",
@@ -1859,6 +1868,15 @@
     ],
     "summary": "Georgia beat No. 3 Texas 34-17 in the SEC championship, leading 24-10 at halftime. Arch Manning scored on a 98-yard drive to close the half, but Texas lost its final two possessions after failing fourth downs. Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday, December 19, 2:30 p.m."
   },
+  "91ddeb808572a83a": {
+    "createdAt": "2026-12-20T17:15:25.458Z",
+    "inputHash": "c3ffb0b7492e8bc8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas open as 3.5-point favorites over Wake Forest after beating Boise State, FanDuel lists. The teams effectively switched places after the conference championship games, with Wake Forest earning a bye and Texas hosting an opening-round game. Wake Forest will meet Texas in the Rose Bowl without head coach Jake Dickert, who left for the Michigan job and cannot coach in the bowl game."
+  },
   "9266b3b1b837d805": {
     "createdAt": "2026-12-19T00:25:42.556Z",
     "inputHash": "436f8c04a3f93012",
@@ -2374,6 +2392,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "The SEC has released the Texas Longhorns' 2027 football schedule, as the team still has the College Football Playoff ahead of it."
+  },
+  "c251a8e0e7e28f8c": {
+    "createdAt": "2026-12-20T17:15:25.458Z",
+    "inputHash": "3b715cacd9133936",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas beat Boise State in a big win, with Arch Manning at the center of it. Manning has often played a central role during his two-year career as UT's QB1."
   },
   "c36c618deb4288bc": {
     "createdAt": "2026-12-18T17:47:21.824Z",

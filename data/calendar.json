@@ -19430,7 +19430,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        370,
         339,
         324,
         277,
@@ -19450,7 +19449,8 @@
         431,
         398,
         470,
-        414
+        414,
+        370
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19500,7 +19500,17 @@
         "Tre Johnson": "Link Academy [Mo.]",
         "Arterio Morris": "Kimball HS",
         "Rowan Brumbaugh": "Northfield Mount Hermon School [Mass.]",
-        "Sir'Jabari Rice": "Fort Bend Marshall HS"
+        "Sir'Jabari Rice": "Fort Bend Marshall HS",
+        "Andrew Deutser": "Kincaid",
+        "Blake Nevins": "Cypress Ranch HS",
+        "Donovan Williams": "Fort Bend Elkins HS",
+        "Drayton Whiteside": "Vandegrift HS",
+        "Greg Brown": "Vandegrift HS",
+        "Jericho Sims": "Cristo Rey Jesuit HS",
+        "Kai Jones": "Brewster Academy [N.H.]",
+        "Kamaka Hepa": "Jefferson HS [Ore.]",
+        "Matt Coleman III": "Oak Hill Academy",
+        "Royce Hamm Jr.": "Aldine Davis HS"
       },
       "indexed": 552
     },

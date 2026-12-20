@@ -1,10 +1,102 @@
 [
   {
+    "id": "91ddeb808572a83a",
+    "title": "No. 5 Texas opens as slim favorite over No. 4 Wake Forest",
+    "url": "https://www.burntorangenation.com/general/109278/no-5-texas-opens-as-slim-favorite-over-no-4-wake-forest",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T16:46:30.000Z",
+    "snippet": "After taking care of business against Boise State, the No. 5 Texas Longhorns open as 3.5-point favorites over the Wake Forest Demon Deacons, according to…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758269.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest",
+      "Boise State"
+    ],
+    "clusterId": "91ddeb808572a83a"
+  },
+  {
+    "id": "c251a8e0e7e28f8c",
+    "title": "'Just dig in': Texas QB Arch Manning is college football's ultimate iron man",
+    "url": "https://on3.com/teams/texas-longhorns/news/just-dig-in-texas-quarterback-arch-manning-college-football-ultimate-iron-man/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T16:46:29.000Z",
+    "snippet": "Texas won big vs. Boise State, and Arch Manning was at the heart of it — as he's often been during his two-year career as UT's QB1.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20103704/arch-11.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "c251a8e0e7e28f8c"
+  },
+  {
+    "id": "0f593c31b30dbd56",
+    "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
+    "url": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T16:39:54.000Z",
+    "snippet": "The Longhorns deployed some alliteration to the visiting Broncos after a 44-18 win.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33595399ee4ca2e4"
+  },
+  {
+    "id": "0902b94cd79b7fdd",
+    "title": "Sarkisian: QB Manning's toughness personified in win over Boise State",
+    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T16:37:45.000Z",
+    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State",
+      "Arch Manning",
+      "Ryan Wingo",
+      "Derrek Cooper"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
     "id": "248ac57113e2dd8e",
     "title": "Steve Sarkisian on Arch Manning after Texas playoff win: 'I don't think I've coached anybody tougher'",
     "url": "https://on3.com/news/steve-sarkisian-on-arch-manning-after-texas-playoff-win-i-dont-think-ive-coached-anybody-tougher/",
-    "source": "On3",
-    "sourceHomepage": "https://www.on3.com/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
     "kind": "article",
     "publishedAt": "2026-12-20T16:33:48.000Z",
     "snippet": "Steve Sarkisian knew Arch Manning was dinged up heading into the first round of the College Football Playoff.",
@@ -16,7 +108,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "on3-national",
+    "feedId": "on3-inside-texas",
     "entities": [
       "Steve Sarkisian",
       "Arch Manning"
@@ -25,6 +117,28 @@
       "Arch Manning"
     ],
     "clusterId": "248ac57113e2dd8e"
+  },
+  {
+    "id": "36e053e5f4338a94",
+    "title": "Arch Manning comments on health for CFP game after being banged up in SEC Championship Game",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/arch-manning-comments-on-health-for-cfp-game-after-being-banged-up-in-sec-championship-game/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T16:12:26.000Z",
+    "snippet": "Arch Manning led Texas to a win against Boise State in the CFP, and he talked about his health after the game and over the past few weeks.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "36e053e5f4338a94"
   },
   {
     "id": "55236e5434b8c6a2",
@@ -255,31 +369,6 @@
       "Arch Manning"
     ],
     "clusterId": "e3d9fae011be688b"
-  },
-  {
-    "id": "0902b94cd79b7fdd",
-    "title": "Sarkisian: Manning's toughness personified in win over Boise, sets tone for CFP run",
-    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T12:10:22.000Z",
-    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Arch Manning",
-      "Ryan Wingo",
-      "Derrek Cooper",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Ryan Wingo"
-    ],
-    "clusterId": "0902b94cd79b7fdd"
   },
   {
     "id": "a316456bef6088ad",
@@ -1057,24 +1146,6 @@
     "clusterId": "3bd36d07497beab7"
   },
   {
-    "id": "0f593c31b30dbd56",
-    "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
-    "url": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T02:23:19.000Z",
-    "snippet": "The Longhorns deployed some alliteration to the visiting Broncos after a 44-18 win.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "33595399ee4ca2e4"
-  },
-  {
     "id": "4c885f7884d39186",
     "title": "Texas HC Steve Sarkisian attempts to put Ryan Wingo’s significant impact into words",
     "url": "https://sports.yahoo.com/college-football/articles/texas-hc-steve-sarkisian-attempts-022223294.html",
@@ -1594,7 +1665,7 @@
     "publishedAt": "2026-12-20T00:57:25.000Z",
     "snippet": "The Longhorns blew out a beleaguered Boise State team in Austin 44-18.",
     "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19185411/ut_vs_boise_state-7821.jpeg",
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20104853/ut_vs_boise_state-2758_wingo_coleman.jpg",
       "width": 1200,
       "height": 630
     },
