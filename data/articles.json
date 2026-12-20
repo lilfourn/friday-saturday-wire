@@ -1,5 +1,26 @@
 [
   {
+    "id": "bc3511fbc516b7cc",
+    "title": "Winners and Losers From Texas' Win Over Boise State",
+    "url": "https://www.si.com/college/texas/football/winners-and-losers-from-texas-win-over-boise-state",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:30:00.000Z",
+    "snippet": "Let's look at who helped and hurt Texas the most in the opening round of the College Football Playoff against Boise State.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3440,h_1935,x_0,y_165/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma8j0a15n5dkvbq9v5.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33595399ee4ca2e4"
+  },
+  {
     "id": "9d4b3161c2b66892",
     "title": "Arch Manning's future at Texas remains murky, and the NFL isn't his only option",
     "url": "https://www.cbssports.com/college-football/news/arch-manning-texas-football-future-nfl-draft-transfer-portal/",
@@ -162,7 +183,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "1def633253971478"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "3999faecadcbf4d7",
@@ -181,7 +202,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "14853e1790c70cae",
@@ -469,7 +490,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "87bd11a8ffa870c1",
@@ -492,7 +513,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "70477243e32cbe75",
@@ -516,7 +537,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -540,7 +561,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "1ff8e58d8f1dea25",
@@ -771,7 +792,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -813,7 +834,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "2e99721dec39f724",
@@ -859,7 +880,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "53074b291b71d183",
@@ -925,7 +946,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "0ccb2209c96a5464",
@@ -990,7 +1011,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "ae8f291abc375c06",
@@ -1055,7 +1076,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "376555b45adcd208",
@@ -1664,7 +1685,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "1b53913c506b963d"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "a9b83e37add4815d",
@@ -1925,7 +1946,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f5a0b0f7622eed6b"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "5d19509b8531dbbf",
@@ -2253,7 +2274,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6011b09abda1ea2c"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "57327bb448560072",
@@ -3012,7 +3033,7 @@
       "Arch Manning",
       "Colin Simmons"
     ],
-    "clusterId": "1b53913c506b963d"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "9e68a8e5a0cf0fd2",
@@ -3292,7 +3313,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "5055664256b86edf",
@@ -3420,7 +3441,7 @@
       "Boise State",
       "Will Muschamp"
     ],
-    "clusterId": "accf8cf9266247da"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "4db216b695e4c5ff",
@@ -4268,7 +4289,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "0e0981df5d20d031"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "69d47c3898f1b812",

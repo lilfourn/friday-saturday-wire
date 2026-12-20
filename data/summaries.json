@@ -63,20 +63,21 @@
     "summary": null
   },
   "04fcafc99df7877e": {
-    "createdAt": "2026-12-19T21:37:39.542Z",
-    "inputHash": "bc407667e9cadf94",
+    "createdAt": "2026-12-20T03:38:09.502Z",
+    "inputHash": "fa6ddbd46ff87181",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
       "Inside Texas",
       "Inside Texas Football",
-      "Austin Horns Fan",
       "SEC Country",
       "Talk 1370",
       "Longhorns On SI",
-      "Longhorns Wire"
+      "Longhorns Wire",
+      "SB Nation",
+      "Hook 'Em Headlines"
     ],
-    "summary": "No. 5 Texas will host No. 12 Boise State on Saturday in the first round of the College Football Playoff. The fifth-seeded Longhorns face the game at Darrell K Royal-Texas Memorial Stadium in Austin, with Boise State returning to the playoff and Texas looking to avoid a first-round upset."
+    "summary": "Boise State clinched a College Football Playoff berth despite its loss to San Diego State. The Broncos will face Texas in the first round, with the Longhorns hosting at Darrell K Royal-Texas Memorial Stadium. Wake Forest awaits the winner in Pasadena."
   },
   "06e93fdac7b49d50": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -504,15 +505,14 @@
     "summary": null
   },
   "255b219495bc4b6b": {
-    "createdAt": "2026-12-19T21:37:39.542Z",
-    "inputHash": "534f5a4f2acbc185",
+    "createdAt": "2026-12-20T03:38:09.502Z",
+    "inputHash": "80c484eefeff51d8",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
-      "Burnt Orange Nation",
-      "Inside Texas Football"
+      "Burnt Orange Nation"
     ],
-    "summary": "Texas listed six players on its initial injury report before its College Football Playoff game against Boise State on Saturday. All five secondary starters were available, with a potential shuffle on the offensive line."
+    "summary": "No. 5 Texas will host No. 12 Boise State in the College Football Playoff First Round on Saturday, with six players listed on an initial injury report. The Longhorns made no changes to their Thursday injury report."
   },
   "260c02e3ef6df242": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -680,13 +680,20 @@
     "summary": "ESPN's College GameDay picked Texas, Tennessee and Miami to win their College Football Playoff first-round games Saturday. Texas hosts Boise State, Tennessee hosts Iowa and Miami hosts Texas Tech. BYU beat Indiana 31-21 Friday and will face Georgia in the Peach Bowl on New Year's Day."
   },
   "33595399ee4ca2e4": {
-    "createdAt": "2026-12-18T19:36:38.358Z",
-    "inputHash": "2d6860929dc367df",
+    "createdAt": "2026-12-20T03:38:09.502Z",
+    "inputHash": "eee9f2261ff9d759",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Austin Horns Fan"
+      "Austin Horns Fan",
+      "The Spun",
+      "Sportsnaut",
+      "Hook 'Em Headlines",
+      "Saturday Down South",
+      "Longhorns On SI",
+      "Inside Texas",
+      "On3"
     ],
-    "summary": "No. 5 Texas and No. 12 Boise State will meet for the first time Saturday in Austin’s College Football Playoff game. Kickoff is set for 2:40 p.m., and Texas opened as a 21-point favorite. Boise State is the 12th CFP seed and was not ranked in the final playoff Top 25."
+    "summary": "No. 5 Texas beat No. 12 Boise State 44-18 on Saturday in Austin to reach the College Football Playoff quarterfinals. Texas running back Derrek Cooper made College Football Playoff history as the Longhorns recorded their second 100-yard game by a back this season."
   },
   "33d17360fdea3e28": {
     "createdAt": "2026-12-19T00:25:42.556Z",
