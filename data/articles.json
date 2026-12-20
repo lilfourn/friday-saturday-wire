@@ -1,5 +1,73 @@
 [
   {
+    "id": "eb97c9233999d513",
+    "title": "Texas RB Derrek Cooper Made College Football Playoff History vs. Boise State",
+    "url": "https://www.si.com/college/texas/football/texas-rb-derrek-cooper-made-college-football-playoff-history-vs-boise-state",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-20T19:30:00.000Z",
+    "snippet": "While staking his claim for the starting job, Texas Longhorns running back Derrek Cooper also made College Football Playoff history in the win over Boise State.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4950,h_2784,x_0,y_33/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maaaa4jjptf0pvh49z.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Derrek Cooper",
+      "Boise State"
+    ],
+    "clusterId": "a4fb55460d323e50"
+  },
+  {
+    "id": "283994bf85d5b678",
+    "title": "PFF grades, snap counts for every player from the Texas offense vs. Boise State",
+    "url": "https://on3.com/teams/texas-longhorns/news/pff-grades-snap-counts-texas-boise-state-cfp-college-football-playoff-longhorns-offense/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T19:08:43.000Z",
+    "snippet": "These were the best and worst players from the Texas offense against Boise State according to Pro Football Focus game grades.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20130306/ut_vs_boise_state-7829_wingo.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "249293712a0fb0aa"
+  },
+  {
+    "id": "249293712a0fb0aa",
+    "title": "PFF grades, snap counts for every player from the Texas defense vs. Boise State",
+    "url": "https://on3.com/teams/texas-longhorns/news/pff-grades-snap-counts-texas-boise-state-cfp-college-football-playoff-longhorns-defense/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T19:08:36.000Z",
+    "snippet": "These were the best and worst players from the Texas defense against Boise State according to Pro Football Focus game grades.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20130200/ut_vs_boise_state-7803_vasek.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "249293712a0fb0aa"
+  },
+  {
     "id": "ca2b91d1bf3b202b",
     "title": "Texas' defense is built on blue-chip talents and a blue-collar mentality in its efforts to stop the run",
     "url": "https://on3.com/teams/texas-longhorns/news/texas-defense-is-built-on-blue-chip-talents-and-a-blue-collar-mentality-in-its-efforts-to-stop-the-run/",
@@ -22,6 +90,49 @@
       "Will Muschamp"
     ],
     "clusterId": "ca2b91d1bf3b202b"
+  },
+  {
+    "id": "0902b94cd79b7fdd",
+    "title": "Sarkisian: QB Manning's toughness personified in win over Boise State",
+    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T18:27:03.000Z",
+    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State",
+      "Arch Manning",
+      "Ryan Wingo",
+      "Derrek Cooper"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "1d924c2f4c6ef3e2",
+    "title": "Lower-seeded Texas, Miami favored in CFP quarterfinal games",
+    "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T18:27:03.000Z",
+    "snippet": "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "1d924c2f4c6ef3e2"
   },
   {
     "id": "2cdf45aa721c506c",
@@ -157,49 +268,6 @@
       "Arch Manning"
     ],
     "clusterId": "12d4a4c122851590"
-  },
-  {
-    "id": "0902b94cd79b7fdd",
-    "title": "Sarkisian: QB Manning's toughness personified in win over Boise State",
-    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T17:13:25.000Z",
-    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Boise State",
-      "Arch Manning",
-      "Ryan Wingo",
-      "Derrek Cooper"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Ryan Wingo"
-    ],
-    "clusterId": "290480d73651afdb"
-  },
-  {
-    "id": "1d924c2f4c6ef3e2",
-    "title": "Lower-seeded Texas, Miami favored in CFP quarterfinal games",
-    "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T17:13:24.000Z",
-    "snippet": "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "1d924c2f4c6ef3e2"
   },
   {
     "id": "50f27936732a3b6e",
@@ -338,6 +406,30 @@
       "Arch Manning"
     ],
     "clusterId": "36e053e5f4338a94"
+  },
+  {
+    "id": "b46e6d11bd221df2",
+    "title": "Pressure Rises on Arch Manning as Shannon Sharpe Delivers Concerning Warning for Steve Sarkisian’s Texas: 'Have to Be on Their Best Behavior'",
+    "url": "https://www.yardbarker.com/college_football/articles/pressure_rises_on_arch_manning_as_shannon_sharpe_delivers_concerning_warning_for_steve_sarkisians_texas_have_to_be_on_their_best_behavior/s1_17730_44739541",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-20T16:06:02.000Z",
+    "snippet": "Texas booked its Rose Bowl trip with a 44-18 rout of Boise State, and no program had more AP first-team All-Americans this season.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning",
+      "Spencer Shannon",
+      "Steve Sarkisian",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "b46e6d11bd221df2"
   },
   {
     "id": "55236e5434b8c6a2",
@@ -699,7 +791,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "27aa36272949c2dd",
@@ -1591,7 +1683,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "1def633253971478"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "3999faecadcbf4d7",
@@ -1610,7 +1702,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "14853e1790c70cae",
@@ -1925,7 +2017,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -1949,7 +2041,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "16b644cf2bf933c3",
@@ -2227,7 +2319,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -2812,7 +2904,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "91f76d1a6f77d326",
@@ -3385,7 +3477,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "0f00430328e1fe45",

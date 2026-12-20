@@ -550,6 +550,15 @@
     ],
     "summary": "Texas defeated Boise State 44-18 to open the College Football Playoff and advance to the Rose Bowl against Wake Forest on New Year's Day. Quarterback Arch Manning threw for 248 yards and three touchdowns, all caught by Ryan Wingo, who had seven receptions, 105 yards and three touchdowns. Manning played through injuries and said he would use the extra time to recover."
   },
+  "249293712a0fb0aa": {
+    "createdAt": "2026-12-20T19:38:11.247Z",
+    "inputHash": "33d451031dfa8aed",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "24abb50c7f98d931": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "718ac173f0d04656",
@@ -792,8 +801,8 @@
     "summary": null
   },
   "33595399ee4ca2e4": {
-    "createdAt": "2026-12-20T09:38:20.654Z",
-    "inputHash": "0f1b357b4b1ee16e",
+    "createdAt": "2026-12-20T19:38:11.247Z",
+    "inputHash": "414238bf2605d90b",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Austin Horns Fan",
@@ -803,9 +812,9 @@
       "Hook 'Em Headlines",
       "CBS Sports",
       "Orangebloods",
-      "Sportsnaut"
+      "The Big Lead"
     ],
-    "summary": "Texas beat Boise State 44-18 Saturday in the opening round of the 2026 College Football Playoff, advancing to the second round."
+    "summary": "No. 5 Texas hosts No. 12 Boise State Saturday in the opening round of the 2026 College Football Playoff. The Longhorns open their playoff run looking for a second trip to the quarterfinals in three years. Wake Forest awaits the winner in Pasadena."
   },
   "33d17360fdea3e28": {
     "createdAt": "2026-12-19T00:25:42.556Z",
@@ -2217,15 +2226,16 @@
     "summary": null
   },
   "a4fb55460d323e50": {
-    "createdAt": "2026-12-20T04:16:14.669Z",
-    "inputHash": "00ce25844e5e75aa",
+    "createdAt": "2026-12-20T19:38:11.247Z",
+    "inputHash": "7a0b7ae77bcdcd1b",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "On3",
-      "Saturday Down South"
+      "Saturday Down South",
+      "Longhorns On SI"
     ],
-    "summary": "Texas beat Boise State 44-18 Saturday in the first round of the College Football Playoff. Freshman running back Derrek Cooper rushed for 143 yards and a touchdown on 20 carries, both career highs, including a 49-yard run that was Texas' longest of the season. It was the second 100-yard performance by a freshman in a CFP game, breaking Dalvin Cook's record from 2014."
+    "summary": "Texas beat Boise State 44-18 in the first round of the College Football Playoff, and freshman running back Derrek Cooper rushed for a career-high 143 yards and a touchdown. Cooper had 20 carries and became the second freshman to rush for at least 100 yards in a College Football Playoff game. Texas faces Wake Forest in the Rose Bowl on New Year's Day."
   },
   "a4fb9839c8ba8912": {
     "createdAt": "2026-12-19T20:09:44.527Z",
@@ -2338,6 +2348,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas added former Kansas setter Cristin Cline from the NCAA transfer portal after the conclusion of the 2026 season. The 5’11 setter has one season of eligibility remaining. She sought more playing time after appearing in only 12 matches and playing just 26 sets at Kansas."
+  },
+  "b46e6d11bd221df2": {
+    "createdAt": "2026-12-20T19:38:11.247Z",
+    "inputHash": "145265437a73d1da",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": "Texas booked its Rose Bowl trip with a 44-18 rout of Boise State. No program had more AP first-team All-Americans this season than Steve Sarkisian’s team, which plays on New Year’s Day. Shannon Sharpe warned Arch Manning’s team has to be on its best behavior."
   },
   "b4f4a34d53e2ec6b": {
     "createdAt": "2026-12-18T17:47:21.824Z",

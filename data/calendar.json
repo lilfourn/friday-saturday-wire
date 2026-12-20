@@ -19683,7 +19683,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        463,
         451,
         421,
         401,
@@ -19704,7 +19703,8 @@
         87
       ],
       "completed": [
-        493
+        493,
+        463
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -19729,7 +19729,14 @@
         "Taylor Anderson": "Oklahoma State/Dripping Springs",
         "Teagan Kavan": "Dowling Catholic",
         "Victoria Hunter": "St. Pius X",
-        "Viviana Martinez": "Tolleson Union"
+        "Viviana Martinez": "Tolleson Union",
+        "Joley Mitchell": "Rose Bud",
+        "Katie Cimusz": "Atascocita",
+        "Mac Morgan": "Sherwood",
+        "Mia Scott": "Angleton",
+        "Rachel Wells": "Melissa",
+        "Sophia Simpson": "Barbers Hill",
+        "Vanessa Quiroga": "Mary Carroll"
       },
       "indexed": 557
     },
