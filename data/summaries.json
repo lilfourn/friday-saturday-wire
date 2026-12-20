@@ -2137,6 +2137,17 @@
     ],
     "summary": "NFL scouts are divided over whether Texas quarterback Arch Manning would be a first-round draft pick if he turned pro. Manning has not yet decided where he will play next year."
   },
+  "a5767b0284a6f317": {
+    "createdAt": "2026-12-20T13:11:34.324Z",
+    "inputHash": "20629c858688c6d7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Spun",
+      "Inside Texas Football",
+      "HEAVY"
+    ],
+    "summary": "Texas beat Boise State 44-18 in the College Football Playoff opener, leaving the Broncos down 24-0 at halftime. Boise State lost several players to injury, including starting quarterback Maddux Madsen. Boise State had earned the final Group of Six bid over USC and Alabama, but the loss drew fan criticism of the playoff committee and questions about whether such teams deserve a playoff spot."
+  },
   "a8e53dc834ebebcd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "5f3cd772356de4e7",
@@ -2255,6 +2266,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "No. 5 Texas remained unbeaten at 14-0 after Boise State missed a 50-yard field goal in the first round of the College Football Playoff. Dylan Riley dropped a potential 71-yard touchdown and later fumbled on an opening drive. Boise State was trying to end an 11-game losing streak against power conference opponents."
+  },
+  "be985e8ad7abddb3": {
+    "createdAt": "2026-12-20T13:11:34.324Z",
+    "inputHash": "b1391d8878b6fcf5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Gridiron Heroics"
+    ],
+    "summary": "Texas advanced to the College Football Playoff quarterfinals with a 44-18 win over Boise State on Saturday. Arch Manning threw for 248 yards and three touchdowns without an interception, and Steve Sarkisian called him the toughest player he has coached. Texas plays No. 4 Wake Forest at the Rose Bowl on Jan. 1."
   },
   "bf64f428c698e1a8": {
     "createdAt": "2026-12-18T17:47:21.824Z",

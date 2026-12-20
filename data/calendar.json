@@ -19985,7 +19985,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        491,
         469,
         433,
         413,
@@ -20006,8 +20005,22 @@
         57,
         55
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        491
+      ],
+      "schools": {
+        "Anastasia Abbagnato": "",
+        "Ariana Anazagasty-Pursoo": "",
+        "Audrey Deatherage": "",
+        "Carmen Herea": "",
+        "Christasha McNeil": "",
+        "Elizabeth Ionescu": "",
+        "Eszter Meri": "",
+        "Kate Mansfield": "",
+        "Lucy Schmeil": "",
+        "Mathilde Ngijol-Carré": "",
+        "Salma Drugdova": ""
+      },
       "indexed": 568
     },
     "Volleyball": {

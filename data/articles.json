@@ -1,5 +1,55 @@
 [
   {
+    "id": "ed12d3c7e1b8522a",
+    "title": "Texas Beat Boise State, but Wake Forest Will Demand More in the Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/texas-beat-boise-state-but-wake-forest-will-demand-more-in-the-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-20T13:00:02.000Z",
+    "snippet": "The Longhorns handled their first College Football Playoff test, but the mistakes they survived against Boise State could become much more costly against an…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4176,h_2349,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma8pdd2xf116nnmc3q.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Boise State",
+      "Wake Forest"
+    ],
+    "clusterId": "7ad7bec9038ff777"
+  },
+  {
+    "id": "be985e8ad7abddb3",
+    "title": "Steve Sarkisian calls Arch Manning toughest player he’s ever coached",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-calls-arch-manning-123444838.html",
+    "source": "Gridiron Heroics",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T12:34:44.000Z",
+    "snippet": "The Texas Longhorns advanced to the College Football Playoff quarterfinals with a 44-18 win over Boise State on Saturday.",
+    "image": {
+      "url": "https://media.zenfs.com/en/gridiron_heroics_307/57cd821454f37b0824cca3cdc9173d04.jpg",
+      "width": 2560,
+      "height": 1707
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "be985e8ad7abddb3"
+  },
+  {
     "id": "e3d9fae011be688b",
     "title": "Arch Manning’s backward pass gets fumbled seconds after receiving NFL Draft hype during CFP debut",
     "url": "https://www.yardbarker.com/college_football/articles/arch_mannings_backward_pass_gets_fumbled_seconds_after_receiving_nfl_draft_hype_during_cfp_debut/s1_17664_44738174",
@@ -341,7 +391,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7ad7bec9038ff777"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "a411bdead806db39",
@@ -998,7 +1048,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7ad7bec9038ff777"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "1def633253971478",
@@ -2006,7 +2056,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7ad7bec9038ff777"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "376555b45adcd208",
