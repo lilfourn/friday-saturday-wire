@@ -19669,9 +19669,29 @@
     "Soccer": {
       "slug": "womens-soccer",
       "current": 553,
-      "pending": [],
+      "pending": [
+        478,
+        459,
+        434,
+        409,
+        381,
+        358,
+        335,
+        308,
+        271,
+        245,
+        219,
+        196,
+        129,
+        72,
+        66,
+        63,
+        56,
+        45
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 553
     },
     "Women's Swimming and Diving": {
       "slug": "womens-swimming-and-diving",

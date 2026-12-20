@@ -1,5 +1,144 @@
 [
   {
+    "id": "f462d7de30e28a09",
+    "title": "What Steve Sarkisian after Texas' 44-18 CFB Playoff First Round Win over Boise State",
+    "url": "https://on3.com/teams/texas-longhorns/news/what-steve-sarkisian-after-texas-44-18-cfb-playoff-first-round-win-over-boise-state/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T01:33:29.000Z",
+    "snippet": "Facing an overmatched No. 12 Boise State Broncos, the No. 5 Texas Longhorns handled them easily, 44-18, in the first round of the 2026 College Football Playoff…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19164847/Ryan-Wingo-CFB-Playoff.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Steve Sarkisian",
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "a2e1151e55ef54f6",
+    "title": "Texas Returns To The Site Of Its Last National Championship With Another Title In Sight",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-returns-last-national-championship-013205488.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T01:32:05.000Z",
+    "snippet": "AUSTIN, Texas — Nearly 21 years after Vince Young delivered one of the most iconic performances in college football history, Texas is heading back to Pasadena.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/0951d6366bd1485960dd1481aebc15fb.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Vince Young"
+    ],
+    "athletes": [
+      "Vince Young"
+    ],
+    "clusterId": "a2e1151e55ef54f6"
+  },
+  {
+    "id": "ad0b7f58866ab036",
+    "title": "Texas Gives Arch Manning Another Dangerous Weapon As National Championship Pursuit Continues",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-gives-arch-manning-another-013055024.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T01:30:55.000Z",
+    "snippet": "AUSTIN, Texas — While Arch Manning delivered an impressive performance during Texas’ 44-18 College Football Playoff victory over Boise State on Saturday, the…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/6a97b385d1e546f57c226d583f621b32.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "ad0b7f58866ab036"
+  },
+  {
+    "id": "c13cd22415d9fe8d",
+    "title": "STATEMENT: Texas DOMINATES Boise State 44-18 in EASY CFP Opening Win | Texas Football Postgame Show",
+    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/2343795d-ce34-4076-bbba-eefc4eb3aa34/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=2343795d-ce34-4076-bbba-eefc4eb3aa34&feed=S6lYsUlD",
+    "source": "Locked On Longhorns",
+    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T01:27:47.000Z",
+    "snippet": "Texas Longhorns crush Boise State Broncos 44-18 behind breakout performances from Derrek Cooper and Ryan Wingo.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/7377d2b8-192c-420d-b665-97690396e1ce/3000x3000/photo_cutout_version_logo_right_2026_12_19t192731212.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-locked-on-longhorns",
+    "entities": [
+      "Boise State",
+      "Derrek Cooper",
+      "Ryan Wingo"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "c13cd22415d9fe8d"
+  },
+  {
+    "id": "86619008f3eb51bb",
+    "title": "Boise State's loss to Texas pushes Group of Six to 0-5 in CFP: Will it get any easier in 24-team era?",
+    "url": "https://www.cbssports.com/college-football/news/boise-states-texas-group-six-cfp-24-team-era/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T01:22:10.000Z",
+    "snippet": "Boise State's loss to Texas was another example of a non-Power Four team struggling to compete in college football's new era",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/20/4d662caf-15d6-4a4c-a739-0dd04c832960/group-of-six-column-1.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "86619008f3eb51bb"
+  },
+  {
+    "id": "290480d73651afdb",
+    "title": "Steve Sarkisian gifted a rose in postgame interview after downing Boise State",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/steve-sarkisian-gifted-a-rose-in-postgame-interview-after-downing-boise-state/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T01:06:50.000Z",
+    "snippet": "Steve Sarkisian's team is going to Pasadena after its rout of Boise State, and the coach got a little present for Texas's ticket west.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Steve Sarkisian",
+      "Boise State"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
     "id": "9a1d636f352679dc",
     "title": "Wild Braylon Staley stat makes Tennessee’s CFP loss to Iowa even more painful",
     "url": "https://www.yardbarker.com/college_football/articles/wild_braylon_staley_stat_makes_tennessees_cfp_loss_to_iowa_even_more_painful/s1_13132_44736303",
@@ -569,6 +708,27 @@
     "clusterId": "04fcafc99df7877e"
   },
   {
+    "id": "a9930b14b07a4f1b",
+    "title": "#5 Texas Longhorns vs. #12 Boise State Pregame Show (CFP 1st Round)",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/c6dae855-3623-4dcb-b344-112ce3f7fbf7/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=c6dae855-3623-4dcb-b344-112ce3f7fbf7&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T00:02:17.000Z",
+    "snippet": "Let's preview the Texas vs. Boise State playoff game.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/721c3292-cefe-42e8-b113-7ae41295ad87/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
     "id": "376555b45adcd208",
     "title": "Arch Manning makes costly mistake as broadcast debates if he's first-round NFL draft talent",
     "url": "https://sports.yahoo.com/college-football/articles/arch-manning-makes-costly-mistake-235750135.html",
@@ -999,7 +1159,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -1415,7 +1575,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "f5a0b0f7622eed6b",
@@ -1552,7 +1712,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -1785,7 +1945,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "09c876e621278eef",
@@ -1917,7 +2077,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "afb0ddee602927cb"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "ccb2a25c0d81568f",
@@ -2751,7 +2911,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -3772,7 +3932,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "0e0981df5d20d031"
   },
   {
     "id": "69d47c3898f1b812",

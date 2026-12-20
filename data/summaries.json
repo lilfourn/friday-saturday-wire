@@ -97,14 +97,18 @@
     "summary": null
   },
   "072d46c24d2b318a": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "833dc9b4fcbf3b07",
+    "createdAt": "2026-12-20T01:39:49.505Z",
+    "inputHash": "273cf2447f9f8981",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
-      "Inside Texas Football"
+      "Inside Texas Football",
+      "The Daily Texan",
+      "Austin Horns Fan",
+      "Burnt Orange Nation",
+      "Sportsnaut"
     ],
-    "summary": "Texas opens its playoff run against Boise State as a heavy favorite, with all five secondary starters available and a possible offensive line shuffle."
+    "summary": "No. 5 Texas hosts No. 12 Boise State in its College Football Playoff opener at Darrell K Royal-Texas Memorial Stadium. The Longhorns enter as heavy favorites, with all five secondary starters available and a potential offensive line shuffle."
   },
   "07598bec3cf43f7c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -527,6 +531,15 @@
       "Sportsnaut"
     ],
     "summary": "Arch Manning could enter January's transfer portal if Texas disappoints in the college football playoffs, with six programs he might consider joining in 2027. The destinations include Miami and Indiana, while eight of 15 NFL scouts questioned by ESPN believed Manning had first-round value."
+  },
+  "290480d73651afdb": {
+    "createdAt": "2026-12-20T01:39:49.505Z",
+    "inputHash": "60fbe3dd3fc76a39",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Texas beat Boise State 44-18 in a first-round College Football Playoff game Saturday to advance to a quarterfinal against Wake Forest. Taylor McGregor gave coach Steve Sarkisian a rose during a postgame interview, a reminder of the team's trip to the Rose Bowl. The matchup is set for New Year's Day night at 8 p.m. ET on ESPN."
   },
   "29321e04832671ff": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1592,6 +1605,15 @@
     ],
     "summary": "Texas coach Steve Sarkisian says the Longhorns' pass protection has improved since the SEC championship game. Texas ranks 117th nationally in sacks allowed per game, and Saturday will test that claim in the College Football Playoff."
   },
+  "86619008f3eb51bb": {
+    "createdAt": "2026-12-20T01:39:49.505Z",
+    "inputHash": "d295f762a93573d1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": null
+  },
   "8c8bf9ff9085b9ce": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "c318370c16fa58dc",
@@ -1907,6 +1929,15 @@
     ],
     "summary": null
   },
+  "a2e1151e55ef54f6": {
+    "createdAt": "2026-12-20T01:39:49.505Z",
+    "inputHash": "29b8a2379be756c3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas returns to the Rose Bowl nearly 21 years after its most recent national championship, having beaten Boise State 44-18 on Saturday. The Longhorns will play Wake Forest in a College Football Playoff quarterfinal at the Rose Bowl on New Year’s Day. Wake Forest enters at 12-1 with a 10-game winning streak."
+  },
   "a2e5728f509c49df": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "20bbfb8e42be1681",
@@ -1970,6 +2001,15 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "ad0b7f58866ab036": {
+    "createdAt": "2026-12-20T01:39:49.505Z",
+    "inputHash": "f9473f5a9fc79eef",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas beat Boise State 44-18 Saturday to reach the College Football Playoff national quarterfinals. Arch Manning completed 22 of 31 passes for 248 yards and three touchdowns, while freshman running back Derrek Cooper rushed for 143 yards and a touchdown on 20 carries. The Longhorns (11-3) will face No. 4 Wake Forest in the Rose Bowl on New Year's Day."
   },
   "adf58059763cc047": {
     "createdAt": "2026-12-18T17:47:21.824Z",
