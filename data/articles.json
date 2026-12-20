@@ -1,5 +1,48 @@
 [
   {
+    "id": "6dbb4046792c4f87",
+    "title": "Is it safe to believe in Arch Manning and Texas? Do so at your own risk",
+    "url": "https://www.nytimes.com/athletic/7875934/2026/12/20/texas-football-arch-manning-cfp-rose-bowl/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T11:30:44.000Z",
+    "snippet": "Which defense will show up in the Rose Bowl?",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19221321/2026-12-19T193504Z_1138432228_MT1USATODAY30627716_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "6dbb4046792c4f87"
+  },
+  {
+    "id": "42707492b92f4475",
+    "title": "Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion",
+    "url": "https://sports.yahoo.com/nfl/articles/quinn-ewers-jaguars-qb-starting-110344850.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T11:03:44.000Z",
+    "snippet": "Quinn Ewers will be the Jacksonville Jaguars' Week 15 starting quarterback after Trevor Lawrence was ruled out due to a concussion.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Quinn Ewers"
+    ],
+    "athletes": [
+      "Quinn Ewers"
+    ],
+    "clusterId": "32ca6ab901bd8fc6"
+  },
+  {
     "id": "632d4dcd9d5c81f1",
     "title": "Playoff Reaction: Tech’s Collapse vs Miami, Iowa Stuns Tennessee, BYU beats Indiana & Texas Rolls",
     "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM4622755482.mp3",
@@ -3778,7 +3821,7 @@
     "athletes": [
       "Quinn Ewers"
     ],
-    "clusterId": "ca71020d88a99937"
+    "clusterId": "32ca6ab901bd8fc6"
   },
   {
     "id": "62893a5433dc5a4c",

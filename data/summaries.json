@@ -715,17 +715,19 @@
     "summary": null
   },
   "32ca6ab901bd8fc6": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "cb931c7508e63344",
+    "createdAt": "2026-12-20T11:37:29.077Z",
+    "inputHash": "8cb0ffdb6b8ad5f4",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Bleacher Report",
       "Yahoo Sports",
       "ProFootball Talk on NBC Sports",
       "CBS Sports",
-      "SB Nation"
+      "SB Nation",
+      "Hook 'Em Headlines",
+      "USA TODAY Sports"
     ],
-    "summary": "Quinn Ewers will start at quarterback for the Jacksonville Jaguars on Sunday against the Houston Texans. Trevor Lawrence was ruled out Friday as he progresses through the NFL's concussion protocol. Lawrence suffered the concussion in last week's win over the Pittsburgh Steelers, and Ewers will make his first 2026 start."
+    "summary": "Quinn Ewers will start at quarterback for the Jacksonville Jaguars on Sunday against the Houston Texans after Trevor Lawrence was ruled out Friday. Lawrence suffered a concussion in last week's win over the Pittsburgh Steelers and remains in the league's concussion protocol. Ewers is set to make his first 2026 start."
   },
   "32f05714750062c4": {
     "createdAt": "2026-12-19T17:08:54.878Z",
@@ -1485,6 +1487,15 @@
       "The Daily Texan"
     ],
     "summary": "The No. 1 Georgia Bulldogs beat No. 5 Texas 34-17 on Dec. 5 in the final SEC Championship Game at Mercedes-Benz Stadium. Georgia became the first team to win three consecutive SEC titles since Alabama's 2014-2016 run. Conference championship games were eliminated to accommodate a 24-team playoff extension set to take effect for the 2027-2028 season."
+  },
+  "6dbb4046792c4f87": {
+    "createdAt": "2026-12-20T11:37:29.077Z",
+    "inputHash": "920eb73248ac24dd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
+    ],
+    "summary": "Texas will have a hard time winning the Rose Bowl without a strong performance from its defense."
   },
   "6ee671f9c690602a": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2364,13 +2375,19 @@
     "summary": "Texas beat Boise State 44-18 on December 19, advancing to face No. 4 Wake Forest in the Rose Bowl on January 1. Arch Manning returned after Texas shut him down for a week following the SEC Championship Game, and Steve Sarkisian said he missed no reps. Manning threw for 248 yards and three touchdowns."
   },
   "ca71020d88a99937": {
-    "createdAt": "2026-12-19T12:13:38.574Z",
-    "inputHash": "aea54dc3646d031b",
+    "createdAt": "2026-12-20T11:37:29.077Z",
+    "inputHash": "f1f4373c9ff2a18a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Hook 'Em Headlines"
+      "Hook 'Em Headlines",
+      "SB Nation",
+      "CBS Sports",
+      "ProFootball Talk on NBC Sports",
+      "Yahoo Sports",
+      "Bleacher Report",
+      "USA TODAY Sports"
     ],
-    "summary": "Former Texas quarterback Quinn Ewers could clinch a playoff spot with the Jacksonville Jaguars while Trevor Lawrence is sidelined. Ewers previously led the Longhorns to a couple of College Football Playoffs."
+    "summary": "Quinn Ewers will start for the Jacksonville Jaguars against the Houston Texans on Sunday in Week 15 after Trevor Lawrence was ruled out with a concussion. Ewers can clinch Jacksonville's playoff spot. Lawrence suffered the concussion in last week's win over the Pittsburgh Steelers and has not cleared concussion protocol."
   },
   "cc2c2e5193df2c31": {
     "createdAt": "2026-12-18T17:47:21.824Z",
