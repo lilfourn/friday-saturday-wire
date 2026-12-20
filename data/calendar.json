@@ -18909,7 +18909,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        437,
         411,
         395,
         364,
@@ -18974,7 +18973,8 @@
       ],
       "completed": [
         490,
-        462
+        462,
+        437
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19041,7 +19041,29 @@
         "Sam Richardson": "Lewisburg",
         "Tommy Farmer IV": "Oaks Christian",
         "Will Gasparino": "Harvard-Westlake",
-        "Will Mercer": "Strake Jesuit"
+        "Will Mercer": "Strake Jesuit",
+        "Brandon Bertsch": "Bishop Lynch",
+        "Cade O’Hara": "Mater Dei",
+        "Cam Constantine": "McKinney North",
+        "Casey Cummings": "San Ramon Valley",
+        "Charlie Hurley": "Jesuit",
+        "Chase Lummus": "Godley",
+        "Cole Selvig": "Regis Catholic",
+        "David Shaw": "Kinkaid",
+        "Dee Kennedy": "Prestonwood Christian",
+        "Gage Boehm": "Hutto",
+        "George Zaharias": "Menlo-Atherton",
+        "Heston Tole": "IMG Academy",
+        "Jack O'Dowd": "Lipscomb Academy",
+        "Jared Thomas": "Waxahachie",
+        "Lebarron Johnson Jr.": "Paxon School for Advanced Studies",
+        "Nik Sanders": "University",
+        "Oliver Santos": "Orange Lutheran",
+        "Peyton Powell": "Robinson",
+        "Porter Brown": "Reagan",
+        "Sam Ardoin": "Sam Houston",
+        "Seth Werchan": "Bowie",
+        "Tanner Witt": "Episcopal"
       },
       "indexed": 551
     },
