@@ -1,5 +1,43 @@
 [
   {
+    "id": "a411bdead806db39",
+    "title": "College Football Playoff quarterfinals first look: Texas-Wake, Notre Dame-Iowa and more",
+    "url": "https://www.nytimes.com/athletic/7875919/2026/12/20/cfp-bracket-quarterfinals-schedule-bowls/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T05:21:06.000Z",
+    "snippet": "The second round of the College Football Playoff is set.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19221407/2026-12-19T232148Z_1618213293_MT1USATODAY30629714_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "clusterId": "a411bdead806db39"
+  },
+  {
+    "id": "3f09722cdece953a",
+    "title": "College Football Playoff: Updated schedule for quarterfinals after first round",
+    "url": "https://on3.com/news/college-football-playoff-updated-schedule-for-quarterfinals-after-first-round/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T05:12:41.000Z",
+    "snippet": "The first round of the College Football Playoff is in the books.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19231306/CFP-bracket-1-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "3f09722cdece953a"
+  },
+  {
     "id": "bf7b6fc1bba1a523",
     "title": "Texas took Boise State’s ‘Run the d*** ball’ hats personally",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109239/texas-longhorns-run-defense-boise-state-broncos",

@@ -18925,7 +18925,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        462,
         437,
         411,
         395,
@@ -18990,7 +18989,8 @@
         545
       ],
       "completed": [
-        490
+        490,
+        462
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19033,7 +19033,31 @@
         "Sam Cozart": "Wesleyan Christian",
         "Temo Becerra": "Buchanan",
         "Thomas Burns": "Hortonville",
-        "Will Hill": "Summer Creek"
+        "Will Hill": "Summer Creek",
+        "Ace Whitehead": "Lampasas",
+        "Aiden Moffett": "Taylorsville",
+        "Andre Duplantier II": "Summer Creek",
+        "Bryce Navarre": "Montgomery",
+        "Carson Luna": "St. John's School",
+        "Chance Covert II": "Westlake",
+        "Cole Chamberlain": "San Marin",
+        "Donovan Jordan": "Summer Creek",
+        "Drew Rerick": "Fargo Davies",
+        "Easton Tumis": "Friendswood",
+        "Easton Winfield": "Alvin",
+        "Grayson Saunier": "Collierville",
+        "Jalin Flores": "Brandeis",
+        "Jaquae Stewart": "Sinton",
+        "Jared Spencer": "Centreville",
+        "Kimble Schuessler": "Llano",
+        "Matthew Scott II": "Klein Oak",
+        "Max Belyeu": "Aledo",
+        "Oliver Service": "University Liggett",
+        "Rylan Galvan": "Sinton",
+        "Sam Richardson": "Lewisburg",
+        "Tommy Farmer IV": "Oaks Christian",
+        "Will Gasparino": "Harvard-Westlake",
+        "Will Mercer": "Strake Jesuit"
       },
       "indexed": 551
     },

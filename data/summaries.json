@@ -843,6 +843,15 @@
     ],
     "summary": "Texas beat Memphis 88-76 Wednesday to remain undefeated. Sean Miller’s team opened a 16-2 run midway through the first half, then made 22 free throws in the second half to hold off comeback attempts. Matas Vokietaitis drew 12 fouls and shot 11-of-15 from the line."
   },
+  "3f09722cdece953a": {
+    "createdAt": "2026-12-20T05:39:13.623Z",
+    "inputHash": "bafd4530bcffa10c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "The College Football Playoff quarterfinals begin Dec. 30, with No. 2 Utah facing No. 7 Miami at 7:30 p.m. ET. On Jan. 1, No. 3 Notre Dame plays No. 11 Iowa at noon ET, No. 1 Georgia meets No. 8 BYU at 4 p.m. ET and No. 4 Wake Forest faces No. 5 Texas at 8 p.m. ET."
+  },
   "3faf22e0c34a4fca": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "8194e46db4bdb4c4",
@@ -2050,6 +2059,15 @@
       "Orangebloods"
     ],
     "summary": "Rasheem Biles and Colin Simmons earned unanimous All-American honors, becoming the 26th and 27th players in Texas history, while Jelani McDonald earned consensus recognition."
+  },
+  "a411bdead806db39": {
+    "createdAt": "2026-12-20T05:39:13.623Z",
+    "inputHash": "1127df75f443a88f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
+    ],
+    "summary": null
   },
   "a4fb55460d323e50": {
     "createdAt": "2026-12-20T04:16:14.669Z",
