@@ -19955,7 +19955,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        459,
         434,
         409,
         381,
@@ -19974,7 +19973,8 @@
         45
       ],
       "completed": [
-        478
+        478,
+        459
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -20001,7 +20001,22 @@
         "Rosa Maalouf": "John McCrae Secondary",
         "Sadie Hoch": "Newport Harbor",
         "Toni Lopez": "IMG Academy",
-        "Vivian Geesbreght": "Southwest Christian"
+        "Vivian Geesbreght": "Southwest Christian",
+        "Abby Allen": "Lake Travis",
+        "Amelia Abbott": "Nelson College for Girls",
+        "Ashlyn Miller": "Liberty",
+        "Avery Clark": "Brentwood",
+        "Hannah Waesch": "The Colony",
+        "Holly Ward": "Burnaby Central",
+        "Jilly Shimkin": "South Side",
+        "Lauren Lapomarda": "Prosper",
+        "Lexi Missimo": "Southlake Carroll",
+        "Madison Haugen": "Lambert HS",
+        "Megan Hogate": "Mater Dei",
+        "Mia Justus": "IMG Academy",
+        "Taylor Dellosso": "Grapevine",
+        "Trinity Byars": "The June Shelton School",
+        "Zoë Dodson": "Trinity Christian Academy"
       },
       "indexed": 553
     },

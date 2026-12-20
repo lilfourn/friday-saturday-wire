@@ -1339,6 +1339,15 @@
     ],
     "summary": "Texas and Boise State open the College Football Playoff Saturday at Texas. Boise State enters the first round as by far the biggest underdog, with Arch Manning and the Longhorns under pressure."
   },
+  "5f1b1e16de5ab99a": {
+    "createdAt": "2026-12-20T22:14:38.793Z",
+    "inputHash": "eef8f2b0229431e5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Atlanta Falcons running back Bijan Robinson missed the end of Sunday's 22-21 win over the Washington Commanders, and head coach Kevin Stefanski said he was a little banged up."
+  },
   "5f2a74243193b99d": {
     "createdAt": "2026-12-20T21:39:05.659Z",
     "inputHash": "542fa6200fa87b1c",
