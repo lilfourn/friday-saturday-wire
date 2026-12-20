@@ -19791,9 +19791,24 @@
     "Track & Field / Cross Country": {
       "slug": "track-and-field",
       "current": 561,
-      "pending": [],
+      "pending": [
+        480,
+        460,
+        435,
+        416,
+        385,
+        360,
+        337,
+        312,
+        289,
+        252,
+        230,
+        203,
+        154
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 561
     },
     "Beach Volleyball": {
       "slug": "wbvball",

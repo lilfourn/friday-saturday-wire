@@ -267,6 +267,70 @@
     "clusterId": "d26236efb441a05f"
   },
   {
+    "id": "0355bdce0aa5040a",
+    "title": "Boise State quarterback Madsen injured in first half of CFP game at Texas",
+    "url": "https://www.espn.com/college-football/story/_/id/50831216/boise-state-quarterback-maddux-madsen-injured-texas",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T02:48:06.000Z",
+    "snippet": "Boise State quarterback Maddux Madsen, a fifth-year senior who threw for 2,847 yards and 21 touchdowns this year, suffered an apparent head injury in the…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33595399ee4ca2e4"
+  },
+  {
+    "id": "0902b94cd79b7fdd",
+    "title": "Sarkisian: Manning's toughness personified in win over Boise, sets tone for CFP run",
+    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T02:48:06.000Z",
+    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Arch Manning",
+      "Ryan Wingo",
+      "Derrek Cooper",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "0902b94cd79b7fdd"
+  },
+  {
+    "id": "a4fb9839c8ba8912",
+    "title": "Poll: NFL scouts split on Manning as first-rounder if Texas QB opts to go pro",
+    "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T02:48:06.000Z",
+    "snippet": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "a4fb9839c8ba8912"
+  },
+  {
     "id": "53d81205b53c4d25",
     "title": "Instant Grades for Arch Manning and Texas Against Boise State in the CFP",
     "url": "https://www.si.com/college/texas/football/instant-grades-for-arch-manning-and-texas-against-boise-state-in-the-cfp",
@@ -290,6 +354,24 @@
       "Arch Manning"
     ],
     "clusterId": "3bd36d07497beab7"
+  },
+  {
+    "id": "0f593c31b30dbd56",
+    "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
+    "url": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T02:23:19.000Z",
+    "snippet": "The Longhorns deployed some alliteration to the visiting Broncos after a 44-18 win.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "4c885f7884d39186",
@@ -443,7 +525,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "7ad7bec9038ff777"
   },
   {
     "id": "1def633253971478",
@@ -985,6 +1067,31 @@
     "clusterId": "22b0a9996d466f8a"
   },
   {
+    "id": "137acea2c5fdd9ee",
+    "title": "Arch Manning, Texas Eliminate Boise State, Box Score Player Stats & Highlights from CFP",
+    "url": "https://bleacherreport.com/articles/25547064-arch-manning-texas-eliminate-boise-state-box-score-player-stats-highlights-cfp",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:24:53.000Z",
+    "snippet": "Arch Manning and the Texas Longhorns are heading to the College Football Playoff quarterfinal.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310754794_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
     "id": "4c519dcaa4eb1cd0",
     "title": "Arch Manning, Texas Eliminate Boise State, Box Score Player Stats & Highlights from CFP Playoffs",
     "url": "https://bleacherreport.com/articles/25547064-arch-manning-texas-eliminate-boise-state-box-score-player-stats-highlights-cfp-playoffs",
@@ -1228,6 +1335,32 @@
       "Boise State"
     ],
     "clusterId": "33595399ee4ca2e4"
+  },
+  {
+    "id": "de54daf3980fe9b7",
+    "title": "Who does Texas play next in the CFP? Arch Manning's Rose Bowl quarterfinal matchup",
+    "url": "https://sports.yahoo.com/college-football/articles/does-texas-play-next-cfp-001939040.html",
+    "source": "FanSided",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:19:39.000Z",
+    "snippet": "The Longhorns' next stop takes them to the site of Vince Young's crowning achievement.",
+    "image": {
+      "url": "https://media.zenfs.com/en/fansided_articles_440/17d13ea0da5edd33c2ce9af191fb19a2.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "clusterId": "de54daf3980fe9b7"
   },
   {
     "id": "0ccb2209c96a5464",
@@ -1488,6 +1621,27 @@
     "clusterId": "3bd36d07497beab7"
   },
   {
+    "id": "03b04b6069fce32d",
+    "title": "“This guy thinks he is Clark Kent”: NFL fans mock Arch Manning for wearing glasses as Texas QB arrives for CFP game vs. Boise State",
+    "url": "https://www.sportskeeda.com/college-football/news-this-guy-thinks-clark-kent-nfl-fans-mock-arch-manning-wearing-glasses-texas-qb-arrives-cfp-game-vs-boise-state",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-19T22:36:30.000Z",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
     "id": "4054131735046f58",
     "title": "Social Media Torches Group Of Six Playoff Inclusion During Texas-Boise State Game",
     "url": "https://sports.yahoo.com/college-football/articles/social-media-torches-group-six-222628653.html",
@@ -1612,7 +1766,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "91f76d1a6f77d326",
@@ -2185,7 +2339,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "0f00430328e1fe45",
@@ -2206,7 +2360,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "f5a0b0f7622eed6b",
@@ -2343,7 +2497,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "024033dd02ed094f"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -2405,27 +2559,6 @@
     ],
     "feedId": "yardbarker-texas",
     "clusterId": "e8d90107a41b0c96"
-  },
-  {
-    "id": "a4fb9839c8ba8912",
-    "title": "Poll: NFL scouts split on Manning as first-rounder if Texas QB opts to go pro",
-    "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T15:58:15.000Z",
-    "snippet": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "a4fb9839c8ba8912"
   },
   {
     "id": "187ec1408618f304",
@@ -2576,7 +2709,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "09c876e621278eef",
@@ -2708,7 +2841,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "ccb2a25c0d81568f",

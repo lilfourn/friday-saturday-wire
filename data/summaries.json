@@ -151,6 +151,15 @@
     ],
     "summary": "Florida State running back Tre Wisner is leaving the program after one season and plans to enter the NCAA Transfer Portal. He spent the first three seasons of his career at Texas, rushing for 1,734 yards and nine touchdowns on 369 carries."
   },
+  "0902b94cd79b7fdd": {
+    "createdAt": "2026-12-20T04:38:47.212Z",
+    "inputHash": "03419c7a03e800ed",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ESPN"
+    ],
+    "summary": "Texas defeated Boise State 44-18 on Saturday in the first round of the College Football Playoff. Arch Manning threw three touchdown passes to Ryan Wingo, and Derrek Cooper ran for 143 yards and a touchdown to lead Texas."
+  },
   "091509d31d615b1a": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "bbf088a8031be4c8",
@@ -2108,15 +2117,15 @@
     "summary": "On3's experts picked Indiana, Tennessee and Texas to win their College Football Playoff first-round games. The panel leaned toward Indiana in a 5-4 split, picked Tennessee 7-2 over Iowa and Texas 9-0 over Boise State. No. 9 Indiana opens the playoff Friday night at No. 8 BYU, and the winner will face No. 1 Georgia in the Peach Bowl."
   },
   "afb0ddee602927cb": {
-    "createdAt": "2026-12-19T19:36:38.730Z",
-    "inputHash": "8f5a02b50bd94c61",
+    "createdAt": "2026-12-20T04:38:47.212Z",
+    "inputHash": "7c14fd3ede87ef28",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
       "Action Network",
       "Longhorns On SI"
     ],
-    "summary": "Texas is heavily favored against Boise State in the College Football Playoff first round on Dec. 19."
+    "summary": "Texas faces Boise State in the first round of the College Football Playoff on Saturday afternoon, December 19, with the Longhorns heavily favored over their Group of Six opponent."
   },
   "b3004bee74431731": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2474,6 +2483,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "de54daf3980fe9b7": {
+    "createdAt": "2026-12-20T04:38:47.212Z",
+    "inputHash": "afe83346e2a78910",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "FanSided"
+    ],
+    "summary": "Texas beat Boise State 44-18 on Saturday to advance to the College Football Playoff quarterfinals. The Longhorns will face No. 4 Wake Forest on New Year's Day at the Rose Bowl in Pasadena, Calif. Arch Manning threw for 248 yards and three touchdowns in the win, while Wake Forest is led by Heisman Trophy finalist Gio Lopez."
   },
   "dec7e57f603bee6d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
