@@ -1,12 +1,96 @@
 [
   {
+    "id": "dfd50fcf7f40d70d",
+    "title": "G6 teams in CFP: Boise State’s blowout loss to Texas continues alarming trend for little guys",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/g6-teams-cfp-boise-state-loss-texas-trend/d6c8543151d1ac8ccd7dd09b",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:24:35.000Z",
+    "snippet": "While the College Football Playoff has made a point of featuring lesser-known schools, it hasn't yet resulted in competitive games.",
+    "image": {
+      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/2026-12-19T224121Z_1601898326_MT1USATODAY30629188_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS.JPG?itok=wXYtdzWk"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "dfd50fcf7f40d70d"
+  },
+  {
+    "id": "a4fb55460d323e50",
+    "title": "Derrek Cooper runs wild as Texas cruises past Boise State",
+    "url": "https://on3.com/teams/texas-longhorns/news/derrek-cooper-runs-wild-as-texas-cruises-past-boise-state/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:23:20.000Z",
+    "snippet": "Texas freshman RB Derrek Cooper explodes for the Longhorns' second 100-yard game for a running back all year as Texas dominates Boise State in the first round…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19175244/coop-1.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Derrek Cooper",
+      "Boise State"
+    ],
+    "clusterId": "be39d10cc1f0d43f"
+  },
+  {
+    "id": "b4cc5b50510d462a",
+    "title": "5 Instant Takeaways From Texas’ College Football Playoff Win Over Boise State",
+    "url": "https://www.si.com/college/texas/football/5-instant-takeaways-from-texas-college-football-playoff-win-over-boise-state",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:23:06.000Z",
+    "snippet": "The Texas Longhorns are moving on in the College Football Playoff after taking care of business against Boise State.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2892,h_1626,x_229,y_129/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma8ahqvmnepjh2j92x.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "75ca8a977aec8a52",
+    "title": "3 takeaways from Texas’ blowout win over Boise State",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/3-takeaways-from-texas-blowout-win-over-boise-state/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:21:09.000Z",
+    "snippet": "Here's 3 takeaways from Texas's dominant takedown of Boise State, as the Longhorns easily advanced to the Playoff quarterfinals.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
     "id": "53074b291b71d183",
-    "title": "Boise State vs. Texas: Live updates, score for CFP first round",
+    "title": "#5 Texas cruises past #12 Boise State in first round of CFP",
     "url": "https://on3.com/news/boise-state-vs-texas-live-updates-score-college-football-playoff-first-round/",
     "source": "Inside Texas",
     "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
     "kind": "article",
-    "publishedAt": "2026-12-19T23:32:49.000Z",
+    "publishedAt": "2026-12-20T00:20:23.000Z",
     "snippet": "Game 2 of Saturday’s College Football Playoff tripleheader will be in Austin.",
     "image": {
       "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19125759/Spencer-Danielson-Steve-Sarkisian-afi.png",
@@ -21,6 +105,150 @@
       "Boise State"
     ],
     "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "1e43d455b00e45f9",
+    "title": "Texas breezes by Boise State in first round of College Football Playoff",
+    "url": "https://www.kvue.com/article/sports/ncaa/longhorns/texas-longhorns-boise-state-broncos-college-football-playoff-final-score-recap-arch-manning/269-bd90499a-593b-4f2c-ae8e-f5ca1a02f0f4",
+    "source": "KVUE",
+    "sourceHomepage": "https://www.kvue.com/longhorns",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:19:49.000Z",
+    "snippet": "With the win, the Longhorns move on to the quarterfinal round where they will face No. 4 seed Wake Forest in the Rose Bowl on New Year's Day.",
+    "image": {
+      "url": "https://media.tegna-media.com/assets/KVUE/images/fcec005f-482d-46c5-b9ac-6adae78606e5/20261219T234605/fcec005f-482d-46c5-b9ac-6adae78606e5_750x422.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "kvue-longhorns",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "31a2c63e044c4694",
+    "title": "4 winners and 2 lucky losers from the Texas Longhorns' demolition of the Boise State Broncos",
+    "url": "https://hookemheadlines.com/4-winners-and-2-lucky-losers-from-texas-longhorns-demolition-of-boise-state-broncos",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:19:39.000Z",
+    "snippet": "The Texas Longhorns are moving on to the second round of the College Football Playoff after blowing out the Boise State Broncos.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3185,h_1791,x_0,y_146/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma868b1phg33a815tn.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "0ccb2209c96a5464",
+    "title": "No. 5 Texas 44, Boise State 18: Three things we learned",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109222/no-5-texas-44-boise-state-18-three-things-we-learned",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:19:37.000Z",
+    "snippet": "The No. 5 Texas Longhorns beat the Boise State Broncos in their College Football Playoff opener, cruising past the outmatched Group of 6 opponent.",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310742001.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
+  },
+  {
+    "id": "ae8f291abc375c06",
+    "title": "No. 5 Texas 44, Boise State 18: Longhorns take care of business to advance in the College Football Playoff",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-final-score-highlights-injuries",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T00:18:41.000Z",
+    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310740734.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "376555b45adcd208",
+    "title": "Arch Manning makes costly mistake as broadcast debates if he's first-round NFL draft talent",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-makes-costly-mistake-235750135.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T23:57:50.000Z",
+    "snippet": "As the TNT broadcast was debating if he’s a first-round NFL draft pick, Arch Manning made a costly mistake in Texas’ first-round CFP game vs Boise State",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Arch Manning"
+    ],
+    "clusterId": "376555b45adcd208"
+  },
+  {
+    "id": "e8e4cb4ab42548a8",
+    "title": "Hat trick: Ryan Wingo puts Boise State to bed with another touchdown",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/hat-trick-ryan-wingo-puts-boise-state-to-bed-with-another-touchdown/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T23:56:00.000Z",
+    "snippet": "Ryan Wingo cannot be stopped.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Ryan Wingo",
+      "Boise State"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "38de5f893d2a67f0"
+  },
+  {
+    "id": "07dc579e894f53fc",
+    "title": "Arch Manning costs Texas with baffling mistake",
+    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_costs_texas_with_baffling_mistake/s1_127_44736477",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-19T23:33:55.000Z",
+    "snippet": "Texas quarterback Arch Manning let the Boise State Broncos back into Saturday’s College Football Playoff game with one of his more baffling mistakes.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "fec0166de1b26580"
   },
   {
     "id": "d96ae9c114f65092",
@@ -42,6 +270,24 @@
       "Boise State"
     ],
     "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "9a1d636f352679dc",
+    "title": "Wild Braylon Staley stat makes Tennessee’s CFP loss to Iowa even more painful",
+    "url": "https://www.yardbarker.com/college_football/articles/wild_braylon_staley_stat_makes_tennessees_cfp_loss_to_iowa_even_more_painful/s1_13132_44736303",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-19T22:42:21.000Z",
+    "snippet": "Braylon Staley had gone all season without a fourth-quarter drop before a pass slipped through his hands with the Tennessee Volunteers a catch away from taking…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Tennessee"
+    ],
+    "clusterId": "9a1d636f352679dc"
   },
   {
     "id": "209d8ef670fdf970",
@@ -371,7 +617,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -569,7 +815,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "c3c606c5c7cdcd7f",
@@ -787,7 +1033,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "f5a0b0f7622eed6b",
@@ -808,7 +1054,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f5a0b0f7622eed6b"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "5d19509b8531dbbf",
@@ -924,7 +1170,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -1136,7 +1382,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6011b09abda1ea2c"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "57327bb448560072",
@@ -1157,7 +1403,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "09c876e621278eef",
@@ -1200,7 +1446,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -1289,7 +1535,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "ccb2a25c0d81568f",
@@ -1497,28 +1743,24 @@
   },
   {
     "id": "7ad7bec9038ff777",
-    "title": "Texas-Boise State score predictions: The pressure is on Arch Manning and the Longhorns",
+    "title": "Texas cruises past Boise State in Playoff opener, sets up Rose Bowl showdown vs. Wake Forest",
     "url": "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-final-result-score/",
     "source": "The Athletic",
     "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
     "kind": "article",
     "publishedAt": "2026-12-19T05:01:28.000Z",
-    "snippet": "The Broncos are by far the biggest underdog in the first round of the College Football Playoff.",
+    "snippet": "Texas, which improved to 11-3, will head to the Rose Bowl to face Wake Forest on Jan. 1.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18101321/2026-12-05T210000Z_1254464182_MT1USATODAY30521574_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-scaled.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19191417/2026-12-19T210328Z_1019975970_MT1USATODAY30628039_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS.jpg"
     },
     "topics": [
       "texas-football"
     ],
     "feedId": "athletic-texas-football",
     "entities": [
-      "Boise State",
-      "Arch Manning"
+      "Boise State"
     ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "7ad7bec9038ff777"
   },
   {
     "id": "350b4118a6ec0c9d",
@@ -1539,7 +1781,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "350b4118a6ec0c9d"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "3a9d8889cd08496f",
@@ -2127,7 +2369,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -2172,7 +2414,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "5055664256b86edf",
@@ -2300,7 +2542,7 @@
       "Boise State",
       "Will Muschamp"
     ],
-    "clusterId": "accf8cf9266247da"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "4db216b695e4c5ff",
@@ -2409,7 +2651,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "9278ffbddbde03b9"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "9266b3b1b837d805",
@@ -2751,7 +2993,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "255b219495bc4b6b"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "c179b4af0fde5326",
@@ -3014,7 +3256,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "255b219495bc4b6b"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "0c1e612e4fbb9896",
@@ -3148,7 +3390,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "0e0981df5d20d031"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "69d47c3898f1b812",
@@ -3339,7 +3581,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "255b219495bc4b6b"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "fc0307cdfaffae0f",

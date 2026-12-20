@@ -19606,9 +19606,31 @@
     "Women's Golf": {
       "slug": "womens-golf",
       "current": 555,
-      "pending": [],
+      "pending": [
+        481,
+        456,
+        445,
+        417,
+        391,
+        354,
+        332,
+        311,
+        270,
+        251,
+        231,
+        195,
+        170,
+        37,
+        36,
+        34,
+        33,
+        30,
+        28,
+        25
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 555
     },
     "Rowing": {
       "slug": "womens-rowing",

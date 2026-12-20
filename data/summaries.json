@@ -174,13 +174,19 @@
     "summary": "The Inside Texas staff discussed priorities and predictions for Texas' first-round College Football Playoff game against Boise State on Saturday, September 19. Contributors focused heavily on the Longhorns' offensive line, pass protection and giving quarterback Arch Manning more time in the pocket. Several named player health or offensive-line improvements as the top priority during the bye week."
   },
   "0e0981df5d20d031": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "2c2bae475c2c89c9",
+    "createdAt": "2026-12-20T00:31:40.430Z",
+    "inputHash": "6cd42fa8988d6e0f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation"
+      "Burnt Orange Nation",
+      "Inside Texas",
+      "Inside Texas Football",
+      "The Daily Texan",
+      "Longhorns On SI",
+      "Austin Horns Fan",
+      "FOX 7 Austin"
     ],
-    "summary": "Boise State plays Texas on Saturday in the first round of the College Football Playoff. Texas defensive coordinator Will Muschamp wants his defense prepared for a physical battle against the nation's No. 7 offense in the SP+ rankings. Quarterback Maddux Madsen leads the Broncos, and the running game is led by Dylan Riley, who has more than 1,500 rushing yards and 14 touchdowns this season."
+    "summary": "Texas will host Boise State on Saturday in the first round of the College Football Playoff. Defensive coordinator Will Muschamp says his team must prepare for a physical battle against the Broncos' No. 7 SP+ offense, which averages 214 yards per game. Quarterback Maddux Madsen leads the offense, and Dylan Riley leads the running game."
   },
   "10ed659e5d30d47e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -662,6 +668,15 @@
     ],
     "summary": "Texas hosts Boise State on Saturday, Dec. 19, in the opening round of the 2026 College Football Playoff. The No. 5 Longhorns are heavily favored over the Group of Six Broncos. Texas is looking for its second trip to the CFP quarterfinals in three years, and Wake Forest awaits the winner in Pasadena."
   },
+  "376555b45adcd208": {
+    "createdAt": "2026-12-20T00:31:40.430Z",
+    "inputHash": "630e08c0994687db",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports"
+    ],
+    "summary": "Arch Manning threw a backward pass in Texas’ first-round College Football Playoff game against Boise State, and Boise linebacker Boen Phelps recovered it for a 49-yard touchdown. The play cut Texas’ lead to 15, with the score 27-12. The mistake came while the broadcast discussed whether Manning could be a first-round NFL draft pick."
+  },
   "37f07eaef4efca64": {
     "createdAt": "2026-12-18T20:37:10.304Z",
     "inputHash": "2fefdbbc646f4f86",
@@ -1064,17 +1079,19 @@
     "summary": "ESPN’s Field Yates released mock draft 1.0 for the 2027 NFL class, projecting four quarterbacks in the first round, all in the top 10 and two in the top five. Oklahoma State quarterback Drew Mestemaker leads his projection, followed by Ohio State receiver Jeremiah Smith and Texas EDGE Colin Simmons. The draft is set for Thursday, April 29 through Saturday, May 1 around the National Mall in Washington, D.C."
   },
   "5e9ed1efeb54d314": {
-    "createdAt": "2026-12-19T17:37:33.118Z",
-    "inputHash": "056c32325cb0cf12",
+    "createdAt": "2026-12-20T00:31:40.430Z",
+    "inputHash": "3d616c340a19210f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic",
       "On Texas Football",
       "USA TODAY Sports",
       "Bleacher Report",
-      "The Morning Kick-Off"
+      "The Morning Kick-Off",
+      "ClutchPoints",
+      "Saturday Down South"
     ],
-    "summary": "Texas opens its College Football Playoff run Saturday with a first-round home game against Boise State. The Broncos are by far the biggest underdog, and Texas quarterback Arch Manning faces pressure for the Longhorns."
+    "summary": "Texas and Boise State open the College Football Playoff Saturday at Texas. Boise State enters the first round as by far the biggest underdog, with Arch Manning and the Longhorns under pressure."
   },
   "6026c925e2816ddf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1723,6 +1740,15 @@
     ],
     "summary": "Texas has a path to a College Football Playoff championship, but Sandoval argues the Longhorns’ biggest obstacle is their own consistency. The Longhorns open at home against Boise State, with Wake Forest, without its head coach, next in the quarterfinals if they win. Sandoval says Steve Sarkisian’s team must improve offensive-line protection and run-game consistency while keeping its defense at its best."
   },
+  "9a1d636f352679dc": {
+    "createdAt": "2026-12-20T00:31:40.430Z",
+    "inputHash": "fc3907693732986d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": "Tennessee lost its College Football Playoff game to Iowa after Braylon Staley dropped a pass in the fourth quarter. The Volunteers were one catch away from taking the lead, and Staley had gone all season without a fourth-quarter drop."
+  },
   "9ba4f528eb8ec8bd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "a1e6b67c7b3bbe5c",
@@ -2262,6 +2288,15 @@
       "CBS Sports"
     ],
     "summary": "Houston's loss to LSU gave Texas the top spot in the latest college basketball rankings. LSU climbed to No. 3 after its win and sits at 11-0 under Will Wade."
+  },
+  "dfd50fcf7f40d70d": {
+    "createdAt": "2026-12-20T00:31:40.430Z",
+    "inputHash": "adfae20a794a5f70",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
   },
   "e0d050366371b823": {
     "createdAt": "2026-12-18T17:47:21.824Z",

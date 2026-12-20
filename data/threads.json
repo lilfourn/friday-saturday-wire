@@ -1,13 +1,33 @@
 {
-  "updatedAt": "2026-12-19T23:37:15.259Z",
+  "updatedAt": "2026-12-20T00:30:54.945Z",
   "threads": [
+    {
+      "id": "51114",
+      "title": "2026-27 Texas WBB - Rebuild for the Future",
+      "url": "https://surlyhorns.com/board/topic/51114-2026-27-texas-wbb-rebuild-for-the-future/",
+      "startedAt": "2026-09-03T15:35:23.000Z",
+      "lastPostAt": "2026-12-20T00:31:06.000Z",
+      "replies": 613,
+      "hot": true,
+      "pinned": false,
+      "forum": "UT Sports",
+      "topics": [
+        "texas-athletics"
+      ],
+      "samples": [
+        [
+          "2026-12-19T23:37:15.259Z",
+          599
+        ]
+      ]
+    },
     {
       "id": "51905",
       "title": "Texas vs Boise St - 2:30pm on TNT/HBO Max/VH1",
       "url": "https://surlyhorns.com/board/topic/51905-texas-vs-boise-st-230pm-on-tnthbo-maxvh1/",
       "startedAt": "2026-12-19T15:59:14.000Z",
-      "lastPostAt": "2026-12-19T23:37:18.000Z",
-      "replies": 2400,
+      "lastPostAt": "2026-12-20T00:30:55.000Z",
+      "replies": 2800,
       "hot": true,
       "pinned": true,
       "forum": "Football",
@@ -26,6 +46,218 @@
         [
           "2026-12-19T23:09:31.333Z",
           1900
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          2800
+        ]
+      ]
+    },
+    {
+      "id": "22652",
+      "title": "[Monkeying Around] Jeff Banks…",
+      "url": "https://surlyhorns.com/board/topic/22652-monkeying-around-jeff-banks%E2%80%A6/",
+      "startedAt": "2021-10-30T20:04:37.000Z",
+      "lastPostAt": "2026-12-20T00:30:47.000Z",
+      "replies": 1200,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T21:25:27.441Z",
+          1200
+        ],
+        [
+          "2026-12-19T22:36:46.045Z",
+          1200
+        ],
+        [
+          "2026-12-19T23:37:15.259Z",
+          1200
+        ]
+      ]
+    },
+    {
+      "id": "51909",
+      "title": "2026 CFP First Round - Texas Tech vs. Miami",
+      "url": "https://surlyhorns.com/board/topic/51909-2026-cfp-first-round-texas-tech-vs-miami/",
+      "startedAt": "2026-12-19T23:38:42.000Z",
+      "lastPostAt": "2026-12-20T00:30:44.000Z",
+      "replies": 5,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-20T00:30:54.945Z",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "51886",
+      "title": "NFL Week 15",
+      "url": "https://surlyhorns.com/board/topic/51886-nfl-week-15/",
+      "startedAt": "2026-12-18T00:55:13.000Z",
+      "lastPostAt": "2026-12-20T00:28:31.000Z",
+      "replies": 53,
+      "hot": true,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          38
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          39
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          43
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          53
+        ]
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Tell Me About Texas a&m",
+      "url": "https://surlyhorns.com/board/topic/23-tell-me-about-texas-am/",
+      "startedAt": "2018-03-25T07:06:42.000Z",
+      "lastPostAt": "2026-12-20T00:27:45.000Z",
+      "replies": 97600,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          97600
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          97600
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          97600
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          97600
+        ]
+      ]
+    },
+    {
+      "id": "22304",
+      "title": "This is who Steve Sarkisian is.",
+      "url": "https://surlyhorns.com/board/topic/22304-this-is-who-steve-sarkisian-is/",
+      "startedAt": "2021-10-09T20:05:12.000Z",
+      "lastPostAt": "2026-12-20T00:08:04.000Z",
+      "replies": 21100,
+      "hot": false,
+      "pinned": false,
+      "forum": "Football",
+      "topics": [
+        "texas-football"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          21000
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          21000
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          21000
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          21100
+        ]
+      ]
+    },
+    {
+      "id": "51460",
+      "title": "NBA 2026-2027 Regular Season Thread",
+      "url": "https://surlyhorns.com/board/topic/51460-nba-2026-2027-regular-season-thread/",
+      "startedAt": "2026-10-21T01:54:08.000Z",
+      "lastPostAt": "2026-12-19T23:52:36.000Z",
+      "replies": 445,
+      "hot": false,
+      "pinned": false,
+      "forum": "Basketball",
+      "topics": [
+        "texas-athletics"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          444
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          444
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          444
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          445
+        ]
+      ]
+    },
+    {
+      "id": "50719",
+      "title": "NCAA Hoops 2026-27",
+      "url": "https://surlyhorns.com/board/topic/50719-ncaa-hoops-2026-27/",
+      "startedAt": "2026-06-05T19:48:22.000Z",
+      "lastPostAt": "2026-12-19T23:45:24.000Z",
+      "replies": 526,
+      "hot": false,
+      "pinned": false,
+      "forum": "Basketball",
+      "topics": [
+        "texas-athletics"
+      ],
+      "samples": [
+        [
+          "2026-12-19T20:50:15.702Z",
+          521
+        ],
+        [
+          "2026-12-19T22:02:38.952Z",
+          523
+        ],
+        [
+          "2026-12-19T23:09:31.333Z",
+          525
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          526
         ]
       ]
     },
@@ -54,82 +286,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           729
-        ]
-      ]
-    },
-    {
-      "id": "51886",
-      "title": "NFL Week 15",
-      "url": "https://surlyhorns.com/board/topic/51886-nfl-week-15/",
-      "startedAt": "2026-12-18T00:55:13.000Z",
-      "lastPostAt": "2026-12-19T23:36:19.000Z",
-      "replies": 47,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          38
         ],
         [
-          "2026-12-19T22:02:38.952Z",
-          39
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          43
-        ]
-      ]
-    },
-    {
-      "id": "51114",
-      "title": "2026-27 Texas WBB - Rebuild for the Future",
-      "url": "https://surlyhorns.com/board/topic/51114-2026-27-texas-wbb-rebuild-for-the-future/",
-      "startedAt": "2026-09-03T15:35:23.000Z",
-      "lastPostAt": "2026-12-19T23:32:42.000Z",
-      "replies": 599,
-      "hot": false,
-      "pinned": false,
-      "forum": "UT Sports",
-      "topics": [
-        "texas-athletics"
-      ],
-      "samples": [
-        [
-          "2026-12-19T23:37:15.259Z",
-          599
-        ]
-      ]
-    },
-    {
-      "id": "22304",
-      "title": "This is who Steve Sarkisian is.",
-      "url": "https://surlyhorns.com/board/topic/22304-this-is-who-steve-sarkisian-is/",
-      "startedAt": "2021-10-09T20:05:12.000Z",
-      "lastPostAt": "2026-12-19T23:16:42.000Z",
-      "replies": 21000,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          21000
-        ],
-        [
-          "2026-12-19T22:02:38.952Z",
-          21000
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          21000
+          "2026-12-20T00:30:54.945Z",
+          731
         ]
       ]
     },
@@ -158,62 +318,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           12300
-        ]
-      ]
-    },
-    {
-      "id": "50719",
-      "title": "NCAA Hoops 2026-27",
-      "url": "https://surlyhorns.com/board/topic/50719-ncaa-hoops-2026-27/",
-      "startedAt": "2026-06-05T19:48:22.000Z",
-      "lastPostAt": "2026-12-19T23:06:11.000Z",
-      "replies": 525,
-      "hot": false,
-      "pinned": false,
-      "forum": "Basketball",
-      "topics": [
-        "texas-athletics"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          521
         ],
         [
-          "2026-12-19T22:02:38.952Z",
-          523
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          525
-        ]
-      ]
-    },
-    {
-      "id": "22652",
-      "title": "[Monkeying Around] Jeff Banks…",
-      "url": "https://surlyhorns.com/board/topic/22652-monkeying-around-jeff-banks%E2%80%A6/",
-      "startedAt": "2021-10-30T20:04:37.000Z",
-      "lastPostAt": "2026-12-19T23:05:06.000Z",
-      "replies": 1200,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T21:25:27.441Z",
-          1200
-        ],
-        [
-          "2026-12-19T22:36:46.045Z",
-          1200
-        ],
-        [
-          "2026-12-19T23:37:15.259Z",
-          1200
+          "2026-12-20T00:30:54.945Z",
+          12300
         ]
       ]
     },
@@ -242,6 +350,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           968
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          968
         ]
       ]
     },
@@ -269,6 +381,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          11500
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           11500
         ]
       ]
@@ -318,6 +434,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           274
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          274
         ]
       ]
     },
@@ -345,6 +465,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          2200
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           2200
         ]
       ]
@@ -374,6 +498,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           928
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          928
         ]
       ]
     },
@@ -401,6 +529,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          269
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           269
         ]
       ]
@@ -430,6 +562,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           154
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          154
         ]
       ]
     },
@@ -458,34 +594,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           3000
-        ]
-      ]
-    },
-    {
-      "id": "23",
-      "title": "Tell Me About Texas a&m",
-      "url": "https://surlyhorns.com/board/topic/23-tell-me-about-texas-am/",
-      "startedAt": "2018-03-25T07:06:42.000Z",
-      "lastPostAt": "2026-12-19T19:19:29.000Z",
-      "replies": 97600,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          97600
         ],
         [
-          "2026-12-19T22:02:38.952Z",
-          97600
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          97600
+          "2026-12-20T00:30:54.945Z",
+          3000
         ]
       ]
     },
@@ -513,6 +625,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          4700
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           4700
         ]
       ]
@@ -542,34 +658,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           191
-        ]
-      ]
-    },
-    {
-      "id": "51460",
-      "title": "NBA 2026-2027 Regular Season Thread",
-      "url": "https://surlyhorns.com/board/topic/51460-nba-2026-2027-regular-season-thread/",
-      "startedAt": "2026-10-21T01:54:08.000Z",
-      "lastPostAt": "2026-12-19T18:08:51.000Z",
-      "replies": 444,
-      "hot": false,
-      "pinned": false,
-      "forum": "Basketball",
-      "topics": [
-        "texas-athletics"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          444
         ],
         [
-          "2026-12-19T22:02:38.952Z",
-          444
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          444
+          "2026-12-20T00:30:54.945Z",
+          191
         ]
       ]
     },
@@ -597,6 +689,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          1000
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           1000
         ]
       ]
@@ -626,6 +722,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           41
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          41
         ]
       ]
     },
@@ -653,6 +753,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          11500
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           11500
         ]
       ]
@@ -682,6 +786,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           2000
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          2000
         ]
       ]
     },
@@ -709,6 +817,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          40
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           40
         ]
       ]
@@ -738,6 +850,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           348
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          348
         ]
       ]
     },
@@ -765,6 +881,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          354
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           354
         ]
       ]
@@ -794,6 +914,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           673
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          673
         ]
       ]
     },
@@ -821,6 +945,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          114
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           114
         ]
       ]
@@ -850,6 +978,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           54
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          54
         ]
       ]
     },
@@ -877,6 +1009,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          6400
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           6400
         ]
       ]
@@ -906,6 +1042,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           3500
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
+          3500
         ]
       ]
     },
@@ -933,6 +1073,10 @@
         ],
         [
           "2026-12-19T23:09:31.333Z",
+          80
+        ],
+        [
+          "2026-12-20T00:30:54.945Z",
           80
         ]
       ]
@@ -962,62 +1106,10 @@
         [
           "2026-12-19T23:09:31.333Z",
           11
-        ]
-      ]
-    },
-    {
-      "id": "51414",
-      "title": "SEC Hoops 2026-27",
-      "url": "https://surlyhorns.com/board/topic/51414-sec-hoops-2026-27/",
-      "startedAt": "2026-10-12T21:28:51.000Z",
-      "lastPostAt": "2026-12-19T00:12:31.000Z",
-      "replies": 18,
-      "hot": false,
-      "pinned": false,
-      "forum": "Basketball",
-      "topics": [
-        "texas-athletics"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          18
         ],
         [
-          "2026-12-19T22:02:38.952Z",
-          18
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          18
-        ]
-      ]
-    },
-    {
-      "id": "51004",
-      "title": "Oklahoma Football 2026 - This Thread Is Why We Lost To OU, Apparently",
-      "url": "https://surlyhorns.com/board/topic/51004-oklahoma-football-2026-this-thread-is-why-we-lost-to-ou-apparently/",
-      "startedAt": "2026-08-14T17:34:25.000Z",
-      "lastPostAt": "2026-12-19T00:07:07.000Z",
-      "replies": 2200,
-      "hot": false,
-      "pinned": false,
-      "forum": "Football",
-      "topics": [
-        "texas-football"
-      ],
-      "samples": [
-        [
-          "2026-12-19T20:50:15.702Z",
-          2200
-        ],
-        [
-          "2026-12-19T22:02:38.952Z",
-          2200
-        ],
-        [
-          "2026-12-19T23:09:31.333Z",
-          2200
+          "2026-12-20T00:30:54.945Z",
+          11
         ]
       ]
     }
