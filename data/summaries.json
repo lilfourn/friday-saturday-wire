@@ -2221,16 +2221,13 @@
     "summary": null
   },
   "be39d10cc1f0d43f": {
-    "createdAt": "2026-12-20T02:18:22.876Z",
-    "inputHash": "834ba6ec819fbdaf",
+    "createdAt": "2026-12-20T08:37:26.963Z",
+    "inputHash": "f16ca5fc630e91aa",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation",
-      "Inside Texas",
-      "On3",
-      "Saturday Down South"
+      "Burnt Orange Nation"
     ],
-    "summary": "No. 5 Texas beat Boise State 44-18 on Saturday in the first round of the College Football Playoff. Derrek Cooper's 49-yard touchdown run was part of a performance that made College Football Playoff history. The win ended Boise State's 11-game streak without a victory against power conference opponents, which began after its 2019 win over Florida State."
+    "summary": "No. 5 Texas remained unbeaten at 14-0 after Boise State missed a 50-yard field goal in the first round of the College Football Playoff. Dylan Riley dropped a potential 71-yard touchdown and later fumbled on an opening drive. Boise State was trying to end an 11-game losing streak against power conference opponents."
   },
   "bf64f428c698e1a8": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2913,15 +2910,16 @@
     "summary": "Arch Manning has not taken a 2026 playoff snap for Texas, but people are already arguing over where he will be drafted. ESPN's Jordan Rodgers gave his bluntest answer yet, and it is not the answer Texas fans want to hear."
   },
   "fec0166de1b26580": {
-    "createdAt": "2026-12-20T02:18:22.876Z",
-    "inputHash": "9021de07b8c4442f",
+    "createdAt": "2026-12-20T08:37:26.963Z",
+    "inputHash": "d7a4c5832ced9512",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
       "ClutchPoints",
-      "Saturday Down South"
+      "Saturday Down South",
+      "HEAVY"
     ],
-    "summary": "Texas enters the College Football Playoff as the No. 5 seed after a 10-3 season. The Longhorns reached the SEC Championship Game before losing to Georgia. Their championship hopes rest partly on quarterback Arch Manning, whom analyst Desmond Howard says can quiet doubters with a dominant playoff run."
+    "summary": "Texas entered the College Football Playoff as the No. 5 seed after finishing 10-3 and losing the SEC Championship Game to Georgia. The Longhorns then beat the Boise State Broncos 44-18, with quarterback Arch Manning's future still uncertain."
   },
   "fecc661facc915fe": {
     "createdAt": "2026-12-18T17:47:21.824Z",
