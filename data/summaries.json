@@ -53,6 +53,15 @@
     ],
     "summary": "Torrey Stafford earned second-team All-America honors from the American Volleyball Coaches Association, her fourth consecutive All-America selection. The Texas outside hitter started all 27 matches this season and led the team with 443 kills and 23 service aces."
   },
+  "04d3b4d091a38fc2": {
+    "createdAt": "2026-12-20T21:39:05.659Z",
+    "inputHash": "e01ac3a9a3b5b731",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas' weekly statistical review shows Derrek Cooper emerging at running back, Ryan Wingo performing strongly, an improved offensive line and the defense stopping Boise State's strong rushing attack."
+  },
   "04f783a5359568fe": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "0bfe1a9bb0730cd3",
@@ -986,13 +995,14 @@
     "summary": null
   },
   "47848d4d8fdb80f2": {
-    "createdAt": "2026-12-20T00:50:09.673Z",
-    "inputHash": "d4c9aa36e6bd85fc",
+    "createdAt": "2026-12-20T21:39:05.659Z",
+    "inputHash": "d2515ca9159156b1",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "TexasLonghorns.com"
+      "TexasLonghorns.com",
+      "Orangebloods"
     ],
-    "summary": "Texas hosts Prairie View A&M on Monday at 7 p.m. CT at Moody Center. The game airs on SEC Network+."
+    "summary": "Texas hosts Prairie View A&M on Monday at 7 p.m. CT in Moody Center, with the game airing on SEC Network+."
   },
   "47e8cfb6c2e74f90": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1328,6 +1338,16 @@
       "Saturday Down South"
     ],
     "summary": "Texas and Boise State open the College Football Playoff Saturday at Texas. Boise State enters the first round as by far the biggest underdog, with Arch Manning and the Longhorns under pressure."
+  },
+  "5f2a74243193b99d": {
+    "createdAt": "2026-12-20T21:39:05.659Z",
+    "inputHash": "542fa6200fa87b1c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports",
+      "USA TODAY Sports"
+    ],
+    "summary": "Atlanta rallied to beat Washington 22-21 on Sunday, but Bijan Robinson suffered a knee injury before the final minutes. Atlanta went ahead with Andy Dalton's 29-yard touchdown pass to Zachariah Branch and a 2-point conversion. How Robinson was hurt and the injury's severity were unclear."
   },
   "6026c925e2816ddf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2139,6 +2159,15 @@
     ],
     "summary": "Texas beat No. 12 Boise State 44-18 Saturday to reach the Rose Bowl against No. 4 Wake Forest on Jan. 1. Arch Manning threw for 248 yards and three touchdowns. Steve Sarkisian called the performance a little sloppy, even after Texas led 24-0 at halftime."
   },
+  "9fe0ee3a58c041aa": {
+    "createdAt": "2026-12-20T21:39:05.659Z",
+    "inputHash": "29424b17a10b8649",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports"
+    ],
+    "summary": "Atlanta Falcons running back Bijan Robinson left the Week 15 game against the Washington Commanders with a knee injury. He had 23 carries for 68 yards and three receptions for 37 yards, totaling 105 scrimmage yards, before departing in the fourth quarter. Robinson did not return and was listed as questionable to return, leaving his status for the Week 16 game against the New Orleans Saints uncertain."
+  },
   "a00a181d2bce8ed5": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9e70b182d273a5a2",
@@ -2530,14 +2559,16 @@
     "summary": "Will Muschamp says Arch Manning's toughness shapes the entire Texas team after a 44-18 College Football Playoff win over Boise State. Manning completed 22 of 31 passes for 248 yards and three touchdowns without an interception, and Steve Sarkisian called the quarterback tougher than any player he has coached."
   },
   "c8afbfbdcd407954": {
-    "createdAt": "2026-12-20T10:37:38.706Z",
-    "inputHash": "46e6b1974c99eecd",
+    "createdAt": "2026-12-20T21:39:05.659Z",
+    "inputHash": "7c02fd6612edf353",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "EssentiallySports",
-      "Yardbarker"
+      "Yardbarker",
+      "Gridiron Heroics",
+      "The Spun"
     ],
-    "summary": "Texas beat Boise State 44-18 on December 19, advancing to face No. 4 Wake Forest in the Rose Bowl on January 1. Arch Manning returned after Texas shut him down for a week following the SEC Championship Game, and Steve Sarkisian said he missed no reps. Manning threw for 248 yards and three touchdowns."
+    "summary": "Texas beat Boise State 44-18 to reach the College Football Playoff quarterfinals, with quarterback Arch Manning returning after a disrupted recovery. Steve Sarkisian said Texas shut Manning down for the first week after Georgia sacked him three times in the SEC Championship Game. Manning threw 248 yards and three touchdown passes to Ryan Wingo before Texas faced No. 4 Wake Forest in the Rose Bowl on January 1."
   },
   "ca2b91d1bf3b202b": {
     "createdAt": "2026-12-20T18:39:25.522Z",
@@ -2894,6 +2925,15 @@
       "Inside Texas"
     ],
     "summary": "Sophomore right-hander Brett Crossland, an Arizona product, will miss Texas' 2027 season after Tommy John surgery. The Longhorns will be without him in a year with high expectations."
+  },
+  "e5bb2ba632e8260e": {
+    "createdAt": "2026-12-20T21:39:05.659Z",
+    "inputHash": "c2aca2af1f7fc3f5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Michigan is reportedly hiring Wake Forest's defensive coordinator ahead of the Demon Deacons' CFP game against Texas. Jake Dickert is reuniting with both of his coordinators from Wake Forest."
   },
   "e6836b6f55578aa8": {
     "createdAt": "2026-12-18T17:47:21.824Z",

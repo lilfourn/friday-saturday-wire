@@ -19695,7 +19695,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        430,
         406,
         380,
         356,
@@ -19748,7 +19747,8 @@
       ],
       "completed": [
         477,
-        457
+        457,
+        430
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -19770,7 +19770,13 @@
         "Laila Phelia": "Mount Notre Dame",
         "Ndjakalenga Mwenentanda": "Washington HS",
         "Shay Holle": "Westlake HS",
-        "Taylor Jones": "Dallas Christian School"
+        "Taylor Jones": "Dallas Christian School",
+        "Amina Muhammad": "DeSoto HS",
+        "DeYona Gaston": "Pearland HS",
+        "Gisella Maul": "Cedar Park",
+        "Khadija Faye": "Father Lopez Catholic HS [Fla.]",
+        "Shaylee Gonzales": "Mesquite HS",
+        "Tionna Herron": "DeSoto HS"
       },
       "indexed": 550
     },
@@ -19778,7 +19784,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        456,
         445,
         417,
         391,
@@ -19799,7 +19804,8 @@
         25
       ],
       "completed": [
-        481
+        481,
+        456
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -19810,7 +19816,9 @@
         "Lauren Kim": "Earl Marriott Secondary",
         "Selina Liao": "",
         "Shyla Brown": "",
-        "Vivian Lu": ""
+        "Vivian Lu": "",
+        "Bohyun Park": "Ranchview",
+        "Tiffany Cao": "Midlothian"
       },
       "indexed": 555
     },
@@ -19818,7 +19826,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        471,
         449,
         422,
         400,
@@ -19844,7 +19851,8 @@
         122
       ],
       "completed": [
-        496
+        496,
+        471
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -19914,7 +19922,32 @@
         "Scarlett Milling": "Westlake / Texas Rowing Center",
         "Shay Olson": "Holy Names Academy",
         "Sophia Altamirano Newman": "Bastrop",
-        "Yasmin Howe": "St. Mary's RC / Ross Rowing Club"
+        "Yasmin Howe": "St. Mary's RC / Ross Rowing Club",
+        "Alexa Matos": "Miami Beach Senior",
+        "Alexandra Ozarski": "The Bishop's School",
+        "Allyson Stresow": "",
+        "Anna Garrison": "Ballard",
+        "Anya Rodricks": "Klein Cain High School",
+        "Belle Nenadov": "Baylor School",
+        "Elliana Krone": "Veritas Academy",
+        "Elyse Spencer": "Nardin Academy",
+        "Grace Muir": "The Kinkaid School",
+        "Hailey Easterly": "Alpharetta",
+        "Harriet Wallace": "Canberra Girls Grammar School",
+        "Jessica Jamieson": "",
+        "Kaitlyn Milner": "Dripping Springs High School",
+        "Leah Gordon": "McCallum",
+        "Madilynn Cantu": "Foy H Moody",
+        "Malia Thompson": "The Menlo School / Norcal Crew",
+        "Nadja Yaroschuk": "Oakland School for the Arts",
+        "Paisley Rodriguez": "Bishop Lynch High School",
+        "Paris Pavlas": "A&M Consolidated High School",
+        "Phoebe Robinson": "Stuartholme School / Queensland Academy of Sport",
+        "Reagan Whitehouse": "Leonard",
+        "Salma Dessouky": "Louis D. Brandeis",
+        "Stella Roffers": "St. Andrews School Delaware",
+        "Sue Holderness": "Myers Park",
+        "Taryn Kooyers": "Klein Oak"
       },
       "indexed": 564
     },
