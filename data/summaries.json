@@ -197,19 +197,13 @@
     "summary": "The Inside Texas staff discussed priorities and predictions for Texas' first-round College Football Playoff game against Boise State on Saturday, September 19. Contributors focused heavily on the Longhorns' offensive line, pass protection and giving quarterback Arch Manning more time in the pocket. Several named player health or offensive-line improvements as the top priority during the bye week."
   },
   "0e0981df5d20d031": {
-    "createdAt": "2026-12-20T00:31:40.430Z",
-    "inputHash": "6cd42fa8988d6e0f",
+    "createdAt": "2026-12-20T06:41:02.251Z",
+    "inputHash": "2c2bae475c2c89c9",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation",
-      "Inside Texas",
-      "Inside Texas Football",
-      "The Daily Texan",
-      "Longhorns On SI",
-      "Austin Horns Fan",
-      "FOX 7 Austin"
+      "Burnt Orange Nation"
     ],
-    "summary": "Texas will host Boise State on Saturday in the first round of the College Football Playoff. Defensive coordinator Will Muschamp says his team must prepare for a physical battle against the Broncos' No. 7 SP+ offense, which averages 214 yards per game. Quarterback Maddux Madsen leads the offense, and Dylan Riley leads the running game."
+    "summary": "Will Muschamp is urging the Texas defense to prepare for a physical battle against Boise State in Saturday's first round of the College Football Playoff. Muschamp described the Broncos as a physical team with a well-balanced offense led by quarterback Maddux Madsen and Dylan Riley. Boise State ranks No. 7 nationally in SP+ and averages 214 rushing yards and 256 passing yards per game."
   },
   "10ed659e5d30d47e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1108,6 +1102,17 @@
       "FOX 4 Dallas-Fort Worth"
     ],
     "summary": "A Texas appeals court denied the NCAA's emergency motion to block Texas Tech quarterback Thomas Castellanos from playing in the team's College Football Playoff."
+  },
+  "55d8330cfe7a97d4": {
+    "createdAt": "2026-12-20T06:41:02.251Z",
+    "inputHash": "41c8ec4afb4b2b1e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country",
+      "The Morning Kick-Off",
+      "Horns247 Podcast"
+    ],
+    "summary": null
   },
   "5669ea9725da9fea": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2582,11 +2587,12 @@
     "summary": "Houston's loss to LSU gave Texas the top spot in the latest college basketball rankings. LSU climbed to No. 3 after its win and sits at 11-0 under Will Wade."
   },
   "dfd50fcf7f40d70d": {
-    "createdAt": "2026-12-20T00:31:40.430Z",
-    "inputHash": "adfae20a794a5f70",
+    "createdAt": "2026-12-20T06:41:02.251Z",
+    "inputHash": "20737a5acd533129",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Sporting News"
+      "Sporting News",
+      "The Sporting News"
     ],
     "summary": null
   },

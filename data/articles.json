@@ -1,5 +1,52 @@
 [
   {
+    "id": "26b4af6136d8350f",
+    "title": "Ryan Wingo powers Texas past Boise State in first round of CFP",
+    "url": "https://thedailytexan.com/2026/12/20/ryan-wingo-powers-texas-past-boise-state-in-first-round-of-cfp/",
+    "source": "The Daily Texan",
+    "sourceHomepage": "https://thedailytexan.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T06:37:36.000Z",
+    "snippet": "After junior wide receiver Cam Coleman committed to Texas 11 months ago, he was quickly hailed by the fans as the Longhorns’ next WR1.",
+    "image": {
+      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/12-19-26_FBvBoiseState_YsaMendoza_56-1200x800.jpg",
+      "width": 1200,
+      "height": 800
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "daily-texan-football",
+    "entities": [
+      "Ryan Wingo",
+      "Boise State",
+      "Cam Coleman"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
+    "id": "c21ca31c0ee8644b",
+    "title": "Steve Sarkisian refuses to reflect on season after Texas’ CFP win against Boise State",
+    "url": "https://www.yardbarker.com/college_football/articles/steve_sarkisian_refuses_to_reflect_on_season_after_texas_cfp_win_against_boise_state/s1_127_44736815",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-20T06:20:29.000Z",
+    "snippet": "Steve Sarkisian got a little dark with his response to a question following the No. 5-seed Texas Longhorns’ 44- 18 win over the No. 12-seed Boise State Broncos…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Steve Sarkisian",
+      "Boise State"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
     "id": "9a8b32e350e640d5",
     "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
     "url": "https://www.kxan.com/sports-general/ap-sports/manning-and-wingo-power-no-5-texas-over-no-12-boise-state-44-18-in-cfp-first-round/",
@@ -3943,7 +3990,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b71f6b2718460c1e"
+    "clusterId": "3bd36d07497beab7"
   },
   {
     "id": "9d0c0b818ebd17c2",
