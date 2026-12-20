@@ -19637,7 +19637,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        468,
         438,
         415,
         394,
@@ -19659,7 +19658,8 @@
         213
       ],
       "completed": [
-        488
+        488,
+        468
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -19672,7 +19672,10 @@
         "Mariano Dedura-Palomero": "Sportschule am Olympiapark Poelchau",
         "Oliver Ojakaar": "",
         "Sebastian Eriksson": "",
-        "Sebastian Gorzny": "Connections Academy"
+        "Sebastian Gorzny": "Connections Academy",
+        "Pierre-Yves Bailly": "Het Heilig Graf",
+        "Rahul Sachdev": "Laurel Springs School",
+        "Timo Legout": "Van Dongen"
       },
       "indexed": 567
     },

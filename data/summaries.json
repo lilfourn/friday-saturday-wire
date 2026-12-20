@@ -1523,6 +1523,15 @@
     ],
     "summary": "Vegas oddsmakers appear to have little faith that Texas men's basketball will win the national championship, despite everything the Longhorns have accomplished this season."
   },
+  "6a70db4a6d912dda": {
+    "createdAt": "2026-12-20T19:11:09.054Z",
+    "inputHash": "78545158a49279e5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Texas beat Boise State 44-18 in the College Football Playoff to reach the Rose Bowl against Wake Forest. Steve Sarkisian and Will Muschamp said the ACC champions will be a challenge, with Wake Forest averaging a country-high 42.6 points and quarterback Gio Lopez third in Heisman Trophy voting after throwing 25 touchdown passes and two interceptions in 13 games. Texas and Wake Forest play New Year’s Day at 8:00 p.m. ET on ESPN."
+  },
   "6b0e14fab669b1bd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "f7ade6148b48de6d",
