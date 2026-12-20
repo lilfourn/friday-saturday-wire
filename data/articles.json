@@ -1,5 +1,48 @@
 [
   {
+    "id": "0355bdce0aa5040a",
+    "title": "Boise State quarterback Madsen injured in first half of CFP game at Texas",
+    "url": "https://www.espn.com/college-football/story/_/id/50831216/boise-state-quarterback-maddux-madsen-injured-texas",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T07:28:40.000Z",
+    "snippet": "Boise State quarterback Maddux Madsen, a fifth-year senior who threw for 2,847 yards and 21 touchdowns this year, suffered an apparent head injury in the…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "a74d55c1914a7997"
+  },
+  {
+    "id": "0902b94cd79b7fdd",
+    "title": "Sarkisian: Manning's toughness personified in win over Boise, sets tone for CFP run",
+    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T07:28:40.000Z",
+    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Arch Manning",
+      "Ryan Wingo",
+      "Derrek Cooper",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "0902b94cd79b7fdd"
+  },
+  {
     "id": "27aa36272949c2dd",
     "title": "Arch Manning Gives 3-Word Response on Texas Future After CFP Win",
     "url": "https://sports.yahoo.com/college-football/articles/arch-manning-gives-3-word-064435016.html",
@@ -97,49 +140,6 @@
       "Ryan Wingo"
     ],
     "clusterId": "3bd36d07497beab7"
-  },
-  {
-    "id": "0355bdce0aa5040a",
-    "title": "Boise State quarterback Madsen injured in first half of CFP game at Texas",
-    "url": "https://www.espn.com/college-football/story/_/id/50831216/boise-state-quarterback-maddux-madsen-injured-texas",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T05:59:32.000Z",
-    "snippet": "Boise State quarterback Maddux Madsen, a fifth-year senior who threw for 2,847 yards and 21 touchdowns this year, suffered an apparent head injury in the…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a74d55c1914a7997"
-  },
-  {
-    "id": "0902b94cd79b7fdd",
-    "title": "Sarkisian: Manning's toughness personified in win over Boise, sets tone for CFP run",
-    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T05:59:32.000Z",
-    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Arch Manning",
-      "Ryan Wingo",
-      "Derrek Cooper",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Ryan Wingo"
-    ],
-    "clusterId": "0902b94cd79b7fdd"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -2028,7 +2028,7 @@
   },
   {
     "id": "03b04b6069fce32d",
-    "title": "“This guy thinks he is Clark Kent”: NFL fans mock Arch Manning for wearing glasses as Texas QB arrives for CFP game vs. Boise State",
+    "title": "“This guy thinks he is Clark Kent”: NFL fans react to Arch Manning arriving for CFP game vs. Boise State",
     "url": "https://www.sportskeeda.com/college-football/news-this-guy-thinks-clark-kent-nfl-fans-mock-arch-manning-wearing-glasses-texas-qb-arrives-cfp-game-vs-boise-state",
     "source": "Sportskeeda",
     "sourceHomepage": "https://www.sportskeeda.com",
@@ -2045,7 +2045,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "03b04b6069fce32d"
   },
   {
     "id": "4054131735046f58",
@@ -19569,29 +19569,5 @@
       "Florida"
     ],
     "clusterId": "ee79ca44642ecb50"
-  },
-  {
-    "id": "cd3091131b3a0c39",
-    "title": "College football midseason All-America teams: Jeremiah Smith, Colin Simmons lead first-half stars",
-    "url": "https://www.nytimes.com/athletic/7708206/2026/10/21/college-football-all-america-teams-midseason-2026/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-21T10:00:12.000Z",
-    "snippet": "The 50 players on this list come from 34 different programs, with no team having more than three representatives.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/20141114/2026-10-17T213346Z_1342152904_MT1USATODAY30114911_RTRMADP_3_OHIO-STATE-BUCKEYES-WIDE-RECEIVER-JEREMIAH-SMITH-4-LEAVES-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "cd3091131b3a0c39"
   }
 ]

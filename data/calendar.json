@@ -19592,7 +19592,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        493,
         463,
         451,
         421,
@@ -19613,8 +19612,34 @@
         94,
         87
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        493
+      ],
+      "schools": {
+        "Adayah Wallace": "Plano West Senior",
+        "Alisa Sneed": "Conroe",
+        "Anne Wallace": "Ridgeline",
+        "Ashton Maloney": "Liberty",
+        "Brenlee Gonzales": "Texas Tech/Aledo",
+        "Caigan Crabtree": "Melissa",
+        "Cambria Salmon": "Beaumont",
+        "Citlaly Gutierrez": "Stamford",
+        "Drea Wilson": "North Forney",
+        "Hannah Wells": "Coahoma",
+        "Jaycie Nichols": "Caddo",
+        "Kaiah Altmeyer": "Arizona/Patrick Henry",
+        "Katie Stewart": "Lincoln-Way East",
+        "Kaydee Bennett": "Abilene Christian/Caddo Mills",
+        "Kayden Henry": "Dickinson",
+        "Leighann Goode": "Sandra Day O'Connor",
+        "MaTaia Lawson": "Victor J. Andrew",
+        "Reese Atwood": "Tuloso Midway",
+        "Shylien Brister": "Clear Brook",
+        "Taylor Anderson": "Oklahoma State/Dripping Springs",
+        "Teagan Kavan": "Dowling Catholic",
+        "Victoria Hunter": "St. Pius X",
+        "Viviana Martinez": "Tolleson Union"
+      },
       "indexed": 557
     },
     "Women's Basketball": {
