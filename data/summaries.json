@@ -1133,6 +1133,15 @@
     ],
     "summary": "A Texas appeals court denied the NCAA's emergency motion to block Texas Tech quarterback Thomas Castellanos from playing in the team's College Football Playoff."
   },
+  "55236e5434b8c6a2": {
+    "createdAt": "2026-12-20T16:18:05.584Z",
+    "inputHash": "faee37dbb70acd67",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Illinois takes No. 1 overall in the latest 2027 bracketology after Houston's first loss, with Houston, Texas and Vanderbilt also on the projected top line. The tournament field will grow from 68 to 76 teams this season, while the Pac-12's return raises automatic bids from 31 to 32."
+  },
   "55d8330cfe7a97d4": {
     "createdAt": "2026-12-20T06:41:02.251Z",
     "inputHash": "41c8ec4afb4b2b1e",
@@ -1653,16 +1662,14 @@
     "summary": "Texas finished the regular season 10-2 but could not consistently move the ball in its SEC Championship game against Georgia. The Longhorns dropped to No. 5 in the CFP rankings, missing a bye and setting up a game against Boise State in Austin and a potential Rose Bowl matchup with Wake Forest."
   },
   "7ad7bec9038ff777": {
-    "createdAt": "2026-12-20T09:38:20.654Z",
-    "inputHash": "a970ef636841130b",
+    "createdAt": "2026-12-20T16:18:05.584Z",
+    "inputHash": "904b34530f86920a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic",
-      "The Spun",
-      "Inside Texas Football",
-      "HEAVY"
+      "Longhorns On SI"
     ],
-    "summary": "Texas beat Boise State 44-18 in the College Football Playoff opener. The team improved to 11-3 and will face Wake Forest in the Rose Bowl on Jan. 1."
+    "summary": "Texas beat Boise State in the College Football Playoff opener and advanced to the Rose Bowl. The Longhorns improved to 11-3 and will face Wake Forest on Jan. 1. They survived mistakes in their first playoff test that could become costly against Wake Forest."
   },
   "7af66cb9929173e1": {
     "createdAt": "2026-12-19T19:09:50.705Z",
