@@ -2670,6 +2670,15 @@
     ],
     "summary": "Arch Manning’s health remains a concern for Steve Sarkisian after he has taken a beating this season. Texas has home-field advantage and a shot at advancing in the College Football Playoff as Boise State comes to Austin. The latest update on Manning offers some relief without easing those concerns."
   },
+  "e3d9fae011be688b": {
+    "createdAt": "2026-12-20T12:39:19.937Z",
+    "inputHash": "a0fa66aa343eeb12",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": "Texas beat Boise State 44-18 in Arch Manning's College Football Playoff debut, prompting discussion of his chances as a high pick in the 2027 NFL Draft. Manning fumbled a backward pass during the debut."
+  },
   "e3e9bf1071645a1f": {
     "createdAt": "2026-12-19T20:36:37.498Z",
     "inputHash": "ca0083032960cd86",

@@ -19927,7 +19927,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        494,
         466,
         447,
         419,
@@ -19946,8 +19945,40 @@
         80,
         76
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        494
+      ],
+      "schools": {
+        "Alejandra Estudillo": "Preparatoria 16 UANL HS",
+        "Alexa Fulton": "University Scholars Program / Upper Main Line YMCA",
+        "Amanda Stalfort": "Westfield HS / Dominion Dive Club",
+        "Angie Coe": "Charleston HS [Ill.] / Champaign County YMCA",
+        "Avery Collins": "Keller HS",
+        "Bayleigh Cranford": "Ragsdale HS",
+        "Brooke Adams": "Hockaday School / Dallas Mustangs",
+        "Campbell Chase": "Woodrow Wilson HS",
+        "Campbell Stoll": "Arrowhead HS / Elmbrook Swim Club",
+        "Caroline Kupka": "Amalie Skram Vidergaende Skole / Bergen Stupeklubb",
+        "Chase Davison": "Mullen / Denver Hilltoppers",
+        "Ella Mongenel": "Cedar Park HS",
+        "Emma Kern": "Delano / Aquajets Swim Team",
+        "Erin Gemmell": "Stone Ridge School of the Sacred Heart / Nation's Capital Swim Club",
+        "Eva Okaro": "",
+        "Inez Miller": "Presbyterian Ladies College",
+        "Jaiden Lynch": "Mater Dei HS",
+        "Jillian Cox": "iUniversity Prep / Longhorn Aquatics",
+        "Kate Hurst": "Academy of the Holy Angels",
+        "Lillie Nesty": "PK Yonge Development Research School",
+        "Lindsey Hosch": "Highland Park / Lakeside Aquatic Club",
+        "Lucy Mehraban": "Ann Arbor Pioneer HS",
+        "Meghan DiMartile": "Upper Dublin / Upper Dublin Aquatic Club",
+        "Nikolett Padar": "",
+        "Piper Enge": "Mercer Island HS",
+        "Sarah Carruthers": "Havergal College / Toronto Diving Academy",
+        "Sarah Rodrigues": "Wayne Valley HS",
+        "Sienna Schellenger": "Independence / Lakeside Aquatic Club",
+        "Taylor Fox": "San Juan Hills HS / Mission Viejo Nadadores"
+      },
       "indexed": 559
     },
     "Women's Tennis": {
