@@ -19557,7 +19557,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        461,
         446,
         420,
         393,
@@ -19577,7 +19576,8 @@
         38
       ],
       "completed": [
-        495
+        495,
+        461
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -19610,7 +19610,26 @@
         "Sasha Lyubavskiy": "Moscow Region",
         "Spencer Aurnou-Rhees": "St. Charles Prep / New Albany Aquatic Club",
         "Will Modglin": "Zionsville Community HS / Zionsville Swim Club",
-        "Will Scholtz": "St. Xavier HS / Lakeside Swim Team"
+        "Will Scholtz": "St. Xavier HS / Lakeside Swim Team",
+        "Andrew Zettle": "Carroll Senior / Lakeside Aquatic Club",
+        "Ben Sampson": "Ralston Valley",
+        "Brayden Taivassalo": "Bill Crothers Secondary School / High Performance Center - Ontario",
+        "Chris Guiliano": "Daniel Boone",
+        "Coby Carrozza": "St. Stephen's Episcopal / Longhorn Aquatics",
+        "David Johnston": "The Covenant School / Rockwell Aquatic Center of Excellence",
+        "Ethan Doehler": "St. Mary's Hall / Alamo Area Aquatics",
+        "George Flanders": "Vista Ridge / Nitro Swimming",
+        "Jackson Huckabay": "Kingsburg / Clovis Swim Club",
+        "Jeremy Kelly": "Georgetown HS",
+        "Landon D'Ariano": "Germantown Academy",
+        "Luke Hobson": "Reno / Lakeridge Swim Team",
+        "Luke Stibrich": "Summer Creek HS",
+        "Manuel Borowski": "Carroll Senior",
+        "Max Hatcher": "Southlake Carroll HS",
+        "Michael Cotter": "",
+        "Nathan Quarterman": "Boise / Boise YMCA",
+        "Pierce Brooke": "Cedar Park / Longhorn Aquatics (TXLA)",
+        "Tyler Quarterman": "Boise HS"
       },
       "indexed": 560
     },

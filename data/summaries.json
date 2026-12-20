@@ -222,6 +222,15 @@
     ],
     "summary": "Texas will make its fourth Rose Bowl appearance after a 44-18 win over Boise State in the first round of the College Football Playoff. Players, coaches and mascot Bevo celebrated the qualification with long-stem roses, a tradition for Longhorns teams heading to Pasadena."
   },
+  "12d4a4c122851590": {
+    "createdAt": "2026-12-20T18:39:25.522Z",
+    "inputHash": "28703769cea5a235",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Texas receiver Ryan Wingo caught all seven targets for 105 yards and three touchdowns as the Longhorns beat Boise State 44-18 in the College Football Playoff opener Saturday. Arch Manning threw all three scores, and Wingo became the third player with at least three touchdown catches in a College Football Playoff game. Wingo said he wanted to make up for 2025 after feeling he left Manning out to dry."
+  },
   "14ea12af018b36b0": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "b8b652181a3979be",
@@ -726,20 +735,19 @@
     "summary": null
   },
   "2f0db707aa6c0a58": {
-    "createdAt": "2026-12-20T10:37:38.706Z",
-    "inputHash": "4a614d2dde455fea",
+    "createdAt": "2026-12-20T18:39:25.522Z",
+    "inputHash": "3a6479cd70e532fe",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
       "On Texas Football",
-      "The Morning Kick-Off",
       "The Athletic",
       "USA TODAY Sports",
       "Bleacher Report",
       "ClutchPoints",
       "Saturday Down South"
     ],
-    "summary": "Texas opens its College Football Playoff run Saturday at home against Boise State. The Longhorns should be fine, but nobody can afford to look past the first-round game. The Broncos are by far the biggest underdog."
+    "summary": "Texas hosts Boise State in its first-round College Football Playoff game on Saturday, with the Broncos the biggest underdog in the round."
   },
   "2f40b03440e73240": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2494,6 +2502,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 on December 19, advancing to face No. 4 Wake Forest in the Rose Bowl on January 1. Arch Manning returned after Texas shut him down for a week following the SEC Championship Game, and Steve Sarkisian said he missed no reps. Manning threw for 248 yards and three touchdowns."
   },
+  "ca2b91d1bf3b202b": {
+    "createdAt": "2026-12-20T18:39:25.522Z",
+    "inputHash": "94c04435a1488862",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas limited Boise State to 53 rushing yards in a 44-18 CFP win. Its defense pairs blue-chip talent with a blue-collar mentality as it works to stop the run, and Will Muschamp explained that mentality behind college football's premier run-stopping defense."
+  },
   "ca71020d88a99937": {
     "createdAt": "2026-12-20T11:37:29.077Z",
     "inputHash": "f1f4373c9ff2a18a",
@@ -2709,13 +2726,14 @@
     "summary": null
   },
   "de54daf3980fe9b7": {
-    "createdAt": "2026-12-20T04:38:47.212Z",
-    "inputHash": "afe83346e2a78910",
+    "createdAt": "2026-12-20T18:39:25.522Z",
+    "inputHash": "897b924e528d4a47",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "FanSided"
+      "FanSided",
+      "Athlon Sports"
     ],
-    "summary": "Texas beat Boise State 44-18 on Saturday to advance to the College Football Playoff quarterfinals. The Longhorns will face No. 4 Wake Forest on New Year's Day at the Rose Bowl in Pasadena, Calif. Arch Manning threw for 248 yards and three touchdowns in the win, while Wake Forest is led by Heisman Trophy finalist Gio Lopez."
+    "summary": "Texas beat Boise State 44-18 on Saturday and will face No. 4 Wake Forest in the Rose Bowl in Pasadena, Calif., on New Year's Day. A Rose Bowl win would put the Longhorns two wins away from a national title, with the Orange Bowl on Jan. 14 next. Arch Manning threw for 248 yards and three touchdowns against Boise State."
   },
   "dec7e57f603bee6d": {
     "createdAt": "2026-12-18T17:47:21.824Z",

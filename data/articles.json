@@ -1,5 +1,77 @@
 [
   {
+    "id": "ca2b91d1bf3b202b",
+    "title": "Texas' defense is built on blue-chip talents and a blue-collar mentality in its efforts to stop the run",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-defense-is-built-on-blue-chip-talents-and-a-blue-collar-mentality-in-its-efforts-to-stop-the-run/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T18:33:57.000Z",
+    "snippet": "Texas held Boise State to 53 rushing yards in a 44-18 CFP win, and Will Muschamp explained the blue-collar mentality behind college football's premier…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20122842/Untitled-Design-9-2.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State",
+      "Will Muschamp"
+    ],
+    "clusterId": "ca2b91d1bf3b202b"
+  },
+  {
+    "id": "2cdf45aa721c506c",
+    "title": "What Arch Manning Showed Against Boise State Changes the Outlook for Texas",
+    "url": "https://www.si.com/college/texas/football/what-arch-manning-showed-against-boise-state-changes-outlook-for-texas",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-20T18:22:34.000Z",
+    "snippet": "Arch Manning built positive momentum against the Boise State Broncos heading into the next round.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1670,h_939,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maa9t67n5m5rv580nh.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "2f0db707aa6c0a58"
+  },
+  {
+    "id": "48902dd24935385e",
+    "title": "What Texas players said following Horns' 44-18 win over Boise State in the CFB Playoffs",
+    "url": "https://on3.com/teams/texas-longhorns/news/what-texas-players-said-following-horns-44-18-win-over-boise-state-in-the-cfb-playoffs/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T18:10:41.000Z",
+    "snippet": "Facing an overmatched No. 12 Boise State Broncos, the No. 5 Texas Longhorns handled them easily, 44-18, in the first round of the 2026 College Football Playoff…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19175438/wingo-3.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33595399ee4ca2e4"
+  },
+  {
     "id": "703a94e0fc4e69d0",
     "title": "No. 5 Texas 44, Boise State 18: Five observations and Sunday Chat",
     "url": "https://sports.yahoo.com/college-football/articles/no-5-texas-44-boise-180356914.html",
@@ -40,6 +112,31 @@
       "Boise State"
     ],
     "clusterId": "703a94e0fc4e69d0"
+  },
+  {
+    "id": "12d4a4c122851590",
+    "title": "Arch Manning's Teammate Admits Major Guilt Over Letting Texas QB Down: \"I Just Kind of Left…\"",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-mannings-teammate-admits-major-175859503.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T17:58:59.000Z",
+    "snippet": "When Cam Coleman transferred in from Auburn this year, Texas fans expected a new No. 1 receiver for Arch Manning.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/f1af766574c274e112fd2fa3840fbb1f.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Cam Coleman"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "12d4a4c122851590"
   },
   {
     "id": "0902b94cd79b7fdd",
@@ -263,6 +360,32 @@
       "Boise State"
     ],
     "clusterId": "342a293fcbb07fad"
+  },
+  {
+    "id": "38f44d3f05ab19c3",
+    "title": "Arch Manning Makes Request to Texas Fans Ahead of Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-makes-request-texas-152000791.html",
+    "source": "Athlon Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T15:20:00.000Z",
+    "snippet": "Arch Manning delivered a message to Texas fans after the Longhorns advanced to the CFP quarterfinals.",
+    "image": {
+      "url": "https://media.zenfs.com/en/athlon_sports_articles_610/d10d522cc5c2f476aeed99ddfbcf4d8b.jpg",
+      "width": 3840,
+      "height": 2562
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "de54daf3980fe9b7"
   },
   {
     "id": "1595aef792fd4890",
@@ -609,7 +732,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -655,7 +778,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -1068,7 +1191,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "7bae9731d4845f11",
@@ -1225,7 +1348,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "4c885f7884d39186",
@@ -1298,7 +1421,7 @@
       "Ryan Wingo",
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "a7f8e810f2da4635",
@@ -1448,7 +1571,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "1def633253971478"
   },
   {
     "id": "3999faecadcbf4d7",
@@ -1511,7 +1634,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "710de55ace487c07",
@@ -1993,7 +2116,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "4c519dcaa4eb1cd0",
@@ -2018,7 +2141,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "a50fbd1f1acb9738",
@@ -2154,7 +2277,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -2457,7 +2580,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "07dc579e894f53fc",
@@ -2521,7 +2644,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "03b04b6069fce32d",
@@ -2716,7 +2839,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "679e9bb946e43729",
@@ -2933,7 +3056,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "67580c4d89b03400",
@@ -3379,7 +3502,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "024033dd02ed094f",
@@ -3795,7 +3918,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "18c139d3d7b1837f",
@@ -3954,7 +4077,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "7ad7bec9038ff777",
@@ -4212,7 +4335,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "548b388e5864139e",
@@ -4585,7 +4708,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -5343,7 +5466,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3bd36d07497beab7"
+    "clusterId": "a6bbc8de947da187"
   },
   {
     "id": "52edeffe1ec184ca",
