@@ -703,19 +703,13 @@
     "summary": "Texas hosts Boise State on Saturday in a first-round College Football Playoff game. The Longhorns are seeking their second trip to the CFP quarterfinals in three years."
   },
   "350b4118a6ec0c9d": {
-    "createdAt": "2026-12-19T19:58:53.619Z",
-    "inputHash": "17ded429bfdca978",
+    "createdAt": "2026-12-20T03:14:51.711Z",
+    "inputHash": "d9560a02877cfaaf",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "FOX 7 Austin",
-      "Hook 'Em Headlines",
-      "Action Network",
-      "On Texas Football",
-      "CBS Sports",
-      "SB Nation",
-      "Burnt Orange Nation"
+      "FOX 7 Austin"
     ],
-    "summary": "Texas hosts Boise State on Saturday, Dec. 19, in the opening round of the 2026 College Football Playoff. The No. 5 Longhorns are heavily favored over the Group of Six Broncos. Texas is looking for its second trip to the CFP quarterfinals in three years, and Wake Forest awaits the winner in Pasadena."
+    "summary": "Texas beat Boise State 44-18 on Saturday in the opening round of the 2026 College Football Playoff. The Longhorns moved one step closer to a national championship with the win."
   },
   "376555b45adcd208": {
     "createdAt": "2026-12-20T00:31:40.430Z",
@@ -1519,18 +1513,13 @@
     "summary": "Texas finished the regular season 10-2 but could not consistently move the ball in its SEC Championship game against Georgia. The Longhorns dropped to No. 5 in the CFP rankings, missing a bye and setting up a game against Boise State in Austin and a potential Rose Bowl matchup with Wake Forest."
   },
   "7ad7bec9038ff777": {
-    "createdAt": "2026-12-19T21:10:08.344Z",
-    "inputHash": "6051b578043b4ed1",
+    "createdAt": "2026-12-20T03:14:51.711Z",
+    "inputHash": "7d09029a01bc8b6e",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "The Athletic",
-      "On Texas Football",
-      "USA TODAY Sports",
-      "Bleacher Report",
-      "The Morning Kick-Off",
-      "ClutchPoints"
+      "The Athletic"
     ],
-    "summary": "Texas opens the College Football Playoff at home Saturday against Boise State, which is by far the biggest underdog in the first round. The Longhorns are No. 5 and the Broncos No. 12, with Arch Manning set to lead Texas."
+    "summary": "Texas beat Boise State in the playoff opener and improved to 11-3. Texas will face Wake Forest in the Rose Bowl on Jan. 1."
   },
   "7af66cb9929173e1": {
     "createdAt": "2026-12-19T19:09:50.705Z",
@@ -2271,13 +2260,14 @@
     "summary": "Andre Cojoe appeared to be stuck on the bench as Texas warmed up for the College Football Playoff. The Longhorns' offensive lineman did not warm up with the starting five as he usually did."
   },
   "d26236efb441a05f": {
-    "createdAt": "2026-12-19T10:10:53.514Z",
-    "inputHash": "f22bc6e07df0c1de",
+    "createdAt": "2026-12-20T03:14:51.711Z",
+    "inputHash": "7c57d845e386cc1a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Sporting News"
+      "Sporting News",
+      "CBS Sports"
     ],
-    "summary": null
+    "summary": "Texas starting quarterback Arch Manning is considering his NFL future before the Longhorns' first-round game against Boise State. His camp held preliminary conversations earlier this season with other programs about a potential transfer for 2027, so the NFL draft is not his only option."
   },
   "d2ba3123282e17ab": {
     "createdAt": "2026-12-18T17:47:21.824Z",

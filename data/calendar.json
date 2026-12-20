@@ -19731,9 +19731,31 @@
     "Women's Tennis": {
       "slug": "womens-tennis",
       "current": 568,
-      "pending": [],
+      "pending": [
+        491,
+        469,
+        433,
+        413,
+        388,
+        369,
+        340,
+        314,
+        272,
+        257,
+        220,
+        200,
+        202,
+        171,
+        62,
+        60,
+        59,
+        58,
+        57,
+        55
+      ],
       "completed": [],
-      "schools": {}
+      "schools": {},
+      "indexed": 568
     },
     "Volleyball": {
       "slug": "womens-volleyball",

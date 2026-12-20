@@ -1,5 +1,54 @@
 [
   {
+    "id": "9d4b3161c2b66892",
+    "title": "Arch Manning's future at Texas remains murky, and the NFL isn't his only option",
+    "url": "https://www.cbssports.com/college-football/news/arch-manning-texas-football-future-nfl-draft-transfer-portal/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T03:00:37.000Z",
+    "snippet": "Manning's camp held preliminary conversations earlier this season with other programs about a potential transfer for 2027, adding intrigue to his looming…",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/20/436ff977-1242-4c66-9e8c-175d0bd147e2/archmanninghappydkr.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "d26236efb441a05f"
+  },
+  {
+    "id": "53d81205b53c4d25",
+    "title": "Instant Grades for Arch Manning and Texas Against Boise State in the CFP",
+    "url": "https://www.si.com/college/texas/football/instant-grades-for-arch-manning-and-texas-against-boise-state-in-the-cfp",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-20T02:38:49.000Z",
+    "snippet": "Texas advanced to the Rose Bowl on Saturday against Boise State.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5154,h_2899,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma8f4esmvtzz09fr7e.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "3bd36d07497beab7"
+  },
+  {
     "id": "4c885f7884d39186",
     "title": "Texas HC Steve Sarkisian attempts to put Ryan Wingo’s significant impact into words",
     "url": "https://sports.yahoo.com/college-football/articles/texas-hc-steve-sarkisian-attempts-022223294.html",
@@ -113,7 +162,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "1def633253971478"
   },
   {
     "id": "3999faecadcbf4d7",
@@ -132,7 +181,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "be39d10cc1f0d43f"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "14853e1790c70cae",
@@ -197,7 +246,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "dcd122343ec1e801",
@@ -467,7 +516,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "be39d10cc1f0d43f"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -491,7 +540,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "be39d10cc1f0d43f"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "1ff8e58d8f1dea25",
@@ -722,7 +771,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "be39d10cc1f0d43f"
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -984,6 +1033,29 @@
       "Boise State"
     ],
     "clusterId": "04fcafc99df7877e"
+  },
+  {
+    "id": "a5767b0284a6f317",
+    "title": "Boise State Struggles vs. Texas Have Fans Angry At College Football Playoff",
+    "url": "https://sports.yahoo.com/college-football/articles/boise-state-struggles-vs-texas-235900623.html",
+    "source": "The Spun",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-19T23:59:00.000Z",
+    "snippet": "College football fans are over watching Group of Six teams like Boise State struggle in the College Football Playoff.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_spun_articles_751/f8d2ae0ce79a61d3fd699ea4ee9fc3c6.jpg",
+      "width": 3840,
+      "height": 2564
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "8109fe27b82dd007"
   },
   {
     "id": "376555b45adcd208",
@@ -1420,7 +1492,7 @@
   },
   {
     "id": "be39d10cc1f0d43f",
-    "title": "No. 5 Texas vs. Boise State live updates: Derrek Cooper’s 49-yard TD run came at an important time",
+    "title": "No. 5 Texas vs. Boise State live updates: Broncos drop would-be TD, miss FG on opening drive",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -1435,8 +1507,7 @@
     ],
     "feedId": "bon-football",
     "entities": [
-      "Boise State",
-      "Derrek Cooper"
+      "Boise State"
     ],
     "clusterId": "be39d10cc1f0d43f"
   },
@@ -2182,7 +2253,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "6011b09abda1ea2c"
   },
   {
     "id": "57327bb448560072",
@@ -2588,7 +2659,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "350b4118a6ec0c9d"
   },
   {
     "id": "3a9d8889cd08496f",
@@ -4197,7 +4268,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "8109fe27b82dd007"
+    "clusterId": "0e0981df5d20d031"
   },
   {
     "id": "69d47c3898f1b812",
