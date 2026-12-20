@@ -63,21 +63,20 @@
     "summary": null
   },
   "04fcafc99df7877e": {
-    "createdAt": "2026-12-20T03:38:09.502Z",
-    "inputHash": "fa6ddbd46ff87181",
+    "createdAt": "2026-12-20T09:38:20.654Z",
+    "inputHash": "3b11e788562cd3e0",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
       "Inside Texas",
-      "Inside Texas Football",
-      "SEC Country",
       "Talk 1370",
+      "Inside Texas Football",
       "Longhorns On SI",
       "Longhorns Wire",
-      "SB Nation",
-      "Hook 'Em Headlines"
+      "Burnt Orange Nation",
+      "KXAN"
     ],
-    "summary": "Boise State clinched a College Football Playoff berth despite its loss to San Diego State. The Broncos will face Texas in the first round, with the Longhorns hosting at Darrell K Royal-Texas Memorial Stadium. Wake Forest awaits the winner in Pasadena."
+    "summary": "Texas hosts Boise State in the first round of the College Football Playoff on Saturday. The No. 5 Longhorns welcome No. 12 Broncos to Darrell K Royal-Texas Memorial Stadium. Boise State earned its playoff berth despite a loss to San Diego State."
   },
   "06e93fdac7b49d50": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -534,14 +533,15 @@
     "summary": null
   },
   "255b219495bc4b6b": {
-    "createdAt": "2026-12-20T03:38:09.502Z",
-    "inputHash": "80c484eefeff51d8",
+    "createdAt": "2026-12-20T09:38:20.654Z",
+    "inputHash": "534f5a4f2acbc185",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
-      "Burnt Orange Nation"
+      "Burnt Orange Nation",
+      "Inside Texas Football"
     ],
-    "summary": "No. 5 Texas will host No. 12 Boise State in the College Football Playoff First Round on Saturday, with six players listed on an initial injury report. The Longhorns made no changes to their Thursday injury report."
+    "summary": "No. 5 Texas hosts No. 12 Boise State in Saturday's College Football Playoff opener. The Longhorns listed six players on their initial injury report, with all five secondary starters available and a potential offensive line shuffle."
   },
   "260c02e3ef6df242": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -742,20 +742,20 @@
     "summary": null
   },
   "33595399ee4ca2e4": {
-    "createdAt": "2026-12-20T03:38:09.502Z",
-    "inputHash": "eee9f2261ff9d759",
+    "createdAt": "2026-12-20T09:38:20.654Z",
+    "inputHash": "0f1b357b4b1ee16e",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Austin Horns Fan",
-      "The Spun",
-      "Sportsnaut",
+      "FOX 7 Austin",
+      "On Texas Football",
+      "SB Nation",
       "Hook 'Em Headlines",
-      "Saturday Down South",
-      "Longhorns On SI",
-      "Inside Texas",
-      "On3"
+      "CBS Sports",
+      "Orangebloods",
+      "Sportsnaut"
     ],
-    "summary": "No. 5 Texas beat No. 12 Boise State 44-18 on Saturday in Austin to reach the College Football Playoff quarterfinals. Texas running back Derrek Cooper made College Football Playoff history as the Longhorns recorded their second 100-yard game by a back this season."
+    "summary": "Texas beat Boise State 44-18 Saturday in the opening round of the 2026 College Football Playoff, advancing to the second round."
   },
   "33d17360fdea3e28": {
     "createdAt": "2026-12-19T00:25:42.556Z",
@@ -1611,13 +1611,16 @@
     "summary": "Texas finished the regular season 10-2 but could not consistently move the ball in its SEC Championship game against Georgia. The Longhorns dropped to No. 5 in the CFP rankings, missing a bye and setting up a game against Boise State in Austin and a potential Rose Bowl matchup with Wake Forest."
   },
   "7ad7bec9038ff777": {
-    "createdAt": "2026-12-20T03:14:51.711Z",
-    "inputHash": "7d09029a01bc8b6e",
+    "createdAt": "2026-12-20T09:38:20.654Z",
+    "inputHash": "a970ef636841130b",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "The Athletic"
+      "The Athletic",
+      "The Spun",
+      "Inside Texas Football",
+      "HEAVY"
     ],
-    "summary": "Texas beat Boise State in the playoff opener and improved to 11-3. Texas will face Wake Forest in the Rose Bowl on Jan. 1."
+    "summary": "Texas beat Boise State 44-18 in the College Football Playoff opener. The team improved to 11-3 and will face Wake Forest in the Rose Bowl on Jan. 1."
   },
   "7af66cb9929173e1": {
     "createdAt": "2026-12-19T19:09:50.705Z",

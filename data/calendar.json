@@ -19488,7 +19488,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        495,
         461,
         446,
         420,
@@ -19508,15 +19507,48 @@
         41,
         38
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        495
+      ],
+      "schools": {
+        "Aiden Hammer": "Gig Harbor HS",
+        "Alec Enyeart": "",
+        "Aleksej Filipovic": "Saint Charles North / Saint Charles Swim Team",
+        "Alexey Glivinskiy": "",
+        "Baylor Nelson": "Community School of Davidson",
+        "Calvin Fry": "",
+        "Camden Taylor": "Rockford East HS",
+        "Campbell McKean": "Caldera HS",
+        "Cooper Lucas": "Keller HS",
+        "Evan Bailey": "Good Counsel College",
+        "Garrett Gould": "Ridge HS",
+        "Holden Smith": "St. Xavier / Race Pace Club (Ky.)",
+        "Hubert Kós": "",
+        "Jacob Jones": "The Woodlands HS",
+        "Jacob Welsh": "Mission Viejo HS",
+        "Jacob Wimberly": "Prosper",
+        "Kobe Ndebele": "St. David’s Marist Inanda / Seals Swim Club",
+        "Ksawery Masiuk": "UKS G-8 Bielany Warszawa",
+        "Kyle Peck": "Chancellor HS",
+        "Logan Walker": "St. Stephen's Episcopal School / Nitro Swimming",
+        "Luke Forester": "Indiana Connections Academy",
+        "Manning Haskal": "Westlake / Longhorn Aquatics",
+        "Nate Germonprez": "Westside HS / Inspire Swim Team",
+        "Nick Harris": "Malvern Prep / TNT Diving",
+        "Rafael Fente-Damers": "SEK International School - El Castillo",
+        "Rex Maurer": "Loyola HS",
+        "Ryan Branon": "Loyola Blakefield / North Baltimore Aquatic Club",
+        "Sasha Lyubavskiy": "Moscow Region",
+        "Spencer Aurnou-Rhees": "St. Charles Prep / New Albany Aquatic Club",
+        "Will Modglin": "Zionsville Community HS / Zionsville Swim Club",
+        "Will Scholtz": "St. Xavier HS / Lakeside Swim Team"
+      },
       "indexed": 560
     },
     "Men's Tennis": {
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        488,
         468,
         438,
         415,
@@ -19538,8 +19570,22 @@
         212,
         213
       ],
-      "completed": [],
-      "schools": {},
+      "completed": [
+        488
+      ],
+      "schools": {
+        "Abel Forger": "Comenius College",
+        "Evan Burnett": "Menlo School",
+        "Jeremiah Braswell": "Florida Virtual School",
+        "Jonah Braswell": "IMG Academy",
+        "Kalin Ivanovski": "Nova School",
+        "Lucas Brown": "Laurel Springs School",
+        "Lucas Marionneau": "CNED Rennes",
+        "Mariano Dedura-Palomero": "Sportschule am Olympiapark Poelchau",
+        "Oliver Ojakaar": "",
+        "Sebastian Eriksson": "",
+        "Sebastian Gorzny": "Connections Academy"
+      },
       "indexed": 567
     },
     "Softball": {
