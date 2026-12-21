@@ -19510,7 +19510,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        441,
         418,
         384,
         366,
@@ -19529,7 +19528,8 @@
       ],
       "completed": [
         485,
-        465
+        465,
+        441
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19541,7 +19541,14 @@
         "Luke Potter": "La Costa Canyon",
         "Matt Comegys": "Plano West Senior",
         "Tommy Morrison": "",
-        "Ben DeLaRosa": ""
+        "Ben DeLaRosa": "",
+        "Alejandro Gonzalez": "The Bridge School",
+        "Brian Stark": "Central Valley Christian",
+        "Jacob Sosa": "Westlake",
+        "Jeffrey Zatorski": "Memorial",
+        "Keaton Vo": "Anderson",
+        "Nathan Petronzio": "Lake Travis",
+        "Randall Fojtasek": "Highland Park"
       },
       "indexed": 558
     },
