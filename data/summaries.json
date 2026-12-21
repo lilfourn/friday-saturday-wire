@@ -312,6 +312,15 @@
     ],
     "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the CFP First Round, with former Auburn wide receiver Cam Coleman catching one pass for four yards on three targets. Ryan Wingo caught all seven of his targets for 105 yards and three touchdowns as the Longhorns advanced."
   },
+  "175e3fe11216ff17": {
+    "createdAt": "2026-12-21T00:36:07.933Z",
+    "inputHash": "a8557f10573f1b96",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Texas beat UCLA 63-52 in a rematch of the 2026 Final Four game, giving the Longhorns their fourth ranked win and leaving them unbeaten at 14-0. Madison Booker scored 22 points, including 10 in the third quarter, after UCLA led by seven late in the first half. The Bruins fell to 10-3 and enter Big Ten play on a three-game losing streak."
+  },
   "187ec1408618f304": {
     "createdAt": "2026-12-19T16:11:39.635Z",
     "inputHash": "084971b75295f021",
@@ -993,6 +1002,15 @@
       "Longhorns On SI"
     ],
     "summary": "Texas jumped to No. 2 in the AP poll after an overtime win over Miami. The Longhorns remain undefeated in their second season under Sean Miller."
+  },
+  "4631d7b2d39d32cb": {
+    "createdAt": "2026-12-21T00:36:07.933Z",
+    "inputHash": "6d321181a0d0207a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
   },
   "463847c95104f98c": {
     "createdAt": "2026-12-18T17:47:21.824Z",

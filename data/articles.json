@@ -1,5 +1,93 @@
 [
   {
+    "id": "222060703ab7abeb",
+    "title": "Everything Steve Sarkisian Said After Texas' CFP Win Over Boise State",
+    "url": "https://www.si.com/college/texas/football/everything-steve-sarkisian-said-after-texas-cfp-win-over-boise-state",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-21T00:30:39.000Z",
+    "snippet": "Steve Sarkisian discussed the Longhorns' resurgent rushing attack, Arch Manning's toughness and what returning to the Rose Bowl means to him.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2718,h_1528,x_0,y_283/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maawadtjx662vpba9p.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian",
+      "Boise State",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "4631d7b2d39d32cb",
+    "title": "Texas Longhorns WBB gets its lick back on defending National Champion UCLA Bruins",
+    "url": "https://hookemheadlines.com/texas-longhorns-wbb-gets-lick-back-on-defending-national-champion-ucla-bruins",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T00:11:49.000Z",
+    "snippet": "There's nothing better than a revenge game, and that's exactly what Vic Schaefer and the Texas Longhorns just got over the UCLA Bruins.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5775,h_3248,x_0,y_250/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01maaxv8dv203c69qtjt.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Vic Schaefer"
+    ],
+    "clusterId": "4631d7b2d39d32cb"
+  },
+  {
+    "id": "175e3fe11216ff17",
+    "title": "Players Era Showcase: Madison Booker's third quarter leads Texas over UCLA in Final Four rematch",
+    "url": "https://sports.yahoo.com/womens-college-basketball/article/players-era-showcase-madison-bookers-third-quarter-leads-texas-over-ucla-in-final-four-rematch-000917662.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-womens-basketball/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T00:09:01.000Z",
+    "snippet": "UCLA losing skid extends to 3 after stacked week of non-conference games",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/c252dd6f40f70505f85181dec73c7ca394367f07c2ca9c89f3c2cc6e7d70cbc9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F6616e4bd-8550-4ef0-8ed8-66c2bfade2f2",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yahoo-ncaaw",
+    "athletes": [
+      "Madison Booker"
+    ],
+    "clusterId": "175e3fe11216ff17"
+  },
+  {
+    "id": "9e94022895041091",
+    "title": "Texas opens as slight favorite over Wake Forest despite being lower seed in Rose Bowl Playoff quarterfinal",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/texas-opens-as-slight-favorite-over-wake-forest-despite-being-lower-seed-in-rose-bowl-playoff-quarterfinal/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T23:40:34.000Z",
+    "snippet": "Texas was getting the early nod from oddsmakers despite Wake Forest being the team with the first-round Playoff bye.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "805b517b6078993a"
+  },
+  {
     "id": "75f914d72bf2e006",
     "title": "The Rose Bowl Has a Special Place in Steve Sarkisian's Heart",
     "url": "https://www.si.com/college/texas/football/the-rose-bowl-has-special-place-in-steve-sarkisian-heart",
@@ -2893,9 +2981,9 @@
     "publishedAt": "2026-12-20T00:22:43.000Z",
     "snippet": "AUSTIN, Texas (AP) — Two weeks ago, Arch Manning wore a sling on his throwing arm after taking a beating in a loss in the Southeastern Conference title game.",
     "image": {
-      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1200&height=400&coordinates=0%2C333%2C0%2C334",
+      "width": 1200,
+      "height": 400
     },
     "topics": [
       "texas-football"
@@ -4673,9 +4761,9 @@
     "publishedAt": "2026-12-19T05:25:30.000Z",
     "snippet": "AUSTIN, Texas — Fifth-seeded Texas is preparing to host No. 12 Boise State in the first round of the College Football Playoff , with the Longhorns heavily…",
     "image": {
-      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1200&height=400&coordinates=0%2C833%2C0%2C834",
+      "width": 1200,
+      "height": 400
     },
     "topics": [
       "texas-football"
@@ -7790,9 +7878,9 @@
     "publishedAt": "2026-12-17T06:03:43.000Z",
     "snippet": "The Southeastern Conference finalized Texas Football’s 2027 schedule on Wednesday afternoon, setting up a home-heavy slate with eight games inside the…",
     "image": {
-      "url": "https://www.audacy.com/media-library/image.jpg?id=68945272&width=1245&height=700&coordinates=0%2C261%2C0%2C262",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/image.jpg?id=68945272&width=1200&height=400&coordinates=0%2C834%2C0%2C835",
+      "width": 1200,
+      "height": 400
     },
     "topics": [
       "texas-football"
@@ -11763,9 +11851,9 @@
     "publishedAt": "2026-12-14T04:32:44.000Z",
     "snippet": "AUSTIN, Texas — Ahead of the College Football Playoff matchup between the Boise State Broncos and the Texas Longhorns , Boise radio host John Mallory “Johnny…",
     "image": {
-      "url": "https://www.audacy.com/media-library/a-blue-boise-state-broncos-football-helmet-with-a-silver-horse-logo-on-the-side-resting-on-a-metal-surface.jpg?id=68922977&width=1245&height=700&coordinates=0%2C102%2C0%2C103",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/a-blue-boise-state-broncos-football-helmet-with-a-silver-horse-logo-on-the-side-resting-on-a-metal-surface.jpg?id=68922977&width=1200&height=400&coordinates=0%2C332%2C0%2C332",
+      "width": 1200,
+      "height": 400
     },
     "topics": [
       "texas-football"
@@ -12739,9 +12827,9 @@
     "publishedAt": "2026-12-11T22:58:18.000Z",
     "snippet": "AUSTIN, Texas — Following a bruising loss to Georgia , the Texas Longhorns are using an open week to heal and recalibrate ahead of their Dec. 19 College…",
     "image": {
-      "url": "https://www.audacy.com/media-library/a-texas-longhorns-football-player-in-a-white-uniform-points-forward-on-the-field.jpg?id=68913911&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/a-texas-longhorns-football-player-in-a-white-uniform-points-forward-on-the-field.jpg?id=68913911&width=1200&height=400&coordinates=0%2C833%2C0%2C834",
+      "width": 1200,
+      "height": 400
     },
     "topics": [
       "texas-football"
@@ -16450,9 +16538,9 @@
     "publishedAt": "2026-12-06T00:55:13.000Z",
     "snippet": "ATLANTA (AP) — What became clear during Georgia's three-hour battering of Arch Manning and his Texas teammates is that the Bulldogs have as good a chance as…",
     "image": {
-      "url": "https://www.audacy.com/media-library/sec-championship-football.jpg?id=68846389&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/sec-championship-football.jpg?id=68846389&width=1200&height=400&coordinates=0%2C833%2C0%2C834",
+      "width": 1200,
+      "height": 400
     },
     "topics": [
       "texas-football"
@@ -16734,9 +16822,9 @@
     "publishedAt": "2026-12-05T12:10:07.000Z",
     "snippet": "Indiana, Georgia and Wake Forest won their conference championship games Saturday to earn College Football Playoff automatic bids, just as Utah did a day…",
     "image": {
-      "url": "https://www.audacy.com/media-library/big-ten-championship-football.jpg?id=68846544&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/big-ten-championship-football.jpg?id=68846544&width=1200&height=400&coordinates=0%2C333%2C0%2C334",
+      "width": 1200,
+      "height": 400
     },
     "topics": [
       "texas-football"
@@ -17333,9 +17421,9 @@
     "publishedAt": "2026-12-03T23:06:09.000Z",
     "snippet": "AUSTIN, Texas (AP) — As the University of Texas prepares to face the University of Georgia in the final Southeastern Conference Championship Game , analysts…",
     "image": {
-      "url": "https://www.audacy.com/media-library/coach-steve-sarkisian-and-texas-players-make-hook-em-hand-signs-celebrating-a-victory.jpg?id=68826159&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/coach-steve-sarkisian-and-texas-players-make-hook-em-hand-signs-celebrating-a-victory.jpg?id=68826159&width=1200&height=400&coordinates=0%2C333%2C0%2C334",
+      "width": 1200,
+      "height": 400
     },
     "topics": [
       "texas-football"
@@ -18391,9 +18479,9 @@
     "publishedAt": "2026-11-28T04:13:48.000Z",
     "snippet": "COLLEGE STATION, Texas (AP) — Arch Manning threw a touchdown pass early and Gianni Spetic made two second-half field goals to help No. 5 Texas beat Texas A&M…",
     "image": {
-      "url": "https://www.audacy.com/media-library/texas-texas-a-m-football.jpg?id=68788215&width=1245&height=700&coordinates=0%2C104%2C0%2C105",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/texas-texas-a-m-football.jpg?id=68788215&width=1200&height=400&coordinates=0%2C334%2C0%2C334",
+      "width": 1200,
+      "height": 400
     },
     "topics": [
       "texas-football"
