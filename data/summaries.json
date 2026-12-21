@@ -1324,6 +1324,15 @@
     ],
     "summary": "Monday's AP Poll Top 25 will follow Week 7, and an early projection includes Kentucky. Kentucky beat North Carolina in the CBS Sports Classic and could return to the Top 25. Michigan State beat Gonzaga in a close contest, Arizona held on for a win over Arkansas, and remaining Sunday games could prompt ranking updates."
   },
+  "5bf624048ff4dfc9": {
+    "createdAt": "2026-12-21T03:16:17.326Z",
+    "inputHash": "5bd295ec7a9c0182",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "5c63651aa96ca7ce": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4beddbf38df1f49f",
@@ -2866,6 +2875,17 @@
       "Hook 'Em Headlines"
     ],
     "summary": "Texas Longhorns quarterback Arch Manning is giving back during his busiest time of the season ahead of his first-ever College Football Playoff start."
+  },
+  "d8414a61fadeb98c": {
+    "createdAt": "2026-12-21T03:16:17.326Z",
+    "inputHash": "070cd4eb96c723b7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "On3",
+      "Orangebloods"
+    ],
+    "summary": "Smith Orogbo plans to seek a new school through the NCAA transfer portal after two seasons with Texas. The edge defender played in five games, recording three tackles, 1.5 tackles for a loss, 1.5 sacks and a forced fumble."
   },
   "d8a2365998205a3f": {
     "createdAt": "2026-12-18T17:47:21.824Z",

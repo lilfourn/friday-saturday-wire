@@ -1,5 +1,153 @@
 [
   {
+    "id": "5bf624048ff4dfc9",
+    "title": "Texas Longhorns EDGE Entering Transfer Portal After CFP Win",
+    "url": "https://www.si.com/college/texas/football/texas-longhorns-edge-entering-transfer-portal-after-cfp-win",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-21T03:10:56.000Z",
+    "snippet": "The Texas Longhorns are being hit with more transfer portal news after the first round of the College Football Playoff.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4842,h_2723,x_0,y_118/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mab87dxvd1n5ryf6z3.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "clusterId": "5bf624048ff4dfc9"
+  },
+  {
+    "id": "6348f50024d5791a",
+    "title": "Texas Longhorns Football: Smith Orogbo to enter transfer portal",
+    "url": "https://www.orangebloods.com/2026/12/20/texas-longhorns-football-smith-orogbo-to-enter-transfer-portal/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T03:08:30.000Z",
+    "snippet": "Smith Orogbo plans to enter the NCAA transfer portal after two years with Texas Longhorns Football.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/20210702/HaB89pzX0AEqAfs.jpg",
+      "width": 818,
+      "height": 1023
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Smith Orogbo"
+    ],
+    "athletes": [
+      "Smith Orogbo"
+    ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
+    "id": "28ad02ca2b27a879",
+    "title": "Texas EDGE Smith Orogbo to enter NCAA Transfer Portal",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-edge-smith-orogbo-to-enter-ncaa-transfer-portal/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T02:52:09.000Z",
+    "snippet": "Texas EDGE Smith Orogbo has decided he wants a fresh start and will enter the NCAA Transfer Portal, On3 reported on Sunday night.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/04/20111734/ut_spring_game_26-1877_orogbo.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Smith Orogbo"
+    ],
+    "athletes": [
+      "Smith Orogbo"
+    ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
+    "id": "787e9c395bac5cfe",
+    "title": "Texas EDGE Smith Orogbo plans to enter the NCAA transfer portal",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-edge-smith-orogbo-plans-024317727.html",
+    "source": "On3",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T02:43:17.000Z",
+    "snippet": "Texas edge defender Smith Orogbo plans to enter the NCAA transfer portal, On3 has learned.",
+    "image": {
+      "url": "https://media.zenfs.com/en/on3_football_473/04c5eda26b3fe4fcfb1580ec6c2ea958.jpg_up.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Smith Orogbo"
+    ],
+    "athletes": [
+      "Smith Orogbo"
+    ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
+    "id": "9e0fd193950b4d97",
+    "title": "Texas EDGE Smith Orogbo plans to enter the NCAA transfer portal",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-edge-smith-orogbo-plans-024317959.html",
+    "source": "On3",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T02:43:17.000Z",
+    "snippet": "Texas edge defender Smith Orogbo plans to enter the NCAA transfer portal, On3 has learned.",
+    "image": {
+      "url": "https://media.zenfs.com/en/on3_transfer_portal_articles_263/04c5eda26b3fe4fcfb1580ec6c2ea958.jpg_up.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Smith Orogbo"
+    ],
+    "athletes": [
+      "Smith Orogbo"
+    ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
+    "id": "d8414a61fadeb98c",
+    "title": "Texas EDGE Smith Orogbo plans to enter the NCAA transfer portal",
+    "url": "https://on3.com/news/texas-edge-smith-orogbo-plans-to-enter-ncaa-transfer-portal/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T02:43:17.000Z",
+    "snippet": "Texas edge defender Smith Orogbo plans to enter the NCAA transfer portal, On3 has learned.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/09/22135858/ut_vs_sam_houston_state-0637_orogbo-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Smith Orogbo"
+    ],
+    "athletes": [
+      "Smith Orogbo"
+    ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
     "id": "c8374791b3d72255",
     "title": "No. 3 Texas 63, No. 10 UCLA 52: Three things we learned",
     "url": "https://www.burntorangenation.com/texas-longhorns-womens-basketball/109323/texas-longhorns-63-ucla-bruins-52-takeaways",
@@ -20970,51 +21118,5 @@
       "Arch Manning"
     ],
     "clusterId": "855727a59f504202"
-  },
-  {
-    "id": "ac1ba86832cce347",
-    "title": "SEC mailbag: How will the Playoff selection committee sort teams that finish 9-3?",
-    "url": "https://www.nytimes.com/athletic/7710642/2026/10/22/sec-mailbag-playoff-teams/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-22T10:00:24.000Z",
-    "snippet": "Plus, answers to your questions about Arch Manning, underachieving Texas A&M, underrated Kentucky and more.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/21121345/GettyImages-2300240427.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning",
-      "Texas A&M"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "ac1ba86832cce347"
-  },
-  {
-    "id": "19c6a05d31a80a97",
-    "title": "Texas' pain continues, IU gets back on track: College football Week 8 oddly specific predictions",
-    "url": "https://www.nytimes.com/athletic/7711389/2026/10/22/college-football-predictions-week-8-2/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-22T10:00:09.000Z",
-    "snippet": "Can LSU snap its eight-game SEC road losing streak?",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/21165246/2026-10-17T142534Z_1150438284_MT1USATODAY30108740_RTRMADP_3_NCAA-FOOTBALL-FLORIDA-AT-TEXAS-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "LSU"
-    ],
-    "clusterId": "19c6a05d31a80a97"
   }
 ]

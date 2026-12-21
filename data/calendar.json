@@ -19420,7 +19420,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        339,
         324,
         277,
         261,
@@ -19440,7 +19439,8 @@
         398,
         470,
         414,
-        370
+        370,
+        339
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19500,7 +19500,9 @@
         "Kai Jones": "Brewster Academy [N.H.]",
         "Kamaka Hepa": "Jefferson HS [Ore.]",
         "Matt Coleman III": "Oak Hill Academy",
-        "Royce Hamm Jr.": "Aldine Davis HS"
+        "Royce Hamm Jr.": "Aldine Davis HS",
+        "Gerald Liddell": "Steele HS",
+        "Will Baker": "Westlake HS"
       },
       "indexed": 552
     },
