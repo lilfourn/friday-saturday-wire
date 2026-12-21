@@ -513,6 +513,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 in the College Football Playoff on Saturday. Steve Sarkisian said his players see betting lines and media predictions, and warned they can fall prey to expectations about how a game should go. He stressed respecting Boise State and playing with physicality from the opening kickoff."
   },
+  "21229ade324bc019": {
+    "createdAt": "2026-12-21T18:38:26.968Z",
+    "inputHash": "64f35a61ec941f45",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Atlanta Falcons running back Bijan Robinson is day-to-day after a knee injury in Sunday's win over the Washington Commanders. Coach Kevin Stefanski said the knee had no structural damage, but it was stiff and swollen. Robinson left the fourth-quarter game after being tackled at the end of a run and did not play another down."
+  },
   "217ca381645039d4": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4f41e319f4b7a945",
@@ -1963,6 +1972,15 @@
     ],
     "summary": null
   },
+  "7f3dcf1001a5476f": {
+    "createdAt": "2026-12-21T18:38:26.968Z",
+    "inputHash": "9ca40f71eda6c003",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
+  },
   "7f96e02cb7fb2d01": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "27f259fe5219c8f5",
@@ -2613,6 +2631,15 @@
       "Longhorns On SI"
     ],
     "summary": "Texas faces Boise State in the first round of the College Football Playoff on Saturday afternoon, December 19, with the Longhorns heavily favored over their Group of Six opponent."
+  },
+  "afff330e182b5b8a": {
+    "createdAt": "2026-12-21T18:38:26.968Z",
+    "inputHash": "0ce615b99be17ded",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": "Texas remains No. 2 in the latest AP rankings after a win over Memphis."
   },
   "b045b773737a06dd": {
     "createdAt": "2026-12-21T18:15:22.243Z",

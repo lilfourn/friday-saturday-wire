@@ -1,5 +1,43 @@
 [
   {
+    "id": "7f3dcf1001a5476f",
+    "title": "Falcons get bad Drake London, good Bijan Robinson updates after Week 15",
+    "url": "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-bad-drake-london-good-bijan-robinson-updates-week-15/640dbd5eb894568942cc99f3",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:34:12.000Z",
+    "snippet": "The Falcons' top playmakers got good and bad updates after Week 15 injuries.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2025-12/USATSI_27605122.jpg?itok=ahEySEw9"
+    },
+    "topics": [],
+    "feedId": "sporting-news",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "7f3dcf1001a5476f"
+  },
+  {
+    "id": "21229ade324bc019",
+    "title": "Falcons RB Bijan Robinson escapes structural damage in his injured knee, is day-to-day",
+    "url": "https://sports.yahoo.com/nfl/breaking-news/article/falcons-rb-bijan-robinson-escapes-structural-damage-in-his-injured-knee-is-day-to-day-181944664.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:19:26.000Z",
+    "snippet": "Per Stefanski, Robinson’s knee is “stiff, swollen, but we’ll see how that treats over the next couple days.\"",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "21229ade324bc019"
+  },
+  {
     "id": "6b8b97ae34a59e12",
     "title": "College Basketball Rankings: AP Poll Top 25 updated after Week 7 non-conference slate",
     "url": "https://on3.com/news/college-basketball-rankings-ap-poll-top-25-updated-after-week-7-non-conference-slate/",
@@ -516,6 +554,26 @@
     "clusterId": "290480d73651afdb"
   },
   {
+    "id": "afff330e182b5b8a",
+    "title": "Texas Basketball comes in at #2 in latest AP Rankings",
+    "url": "https://www.orangebloods.com/2026/12/21/texas-basketball-comes-in-at-2-in-latest-ap-rankings/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T13:30:00.000Z",
+    "snippet": "Texas Basketball stays strong at No. 2 after a win against Memphis.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/21121910/OB-Headline-picture-template-11.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "afff330e182b5b8a"
+  },
+  {
     "id": "6fe798c843860d10",
     "title": "NFL news, live updates: Jaguars, Panthers clinch their divisions; Drake London, Carnell Tate, Bijan Robinson exit with injuries in Week 15",
     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html",
@@ -707,7 +765,7 @@
   },
   {
     "id": "a1f701a3920d41eb",
-    "title": "Texas EDGE Smith Orogbo to enter NCAA transfer portal",
+    "title": "Texas EDGE Smith Orogbo to enter the NCAA transfer portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109330/smith-orogbo-ncaa-transfer-portal-texas-longhorns",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -21036,64 +21094,5 @@
       "Missouri"
     ],
     "clusterId": "33eaec9e4b89ab50"
-  },
-  {
-    "id": "4766c04edbfd8b3e",
-    "title": "Texas CFP outlook | Is the offense ready to take off | Horns247 Podcast",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592194/8592194_2026-08-13-214834.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-10T22:59:53.000Z",
-    "snippet": "Horns247's Eric Henry, David Eckert, Jason Suchomel and Chip Brown talk all things Texas football as the Longhorns await the latest College Football Playoff…",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "clusterId": "4766c04edbfd8b3e"
-  },
-  {
-    "id": "e05de924bf357ac0",
-    "title": "On the Right Path with Will Fortman",
-    "url": "https://ice42.securenetsystems.net/media/WLATX/ondemand/On-the-Right-Path-with-Will-Fortman.mp3",
-    "source": "The Westlake Nation Podcast",
-    "sourceHomepage": "https://westlakechaps.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-10T14:41:17.000Z",
-    "snippet": "Our latest Chap of the Week Podcast features senior wide receiver, Will Fortman.",
-    "image": {
-      "url": "https://cdnrf.securenetsystems.net/file_radio/stations_large/WLATX/podcasts/3267865/coverArt.jpg"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "pod-westlake-nation",
-    "clusterId": "e05de924bf357ac0"
-  },
-  {
-    "id": "907c21d5bbbed7f1",
-    "title": "Steve Sarkisian Analyzes Missouri Win, Looks Ahead to LSU",
-    "url": "https://www.spreaker.com/episode/steve-sarkisian-analyzes-missouri-win-looks-ahead-to-lsu--76275770",
-    "source": "Longhorns Sports Zone",
-    "sourceHomepage": "https://www.iheart.com/podcast/124919598/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-09T23:17:14.000Z",
-    "snippet": "Listen to Steve Sarkisian's weekly press conference Mondays on AM 1300 The Zone!",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6569a886c484a00037b3b8b505917367.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorns-sports-zone",
-    "entities": [
-      "Steve Sarkisian",
-      "Missouri",
-      "LSU"
-    ],
-    "clusterId": "907c21d5bbbed7f1"
   }
 ]

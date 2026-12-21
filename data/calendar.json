@@ -20166,7 +20166,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        409,
         381,
         358,
         335,
@@ -20185,7 +20184,8 @@
       "completed": [
         478,
         459,
-        434
+        434,
+        409
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -20234,7 +20234,17 @@
         "Liz Worden": "Martin Luther King Jr.",
         "Sarah Hornyak": "Southlake Carroll",
         "Sophia Claros": "Hebron",
-        "Sydney Cox": "Highland Park"
+        "Sydney Cox": "Highland Park",
+        "Avery Vander Ven": "Highlands Ranch",
+        "Cameron Brooks": "Cedar Ridge",
+        "Carlee Allen": "Lake Travis",
+        "Emma Regan": "Burnaby Central",
+        "Lauryn Oliver": "Campbell",
+        "Mackenzie McFarland": "Coppell",
+        "Madison Hogue": "Tesoro",
+        "Savannah Madden": "Scripps Ranch",
+        "Sydney Nobles": "Southlake Carroll",
+        "Teni Akindoju": "Burnaby Central"
       },
       "indexed": 553
     },
