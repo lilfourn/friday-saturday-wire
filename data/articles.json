@@ -1,5 +1,23 @@
 [
   {
+    "id": "2399f4ab6ff45e41",
+    "title": "Texas men's basketball vs. Prairie View A&M: Final odds, how to watch, and more",
+    "url": "https://hookemheadlines.com/texas-mens-basketball-vs-prairie-view-am-final-odds-how-to-watch-more",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T15:00:01.000Z",
+    "snippet": "Everything you need to know for Texas men's basketball's return home as the Longhorns host the Prairie View A&M Panthers on Monday night.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5306,h_2984,x_0,y_279/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01macgejy66sna7wce76.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "hookem-headlines",
+    "clusterId": "47848d4d8fdb80f2"
+  },
+  {
     "id": "87966fcfeacd1347",
     "title": "Texas Longhorns Football Opens 3.5-point Favorite vs. Wake Forest",
     "url": "https://www.orangebloods.com/2026/12/21/texas-longhorns-football-rose-bowl/",
@@ -41,6 +59,49 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "442e9c0c4fa00b0a"
+  },
+  {
+    "id": "0902b94cd79b7fdd",
+    "title": "Sarkisian: QB Manning's toughness personified in win over Boise State",
+    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T13:59:12.000Z",
+    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State",
+      "Arch Manning",
+      "Ryan Wingo",
+      "Derrek Cooper"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Ryan Wingo"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "1d924c2f4c6ef3e2",
+    "title": "Lower-seeded Texas, Miami favored in CFP quarterfinal games",
+    "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T13:59:12.000Z",
+    "snippet": "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "1d924c2f4c6ef3e2"
   },
   {
     "id": "6fe798c843860d10",
@@ -234,7 +295,7 @@
   },
   {
     "id": "a1f701a3920d41eb",
-    "title": "Texas EDGE Smith Orogbo to enter NCAA transfer portal",
+    "title": "Texas EDGE Smith Orogbo to enter the NCAA transfer portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109330/smith-orogbo-ncaa-transfer-portal-texas-longhorns",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -856,7 +917,7 @@
   },
   {
     "id": "760f25e645865e88",
-    "title": "“They need to fire and then re-fire the GM”: Bill Simmons rips Texans leadership as Quinn Ewers-led Jaguars lead in Week 15",
+    "title": "Bill Simmons rips Texans leadership as Quinn Ewers-led Jaguars lead in Week 15",
     "url": "https://www.sportskeeda.com/nfl/news-they-need-fire-re-fire-gm-bill-simmons-rips-texans-leadership-quinn-ewers-led-jaguars-lead-week-15",
     "source": "Sportskeeda",
     "sourceHomepage": "https://www.sportskeeda.com",
@@ -1231,49 +1292,6 @@
       "Will Muschamp"
     ],
     "clusterId": "ca2b91d1bf3b202b"
-  },
-  {
-    "id": "0902b94cd79b7fdd",
-    "title": "Sarkisian: QB Manning's toughness personified in win over Boise State",
-    "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T18:27:03.000Z",
-    "snippet": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Boise State",
-      "Arch Manning",
-      "Ryan Wingo",
-      "Derrek Cooper"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Ryan Wingo"
-    ],
-    "clusterId": "290480d73651afdb"
-  },
-  {
-    "id": "1d924c2f4c6ef3e2",
-    "title": "Lower-seeded Texas, Miami favored in CFP quarterfinal games",
-    "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T18:27:03.000Z",
-    "snippet": "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "1d924c2f4c6ef3e2"
   },
   {
     "id": "075d4b4241ae357c",
@@ -21106,23 +21124,5 @@
       "Arch Manning"
     ],
     "clusterId": "abf09df231ec028c"
-  },
-  {
-    "id": "4b447c655e68e3b5",
-    "title": "Hamilton, Brewers win 2026 World Series",
-    "url": "https://texaslonghorns.com/news/2026/10/28/baseball-hamilton-brewers-win-2026-world-series",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/baseball",
-    "kind": "article",
-    "publishedAt": "2026-10-29T04:20:00.000Z",
-    "snippet": "Infielder becomes only second Longhorn to homer in Fall Classic.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/10/28/GettyImages-2302313813_16x9.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-baseball",
-    "clusterId": "4b447c655e68e3b5"
   }
 ]

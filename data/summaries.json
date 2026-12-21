@@ -1050,14 +1050,15 @@
     "summary": null
   },
   "47848d4d8fdb80f2": {
-    "createdAt": "2026-12-20T21:39:05.659Z",
-    "inputHash": "d2515ca9159156b1",
+    "createdAt": "2026-12-21T15:12:50.864Z",
+    "inputHash": "bfe00d28b17b77e7",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "TexasLonghorns.com",
-      "Orangebloods"
+      "Orangebloods",
+      "Hook 'Em Headlines"
     ],
-    "summary": "Texas hosts Prairie View A&M on Monday at 7 p.m. CT in Moody Center, with the game airing on SEC Network+."
+    "summary": "Texas hosts Prairie View A&M on Monday, December 21, 2026, at 7 p.m. CT in Moody Center. The game will air on SEC Network+."
   },
   "47e8cfb6c2e74f90": {
     "createdAt": "2026-12-18T17:47:21.824Z",

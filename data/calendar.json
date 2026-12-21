@@ -19554,7 +19554,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        418,
         384,
         366,
         341,
@@ -19573,7 +19572,8 @@
       "completed": [
         485,
         465,
-        441
+        441,
+        418
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19592,7 +19592,10 @@
         "Jeffrey Zatorski": "Memorial",
         "Keaton Vo": "Anderson",
         "Nathan Petronzio": "Lake Travis",
-        "Randall Fojtasek": "Highland Park"
+        "Randall Fojtasek": "Highland Park",
+        "Mason Nome": "Kinkaid",
+        "Travis Vick": "Second Baptist School",
+        "Will Jacobe": "Kinkaid"
       },
       "indexed": 558
     },
