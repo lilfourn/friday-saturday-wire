@@ -19556,7 +19556,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        446,
         420,
         393,
         353,
@@ -19576,11 +19575,12 @@
       ],
       "completed": [
         495,
-        461
+        461,
+        446
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
-        "Alec Enyeart": "",
+        "Alec Enyeart": "Park Hill South / Tsunami Swim Team",
         "Aleksej Filipovic": "Saint Charles North / Saint Charles Swim Team",
         "Alexey Glivinskiy": "",
         "Baylor Nelson": "Community School of Davidson",
@@ -19628,7 +19628,17 @@
         "Michael Cotter": "",
         "Nathan Quarterman": "Boise / Boise YMCA",
         "Pierce Brooke": "Cedar Park / Longhorn Aquatics (TXLA)",
-        "Tyler Quarterman": "Boise HS"
+        "Tyler Quarterman": "Boise HS",
+        "Alexander Turney": "Olympus / Olympus Aquatics",
+        "Brendan McCourt": "Emmaus / West Chester Diving",
+        "Chris O'Connor": "Hoover / Canton City Schools",
+        "Cole Crane": "Jacksonville Episcopal / Episcopal AmberJax",
+        "Finn Winkler": "Home School / Eagle Aquatics",
+        "Jake Foster": "Sycamore / Mason Manta Rays",
+        "Noah Duperre": "New Albany / Ohio State Diving Club",
+        "Peter Paulus IV": "Highland Park / Dallas Mustangs",
+        "Sam Artmann": "Home School / Longhorn Aquatics",
+        "Tanner Braunton": "Legend / Mile High Dive Club"
       },
       "indexed": 560
     },

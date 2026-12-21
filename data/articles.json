@@ -1,5 +1,30 @@
 [
   {
+    "id": "a1f701a3920d41eb",
+    "title": "Texas EDGE Smith Orogbo to enter NCAA transfer portal",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109330/smith-orogbo-ncaa-transfer-portal-texas-longhorns",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T04:51:25.000Z",
+    "snippet": "Texas Longhorns sophomore edge Smith Orogbo will enter the NCAA transfer portal when it opens in January, according to Sunday reports.",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2293721918.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Smith Orogbo",
+      "Alex January"
+    ],
+    "athletes": [
+      "Smith Orogbo"
+    ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
     "id": "7062d7b56400a52d",
     "title": "2026 Texas Longhorns - Boise State Broncos Football Postmortem: Offense",
     "url": "https://on3.com/teams/texas-longhorns/news/2026-texas-longhorns-boise-state-football-postmortem-offense/",
@@ -21119,20 +21144,5 @@
       "Arch Manning"
     ],
     "clusterId": "f1da1ba31d879ebd"
-  },
-  {
-    "id": "d62a3f4d954ae50b",
-    "title": "A battle Royal for Texas' greatest coach and a debate over who makes the CFP at 9-3 | Hear Me Out",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/SFO7945433801.mp3",
-    "source": "Hear Me Out",
-    "sourceHomepage": "https://www.houstonchronicle.com/sports/",
-    "kind": "podcast",
-    "publishedAt": "2026-10-23T11:00:00.000Z",
-    "snippet": "It's Dallas Morning News columnist Kevin Sherrington's turn to steer the discussion away from too much Longhorn talk, but he's quickly derailed by Darrell K…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-hear-me-out",
-    "clusterId": "d62a3f4d954ae50b"
   }
 ]
