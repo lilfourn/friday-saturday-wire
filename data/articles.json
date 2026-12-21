@@ -1,5 +1,88 @@
 [
   {
+    "id": "1bdc581c0c5e68df",
+    "title": "\"Lawsuit incoming from KD\", \"Too scared to terminate Bron\" - NBA Fans Raise Eyebrows At Nike’s LeBron James Loyalty Following Kevin Durant Split",
+    "url": "https://www.sportskeeda.com/basketball/news-lawsuit-incoming-kd-too-scared-terminate-bron-nba-fans-raise-eyebrows-at-nike-s-lebron-james-loyalty-following-kevin-durant-split",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:30:27.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "1bdc581c0c5e68df"
+  },
+  {
+    "id": "7e2faf5ff2b51cf6",
+    "title": "Reacting to Texas' first-round CFP victory over Boise State",
+    "url": "https://cbsaustin.com/sports/the-stampede/reacting-to-texas-first-round-cfp-victory-over-boise-state",
+    "source": "CBS Austin",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:30:00.000Z",
+    "snippet": "This week on \"THE STAMPEDE: A Podcast on the Texas Longhorns,\" Mack Brown, Vince Young and Bob Ballou break down Texas' win over Boise State in the first round…",
+    "image": {
+      "url": "https://cbsaustin.com/resources/media2/16x9/1920/986/center/90/58bf6ba0-5ee8-44f1-821c-94132004d856-03StampedeS2E24CopyForSocialClips.00_05_03_14.Still001.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "keye-sports",
+    "entities": [
+      "Boise State",
+      "Wardell Mack",
+      "Mack Brown",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Vince Young"
+    ],
+    "clusterId": "a5767b0284a6f317"
+  },
+  {
+    "id": "9912e9c7f05fb32e",
+    "title": "Steve Sarkisian May Have Found Texas’ Ideal Backfield Combination for the CFP",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-may-have-found-texas-ideal-backfield-combination-for-the-cfp",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:30:00.000Z",
+    "snippet": "How Derrek Cooper and Michael Terry III Can Give Texas the Best of Both Worlds",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5532,h_3111,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mad467261yqapm0k6p.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian",
+      "Derrek Cooper",
+      "Michael Terry III"
+    ],
+    "athletes": [
+      "Michael Terry III"
+    ],
+    "clusterId": "9912e9c7f05fb32e"
+  },
+  {
+    "id": "a197927db2b26432",
+    "title": "What Triggered Nike’s Decision To End Kevin Durant’s Lifetime Contract? Reason Behind Sudden Fallout Explored",
+    "url": "https://www.sportskeeda.com/basketball/news-what-triggered-nike-s-decision-to-end-kevin-durant-s-lifetime-contract-reason-behind-sudden-fallout-explored",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:15:23.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "a197927db2b26432"
+  },
+  {
     "id": "34f996e0bddc1261",
     "title": "Everything Texas coach Steve Sarkisian said about Wake Forest, Rose Bowl week | WATCH",
     "url": "https://on3.com/teams/texas-longhorns/news/everything-texas-coach-steve-sarkisian-said-wake-forest-rose-bowl-longhorns-cfp/",
@@ -70,6 +153,21 @@
     "clusterId": "7bae9731d4845f11"
   },
   {
+    "id": "0dd87feff01514ce",
+    "title": "\"Them KD files coming back out\", \"Would never do this to Steph or Bron\" - NBA Fans Stunned As Nike Dumps Kevin Durant Despite His Lifetime Contract",
+    "url": "https://www.sportskeeda.com/basketball/news-them-kd-files-coming-back-out-would-never-steph-bron-nba-fans-stunned-as-nike-dumps-kevin-durant-despite-his-lifetime-contract",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:41:53.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "0dd87feff01514ce"
+  },
+  {
     "id": "e5ebd80b6dcfb2bf",
     "title": "Reacting to the Texas Longhorns' CFP Victory Over Boise State",
     "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL4796498749.mp3",
@@ -85,7 +183,29 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "a5767b0284a6f317"
+  },
+  {
+    "id": "8139236d39d89edd",
+    "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
+    "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:30:34.000Z",
+    "snippet": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/21/edd98602-065b-45f6-ad21-cdc115a047e3/durant-getty.png"
+    },
+    "topics": [],
+    "feedId": "cbssports-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47b5e554ea61d181"
   },
   {
     "id": "9e9026c2a4a78710",
@@ -118,7 +238,7 @@
     "publishedAt": "2026-12-21T22:24:23.000Z",
     "snippet": "Nike's latest drop set the internet ablaze on Monday -- and it wasn't about a new shoe.",
     "image": {
-      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/59273f2f8b43fee4fe3b5c98d6c2a959.jpg"
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/e9cd802f27d0935987c8569b1cddf319.jpg"
     },
     "topics": [],
     "feedId": "yahoo-nba",
@@ -998,7 +1118,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "a25980bf03cad59b",
@@ -1202,7 +1322,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "afff330e182b5b8a",
@@ -1790,7 +1910,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "99e8361ec7fd780f",
@@ -2446,7 +2566,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "48902dd24935385e",
@@ -3231,7 +3351,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -3250,7 +3370,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "9a8b32e350e640d5",
@@ -3277,7 +3397,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -3513,7 +3633,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "13ee50bfe7974dad",
@@ -3690,7 +3810,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "7bae9731d4845f11",
@@ -3776,7 +3896,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "d5955069ada2f7d2",
@@ -3847,7 +3967,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "4c885f7884d39186",
@@ -3920,7 +4040,7 @@
       "Ryan Wingo",
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "a7f8e810f2da4635",
@@ -3941,7 +4061,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "c08cb0a4115f900d",
@@ -3984,7 +4104,7 @@
       "Boise State",
       "Steve Sarkisian"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "550afead621bcaf2",
@@ -4028,7 +4148,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "c4cfc532d189418c",
@@ -4070,7 +4190,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "3999faecadcbf4d7",
@@ -4108,7 +4228,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "eb5862531439b4a5",
@@ -4133,7 +4253,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "710de55ace487c07",
@@ -4154,7 +4274,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "710de55ace487c07"
   },
   {
     "id": "dcd122343ec1e801",
@@ -4200,7 +4320,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "a2e1151e55ef54f6",
@@ -4275,7 +4395,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "c13cd22415d9fe8d"
   },
   {
     "id": "86619008f3eb51bb",
@@ -4315,7 +4435,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "d5a506d43d80f9b3",
@@ -4494,7 +4614,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "5143f1a578970634",
@@ -4615,7 +4735,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "4c519dcaa4eb1cd0",
@@ -4640,7 +4760,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "a50fbd1f1acb9738",
@@ -4776,7 +4896,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -5079,7 +5199,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "07dc579e894f53fc",
@@ -5143,7 +5263,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "03b04b6069fce32d",
@@ -5338,7 +5458,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "679e9bb946e43729",
@@ -5555,7 +5675,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "67580c4d89b03400",
@@ -6001,7 +6121,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "024033dd02ed094f",
@@ -6417,7 +6537,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "18c139d3d7b1837f",
@@ -6576,7 +6696,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "7ad7bec9038ff777",
@@ -6834,7 +6954,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "548b388e5864139e",
@@ -7207,7 +7327,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "b71f6b2718460c1e"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -20969,142 +21089,5 @@
     ],
     "feedId": "kxan-high-school",
     "clusterId": "f611d4bfd7a137dc"
-  },
-  {
-    "id": "c530d1532cfe693e",
-    "title": "Never A Doubt",
-    "url": "https://podcasters.spotify.com/pod/show/robbiepricejr/episodes/Never-A-Doubt-e3slimc",
-    "source": "The Longhorn Huddle",
-    "sourceHomepage": "https://thelonghornhuddle.substack.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-19T11:00:00.000Z",
-    "snippet": "Ky and Robbie dissect Texas' comeback against LSU, including overcoming a slow start on defense and a shaky Arch Manning performance.",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44325493/44325493-1756440971247-b439ccb15c135.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-huddle",
-    "entities": [
-      "LSU",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "c530d1532cfe693e"
-  },
-  {
-    "id": "e6937cdc51514270",
-    "title": "Where does Arch Manning rank among SEC QBs?",
-    "url": "https://www.kxan.com/sports/where-does-arch-manning-rank-among-sec-qbs/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-19T02:21:16.000Z",
-    "snippet": "As the Southeastern Conference continues to be ranked as the best league in the country, the KXAN's sports team broke down the gunslingers of the conference.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/10/AP26290723334985.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "e6937cdc51514270"
-  },
-  {
-    "id": "6b6708e6b2b92968",
-    "title": "Athletes First Tailgate: Leonard Fournette, 2005 Texas vs 2019 LSU & Toughest Places To Play",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL7474007846.mp3",
-    "source": "The Stampede",
-    "sourceHomepage": "https://cbsaustin.com/sports",
-    "kind": "podcast",
-    "publishedAt": "2026-11-18T23:00:00.000Z",
-    "snippet": "Mack Brown, Vince Young and legendary LSU running back Leonard Fournette join Bob Ballou from the Athletes First Tailgate in Baton Rouge!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-the-stampede",
-    "entities": [
-      "LSU",
-      "Wardell Mack",
-      "Mack Brown",
-      "Vince Young"
-    ],
-    "athletes": [
-      "Vince Young"
-    ],
-    "clusterId": "6b6708e6b2b92968"
-  },
-  {
-    "id": "a01567bb434cfb4b",
-    "title": "Texas vs. Arkansas: Can the Hogs Spoil Senior Day? Can Muschamp’s Defense Continue it's Dominance?",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20147659-texas-vs-arkansas-can-the-hogs-spoil-senior-day-can-muschamp-s-defense-continue-it-s-dominance.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-18T23:00:00.000Z",
-    "snippet": "Texas (8-2, 5-2 SEC) comes home to DKR for senior day against Arkansas (4-6) in Ryan Silverfield’s first season.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Arkansas",
-      "Will Muschamp"
-    ],
-    "clusterId": "a01567bb434cfb4b"
-  },
-  {
-    "id": "3878a64dd6f11bdf",
-    "title": "College Football Playoff odds: Wake Forest, Texas, Utah, Indiana make moves",
-    "url": "https://www.nytimes.com/athletic/7790087/2026/11/18/college-football-playoff-odds-wake-forest-texas-utah-indiana/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-18T17:27:19.000Z",
-    "snippet": "There are 11 teams favored to make the College Football Playoff while two Big 12 teams appear to be fighting for the last at-large spot.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/18121100/GettyImages-2305120301-scaled-e1795021893143.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "3878a64dd6f11bdf"
-  },
-  {
-    "id": "2ca74bb566389fe7",
-    "title": "Heisman Trophy race shifts again as Arch Manning gains ground with two games remaining",
-    "url": "https://www.kxan.com/sports-general/horns-report/heisman-trophy-race-shifts-again-as-arch-manning-gains-ground-with-two-games-remaining/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-18T14:30:00.000Z",
-    "snippet": "With two weeks remaining in the college football regular season, the Heisman Trophy race continues to shift as contenders make their final push toward New York.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26319185978043.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "2ca74bb566389fe7"
   }
 ]

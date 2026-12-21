@@ -19515,7 +19515,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        393,
         353,
         343,
         323,
@@ -19535,7 +19534,8 @@
         495,
         461,
         446,
-        420
+        420,
+        393
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -19611,7 +19611,29 @@
         "Kayde Cross": "Parkway South / Parkway Swim Club",
         "Paul Degrado": "Bolles School / Bolles School Sharks",
         "Peter Larson": "Edina / Edina Swim Club",
-        "Will Chan": "Hough [Cornelius, N.C.]/ SwimMac Carolina/Great Lakes Sailfish"
+        "Will Chan": "Hough [Cornelius, N.C.]/ SwimMac Carolina/Great Lakes Sailfish",
+        "Adam Fusti-Molnar": "Home School",
+        "Alvin Jiang": "Cistercian Prep",
+        "Andrew Couchon": "Carmel",
+        "Andrew Koustik": "Calvary Chapel",
+        "Anthony Grimm": "Oakton",
+        "Armando Vegas": "San Ramon Valley",
+        "Ben Charles": "Maret School",
+        "Brian Jiang": "Cistercian Prep",
+        "Cameron Auchinachie": "Suffield Academy",
+        "Charlie Scheinfeld": "New Trier",
+        "Colter Carman": "Carroll",
+        "Drew Kibler": "Carmel",
+        "Halvor Borgstroem": "Wang Sports Gymnasium",
+        "James Gavin": "Cypress Ranch",
+        "Jason Park": "Allen",
+        "Jordan Windle": "International Connections Academy",
+        "Marko Vujosevic": "Round Rock",
+        "Matthew Willenbring": "Westlake",
+        "Tim Connery": "Christ the King Catholic",
+        "Trey Jackson": "Vista Ridge",
+        "Victor Tremblay": "Kingwood",
+        "Zac Van Zandt": "Crespi Carmelite / CCAT"
       },
       "indexed": 560
     },
