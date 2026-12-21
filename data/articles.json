@@ -1,5 +1,53 @@
 [
   {
+    "id": "7062d7b56400a52d",
+    "title": "2026 Texas Longhorns - Boise State Broncos Football Postmortem: Offense",
+    "url": "https://on3.com/teams/texas-longhorns/news/2026-texas-longhorns-boise-state-football-postmortem-offense/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T04:20:51.000Z",
+    "snippet": "Texas took care of business against Boise State, with an obligatory 3rd quarter lapse and some characteristic sloppy play, in a contest that felt more like a…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19175438/wingo-3.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "550afead621bcaf2"
+  },
+  {
+    "id": "919f396169a33a6f",
+    "title": "Texas Longhorns Edge Smith Orogbo Plans to Enter Transfer Portal",
+    "url": "https://ouraustin.org/news/2026/12/21/longhorns-smith-orogbo-transfer-portal",
+    "source": "Our Austin",
+    "sourceHomepage": "https://ouraustin.org",
+    "kind": "article",
+    "publishedAt": "2026-12-21T04:05:58.864Z",
+    "snippet": "Orogbo, a four-star recruit from Houston, would be the fifth Longhorn to announce plans to leave when the portal opens January 4.",
+    "image": {
+      "url": "https://images.highwise.com/media/sports_football.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "ouraustin-news",
+    "entities": [
+      "Smith Orogbo",
+      "Alex January"
+    ],
+    "athletes": [
+      "Smith Orogbo"
+    ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
     "id": "722f6a9c885a4385",
     "title": "Texas edge to enter transfer portal",
     "url": "https://sports.yahoo.com/college-football/articles/texas-edge-enter-transfer-portal-032157352.html",
@@ -21086,45 +21134,5 @@
     ],
     "feedId": "pod-hear-me-out",
     "clusterId": "d62a3f4d954ae50b"
-  },
-  {
-    "id": "88559e80d7a41f96",
-    "title": "College football Week 8 top 10 games: Ole Miss-Texas, Houston-Utah and Indiana-Michigan",
-    "url": "https://www.nytimes.com/athletic/7714395/2026/10/23/college-football-top-games-week-8/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-23T10:00:39.000Z",
-    "snippet": "Can Texas stop its slide when Ole Miss visits?",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/22144705/2026-10-17T195900Z_1591038598_MT1USATODAY30112833_RTRMADP_3_NCAA-FOOTBALL-FLORIDA-AT-TEXAS-scaled-e1792694863851.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Ole Miss"
-    ],
-    "clusterId": "88559e80d7a41f96"
-  },
-  {
-    "id": "0d37646b92b251be",
-    "title": "What's going on with Sark's offense? How is Kentucky doing this?: What I'm Hearing",
-    "url": "https://www.nytimes.com/athletic/7715199/2026/10/23/texas-football-arch-manning-steve-sarkisian-offense/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-23T09:11:20.000Z",
-    "snippet": "“Their offense has no tough, killer mentality,\" said a rival coach of Texas' unit.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/22171702/GettyImages-2300143572-scaled.jpg"
-    },
-    "topics": [],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "0d37646b92b251be"
   }
 ]

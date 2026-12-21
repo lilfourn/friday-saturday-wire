@@ -1698,6 +1698,16 @@
     ],
     "summary": "ESPN analyst Jordan Rodgers says Texas quarterback Arch Manning should return for another college season. Rodgers does not think Manning's College Football Playoff performance will improve or hurt his NFL Draft stock. He does not see Manning going in the first two rounds of the 2027 draft based on his tape, citing inconsistent play and a SEC-leading 12 interceptions this season."
   },
+  "7062d7b56400a52d": {
+    "createdAt": "2026-12-21T04:41:02.322Z",
+    "inputHash": "8d36bd3832612b16",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "On Texas Football"
+    ],
+    "summary": null
+  },
   "70c694b347c097cf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "3bd2a5f12a8316e6",
