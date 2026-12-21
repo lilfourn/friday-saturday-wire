@@ -18839,7 +18839,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        395,
         364,
         336,
         317,
@@ -18904,7 +18903,8 @@
         490,
         462,
         437,
-        411
+        411,
+        395
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19009,7 +19009,30 @@
         "Sam Walbridge": "Saint Mary's Hall",
         "Tanner Carlson": "Elk Grove",
         "Travis Sthele": "Reagan",
-        "Zane Morehouse": "Dawson"
+        "Zane Morehouse": "Dawson",
+        "Aaron Nixon": "McAllen",
+        "Alec Grossman": "Lake Travis",
+        "Austin Todd": "Round Rock",
+        "Caden Noah": "Spring Hill",
+        "Cameron Dayton": "Round Rock",
+        "Carson McKinney": "Briarwood Christian",
+        "Coy Cobb": "Katy",
+        "Daniel Blair": "McIntosh",
+        "Douglas Hodo III": "Boerne",
+        "Gavin Kash": "Monsignor Kelly Catholic",
+        "Ivan Melendez": "Coronado",
+        "Jace Hutchins": "College Station",
+        "Jack Arthur": "Flower Mound",
+        "Jared Southard": "Rouse",
+        "Joshua Stewart": "St. Dominic Savio Catholic",
+        "Justin Eckhardt": "Sealy",
+        "Marcus Olivarez": "Columbus",
+        "Murphy Stehly": "Santa Fe Christian",
+        "Pete Hansen": "Oak Ridge",
+        "Silas Ardoin": "Sam Houston (La.)",
+        "Skyler Messinger": "Niwot",
+        "Trey Faltine": "Travis",
+        "Tristan Stevens": "Kickapoo"
       },
       "indexed": 551
     },

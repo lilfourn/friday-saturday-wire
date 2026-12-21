@@ -1,5 +1,24 @@
 [
   {
+    "id": "6fe798c843860d10",
+    "title": "NFL news, live updates: Jaguars, Panthers clinch their divisions; Drake London, Carnell Tate, Bijan Robinson exit with injuries in Week 15",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T13:15:28.000Z",
+    "snippet": "Follow along with the latest NFL news coming out of Week 15.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "6fe798c843860d10"
+  },
+  {
     "id": "904fe30f96569ad6",
     "title": "Ryan Wingo Joined Elite College Football Playoff Company vs. Boise State",
     "url": "https://www.si.com/college/texas/football/ryan-wingo-joined-elite-college-football-playoff-company-vs-boise-state",
@@ -21103,28 +21122,5 @@
       "Georgia"
     ],
     "clusterId": "01473d1625dbfa3f"
-  },
-  {
-    "id": "25bdedeb758b4738",
-    "title": "Steve Sarkisian Breaks Down Ole Miss Win, Previews Mississippi State",
-    "url": "https://www.spreaker.com/episode/steve-sarkisian-breaks-down-ole-miss-win-previews-mississippi-state--76013205",
-    "source": "Longhorns Sports Zone",
-    "sourceHomepage": "https://www.iheart.com/podcast/124919598/",
-    "kind": "podcast",
-    "publishedAt": "2026-10-26T22:37:13.000Z",
-    "snippet": "Listen to Steve Sarkisian's news conference every Monday starting at 11:00 AM on AM1300 The Zone!",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6569a886c484a00037b3b8b505917367.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorns-sports-zone",
-    "entities": [
-      "Steve Sarkisian",
-      "Ole Miss",
-      "Mississippi State"
-    ],
-    "clusterId": "25bdedeb758b4738"
   }
 ]

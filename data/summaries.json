@@ -1716,6 +1716,15 @@
     ],
     "summary": "ESPN analyst Jordan Rodgers says Texas quarterback Arch Manning should return for another college season. Rodgers does not think Manning's College Football Playoff performance will improve or hurt his NFL Draft stock. He does not see Manning going in the first two rounds of the 2027 draft based on his tape, citing inconsistent play and a SEC-leading 12 interceptions this season."
   },
+  "6fe798c843860d10": {
+    "createdAt": "2026-12-21T13:38:01.113Z",
+    "inputHash": "bcee3b703c42e2d4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Jacksonville and Carolina clinched their divisions Sunday to guarantee playoff spots, while Dallas, Tampa Bay and Indianapolis were eliminated with losses. The Jaguars beat Houston 16-10 to secure AFC South home-field advantage in the wild-card round, and the Panthers upset Cincinnati 45-20 to win the NFC South. Drake London and Bijan Robinson were ruled out with concussion and knee injuries, and Carnell Tate left with an ankle injury."
+  },
   "7062d7b56400a52d": {
     "createdAt": "2026-12-21T04:41:02.322Z",
     "inputHash": "8d36bd3832612b16",
