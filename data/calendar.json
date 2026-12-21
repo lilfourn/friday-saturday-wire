@@ -19038,7 +19038,6 @@
       "slug": "football",
       "current": 548,
       "pending": [
-        333,
         296,
         264,
         242,
@@ -19057,7 +19056,8 @@
         378,
         453,
         405,
-        350
+        350,
+        333
       ],
       "schools": {
         "Aaron Butler": "Calabasas",
@@ -19389,7 +19389,30 @@
         "Troy Torres": "Bowie",
         "Willie Tyler": "Racine Lutheran",
         "Xavion Alford": "Shadow Creek",
-        "Zach Lindner": "Kennett"
+        "Zach Lindner": "Kennett",
+        "Austin Hibbetts": "Cy Falls",
+        "Brandon Jones": "Nacogdoches",
+        "Byron Vaughns": "Eastern Hills",
+        "Chris Naggar": "Arlington",
+        "Collin Johnson": "Valley Christian",
+        "D'Andre Christmas-Giles": "St. Augustine",
+        "DeGabriel Floyd": "Westlake",
+        "Devin Duvernay": "Sachse",
+        "Donovan Duvernay": "Sachse",
+        "Gerald Wilbon": "Destrehan",
+        "Hank Coutoumanos": "Southlake Carroll",
+        "Ishan Rison": "Cinco Ranch",
+        "J.P. Urquidez": "Copperas Cove",
+        "Jamari Chisholm": "Valdosta",
+        "Jeffrey McCulloch": "Davis",
+        "John Burt": "Lincoln",
+        "Kenyatta Watson II": "Grayson",
+        "Kirk Johnson": "Valley Christian",
+        "Kobe Boyce": "Lake Dallas",
+        "Malcolm Roach": "Madison Prep Academy",
+        "Mason Ramirez": "Round Rock",
+        "Rob Cummins": "All-Saints Episcopal",
+        "Zach Shackelford": "Belton"
       },
       "indexed": 548
     },
