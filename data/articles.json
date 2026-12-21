@@ -1,5 +1,27 @@
 [
   {
+    "id": "53bf702f05139c45",
+    "title": "Justin Thomas explains why he ‘treads lightly’ when speaking to Jordan Spieth about the swing",
+    "url": "https://sports.yahoo.com/golf/articles/justin-thomas-explains-why-treads-113000210.html",
+    "source": "HITC",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T11:30:00.000Z",
+    "snippet": "Justin Thomas and Jordan Spieth are very close friends having spent more than a decade together on the PGA Tour.",
+    "image": {
+      "url": "https://media.zenfs.com/en/hitc_articles_832/839967e767961fede65ebe61bb2d00ed.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Jordan Spieth"
+    ],
+    "athletes": [
+      "Jordan Spieth"
+    ],
+    "clusterId": "53bf702f05139c45"
+  },
+  {
     "id": "a37cd5b5d54181b1",
     "title": "SHOCKER: Protect College Sports Act to Pass, Bringing Order or Chaos? | Texas Advances, Vols Lose",
     "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/1d9767/lockedon.simplecastaudio.com/efd998ec-d4e2-4bd7-9aca-39d585bf38af/episodes/7c8bbad6-1447-48d3-b8c5-dcfcd8725ab3/audio/128/default.mp3?aid=rss_feed&awCollectionId=efd998ec-d4e2-4bd7-9aca-39d585bf38af&awEpisodeId=7c8bbad6-1447-48d3-b8c5-dcfcd8725ab3&feed=GHj4UQQY",
@@ -21097,23 +21119,5 @@
     ],
     "feedId": "redcup-texas",
     "clusterId": "3088e4dfb02d7cba"
-  },
-  {
-    "id": "5e7e44236ee55d9b",
-    "title": "Re-ranking 138 college football teams after Week 8: What do we do with Texas?",
-    "url": "https://www.nytimes.com/athletic/7725752/2026/10/26/college-football-teams-ranking-week-8/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-26T11:30:21.000Z",
-    "snippet": "The Longhorns have some of the best wins in the country and two baffling losses, which encapsulates the 2026 college football season.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/26013819/GettyImages-2301848530-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "clusterId": "5e7e44236ee55d9b"
   }
 ]

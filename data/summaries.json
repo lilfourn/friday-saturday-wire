@@ -1231,6 +1231,15 @@
     ],
     "summary": null
   },
+  "53bf702f05139c45": {
+    "createdAt": "2026-12-21T12:18:51.675Z",
+    "inputHash": "3efad95f655ef3cd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HITC"
+    ],
+    "summary": "Justin Thomas says his golf swing differs so much from Jordan Spieth's that he treads lightly when discussing technique with his close friend. Thomas told the No Laying Up Podcast that Spieth often talks for about 25 minutes without answering a simple swing question. Thomas takes a traditional approach, while Spieth keeps experimenting to rediscover his best form."
+  },
   "548b388e5864139e": {
     "createdAt": "2026-12-19T06:20:12.769Z",
     "inputHash": "c8264a2e84f0ee19",

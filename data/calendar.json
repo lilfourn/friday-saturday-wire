@@ -20242,7 +20242,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        436,
         404,
         382,
         375,
@@ -20265,7 +20264,8 @@
       ],
       "completed": [
         474,
-        452
+        452,
+        436
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -20295,7 +20295,13 @@
         "Reagan Rutherford": "Ridge Point",
         "Reese Emerick": "Westlake",
         "Soah Franklin": "Crossroads School",
-        "Sydney Helmers": "Assumption"
+        "Sydney Helmers": "Assumption",
+        "Asjia O'Neal": "Southlake Carroll",
+        "Bella Bergmark": "Marin Catholic",
+        "Carissa Barnes": "Weatherford",
+        "Marina Crownover": "St. Stephen’s Episcopal",
+        "Molly Phillips": "Mansfield",
+        "Reilly Heinrich": "Rouse"
       },
       "indexed": 554
     },
@@ -20303,7 +20309,6 @@
       "slug": "track-and-field",
       "current": 561,
       "pending": [
-        435,
         416,
         385,
         360,
@@ -20317,7 +20322,8 @@
       ],
       "completed": [
         480,
-        460
+        460,
+        435
       ],
       "schools": {
         "Abigail Wolfe": "Wolmer's Trust HS for Girls",
@@ -20449,7 +20455,51 @@
         "Solomon Washington": "Round Rock Stony Point High",
         "Sophia Jacobs-Townsley": "Amherst Regional HS",
         "Trey Rios": "Maize South",
-        "Virginia Knight": "Flower Mound"
+        "Virginia Knight": "Flower Mound",
+        "Abraham Avila-Martinez": "San Juan Diego Catholic",
+        "Ackelia Smith": "",
+        "Beth Ramos": "Edinburg North",
+        "Brian Herron": "",
+        "Caleb Cavanaugh": "Strake Jesuit",
+        "Caleb Hulbin": "Guyer",
+        "Callie Ward": "Gilmer",
+        "Camille Napier": "Churchill Fulshear",
+        "Chris Riley": "McCallum",
+        "Cole Lindhorst": "Katy Tompkins High",
+        "Daniel Garland": "Frenship",
+        "Dejanea Oakley": "",
+        "Devin Hart": "",
+        "Edwin Gomez": "",
+        "Emelia Chatfield": "St. Thomas Aquinas",
+        "Evelyn Lavielle": "Stratford High School",
+        "Gavin Hecke": "Rock Hill",
+        "Haftu Knight": "Robert E. Lee",
+        "Henry Coughlan": "Crescent Valley",
+        "Jathan Belaire": "Atascocita",
+        "Jeremiah Nubbe": "Rainier",
+        "Joy Sherwood": "Great Hearts Monte Vista",
+        "Kaeli Thompson": "",
+        "Katarzyna Kwiatkowski": "Episcopal",
+        "Kelsie Vicknair": "Boerne Champion",
+        "Kevona Davis": "Edwin Allen",
+        "Kiana Lowery": "Klein Cain",
+        "Kristine Blazevica": "Riga Classical Gymnasium",
+        "Leo Neugebauer": "",
+        "Lucy May Sleeman": "Bruce",
+        "Luke Partridge": "Wahoo / Doane",
+        "Maddie Hatfield": "Greenhill",
+        "Marcellus Moore": "Plainfield North",
+        "Marilyn Nwora": "The Kinkaid School",
+        "Michelle Graham": "Cinco Ranch",
+        "Nolton Shelvin": "East Chambers",
+        "Pablo Lesarri": "The Woodlands",
+        "Patrick Piperi": "The Woodlands",
+        "Quinn Walker": "Oak Ridge",
+        "Sam Bass": "Casady",
+        "Sergio Cuartas": "",
+        "Trinity Tomlinson": "Early",
+        "Yusuf Bizimana": "Victoria Park & Tower Hamlets",
+        "Ziyah Holman": "Georgetown Day School"
       },
       "indexed": 561
     },
