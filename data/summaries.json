@@ -2835,6 +2835,15 @@
     ],
     "summary": "Texas starting quarterback Arch Manning is considering his NFL future before the Longhorns' first-round game against Boise State. His camp held preliminary conversations earlier this season with other programs about a potential transfer for 2027, so the NFL draft is not his only option."
   },
+  "d297d03ff1aecd5b": {
+    "createdAt": "2026-12-21T13:13:19.139Z",
+    "inputHash": "76cbc82ef872d187",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "d2ba3123282e17ab": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "3f1ad6f0d0cad697",
@@ -2853,14 +2862,24 @@
     ],
     "summary": "Texas beat Memphis 88-76 on Wednesday night in men's basketball. Vokietaitis recorded his seventh double-double of the season, with 27 points and 13 rebounds."
   },
-  "d5955069ada2f7d2": {
-    "createdAt": "2026-12-20T04:16:14.669Z",
-    "inputHash": "54c0d18e51b35002",
+  "d56232097ef73fc9": {
+    "createdAt": "2026-12-21T13:13:19.139Z",
+    "inputHash": "1a9c44999b7b2b43",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Saturday Down South"
+      "Burnt Orange Nation"
     ],
-    "summary": "Ryan Wingo caught three touchdown passes as No. 5 seed Texas beat No. 12 seed Boise State 44-18 Saturday and advanced to the College Football Playoff quarterfinals. He finished with seven catches for 105 yards, including a three-yard touchdown from Arch Manning. Wingo joined DeVonta Smith and Justin Jefferson as the only players with three receiving touchdowns in a Playoff game."
+    "summary": "Texas’s offense carried the day against Boise State, giving the Longhorns a confidence boost before a tough matchup with Wake Forest. Derrek Cooper had a career day with 143 rushing yards, including a 49-yard touchdown, while Ryan Wingo set a program record with three receiving touchdowns. Texas rushed for 205 yards and held Boise State to its lowest rushing total since October 2021."
+  },
+  "d5955069ada2f7d2": {
+    "createdAt": "2026-12-21T13:13:19.139Z",
+    "inputHash": "62c06a2674f1846f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South",
+      "Longhorns On SI"
+    ],
+    "summary": "Texas beat Boise State 44-18 in Austin on Saturday to reach the College Football Playoff quarterfinals, with Ryan Wingo catching three touchdowns. Wingo finished with seven catches for 105 yards, including a 3-yard catch from Arch Manning in the fourth quarter. He joined DeVonta Smith and Justin Jefferson as the only players with three receiving touchdowns in a College Football Playoff game."
   },
   "d615ec14baa65dd2": {
     "createdAt": "2026-12-18T17:47:21.824Z",

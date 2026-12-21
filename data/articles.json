@@ -1,5 +1,71 @@
 [
   {
+    "id": "904fe30f96569ad6",
+    "title": "Ryan Wingo Joined Elite College Football Playoff Company vs. Boise State",
+    "url": "https://www.si.com/college/texas/football/ryan-wingo-joined-elite-college-football-playoff-company-vs-boise-state",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-21T13:03:00.000Z",
+    "snippet": "Ryan Wingo's big day has rarely been done.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3720,h_2092,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maac3vg7aj4rtzqcnf.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Ryan Wingo",
+      "Boise State"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "d5955069ada2f7d2"
+  },
+  {
+    "id": "d297d03ff1aecd5b",
+    "title": "Texas state championship intel: Reclassification and flip buzz, leaders emerge, decisions on the way",
+    "url": "https://on3.com/rivals/news/texas-state-championship-intel-reclassification-and-flip-buzz-leaders-emerge-decisions-on-the-way/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T12:47:29.000Z",
+    "snippet": "Recruiting buzz from UIL Texas high school football state championship games",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20123625/uil_afi_480.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "d297d03ff1aecd5b"
+  },
+  {
+    "id": "d56232097ef73fc9",
+    "title": "Inside the Numbers: The Texas offense finally carries the day",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109319/texas-longhorns-boise-state-broncos-statistics",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T12:44:00.000Z",
+    "snippet": "Many thought the Boise State Broncos defense would be a “get right” game for the No. 5 Texas Longhorns, and for most of the game, it was exactly that.",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310745034.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "d56232097ef73fc9"
+  },
+  {
     "id": "53bf702f05139c45",
     "title": "Justin Thomas explains why he ‘treads lightly’ when speaking to Jordan Spieth about the swing",
     "url": "https://sports.yahoo.com/golf/articles/justin-thomas-explains-why-treads-113000210.html",
@@ -21060,64 +21126,5 @@
       "Mississippi State"
     ],
     "clusterId": "25bdedeb758b4738"
-  },
-  {
-    "id": "54ea4358241e5359",
-    "title": "Texas vs Ole Miss recap",
-    "url": "https://www.fox7austin.com/video/fmc-ujxz9jbobc5kg29n",
-    "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-10-26T22:21:41.000Z",
-    "snippet": "It was back to the win column for the UT football team after Saturday's thriller at DKR.",
-    "image": {
-      "url": "https://static-media.fox.com/fmcv3/prod/fts/xtiaj8y8teg2feli/89ehh814euxm2rka.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox7-longhorns-football",
-    "entities": [
-      "Ole Miss"
-    ],
-    "clusterId": "54ea4358241e5359"
-  },
-  {
-    "id": "80ac2b83d87fb1e7",
-    "title": "Jack of All Trades with Braden Riddell",
-    "url": "https://ice42.securenetsystems.net/media/WLATX/ondemand/Jack-of-All-Trades-with-Braden-Riddell.mp3",
-    "source": "The Westlake Nation Podcast",
-    "sourceHomepage": "https://westlakechaps.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-10-26T20:24:41.000Z",
-    "snippet": "Braden Riddell does it all for Westlake Football.",
-    "image": {
-      "url": "https://cdnrf.securenetsystems.net/file_radio/stations_large/WLATX/podcasts/3255432/coverArt.jpg"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "pod-westlake-nation",
-    "clusterId": "80ac2b83d87fb1e7"
-  },
-  {
-    "id": "3088e4dfb02d7cba",
-    "title": "The Horns Ain’t Dead Yet.",
-    "url": "https://redcuptexas.substack.com/p/the-horns-aint-dead-yet",
-    "source": "RedCup Texas",
-    "sourceHomepage": "https://redcuptexas.substack.com/",
-    "kind": "article",
-    "publishedAt": "2026-10-26T15:31:12.000Z",
-    "snippet": "It’s time we embrace the perpetual roller coaster that is Texas Football.",
-    "image": {
-      "url": "https://substackcdn.com/image/fetch/$s_!umKZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9b200be-ead6-4c14-ad55-25d78b2cff09_1920x1080.jpeg",
-      "width": 1456,
-      "height": 819
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "redcup-texas",
-    "clusterId": "3088e4dfb02d7cba"
   }
 ]

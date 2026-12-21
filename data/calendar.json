@@ -20507,12 +20507,12 @@
       "slug": "wbvball",
       "current": 562,
       "pending": [
-        443,
         425
       ],
       "completed": [
         492,
-        454
+        454,
+        443
       ],
       "schools": {
         "Anna Pavelkova": "Gymnázium Postupicka - Prague",
@@ -20536,7 +20536,18 @@
         "Savannah Thomas": "Rancho Christian High school",
         "Vivian Johnson": "Highland Park",
         "Kylie Wickley": "Alamo Heights",
-        "Maddison Parmelly": "Heath"
+        "Maddison Parmelly": "Heath",
+        "Auburn Tomkinson": "Carlsbad",
+        "Averi Carlson": "Lovejoy",
+        "Ayden Ames": "Prosper",
+        "Ella Swindle": "Rock Bridge",
+        "Emma Halter": "Roncalli",
+        "Jenna Wenaas": "Liberty",
+        "Kelly McCloskey": "Edison",
+        "Kenna Miller": "Northwest",
+        "Marianna Singletary": "Porter-Gaud",
+        "Reagan Rutherford": "Ridge Point",
+        "Reilly Heinrich": "Rouse"
       },
       "indexed": 562
     }
