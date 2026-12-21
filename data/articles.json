@@ -1,5 +1,115 @@
 [
   {
+    "id": "9c9cc4803e387b1d",
+    "title": "What Arch Manning Did Against Boise State Should Worry Wake Forest",
+    "url": "https://www.si.com/college/texas/football/what-arch-manning-did-against-boise-state-should-worry-wake-forest",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-21T19:06:27.000Z",
+    "snippet": "Arch Manning did a fantastic job at leading the Longhorns' offense.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5472,h_3078,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01macq7qprcdcdywn0ak.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning",
+      "Boise State",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "9c9cc4803e387b1d"
+  },
+  {
+    "id": "9971095c948e84f8",
+    "title": "The 50 greatest college football players of all time",
+    "url": "https://hookemheadlines.com/the-50-greatest-college-football-players-of-all-time",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:52:40.000Z",
+    "snippet": "From Barry Sanders to Joe Burrow, we rank the legends who defined Saturdays and set the standard for college football greatness.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1919,h_1079,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/229/01m5fgjv6t93txrbqkyf.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "clusterId": "9971095c948e84f8"
+  },
+  {
+    "id": "f45583d8199b6ef4",
+    "title": "Texas Defensive Back Portal Intel: Three names to know for 2027",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-defensive-back-portal-intel-three-names-to-know-for-2027/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:48:24.000Z",
+    "snippet": "Texas is set to lose Jelani McDonald, and has already seen three players enter the portal from the defensive back room.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21090144/2025-09-27T051007Z_706446331_MT1USATODAY27180535_RTRMADP_3_NCAA-FOOTBALL-TEXAS-CHRISTIAN-AT-ARIZONA-STATE-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Jelani McDonald"
+    ],
+    "athletes": [
+      "Jelani McDonald"
+    ],
+    "clusterId": "f45583d8199b6ef4"
+  },
+  {
+    "id": "2e51f98e96c8209f",
+    "title": "'Give Him His Flowers' Texas Football Player of the Week: UT's No. 1 offensive weapon",
+    "url": "https://on3.com/teams/texas-longhorns/news/give-him-his-flowers-texas-football-player-week-offensive-weapon-1-longhorns-ryan-wingo/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:44:53.000Z",
+    "snippet": "This week's flowers go to the man who's been making plays for the Texas offense all year, long which is more than almost everyone else can say.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21124155/wingo-4.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "2e51f98e96c8209f"
+  },
+  {
+    "id": "e8b1dad72cf5f6b7",
+    "title": "Inside Scoop: 2028 Elite Prospects Eager for Texas Football Playoff Run",
+    "url": "https://on3.com/teams/texas-longhorns/news/inside-scoop-2028-elite-prospects-eager-for-texas-football-playoff-run/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:40:37.000Z",
+    "snippet": "With the Texas Longhorns in the middle of a College Football Playoffs, there are a number of 2028 recruiting prospects paying attention to the Texas run.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/08/22014950/CJ-Whaley-and-Chris-Whaley.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "e8b1dad72cf5f6b7"
+  },
+  {
     "id": "7f3dcf1001a5476f",
     "title": "Falcons get bad Drake London, good Bijan Robinson updates after Week 15",
     "url": "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-bad-drake-london-good-bijan-robinson-updates-week-15/640dbd5eb894568942cc99f3",
@@ -19,6 +129,64 @@
     "clusterId": "7f3dcf1001a5476f"
   },
   {
+    "id": "640eaccb277451a6",
+    "title": "Volleyball adds setter Cristin Cline",
+    "url": "https://texaslonghorns.com/news/2026/12/21/volleyball-adds-kansas-transfer-setter-cristin-cline",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:30:00.000Z",
+    "snippet": "Former Oregon and Kansas setter joins the Longhorns for the 2027 season.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/21/Cristin_Cline.png"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "clusterId": "640eaccb277451a6"
+  },
+  {
+    "id": "ef792af2a225a7ab",
+    "title": "Texas WR Joins Justin Jefferson, DeVonta Smith in CFP History",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-wr-joins-justin-jefferson-182017754.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:20:17.000Z",
+    "snippet": "The Texas Longhorns had a lot going for them on offense in their 44-18 victory over Boise State in the first round of the College Football Playoff.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/bad6fc52c742f3c31fe7dd679dc20064.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "ef792af2a225a7ab"
+  },
+  {
+    "id": "1bc4d04264ee01e5",
+    "title": "Falcons RB Bijan Robinson escapes structural damage to his injured knee, is day-to-day",
+    "url": "https://sports.yahoo.com/nfl/breaking-news/article/falcons-rb-bijan-robinson-escapes-structural-damage-to-his-injured-knee-is-day-to-day-183603404.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:19:26.000Z",
+    "snippet": "Per Stefanski, Robinson’s knee is “stiff, swollen, but we’ll see how that treats over the next couple days.\"",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "1bc4d04264ee01e5"
+  },
+  {
     "id": "21229ade324bc019",
     "title": "Falcons RB Bijan Robinson escapes structural damage in his injured knee, is day-to-day",
     "url": "https://sports.yahoo.com/nfl/breaking-news/article/falcons-rb-bijan-robinson-escapes-structural-damage-in-his-injured-knee-is-day-to-day-181944664.html",
@@ -35,7 +203,7 @@
     "athletes": [
       "Bijan Robinson"
     ],
-    "clusterId": "21229ade324bc019"
+    "clusterId": "1bc4d04264ee01e5"
   },
   {
     "id": "6b8b97ae34a59e12",
@@ -20926,173 +21094,5 @@
       "Steve Sarkisian"
     ],
     "clusterId": "ec36c652a526bf02"
-  },
-  {
-    "id": "6044bf7fc15457f1",
-    "title": "Baseball announces 2027 signing class",
-    "url": "https://texaslonghorns.com/news/2026/11/12/baseball-announces-2027-signing-class",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/baseball",
-    "kind": "article",
-    "publishedAt": "2026-11-12T17:00:00.000Z",
-    "snippet": "Longhorns' 18-member class ranked No. 2 by Baseball America.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/2/9/Pregame_BP_bsb_alum_01_31_2026_balanced_ct-011-2.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-baseball",
-    "clusterId": "6044bf7fc15457f1"
-  },
-  {
-    "id": "2345825500983129",
-    "title": "Texas adds to Lane Kiffin's misery: College football Week 11 oddly specific predictions",
-    "url": "https://www.nytimes.com/athletic/7774517/2026/11/12/college-football-week-11-predictions/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-12T11:00:10.000Z",
-    "snippet": "Wake Forest's magical run hits a speed bump in Dallas.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/11173945/2026-11-08T000458Z_883699233_MT1USATODAY30304414_RTRMADP_3_NCAA-FOOTBALL-ALABAMA-AT-LOUISIANA-STATE-1-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "2345825500983129"
-  },
-  {
-    "id": "29785463c41e139a",
-    "title": "Tiger Road Trip Continues",
-    "url": "https://podcasters.spotify.com/pod/show/robbiepricejr/episodes/Tiger-Road-Trip-Continues-e3s8d6o",
-    "source": "The Longhorn Huddle",
-    "sourceHomepage": "https://thelonghornhuddle.substack.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-12T11:00:00.000Z",
-    "snippet": "Ky and Robbie break down Texas' big win over the Missouri Tigers, including the best offensive performance this season led by Arch Manning, and another…",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44325493/44325493-1756440971247-b439ccb15c135.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-huddle",
-    "entities": [
-      "Missouri",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "29785463c41e139a"
-  },
-  {
-    "id": "ef191a1ede57abba",
-    "title": "College football picks ATS Week 11: Texas-LSU, Texas Tech-Oklahoma State, more",
-    "url": "https://www.nytimes.com/athletic/7770663/2026/11/12/college-football-picks-spread-week-11-texas-lsu-texas-tech-oklahoma-state/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-12T10:00:03.000Z",
-    "snippet": "Several top-25 teams are in games with close spreads for Week 11.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/11165026/GettyImages-2303546296-scaled-e1794433863355.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "LSU"
-    ],
-    "clusterId": "ef191a1ede57abba"
-  },
-  {
-    "id": "7d5422bcd135d7d0",
-    "title": "Week 11 Picks & Predictions: USC-Indiana, Texas-LSU, Ohio State-Northwestern, Utah-Arizona & More",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM1210483067.mp3",
-    "source": "The Joel Klatt Show",
-    "sourceHomepage": "https://www.foxsports.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-12T10:00:00.000Z",
-    "snippet": "Fox Sports’ lead College Football analyst Joel Klatt makes his picks for the biggest games of the weekend in college football.",
-    "image": {
-      "url": "https://megaphone-images.spotifycdn.com/podcasts/d2fd6b48-de1d-11f1-bd36-3f6900c70088/image/2159f43ff446e1d18932f6223191a7e3.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-joel-klatt",
-    "entities": [
-      "LSU"
-    ],
-    "clusterId": "7d5422bcd135d7d0"
-  },
-  {
-    "id": "3652b55346567a86",
-    "title": "November 12, 2026 - Texas faces a tough test against LSU",
-    "url": "https://podcasters.spotify.com/pod/show/longhorn-republic/episodes/November-12--2026---Texas-faces-a-tough-test-against-LSU-e3s8d4d",
-    "source": "The Longhorn Republic",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-12T06:00:00.000Z",
-    "snippet": "The Texas Longhorns continue to overcome their early-season struggles and are squarely in the hunt for the College Football Playoff.",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37075304/37075304-1680013550381-1424c5e9e3236.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-republic",
-    "entities": [
-      "LSU"
-    ],
-    "clusterId": "3652b55346567a86"
-  },
-  {
-    "id": "8b687886881d8a46",
-    "title": "Can Texas Survive Tiger Stadium? | Texas at LSU Preview | Arch Manning vs the Blitz in Death Valley",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20109363-can-texas-survive-tiger-stadium-texas-at-lsu-preview-arch-manning-vs-the-blitz-in-death-valley.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-11T23:00:00.000Z",
-    "snippet": "No. 7 Texas heads to Baton Rouge for the first time in 73 years, and the Longhorns get a night game in Tiger Stadium.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "LSU",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "8b687886881d8a46"
-  },
-  {
-    "id": "33eaec9e4b89ab50",
-    "title": "Steve Sarkisian Is Playing the Hits: Texas Offense Turns a Corner at Missouri | Texas vs. Missouri Studio Recap",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20105503-steve-sarkisian-is-playing-the-hits-texas-offense-turns-a-corner-at-missouri-texas-vs-missouri-studio-recap.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-10T23:00:00.000Z",
-    "snippet": "Texas went on the road and beat a good…RANKED Missouri team, and the country barely noticed.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Steve Sarkisian",
-      "Missouri"
-    ],
-    "clusterId": "33eaec9e4b89ab50"
   }
 ]

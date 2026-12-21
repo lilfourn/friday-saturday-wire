@@ -20252,7 +20252,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        419,
         390,
         352,
         344,
@@ -20271,7 +20270,8 @@
       "completed": [
         494,
         466,
-        447
+        447,
+        419
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -20324,7 +20324,18 @@
         "Erica Sullivan": "Palo Verde / Sandpipers of Nevada",
         "Jordan Skilken": "Columbus Academy / Ohio State Diving Club",
         "Kelly Pash": "Carmel / Carmel Swim Club",
-        "Lydia Jacoby": "Seward / Seward Tsunami Swim Club"
+        "Lydia Jacoby": "Seward / Seward Tsunami Swim Club",
+        "Ava Collinge": "Kamiak / West Coast Aquatics",
+        "Bridget Semenuk": "Greenwich / Chelsea Piers Aquatic Club",
+        "Dakota Luther": "Westlake / Longhorn Aquatics",
+        "Ellie McLeod": "Home School / DADS Club Swim Team",
+        "Emily Carpenter": "Carrboro / TAC Titans",
+        "Janie Boyle": "Orange",
+        "Jordan Morgan": "U.S. Performance Academy / Irvine Novaquatics",
+        "Kyla Leibel": "Ecole Secondaire Notre Dame / Red Deer Catalina Swim Club",
+        "Mary Smutny": "Cutler Bay Academy of Advanced / South Florida Aquatic Club",
+        "Morgan Brophy": "Chaparral / Scottsdale Aquatic Club",
+        "Sadie Runeman": "Westwood / Longhorn Aquatics"
       },
       "indexed": 559
     },
