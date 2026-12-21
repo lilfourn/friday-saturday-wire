@@ -19763,7 +19763,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        421,
         401,
         377,
         334,
@@ -19784,7 +19783,8 @@
       "completed": [
         493,
         463,
-        451
+        451,
+        421
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -19821,7 +19821,14 @@
         "Bella Dayton": "Wylie",
         "Estelle Czech": "Downers Grove",
         "Jordyn Whitaker": "Jacksonville",
-        "Ryan Brown": "Independence"
+        "Ryan Brown": "Independence",
+        "Alyssa Popelka": "Westwood",
+        "Baylea Brandon": "Leander",
+        "Camille Corona": "Dripping Springs",
+        "Courtney Day": "Glenda Dawson",
+        "Lou Gilbert": "Staley",
+        "Maddie Pomykalski": "Lincoln Way East",
+        "Mya Holmes": "Texas City"
       },
       "indexed": 557
     },
