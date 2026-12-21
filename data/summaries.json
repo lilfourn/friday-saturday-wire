@@ -813,6 +813,15 @@
     ],
     "summary": "Florida and Vanderbilt now top the updated Polymarket odds for the 2026-27 SEC basketball championship after Week 7. Texas, LSU and Alabama are also in the running, while South Carolina, Mississippi State and Georgia are listed at 1% each."
   },
+  "31947649c2faef44": {
+    "createdAt": "2026-12-21T18:15:22.243Z",
+    "inputHash": "b1069348b4192e28",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Quarterback Trevor Lawrence entered the NFL's concussion protocol and was ruled out against the Houston Texans. Backup Quinn Ewers completed 47.8% of pass attempts for 80 yards and an interception in his Week 15 start. Bijan Robinson exited Week 15's win over the Washington Commanders with a knee injury and was questionable to return, with follow-up imaging reportedly set for Monday."
+  },
   "32ca6ab901bd8fc6": {
     "createdAt": "2026-12-20T11:37:29.077Z",
     "inputHash": "8cb0ffdb6b8ad5f4",
@@ -2604,6 +2613,15 @@
       "Longhorns On SI"
     ],
     "summary": "Texas faces Boise State in the first round of the College Football Playoff on Saturday afternoon, December 19, with the Longhorns heavily favored over their Group of Six opponent."
+  },
+  "b045b773737a06dd": {
+    "createdAt": "2026-12-21T18:15:22.243Z",
+    "inputHash": "583150b03552af77",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
   },
   "b3004bee74431731": {
     "createdAt": "2026-12-18T17:47:21.824Z",

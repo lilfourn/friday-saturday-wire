@@ -1,5 +1,85 @@
 [
   {
+    "id": "6b8b97ae34a59e12",
+    "title": "College Basketball Rankings: AP Poll Top 25 updated after Week 7 non-conference slate",
+    "url": "https://on3.com/news/college-basketball-rankings-ap-poll-top-25-updated-after-week-7-non-conference-slate/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:01:46.000Z",
+    "snippet": "A relatively chalky week of college basketball brings us closer to the end of non-conference play.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21114253/cbb-ap-poll-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "5babd089aa00f10a"
+  },
+  {
+    "id": "31947649c2faef44",
+    "title": "NFL Injury Report, Week 16: Latest news, updates for Bijan Robinson, Bucky Irving, Trevor Lawrence and more players for fantasy football",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-16-latest-news-updates-for-bijan-robinson-bucky-irving-trevor-lawrence-and-more-players-for-fantasy-football-175938161.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T17:59:38.000Z",
+    "snippet": "We break down the Week 16 NFL injury report, providing player updates with fantasy football analysis.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "31947649c2faef44"
+  },
+  {
+    "id": "b045b773737a06dd",
+    "title": "3 Wake Forest players Texas must prepare for in the CFP quarterfinals, other than QB Gio Lopez",
+    "url": "https://hookemheadlines.com/3-wake-forest-players-texas-must-prepare-for-in-cfp-quarterfinals-other-than-qb-gio-lopez",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T17:45:00.000Z",
+    "snippet": "Wake Forest may be without head coach Jake Dickert, but the Texas Longhorns can't overlook these Demon Deacons in the College Football Playoff quarterfinals.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4017,h_2259,x_0,y_89/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01macfd2ee2gspkmjqhe.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "b045b773737a06dd"
+  },
+  {
+    "id": "698e8e0b1584b30a",
+    "title": "College Basketball Rankings: Coaches Poll Top 25 released after Week 7",
+    "url": "https://on3.com/news/college-basketball-rankings-coaches-poll-top-25-released-after-week-7/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T17:36:46.000Z",
+    "snippet": "The college basketball Coaches Poll Top 25 rankings after Week 7 of the regular season have been released following some interesting results across the country.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21073952/CBB-top25-afi-copy.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "5babd089aa00f10a"
+  },
+  {
     "id": "6929d0af545f0954",
     "title": "Texas playoff tickets 2026-27: Shop passes, schedule and bracket for Longhorns' CFP games",
     "url": "https://www.sportingnews.com/us/tickets/texas/news/texas-playoff-tickets-2026-27-shop-schedule-bracket-cfp/db836faf5ef9f64f846c2409",
@@ -627,7 +707,7 @@
   },
   {
     "id": "a1f701a3920d41eb",
-    "title": "Texas EDGE Smith Orogbo to enter the NCAA transfer portal",
+    "title": "Texas EDGE Smith Orogbo to enter NCAA transfer portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109330/smith-orogbo-ncaa-transfer-portal-texas-longhorns",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -21015,91 +21095,5 @@
       "LSU"
     ],
     "clusterId": "907c21d5bbbed7f1"
-  },
-  {
-    "id": "6e315525dd24c537",
-    "title": "Sark previews LSU | Latest on Texas football's health | Horns247 Podcast",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592193/8592193_2026-08-13-214733.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-09T19:22:54.000Z",
-    "snippet": "Horns247's Jason Suchomel, David Eckert and Meaghan English give their instant reaction to Steve Sarkisian's Monday press conference ahead of Texas and LSU's…",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "entities": [
-      "LSU",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "6e315525dd24c537"
-  },
-  {
-    "id": "9edfd4567e865843",
-    "title": "Block out the Noise. The Horns have the Best Wins in the Country.",
-    "url": "https://redcuptexas.substack.com/p/block-out-the-noise-the-horns-have",
-    "source": "RedCup Texas",
-    "sourceHomepage": "https://redcuptexas.substack.com/",
-    "kind": "article",
-    "publishedAt": "2026-11-09T16:45:37.000Z",
-    "snippet": "Arch Manning and Raleek Brown lead Texas to a win over Missouri.",
-    "image": {
-      "url": "https://substackcdn.com/image/fetch/$s_!X6gF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc2c9f88-85e2-44da-b274-a901377f908a_720x405.webp",
-      "width": 720,
-      "height": 405
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "redcup-texas",
-    "entities": [
-      "Arch Manning",
-      "Raleek Brown",
-      "Missouri"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "9edfd4567e865843"
-  },
-  {
-    "id": "298c7328f155aa83",
-    "title": "Baseball unveils 2027 schedule",
-    "url": "https://texaslonghorns.com/news/2026/11/9/baseball-unveils-2027-schedule",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/baseball",
-    "kind": "article",
-    "publishedAt": "2026-11-09T16:00:00.000Z",
-    "snippet": "Longhorns set to play 35 games at UFCU Disch-Falk Field.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/9/sky_sunset_wide_shot__bsb_vs_tarleton_state_ncaa_regional_2026_05_30_SMW_1487_16x9.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-baseball",
-    "clusterId": "298c7328f155aa83"
-  },
-  {
-    "id": "f953b7a7d0e100c2",
-    "title": "4th Quarter Takeover: Texas Pulls Away From Missouri 34-20 | 3rd & Longhorn Live Postgame Reaction",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20089573-4th-quarter-takeover-texas-pulls-away-from-missouri-34-20-3rd-longhorn-live-postgame-reaction.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-07T23:00:00.000Z",
-    "snippet": "Texas goes into Columbia and comes out with a 34-20 win over No. 19 Missouri, keeping its College Football Playoff hopes alive.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Missouri"
-    ],
-    "clusterId": "f953b7a7d0e100c2"
   }
 ]
