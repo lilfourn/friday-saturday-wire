@@ -18860,7 +18860,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        411,
         395,
         364,
         336,
@@ -18925,7 +18924,8 @@
       "completed": [
         490,
         462,
-        437
+        437,
+        411
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19014,7 +19014,23 @@
         "Porter Brown": "Reagan",
         "Sam Ardoin": "Sam Houston",
         "Seth Werchan": "Bowie",
-        "Tanner Witt": "Episcopal"
+        "Tanner Witt": "Episcopal",
+        "Cameron O'Banan": "Dripping Springs",
+        "Chris Stuart": "Calandlyceum",
+        "DJ Burke": "Clark",
+        "Dylan Campbell": "Strake Jesuit",
+        "Eric Kennedy": "Calvary Christian",
+        "Garret Guillemette": "Servite",
+        "Grant Fahrlander": "St. Michael’s",
+        "Kobe Minchey": "Home School",
+        "Lucas Gordon": "Notre Dame",
+        "Mitchell Daly": "Bob Jones",
+        "Pierce George": "Lake Travis",
+        "Preston Hoffart": "Magnolia",
+        "Sam Walbridge": "Saint Mary's Hall",
+        "Tanner Carlson": "Elk Grove",
+        "Travis Sthele": "Reagan",
+        "Zane Morehouse": "Dawson"
       },
       "indexed": 551
     },
