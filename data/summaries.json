@@ -214,13 +214,14 @@
     "summary": "Will Muschamp is urging the Texas defense to prepare for a physical battle against Boise State in Saturday's first round of the College Football Playoff. Muschamp described the Broncos as a physical team with a well-balanced offense led by quarterback Maddux Madsen and Dylan Riley. Boise State ranks No. 7 nationally in SP+ and averages 214 rushing yards and 256 passing yards per game."
   },
   "0f527a836a262f62": {
-    "createdAt": "2026-12-21T08:23:17.403Z",
-    "inputHash": "98d730c8547f957c",
+    "createdAt": "2026-12-21T14:42:56.448Z",
+    "inputHash": "e2e532fb9ecce44d",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "ClutchPoints"
+      "ClutchPoints",
+      "HEAVY"
     ],
-    "summary": "Texas edge Smith Orogbo is entering the transfer portal, coach Steve Sarkisian learned during the Longhorns’ 2026 College Football Playoff run. Orogbo, a 6’4, 230-pound Top 40 recruit and No. 5 edge in the 2025 Rivals300, recorded 1.5 sacks and has three years of eligibility left."
+    "summary": "Texas Longhorns EDGE Smith Orogbo is entering the transfer portal. The 6'4, 230-pound defender was a Top 40 recruit and the No. 5 EDGE in the 2025 Rivals300. He recorded 1.5 sacks with Texas and has three years of eligibility left."
   },
   "10ed659e5d30d47e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1011,6 +1012,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "442e9c0c4fa00b0a": {
+    "createdAt": "2026-12-21T14:42:56.448Z",
+    "inputHash": "2a7f5d064fc1175d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Kentucky returns to the national rankings at No. 24 with a 9-3 record after five consecutive wins, and BYU drops out of the Top 25 entering Week 8. Illinois remains No. 1 at 11-1, and the top five is unchanged. The SEC holds three of the top six spots."
   },
   "4488a6bef7b66b9c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1917,18 +1927,20 @@
     "summary": null
   },
   "805b517b6078993a": {
-    "createdAt": "2026-12-21T05:14:44.941Z",
-    "inputHash": "eafe2c620f41e076",
+    "createdAt": "2026-12-21T14:42:56.448Z",
+    "inputHash": "16e59efc23285038",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
       "CBS Sports",
       "Inside Texas",
       "On3",
+      "Burnt Orange Nation",
       "KVUE",
-      "Saturday Down South"
+      "Saturday Down South",
+      "Orangebloods"
     ],
-    "summary": "Texas is favored to defeat Wake Forest in the Rose Bowl and reach the College Football Playoff semifinals. Oddsmakers expect a narrow win for No. 5 Texas over No. 4 Wake Forest, despite the Demon Deacons' first-round playoff bye."
+    "summary": "Texas and Wake Forest are set to meet in the Rose Bowl for a College Football Playoff quarterfinal. No. 5 Texas opened as a 3.5-point favorite over No. 4 Wake Forest, with a win sending Texas to the semifinals. Interim coach Justin Kramer will lead Wake Forest after Jake Dickert left for Michigan."
   },
   "80bba12cdc52bb50": {
     "createdAt": "2026-12-18T17:47:21.824Z",

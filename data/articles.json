@@ -1,5 +1,48 @@
 [
   {
+    "id": "87966fcfeacd1347",
+    "title": "Texas Longhorns Football Opens 3.5-point Favorite vs. Wake Forest",
+    "url": "https://www.orangebloods.com/2026/12/21/texas-longhorns-football-rose-bowl/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T14:27:53.000Z",
+    "snippet": "Early lines have opened with Texas Longhorns Football as 3.5-point favorites against the Wake Forest Demon Deacons.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/21082331/Gio_Lopez_WF_rolls_out_versus_GT_2026_.png",
+      "width": 1920,
+      "height": 1080
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "805b517b6078993a"
+  },
+  {
+    "id": "442e9c0c4fa00b0a",
+    "title": "College Basketball Top 25: Kentucky's resurgence headlines Week 8 rankings",
+    "url": "https://on3.com/news/college-basketball-top-25-kentuckys-resurgence-headlines-week-8-rankings/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T14:27:32.000Z",
+    "snippet": "Five consecutive wins have Kentucky back in the national conversation.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21082710/IMG_6028.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "442e9c0c4fa00b0a"
+  },
+  {
     "id": "6fe798c843860d10",
     "title": "NFL news, live updates: Jaguars, Panthers clinch their divisions; Drake London, Carnell Tate, Bijan Robinson exit with injuries in Week 15",
     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html",
@@ -1457,7 +1500,7 @@
       "Wake Forest",
       "Boise State"
     ],
-    "clusterId": "50f27936732a3b6e"
+    "clusterId": "805b517b6078993a"
   },
   {
     "id": "91ddeb808572a83a",
@@ -1479,7 +1522,7 @@
       "Wake Forest",
       "Boise State"
     ],
-    "clusterId": "50f27936732a3b6e"
+    "clusterId": "805b517b6078993a"
   },
   {
     "id": "c251a8e0e7e28f8c",
@@ -11262,9 +11305,9 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "athletes": [
+      "Cari Spears",
       "Nya Bunton",
       "Ramsey Gary",
-      "Cari Spears",
       "Torrey Stafford"
     ],
     "clusterId": "49f995c915c12e7f"
@@ -21081,46 +21124,5 @@
     ],
     "feedId": "texaslonghorns-baseball",
     "clusterId": "4b447c655e68e3b5"
-  },
-  {
-    "id": "7d81f7a71a6801c7",
-    "title": "Chaps Steamroll Crosstown Rival Lake Travis With All Three Phases of Football",
-    "url": "https://westlakefeatherduster.com/2026/10/28/chaps-steamroll-crosstown-rival-lake-travis-with-all-three-phases-of-football/",
-    "source": "The Featherduster",
-    "sourceHomepage": "https://westlakefeatherduster.com/",
-    "kind": "article",
-    "publishedAt": "2026-10-28T23:22:35.000Z",
-    "snippet": "LAKE TRAVIS – The Cavaliers swung early on a 55-yard passing touchdown that got the Chaps behind the count early.",
-    "image": {
-      "url": "https://westlakefeatherduster.com/wp-content/uploads/2026/10/63A0879.jpeg",
-      "width": 2001,
-      "height": 1600
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "featherduster-sports",
-    "clusterId": "7d81f7a71a6801c7"
-  },
-  {
-    "id": "01473d1625dbfa3f",
-    "title": "College Football Playoff odds: Georgia is national title favorite, Texas projected to make 12-team field",
-    "url": "https://www.nytimes.com/athletic/7727202/2026/10/27/college-football-playoff-odds-georgia-texas-alabama/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-27T09:00:00.000Z",
-    "snippet": "A number of upsets shook up the College Football Playoff race, but there are 12 teams at even money or better to make the field.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/26170614/GettyImages-2301862761-scaled-e1793048804593.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "01473d1625dbfa3f"
   }
 ]

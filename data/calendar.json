@@ -19460,7 +19460,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        324,
         277,
         261,
         216,
@@ -19480,7 +19479,8 @@
         470,
         414,
         370,
-        339
+        339,
+        324
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19542,7 +19542,11 @@
         "Matt Coleman III": "Oak Hill Academy",
         "Royce Hamm Jr.": "Aldine Davis HS",
         "Gerald Liddell": "Steele HS",
-        "Will Baker": "Westlake HS"
+        "Will Baker": "Westlake HS",
+        "Dylan Osetkowski": "JSerra Catholic HS",
+        "Elijah Mitrou-Long": "John Carroll [Md.] HS",
+        "Jaxson Hayes": "Cincinnati Moeller HS",
+        "Kerwin Roach II": "North Shore HS"
       },
       "indexed": 552
     },
