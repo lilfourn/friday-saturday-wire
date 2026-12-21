@@ -1,5 +1,107 @@
 [
   {
+    "id": "e5ebd80b6dcfb2bf",
+    "title": "Reacting to the Texas Longhorns' CFP Victory Over Boise State",
+    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL4796498749.mp3",
+    "source": "The Stampede",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "podcast",
+    "publishedAt": "2026-12-21T22:34:00.000Z",
+    "snippet": "The Texas Longhorns are headed to the Rose Bowl!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-the-stampede",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "076148992e415e99"
+  },
+  {
+    "id": "9e9026c2a4a78710",
+    "title": "Meet the Record-Breaking Wake Forest Receiver Texas Will Face in the Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/meet-the-record-breaking-wake-forest-receiver-texas-will-face-in-the-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:30:00.000Z",
+    "snippet": "The Texas Longhorns' game plan will have to revolve around stopping the Wake Forest Demon Deacons' elite wide receiver.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6406,h_3603,x_0,y_190/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01macwp7966t289n6ax5.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "805b517b6078993a"
+  },
+  {
+    "id": "b431f6246472d560",
+    "title": "Why Nike is terminating partnership with Kevin Durant despite 'lifetime' deal",
+    "url": "https://www.sportingnews.com/us/nba/houston-rockets/news/nike-terminating-partnership-kevin-durant/a6e5f0ed10cbd732d6f95b3d",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:24:00.000Z",
+    "snippet": "Nike made the announcement Monday despite Durant having a lifetime deal with the organization.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-10/Kevin%20Durant%20%282%29.jpg?itok=lhN5A3gE"
+    },
+    "topics": [],
+    "feedId": "sporting-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47b5e554ea61d181"
+  },
+  {
+    "id": "d41616cb8b688107",
+    "title": "Texas star Colin Simmons doesn’t want to hear any NFL Draft talk with Rose Bowl looming",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-star-colin-simmons-doesn-222255706.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:22:55.000Z",
+    "snippet": "Texas is moving on in the College Football Playoff.",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/72c872239af8c58a5164d2eaf60478d1.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
+      "Colin Simmons"
+    ],
+    "clusterId": "d41616cb8b688107"
+  },
+  {
+    "id": "f83ecca3387b742e",
+    "title": "College Football Playoff: ESPN sets broadcasters for CFP quarterfinals",
+    "url": "https://on3.com/news/college-football-playoff-espn-announces-broadcasters-cfp-quarterfinals/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:19:49.000Z",
+    "snippet": "With the first round in the books, it’s on to the College Football Playoff quarterfinals.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/06113828/CFP-TV-Schedule-copy.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "f83ecca3387b742e"
+  },
+  {
     "id": "9e3515285bcdb609",
     "title": "Steve Sarkisian is tired of hearing about where Texas QB Arch Manning will transfer",
     "url": "https://hookemheadlines.com/steve-sarkisian-tired-hearing-about-where-texas-qb-arch-manning-will-transfer",
@@ -67,6 +169,25 @@
     "id": "2590b673f84c0327",
     "title": "Kevin Durant's Lifetime Nike Contract Terminated 'Effective Immediately' Amid Rockets Season",
     "url": "https://bleacherreport.com/articles/25548034-kevin-durants-lifetime-nike-contract-terminated-effective-immediately-amid-rockets-season",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-21T21:53:39.000Z",
+    "snippet": "Nike made a surprising decision regarding its long-term partnership with Houston Rockets star Kevin Durant on Monday.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2305143009_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "2590b673f84c0327"
+  },
+  {
+    "id": "3b842246b946689f",
+    "title": "Kevin Durant's Lifetime Nike Contract Terminated 'Effective Immediately,' NBA Rumors Reveal Details",
+    "url": "https://bleacherreport.com/articles/25548034-kevin-durants-lifetime-nike-contract-terminated-effective-immediately-nba-rumors-reveal-details",
     "source": "Bleacher Report",
     "sourceHomepage": "https://bleacherreport.com/college-football",
     "kind": "article",
@@ -785,7 +906,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "a25980bf03cad59b",
@@ -989,7 +1110,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "afff330e182b5b8a",
@@ -1577,7 +1698,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "99e8361ec7fd780f",
@@ -2385,7 +2506,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "c13cd22415d9fe8d"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "50f27936732a3b6e",
@@ -3037,7 +3158,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "9a8b32e350e640d5",
@@ -3300,7 +3421,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "13ee50bfe7974dad",
@@ -3563,7 +3684,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "d5955069ada2f7d2",
@@ -3728,7 +3849,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "c08cb0a4115f900d",
@@ -3771,7 +3892,7 @@
       "Boise State",
       "Steve Sarkisian"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "550afead621bcaf2",
@@ -3815,7 +3936,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "c4cfc532d189418c",
@@ -3857,7 +3978,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "33595399ee4ca2e4"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "3999faecadcbf4d7",
@@ -3895,7 +4016,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "eb5862531439b4a5",
@@ -3941,7 +4062,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "710de55ace487c07"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "dcd122343ec1e801",
@@ -3987,7 +4108,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "a2e1151e55ef54f6",
@@ -4062,7 +4183,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "c13cd22415d9fe8d"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "86619008f3eb51bb",
@@ -4102,7 +4223,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "d5a506d43d80f9b3",
@@ -8659,7 +8780,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "b3004bee74431731",
@@ -8802,7 +8923,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "47e8cfb6c2e74f90",
@@ -8865,7 +8986,7 @@
       "Boise State",
       "Steve Sarkisian"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "f2af67fc3366829f"
   },
   {
     "id": "ee4193d2326a074b",
@@ -9051,7 +9172,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "66939b640a164ec6",
@@ -9204,7 +9325,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "10ed659e5d30d47e",
@@ -9243,7 +9364,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "fdfb4d4b2ff5e189",
@@ -9535,7 +9656,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "b4f4a34d53e2ec6b",
@@ -9728,7 +9849,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "2ed3221f6ab6bdaf",
@@ -9770,7 +9891,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "e24ae1fc161bf967",
@@ -9899,7 +10020,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "a07e1a7cbd6f635d",
@@ -9964,7 +10085,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "e1881ed36a98270d",
@@ -10718,7 +10839,7 @@
       "Wardell Mack",
       "Mack Brown"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "bc3ab08a7e70b1ba",
@@ -10760,7 +10881,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "a6bbc8de947da187",
@@ -11406,7 +11527,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "8ee5a54befac64af",
@@ -11578,7 +11699,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "cc2bb20c8ae01acd",
@@ -11701,6 +11822,26 @@
       "Will Muschamp"
     ],
     "clusterId": "41c52fa4eaef5075"
+  },
+  {
+    "id": "184338fdce1e3498",
+    "title": "Breaking Down Texas vs Boise State & the CFP Field With Geoff Collins",
+    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL2462407921.mp3",
+    "source": "The Stampede",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "podcast",
+    "publishedAt": "2026-12-15T22:33:00.000Z",
+    "snippet": "Geoff Collins joins Mack Brown and Bob Ballou to preview Texas vs Boise State, break down the rest of the College Football Playoff field and discuss his…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-the-stampede",
+    "entities": [
+      "Boise State",
+      "Wardell Mack",
+      "Mack Brown"
+    ],
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "152c8ec37786b3ec",
@@ -17390,6 +17531,25 @@
     "clusterId": "a901d5866408bdd1"
   },
   {
+    "id": "d6c7ed4cb4e60ee3",
+    "title": "Reacting to the CFP Bracket, the SEC Championship Game & Texas’ Path to a National Title",
+    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL3411394071.mp3",
+    "source": "The Stampede",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "podcast",
+    "publishedAt": "2026-12-06T22:21:00.000Z",
+    "snippet": "Mack Brown and Bob Ballou go LIVE to react to the College Football Playoff bracket, the Texas Longhorns' path to the national championship and Saturday's 34-17…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-the-stampede",
+    "entities": [
+      "Wardell Mack",
+      "Mack Brown"
+    ],
+    "clusterId": "25ef6e7b017c86e0"
+  },
+  {
     "id": "2dd271e0d706e67d",
     "title": "No. 5 Texas Opens as Heavy Favorite vs. No. 12 Boise State in CFP First Round",
     "url": "https://www.si.com/college/texas/football/no-5-texas-opens-as-heavy-favorite-vs-no-12-boise-state-in-cfp-first-round",
@@ -18906,6 +19066,9 @@
       "texas-football"
     ],
     "feedId": "pod-locked-on-longhorns",
+    "athletes": [
+      "Tristan Nickelson"
+    ],
     "clusterId": "c21ba95cf7d5cafa"
   },
   {
@@ -19504,7 +19667,7 @@
     "athletes": [
       "Vince Young"
     ],
-    "clusterId": "2db78f0f6586ee45"
+    "clusterId": "1d9a521e29f1b476"
   },
   {
     "id": "3bcb7fa5984504ef",
@@ -19632,6 +19795,30 @@
       "Georgia"
     ],
     "clusterId": "b8493e8d84f8826c"
+  },
+  {
+    "id": "1d9a521e29f1b476",
+    "title": "Jim Donnan Previews Texas vs Georgia in the SEC Championship Game",
+    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL7721119076.mp3",
+    "source": "The Stampede",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "podcast",
+    "publishedAt": "2026-12-01T22:14:00.000Z",
+    "snippet": "Former Georgia head coach Jim Donnan joins Mack Brown, Vince Young and Bob Ballou to preview Texas vs Georgia in Saturday's SEC Championship Game.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-the-stampede",
+    "entities": [
+      "Georgia",
+      "Wardell Mack",
+      "Mack Brown",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Vince Young"
+    ],
+    "clusterId": "1d9a521e29f1b476"
   },
   {
     "id": "41ef9c94b685d017",
@@ -20263,6 +20450,26 @@
     "clusterId": "16bf981eaf3fcdd8"
   },
   {
+    "id": "cf8b9be2729b9d55",
+    "title": "Texas vs Texas A&M Preview + Former Aggies Coach R.C. Slocum on the Rivalry & His Life in Football",
+    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL5432471861.mp3",
+    "source": "The Stampede",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "podcast",
+    "publishedAt": "2026-11-24T21:37:00.000Z",
+    "snippet": "Former Texas A&M head coach R.C. Slocum joins Mack Brown and Bob Ballou to discuss the rivalry between the Longhorns and the Aggies, break down this season's…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-the-stampede",
+    "entities": [
+      "Texas A&M",
+      "Wardell Mack",
+      "Mack Brown"
+    ],
+    "clusterId": "cf8b9be2729b9d55"
+  },
+  {
     "id": "959e828b286c2978",
     "title": "Scottie Scheffler, Cameron Young and Wyndham Clark headline PGA Tour Player of the Year award nominees",
     "url": "https://www.cbssports.com/golf/news/pga-tour-player-of-the-year-award-2026-nominees-scottie-scheffler-cameron-young-wyndham-clark/",
@@ -20721,6 +20928,30 @@
     "clusterId": "e6937cdc51514270"
   },
   {
+    "id": "6b6708e6b2b92968",
+    "title": "Athletes First Tailgate: Leonard Fournette, 2005 Texas vs 2019 LSU & Toughest Places To Play",
+    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL7474007846.mp3",
+    "source": "The Stampede",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "podcast",
+    "publishedAt": "2026-11-18T23:00:00.000Z",
+    "snippet": "Mack Brown, Vince Young and legendary LSU running back Leonard Fournette join Bob Ballou from the Athletes First Tailgate in Baton Rouge!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-the-stampede",
+    "entities": [
+      "LSU",
+      "Wardell Mack",
+      "Mack Brown",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Vince Young"
+    ],
+    "clusterId": "6b6708e6b2b92968"
+  },
+  {
     "id": "a01567bb434cfb4b",
     "title": "Texas vs. Arkansas: Can the Hogs Spoil Senior Day? Can Muschamp’s Defense Continue it's Dominance?",
     "url": "https://www.buzzsprout.com/2270061/episodes/20147659-texas-vs-arkansas-can-the-hogs-spoil-senior-day-can-muschamp-s-defense-continue-it-s-dominance.mp3",
@@ -20858,256 +21089,5 @@
       "LSU"
     ],
     "clusterId": "570fc82ad2803615"
-  },
-  {
-    "id": "04f4a96b3a589475",
-    "title": "DHS secretary Markwayne Mullin defends flying to LSU-Texas game amid ground stop fallout",
-    "url": "https://www.nytimes.com/athletic/7791088/2026/11/17/lsu-texas-markwayne-mullin-faa-ground-stop/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-18T04:21:54.000Z",
-    "snippet": "Mullin said he never would have flown to Saturday's college football game if doing so would have disrupted broader air travel.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/17225447/GettyImages-2305013107-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "clusterId": "04f4a96b3a589475"
-  },
-  {
-    "id": "16b241f6a163fd7a",
-    "title": "College Football Playoff rankings: Indiana, Texas move up a spot as Alabama stays at No. 3",
-    "url": "https://www.nytimes.com/athletic/7788274/2026/11/17/college-football-playoff-rankings-predictions-november-17/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-18T02:45:13.000Z",
-    "snippet": "Georgia, Utah, Alabama, UCLA and Texas are atop the latest College Football Playoff rankings.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/17220010/GettyImages-2305150127-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "16b241f6a163fd7a"
-  },
-  {
-    "id": "292c4f4f38547474",
-    "title": "How Sark Beat LSU in Death Valley | Arch Manning’s Game-Winner Broken Down | Texas vs. LSU Recap",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20141923-how-sark-beat-lsu-in-death-valley-arch-manning-s-game-winner-broken-down-texas-vs-lsu-recap.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-17T23:00:00.000Z",
-    "snippet": "Texas 22, LSU 21.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "LSU",
-      "Arch Manning",
-      "Steve Sarkisian"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "292c4f4f38547474"
-  },
-  {
-    "id": "92d1d19d20f2bf55",
-    "title": "November 17, 2026 - Texas pulls off last-second win over LSU",
-    "url": "https://podcasters.spotify.com/pod/show/longhorn-republic/episodes/November-17--2026---Texas-pulls-off-last-second-win-over-LSU-e3shh42",
-    "source": "The Longhorn Republic",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-17T06:00:00.000Z",
-    "snippet": "It was an ugly game, but Texas came out victorious over the LSU Tigers, almost guaranteeing themselves a berth into the College Football Playoff.",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37075304/37075304-1680013550381-1424c5e9e3236.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-republic",
-    "entities": [
-      "LSU"
-    ],
-    "clusterId": "92d1d19d20f2bf55"
-  },
-  {
-    "id": "88bb637d611ab2d4",
-    "title": "Steve Sarkisian Reviews Win over LSU, Looks Ahead to Arkansas",
-    "url": "https://www.spreaker.com/episode/steve-sarkisian-reviews-win-over-lsu-looks-ahead-to-arkansas--76410550",
-    "source": "Longhorns Sports Zone",
-    "sourceHomepage": "https://www.iheart.com/podcast/124919598/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-16T23:25:40.000Z",
-    "snippet": "Listen to Steve Sarkisian's weekly press conference Mondays on AM 1300 The Zone, with coverage beginning at 11am!",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6569a886c484a00037b3b8b505917367.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorns-sports-zone",
-    "entities": [
-      "Steve Sarkisian",
-      "LSU",
-      "Arkansas"
-    ],
-    "clusterId": "88bb637d611ab2d4"
-  },
-  {
-    "id": "3696e2ecc47224de",
-    "title": "Cam Coleman + Injury Updates | Instant Reaction to Steve Sarkisian's Monday presser | Horns247",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592196/8592196_2026-08-13-215036.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-16T22:38:34.000Z",
-    "snippet": "Horns247's David Eckert and Eric Henry give their live reaction to Steve Sarkisian's Monday press conference from DKR.",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "entities": [
-      "Cam Coleman",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "3696e2ecc47224de"
-  },
-  {
-    "id": "90b5785dc026c077",
-    "title": "Utah’s Late-Night Classic, Arch Manning Finishes LSU, Cignetti Takes Down Lincoln Riley & Top 10",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM7542439809.mp3",
-    "source": "The Joel Klatt Show",
-    "sourceHomepage": "https://www.foxsports.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-16T10:00:00.000Z",
-    "snippet": "Fox Sports’ lead College Football analyst Joel Klatt reacts to another great weekend in sport, highlighted by the one of the games of the season that he called…",
-    "image": {
-      "url": "https://megaphone-images.spotifycdn.com/podcasts/d3084474-e191-11f1-8349-cf20d913c137/image/388e48b682c851f6d480a41fcd9b7a6d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-joel-klatt",
-    "entities": [
-      "Arch Manning",
-      "LSU"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "90b5785dc026c077"
-  },
-  {
-    "id": "8f68f6099da4a458",
-    "title": "Arch Manning leads No. 8 Texas to a late score and a dramatic 22-21 win over No. 24 LSU",
-    "url": "https://www.kvue.com/article/syndication/associatedpress/arch-manning-leads-no-8-texas-to-a-late-score-and-a-dramatic-22-21-win-over-no-24-lsu/616-9e074358-5928-463b-8d7e-071b028eef6d",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-11-16T00:04:42.000Z",
-    "snippet": "Arch Manning — like his grandfather and uncle before him — has a Death Valley comeback to his name.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/AssociatedPress/images/c8d1add4-4a00-4798-876e-2429f3911a08/20261115T061511/c8d1add4-4a00-4798-876e-2429f3911a08_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-longhorns",
-    "entities": [
-      "Arch Manning",
-      "LSU"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "8f68f6099da4a458"
-  },
-  {
-    "id": "32a09602a0dd79ec",
-    "title": "How Arch Manning conquered LSU, Death Valley with a near-perfect 2-minute drive",
-    "url": "https://www.nytimes.com/athletic/7783235/2026/11/15/arch-manning-texas-steve-sarkisian-lsu/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-15T12:04:55.000Z",
-    "snippet": "For most of the first 58 minutes Saturday night against LSU, No. 6 Texas looked very much like the talented team that nobody wants to trust.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/15065325/2026-11-15T021136Z_546539817_MT1USATODAY30356752_RTRMADP_3_NCAA-FOOTBALL-TEXAS-AT-LOUISIANA-STATE-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning",
-      "LSU"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "32a09602a0dd79ec"
-  },
-  {
-    "id": "b4cb1b17aeeb2f2b",
-    "title": "NFL Draft 2027 takeaways: Jeremiah Smith carries Ohio State; Jelani McDonald's stock rises",
-    "url": "https://www.nytimes.com/athletic/7782510/2026/11/15/nfl-draft-2027-arch-manning-lsu-texas/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-15T10:00:25.000Z",
-    "snippet": "Smith played like he had no intentions of taking his foot off the gas, while the safeties put on a show in Texas' dramatic win at LSU.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/14234244/GettyImages-2304629532-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Ohio State",
-      "Jelani McDonald",
-      "LSU"
-    ],
-    "athletes": [
-      "Jelani McDonald"
-    ],
-    "clusterId": "b4cb1b17aeeb2f2b"
-  },
-  {
-    "id": "88dce252b76a6f48",
-    "title": "3 SECONDS LEFT. Arch Manning’s Game-Winning Drive Stuns LSU | Texas 22, LSU 21 - Live Reaction Show",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20126530-3-seconds-left-arch-manning-s-game-winning-drive-stuns-lsu-texas-22-lsu-21-live-reaction-show.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-15T06:00:00.000Z",
-    "snippet": "Texas went into Tiger Stadium on a Saturday night and came out with a 22-21 win over LSU.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Arch Manning",
-      "LSU"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "88dce252b76a6f48"
   }
 ]

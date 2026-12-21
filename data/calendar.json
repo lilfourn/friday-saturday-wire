@@ -19360,7 +19360,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        277,
         261,
         216,
         198,
@@ -19380,7 +19379,8 @@
         414,
         370,
         339,
-        324
+        324,
+        277
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19446,7 +19446,14 @@
         "Dylan Osetkowski": "JSerra Catholic HS",
         "Elijah Mitrou-Long": "John Carroll [Md.] HS",
         "Jaxson Hayes": "Cincinnati Moeller HS",
-        "Kerwin Roach II": "North Shore HS"
+        "Kerwin Roach II": "North Shore HS",
+        "Eric Davis Jr.": "Saginaw Arthur Hill HS",
+        "Isaiah Hobbs": "Lake Worth Christian HS",
+        "Jacob Young": "Yates HS",
+        "James Banks III": "La Lumiere School [Ind.]",
+        "Joe Schwartz": "Vanguard College Prep",
+        "Mohamed Bamba": "Westtown School [Pa.]",
+        "Ryan McClurg": "Seven Lakes HS"
       },
       "indexed": 552
     },

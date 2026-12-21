@@ -130,13 +130,19 @@
     "summary": "Texas will host Boise State in a first-round College Football Playoff game on Saturday afternoon. The Longhorns will welcome a 12-seed to Austin for the second time in three years and have a path through the first two rounds."
   },
   "076148992e415e99": {
-    "createdAt": "2026-12-20T07:17:08.285Z",
-    "inputHash": "c63c83957845b6fa",
+    "createdAt": "2026-12-21T22:38:27.706Z",
+    "inputHash": "3c89088dd6f9f4f9",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "Saturday Down South",
+      "Locked On Longhorns",
+      "FOX 7 Austin",
+      "Yardbarker",
+      "ClutchPoints",
+      "On Texas Football"
     ],
-    "summary": "Texas beat Boise State by 26 points in the College Football Playoff's first round, though its performance was not perfect."
+    "summary": "Texas beat Boise State 44-18 in the first round of the 2026 College Football Playoff on Saturday, December 19. The No. 5 Longhorns won by 26 points and advanced to Pasadena. Derrek Cooper and Ryan Wingo delivered breakout performances."
   },
   "07b10d6c8905b437": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1571,19 +1577,19 @@
     "summary": null
   },
   "6198ce50ddc8d333": {
-    "createdAt": "2026-12-19T15:36:24.992Z",
-    "inputHash": "e182f9f4ab445f4e",
+    "createdAt": "2026-12-21T22:38:27.706Z",
+    "inputHash": "357d2962282d743f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
+      "The Stampede",
       "CBS Austin",
       "Inside Texas Football",
       "Inside Texas",
       "Orangebloods",
-      "Longhorns On SI",
-      "Our Austin"
+      "Longhorns On SI"
     ],
-    "summary": "Texas coach Steve Sarkisian said Monday that the Longhorns' December break began with a few days off for players ahead of Boise State."
+    "summary": "Steve Sarkisian said Monday that Texas' December break first gave players a few days off before the Boise State matchup."
   },
   "61b5d873e8d34937": {
     "createdAt": "2026-12-18T20:37:10.304Z",
@@ -3091,6 +3097,15 @@
     ],
     "summary": "Texas beat Memphis 88-76 on Wednesday night in men's basketball. Vokietaitis recorded his seventh double-double of the season, with 27 points and 13 rebounds."
   },
+  "d41616cb8b688107": {
+    "createdAt": "2026-12-21T22:38:27.706Z",
+    "inputHash": "5683299a09bdc170",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "Colin Simmons says his focus is Texas's Rose Bowl game with Wake Forest on January 1, not NFL Draft talk. Texas advanced with a 44-18 first-round win over Boise State, and Simmons finished the season with 35 tackles, 10.5 sacks and two forced fumbles."
+  },
   "d56232097ef73fc9": {
     "createdAt": "2026-12-21T13:13:19.139Z",
     "inputHash": "1a9c44999b7b2b43",
@@ -3581,6 +3596,15 @@
     ],
     "summary": "Texas head coach Steve Sarkisian said his staff spent last week evaluating the offense ahead of Saturday’s College Football Playoff opener against Boise State. The Longhorns are 10-3 and averaging 29.2 points and just 122.3 rushing yards per game. The winner will play fourth-seeded Wake Forest in the Rose Bowl on Jan. 1."
   },
+  "f2af67fc3366829f": {
+    "createdAt": "2026-12-21T22:38:27.706Z",
+    "inputHash": "a620f369861df883",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Boise State’s success on fourth down has helped the Broncos dominate time of possession this season. That could influence Steve Sarkisian’s approach to Saturday’s College Football Playoff matchup."
+  },
   "f2dc3013e7e38fb9": {
     "createdAt": "2026-12-19T09:11:00.388Z",
     "inputHash": "e068453fefb88071",
@@ -3653,6 +3677,15 @@
       "Sporting News"
     ],
     "summary": "Texas easily advanced to the College Football Playoff quarterfinals with a 44-18 win over Boise State on Saturday. The Longhorns will face No. 4 Wake Forest in the Rose Bowl in Pasadena on Jan. 1 at 8 p.m. ET."
+  },
+  "f83ecca3387b742e": {
+    "createdAt": "2026-12-21T22:38:27.706Z",
+    "inputHash": "dbe0dfbcb67a83d2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "ESPN has set the broadcast teams for the four College Football Playoff quarterfinals. The schedule opens with No. 7 Miami vs. No. 2 Utah on Wednesday, Dec. 30, at 7:30 p.m. ET, followed by three games on New Year’s Day. TNT will air two games, while ABC and ESPN will carry the Peach Bowl."
   },
   "fa5f427a79e973d1": {
     "createdAt": "2026-12-18T17:47:21.824Z",
