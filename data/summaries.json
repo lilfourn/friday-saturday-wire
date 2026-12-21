@@ -148,6 +148,17 @@
     ],
     "summary": "Texas hosts Memphis in men's basketball Wednesday at 8 p.m. CT on ESPN2 at Moody Center."
   },
+  "07dc579e894f53fc": {
+    "createdAt": "2026-12-21T20:14:41.868Z",
+    "inputHash": "adab5e32216ecfec",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker",
+      "The Athletic",
+      "Inside Texas Football"
+    ],
+    "summary": null
+  },
   "088ede0c769b33e6": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4ccbdcebe9ab44f8",
@@ -1669,6 +1680,15 @@
     ],
     "summary": "Texas has won all 12 of its games for the first time since the 2009-10 season, in a football and basketball school. Second-year head coach Sean Miller has assembled one of the deepest rosters in college basketball."
   },
+  "649aa0d8a7fcc736": {
+    "createdAt": "2026-12-21T20:14:41.868Z",
+    "inputHash": "8fa64add4cdc7fee",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Wake Forest will face Texas in the Rose Bowl on Jan. 1 without head coach Jake Dickert, who was introduced as Michigan’s head coach last Thursday. In a fan survey, 86% of voters said Wake Forest should have allowed him to coach in the College Football Playoff. The Deacs are No. 4 seeds and 3.5-point underdogs."
+  },
   "66939b640a164ec6": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4ea1cd7192d019b7",
@@ -1980,6 +2000,16 @@
       "Bleacher Report"
     ],
     "summary": "NFL Network draft analyst Daniel Jeremiah suggested Notre Dame as a potential landing spot for Arch Manning if the quarterback waits another year to declare for the NFL draft."
+  },
+  "7cbf0eb282dc0431": {
+    "createdAt": "2026-12-21T20:14:41.868Z",
+    "inputHash": "9de348fd069640c9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "On3"
+    ],
+    "summary": "Texas coach Steve Sarkisian pushed back on speculation about Arch Manning’s future before the Longhorns’ CFP quarterfinal against Wake Forest. He said Manning’s future should not overshadow the team’s national championship run. Manning has not said whether he will return, enter the NFL Draft or join the transfer portal before the Jan. 1 Rose Bowl game."
   },
   "7d42dad0b96c82ee": {
     "createdAt": "2026-12-20T23:13:13.447Z",
@@ -3622,8 +3652,8 @@
     "summary": "Arch Manning has not taken a 2026 playoff snap for Texas, but people are already arguing over where he will be drafted. ESPN's Jordan Rodgers gave his bluntest answer yet, and it is not the answer Texas fans want to hear."
   },
   "fec0166de1b26580": {
-    "createdAt": "2026-12-20T14:38:19.117Z",
-    "inputHash": "269d1ff7069a8b91",
+    "createdAt": "2026-12-21T20:14:41.868Z",
+    "inputHash": "519e0240881c905f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker",
@@ -3631,7 +3661,7 @@
       "Saturday Down South",
       "HEAVY"
     ],
-    "summary": "Texas enters the College Football Playoff as the No. 5 seed after a 10-3 season. The Longhorns reached the SEC Championship Game before losing to Georgia. Texas' championship hopes rest partly on quarterback Arch Manning, whom Desmond Howard says can quiet his doubters with a dominant College Football Playoff run."
+    "summary": "Texas enters the College Football Playoff as the No. 5 seed after finishing 10-3 and losing the SEC Championship Game to Georgia. Quarterback Arch Manning's health and future are questions, and an analyst sees him as a wildcard for Texas' CFP chances."
   },
   "fecc661facc915fe": {
     "createdAt": "2026-12-18T17:47:21.824Z",

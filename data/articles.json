@@ -1,5 +1,80 @@
 [
   {
+    "id": "128f8192b494c253",
+    "title": "Steve Sarkisian addresses Arch Manning transfer rumors: 'Part of it makes me laugh, the other part of it pisses me off'",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-addresses-arch-manning-195131716.html",
+    "source": "On3",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T19:51:31.000Z",
+    "snippet": "In the midst of his second season as Texas‘ starting quarterback, Arch Manning has seen his fair share of speculation regarding his future.",
+    "image": {
+      "url": "https://media.zenfs.com/en/on3_football_473/d6bd8376dadd346018e6a130467e5765.png_up.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "128f8192b494c253"
+  },
+  {
+    "id": "7cbf0eb282dc0431",
+    "title": "Steve Sarkisian addresses Arch Manning transfer rumors: 'Part of it makes me laugh, the other part of it pisses me off'",
+    "url": "https://on3.com/news/steve-sarkisian-addresses-arch-manning-transfer-portal-rumors-texas/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T19:51:31.000Z",
+    "snippet": "In the midst of his second season as Texas‘ starting quarterback, Arch Manning has seen his fair share of speculation regarding his future.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21133534/On3-afi-hookly-1.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "128f8192b494c253"
+  },
+  {
+    "id": "649aa0d8a7fcc736",
+    "title": "Fans believe Wake Forest should have let Jake Dickert coach in Rose Bowl vs Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/fans-believe-wake-forest-let-192738512.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T19:27:38.000Z",
+    "snippet": "Survey results indicate the majority of fans believe Wake Forest should have allowed Jake Dickert to coach in the College Football Playoff.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/c508b969b531ab258e70d6916799db00.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "649aa0d8a7fcc736"
+  },
+  {
     "id": "e2e65dd144c3a884",
     "title": "Zya Vann’s defensive performance extends Texas women’s basketball’s untarnished record",
     "url": "https://thedailytexan.com/2026/12/21/zya-vanns-defensive-performance-extends-texas-womens-basketballs-untarnished-record/",
@@ -47,6 +122,48 @@
       "Arch Manning"
     ],
     "clusterId": "9c9cc4803e387b1d"
+  },
+  {
+    "id": "088ef2b97b73489b",
+    "title": "How Texas Can Unlock Arch Manning in the Playoffs",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/eadfddd5-dafa-4d94-bc1a-00ba7d20f0bf/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=eadfddd5-dafa-4d94-bc1a-00ba7d20f0bf&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-21T19:03:06.000Z",
+    "snippet": "How can Texas maximize Arch in their playoff run?",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/ee68b1b5-6b60-48cd-be06-04d6da47c610/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "07dc579e894f53fc"
+  },
+  {
+    "id": "dbeedda22818a1fd",
+    "title": "Texas and the Impact of College Sports Reform | IT Live",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/696c145f-9d71-4a5d-9d0e-56f56a70a08b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=696c145f-9d71-4a5d-9d0e-56f56a70a08b&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-21T19:00:54.000Z",
+    "snippet": "How does the new law change things for Texas?",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/2517824e-e421-4631-94d2-597cc70b8bb5/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "clusterId": "dbeedda22818a1fd"
   },
   {
     "id": "9971095c948e84f8",
@@ -2642,7 +2759,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "6dbb4046792c4f87"
+    "clusterId": "07dc579e894f53fc"
   },
   {
     "id": "2f04f7ef2b914dfe",
@@ -4640,7 +4757,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "fec0166de1b26580"
+    "clusterId": "07dc579e894f53fc"
   },
   {
     "id": "d96ae9c114f65092",
@@ -21008,95 +21125,5 @@
       "Arch Manning"
     ],
     "clusterId": "66952ad730fd7ce3"
-  },
-  {
-    "id": "b1c87b4ae3146bda",
-    "title": "Softball signs three on National Signing Day",
-    "url": "https://texaslonghorns.com/news/2026/11/13/softball-signs-three-on-national-signing-day",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/softball",
-    "kind": "article",
-    "publishedAt": "2026-11-13T18:11:00.000Z",
-    "snippet": "Lolo Gamble, Brooklyn Hagerty and Emree Massaad sign with the Longhorns.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/13/mike_white_sb_vs_ole_miss_balanced_2026_03_15_AF_0398__1_.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-softball",
-    "clusterId": "b1c87b4ae3146bda"
-  },
-  {
-    "id": "14d36aa6c4b8b22c",
-    "title": "Texas Edge Zina Umeozulu Breaks Down His Pass Rush, First Sack and the Whataburger Order You Need",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20087069-texas-edge-zina-umeozulu-breaks-down-his-pass-rush-first-sack-and-the-whataburger-order-you-need.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-13T12:00:00.000Z",
-    "snippet": "Texas edge rusher Zina Umeozulu joins 3rd & Longhorn, and he’s the first guest ever to show up with Whataburger for the crew.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Zina Umeozulu"
-    ],
-    "athletes": [
-      "Zina Umeozulu"
-    ],
-    "clusterId": "14d36aa6c4b8b22c"
-  },
-  {
-    "id": "8769371f2261ece9",
-    "title": "Roses, thorns and buds for Texas teams trying to make their way into the CFP | Hear Me Out",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/SFO8989694006.mp3",
-    "source": "Hear Me Out",
-    "sourceHomepage": "https://www.houstonchronicle.com/sports/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-13T12:00:00.000Z",
-    "snippet": "It’s always a good morning with Houston Chronicle columnist Kirk Bohls at the helm of our weekly trip around Texas college football.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-hear-me-out",
-    "clusterId": "8769371f2261ece9"
-  },
-  {
-    "id": "cd7bc4a485e4fe79",
-    "title": "College football Week 11 top 10 games: Texas-LSU, USC-Indiana and more",
-    "url": "https://www.nytimes.com/athletic/7776674/2026/11/13/college-football-top-games-week-11/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-13T11:00:57.000Z",
-    "snippet": "This Saturday features five Top 25 ranked meetings and College Football Playoff implications galore.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/12141713/2026-11-07T201424Z_886444205_MT1USATODAY30301293_RTRMADP_3_NCAA-FOOTBALL-TEXAS-AT-MISSOURI-scaled-e1794511059736.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "LSU"
-    ],
-    "clusterId": "cd7bc4a485e4fe79"
-  },
-  {
-    "id": "9cde6c052eb6897d",
-    "title": "Texas A Lock For The Playoff? / Texas Longhorns LIVE 127",
-    "url": "https://bleav.com/shows/texas-at-the-voice-of-college-football/episodes/texas-a-lock-for-the-playoff-texas-longhorns-live-127/",
-    "source": "Texas at The Voice of College Football",
-    "sourceHomepage": "https://bleav.com/shows/texas-at-the-voice-of-college-football/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-13T07:44:00.000Z",
-    "snippet": "Texas Longhorns LIVE #127 — “Texas A Lock For The Playoff?”",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-voice-of-cfb-texas",
-    "clusterId": "9cde6c052eb6897d"
   }
 ]
