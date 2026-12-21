@@ -20343,7 +20343,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        413,
         388,
         369,
         340,
@@ -20364,7 +20363,8 @@
       "completed": [
         491,
         469,
-        433
+        433,
+        413
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -20389,7 +20389,12 @@
         "Simran Kortikere": "",
         "Susanna Brass": "",
         "Taisiya Pachkaleva": "",
-        "Tanya Sasnouskaya": ""
+        "Tanya Sasnouskaya": "",
+        "Gabby Cusano": "",
+        "Grace Thomas": "",
+        "Marlee Zein": "Fort Bend Dulles HS",
+        "Nicole Khirin": "",
+        "Nicole Rivkin": ""
       },
       "indexed": 568
     },

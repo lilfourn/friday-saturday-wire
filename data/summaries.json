@@ -3276,6 +3276,15 @@
     ],
     "summary": "Texas steadied its offensive line against Boise State by moving Brandon Baker back to right tackle and returning Cole Hutson to right guard, part of a 44-18 win. Baker earned a 76.1 run-blocking grade and an 82.0 pass-blocking grade, while Hutson allowed no pressures."
   },
+  "e2e65dd144c3a884": {
+    "createdAt": "2026-12-21T19:38:17.290Z",
+    "inputHash": "d540683ee47691b8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Daily Texan"
+    ],
+    "summary": "Texas women’s basketball beat UCLA 63-52 Sunday in the final game of the Players Era Showcase in Las Vegas, remaining undefeated. Zya Vann forced nine steals in 36 minutes, and the Longhorns scored 31 points off 28 Bruins turnovers. Texas returns to the Moody Center for a nonconference game against Harvard on Dec. 28 at 7 p.m."
+  },
   "e3d9fae011be688b": {
     "createdAt": "2026-12-20T12:39:19.937Z",
     "inputHash": "a0fa66aa343eeb12",

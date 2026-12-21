@@ -1,5 +1,28 @@
 [
   {
+    "id": "e2e65dd144c3a884",
+    "title": "Zya Vann’s defensive performance extends Texas women’s basketball’s untarnished record",
+    "url": "https://thedailytexan.com/2026/12/21/zya-vanns-defensive-performance-extends-texas-womens-basketballs-untarnished-record/",
+    "source": "The Daily Texan",
+    "sourceHomepage": "https://thedailytexan.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T19:21:40.000Z",
+    "snippet": "No one thought that Texas women’s basketball’s game against reigning national champions, the UCLA Bruins, would be a walk in the park.",
+    "image": {
+      "url": "https://thedailytexan.com/wp-content/uploads/2026/11/11-11-26_WBBvsSouthDakotaState_MakennaMorgan-10.jpg",
+      "width": 2001,
+      "height": 1502
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "daily-texan-sports",
+    "athletes": [
+      "Zya Vann"
+    ],
+    "clusterId": "e2e65dd144c3a884"
+  },
+  {
     "id": "9c9cc4803e387b1d",
     "title": "What Arch Manning Did Against Boise State Should Worry Wake Forest",
     "url": "https://www.si.com/college/texas/football/what-arch-manning-did-against-boise-state-should-worry-wake-forest",
@@ -175,7 +198,7 @@
     "sourceHomepage": "https://sports.yahoo.com/nfl/",
     "kind": "article",
     "publishedAt": "2026-12-21T18:19:26.000Z",
-    "snippet": "Per Stefanski, Robinson’s knee is “stiff, swollen, but we’ll see how that treats over the next couple days.\"",
+    "snippet": "Per Stefanski, Robinson's knee is \"stiff, swollen, but we'll see how that treats over the next couple days.\"",
     "topics": [],
     "feedId": "yahoo-nfl",
     "entities": [
@@ -21075,24 +21098,5 @@
     ],
     "feedId": "pod-voice-of-cfb-texas",
     "clusterId": "9cde6c052eb6897d"
-  },
-  {
-    "id": "ec36c652a526bf02",
-    "title": "Sark and Lane square off in Baton Rouge | Texas vs LSU Preview | Horns247 Podcast",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592195/8592195_2026-08-13-214935.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-12T18:04:20.000Z",
-    "snippet": "Horns247's Chip Brown and David Eckert are joined by Zack Nagy of Geaux247 to help preview Saturday night's showdown between LSU and Texas in Baton Rouge.",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [],
-    "feedId": "pod-horns247",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "ec36c652a526bf02"
   }
 ]
