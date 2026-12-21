@@ -20032,7 +20032,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        434,
         409,
         381,
         358,
@@ -20051,7 +20050,8 @@
       ],
       "completed": [
         478,
-        459
+        459,
+        434
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -20093,7 +20093,14 @@
         "Mia Justus": "IMG Academy",
         "Taylor Dellosso": "Grapevine",
         "Trinity Byars": "The June Shelton School",
-        "Zoë Dodson": "Trinity Christian Academy"
+        "Zoë Dodson": "Trinity Christian Academy",
+        "Charlotte Blümel": "Gym St. Mauritz",
+        "Éabha O'Mahony": "Ballincollig Community School",
+        "Katie Morgan": "Deerfield",
+        "Liz Worden": "Martin Luther King Jr.",
+        "Sarah Hornyak": "Southlake Carroll",
+        "Sophia Claros": "Hebron",
+        "Sydney Cox": "Highland Park"
       },
       "indexed": 553
     },
@@ -20101,7 +20108,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        447,
         419,
         390,
         352,
@@ -20120,7 +20126,8 @@
       ],
       "completed": [
         494,
-        466
+        466,
+        447
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -20164,7 +20171,16 @@
         "Morgan Robson": "The John Cooper School",
         "Olivia Bray": "Lord Botetourt / Virginia Gators",
         "Olivia McMurray": "Fort Myers / Swim Florida",
-        "Riley Courtney": "Chaparral / Scottsdale Aquatic Club"
+        "Riley Courtney": "Chaparral / Scottsdale Aquatic Club",
+        "Abby Pfeifer": "Lake Travis / Lost Creek Aquatics",
+        "Alicia Wilson": "Charterhouse School / Guildford City Swimming Club",
+        "Anna Elendt": "Carl von Weinberg Schule / DSW 1912 Darmstadt",
+        "Bridget O'Neil": "Carroll Senior",
+        "Emma Davidson": "Yorba Linda / Socal Aquatics Association",
+        "Erica Sullivan": "Palo Verde / Sandpipers of Nevada",
+        "Jordan Skilken": "Columbus Academy / Ohio State Diving Club",
+        "Kelly Pash": "Carmel / Carmel Swim Club",
+        "Lydia Jacoby": "Seward / Seward Tsunami Swim Club"
       },
       "indexed": 559
     },
@@ -20172,7 +20188,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        433,
         413,
         388,
         369,
@@ -20193,7 +20208,8 @@
       ],
       "completed": [
         491,
-        469
+        469,
+        433
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -20212,7 +20228,13 @@
         "Maddy MacNeille": "",
         "Sabina Zeynalova": "",
         "Shachf Lieberman": "",
-        "Vivian Ovrootsky": "Eagle Fustar Academy"
+        "Vivian Ovrootsky": "Eagle Fustar Academy",
+        "Charlotte Chavatipon": "",
+        "Malaika Rapolu": "",
+        "Simran Kortikere": "",
+        "Susanna Brass": "",
+        "Taisiya Pachkaleva": "",
+        "Tanya Sasnouskaya": ""
       },
       "indexed": 568
     },

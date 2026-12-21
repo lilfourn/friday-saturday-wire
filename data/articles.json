@@ -1,5 +1,49 @@
 [
   {
+    "id": "a37cd5b5d54181b1",
+    "title": "SHOCKER: Protect College Sports Act to Pass, Bringing Order or Chaos? | Texas Advances, Vols Lose",
+    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/1d9767/lockedon.simplecastaudio.com/efd998ec-d4e2-4bd7-9aca-39d585bf38af/episodes/7c8bbad6-1447-48d3-b8c5-dcfcd8725ab3/audio/128/default.mp3?aid=rss_feed&awCollectionId=efd998ec-d4e2-4bd7-9aca-39d585bf38af&awEpisodeId=7c8bbad6-1447-48d3-b8c5-dcfcd8725ab3&feed=GHj4UQQY",
+    "source": "Locked On SEC",
+    "sourceHomepage": "https://lockedonpodcasts.com/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-21T11:00:00.000Z",
+    "snippet": "The Protect College Sports Act is set to reshape the NCAA landscape as the transfer portal tightens and NIL spending faces a hard cap.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/c537b543-f863-4d10-8f6c-29648fedcda8/d1311ecb-1bff-40f6-a1d4-8311893d87ef/3000x3000/photo_insert_version_logo_right_2026_12_20t213537255.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-locked-on-sec",
+    "clusterId": "a37cd5b5d54181b1"
+  },
+  {
+    "id": "2601e887d73cebb0",
+    "title": "WORRIED? Texas' SHAKY Pass Defense Could Prove COSTLY if Not Fixed by Rose Bowl | Texas Football",
+    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/9593302e-4204-4935-a6f8-ef84b97b2429/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=9593302e-4204-4935-a6f8-ef84b97b2429&feed=S6lYsUlD",
+    "source": "Locked On Longhorns",
+    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-21T10:00:00.000Z",
+    "snippet": "Texas Longhorns dominate Boise State 44-18 as Ryan Wingo and Derrek Cooper power a playoff statement.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/6a43fc55-780f-4214-aef6-9ce182151882/3000x3000/photo_cutout_version_logo_right_2026_12_20t230230251.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-locked-on-longhorns",
+    "entities": [
+      "Boise State",
+      "Ryan Wingo",
+      "Derrek Cooper"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "2601e887d73cebb0"
+  },
+  {
     "id": "5aba172c0ce35184",
     "title": "Texas Former Top-5 Edge Recruit Makes Transfer Decision",
     "url": "https://sports.yahoo.com/college-football/articles/texas-former-top-5-edge-083608811.html",
@@ -21071,53 +21115,5 @@
     ],
     "feedId": "athletic-texas-football",
     "clusterId": "5e7e44236ee55d9b"
-  },
-  {
-    "id": "a5ba58b07f39393f",
-    "title": "Arch Manning, Marcel Reed and 8 other college quarterbacks with complicated futures",
-    "url": "https://www.nytimes.com/athletic/7725404/2026/10/26/arch-manning-marcel-reed-quarterback-future/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-26T10:00:27.000Z",
-    "snippet": "Several high-profile QBs with years of starting experience could be on the move this offseason.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/25223825/2026-10-10T180653Z_1931759936_MT1USATODAY30047358_RTRMADP_3_NCAA-FOOTBALL-TEXAS-A-AMP-M-AT-MISSOURI-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "a5ba58b07f39393f"
-  },
-  {
-    "id": "772315ff5d407d23",
-    "title": "Arch Manning and the Texas Longhorns continue to be college football's wildest ride",
-    "url": "https://www.nytimes.com/athletic/7722672/2026/10/25/texas-football-arch-manning-ole-miss/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-25T11:52:08.000Z",
-    "snippet": "Texas has played five games this season against Power 4 opponents and is 3-2.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/25073500/2026-10-24T233000Z_1421053_MT1USATODAY30179072_RTRMADP_3_NCAA-FOOTBALL-MISSISSIPPI-AT-TEXAS-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "772315ff5d407d23"
   }
 ]
