@@ -1,5 +1,23 @@
 [
   {
+    "id": "787e9c395bac5cfe",
+    "kind": "news",
+    "title": "Orogbo plans to enter transfer portal",
+    "body": "Longhorns football",
+    "topic": "texas-football",
+    "createdAt": "2026-12-21T03:38:54.807Z",
+    "articleIds": [
+      "28ad02ca2b27a879",
+      "5bf624048ff4dfc9",
+      "6348f50024d5791a",
+      "722f6a9c885a4385",
+      "787e9c395bac5cfe",
+      "9e0fd193950b4d97",
+      "d8414a61fadeb98c"
+    ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
     "id": "texas-2026-12-19",
     "kind": "score",
     "title": "Texas beats Boise State 44-18",

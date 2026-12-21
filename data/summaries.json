@@ -3016,6 +3016,16 @@
     ],
     "summary": null
   },
+  "e195f9bc14dae055": {
+    "createdAt": "2026-12-21T03:38:49.987Z",
+    "inputHash": "190dcb6a1b5ae3a4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Texas Longhorns On SI videos",
+      "Longhorns On SI"
+    ],
+    "summary": "Texas will face Wake Forest in the Rose Bowl on New Year's Day after beating Boise State in the College Football Playoff's first round. The game gives Longhorns coach Steve Sarkisian a return to Pasadena, where he grew up watching and later coached on the USC sideline. Wake Forest enters as the No. 4 seed after winning the ACC championship, while Texas looks to reach the playoff semifinals."
+  },
   "e199099076a56973": {
     "createdAt": "2026-12-19T05:36:35.291Z",
     "inputHash": "2b7f1a3b809679a3",

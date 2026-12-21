@@ -1,5 +1,31 @@
 [
   {
+    "id": "722f6a9c885a4385",
+    "title": "Texas edge to enter transfer portal",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-edge-enter-transfer-portal-032157352.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T03:21:57.000Z",
+    "snippet": "Texas sophomore edge Smith Orogbo is planning to enter the transfer portal after two seasons with the Longhorns.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/36fc8916709804c7c295d8dc5127c3aad8374a0fa570dae2376f653dc00aabdf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2Fef0fe102b9efde0732165df64b64f795.png",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Smith Orogbo"
+    ],
+    "athletes": [
+      "Smith Orogbo"
+    ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
     "id": "5bf624048ff4dfc9",
     "title": "Texas Longhorns EDGE Entering Transfer Portal After CFP Win",
     "url": "https://www.si.com/college/texas/football/texas-longhorns-edge-entering-transfer-portal-after-cfp-win",
@@ -15,7 +41,7 @@
       "texas-football"
     ],
     "feedId": "si-longhorns",
-    "clusterId": "5bf624048ff4dfc9"
+    "clusterId": "787e9c395bac5cfe"
   },
   {
     "id": "6348f50024d5791a",
@@ -346,6 +372,27 @@
       "texas-football"
     ],
     "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "75f914d72bf2e006"
+  },
+  {
+    "id": "e195f9bc14dae055",
+    "title": "The Rose Bowl Has a Special Place in Steve Sarkisian's Heart",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-special-place-steve-232133546.html",
+    "source": "Texas Longhorns On SI videos",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T23:21:33.000Z",
+    "snippet": "For Texas' Steve Sarkisian, returning to Pasadena is about more than a chance to reach the College Football Playoff semifinals.",
+    "image": {
+      "url": "https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/1ec890b1302e69d253a7e3c23da0316a.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
     "entities": [
       "Steve Sarkisian"
     ],
@@ -21079,44 +21126,5 @@
       "Steve Sarkisian"
     ],
     "clusterId": "0d37646b92b251be"
-  },
-  {
-    "id": "7f3ad967b444b4fc",
-    "title": "Texas Ex Brian Jones tells us what he really thinks after another Longhorn loss | On Second Thought",
-    "url": "https://traffic.megaphone.fm/SFO6927790595.mp3",
-    "source": "On Second Thought",
-    "sourceHomepage": "https://www.statesman.com/sports/longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-10-22T11:00:00.000Z",
-    "snippet": "After the Texas Longhorns dropped a second straight game to drop to 4-2 overall and 1-2 in SEC play, several alumni, notably former linebacker Brian Jones of…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-second-thought",
-    "clusterId": "7f3ad967b444b4fc"
-  },
-  {
-    "id": "855727a59f504202",
-    "title": "What's wrong with Arch Manning and can he salvage Texas' season?",
-    "url": "https://www.nytimes.com/athletic/7712574/2026/10/22/arch-manning-texas-football-analysis/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-22T10:00:52.000Z",
-    "snippet": "The discourse has shifted from “Is Manning really worth the No. 1 pick?” to “Is Manning Texas’ best option at quarterback?”",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/21220217/GettyImages-2297294744-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "855727a59f504202"
   }
 ]
