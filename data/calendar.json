@@ -19836,7 +19836,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        380,
         356,
         331,
         305,
@@ -19889,7 +19888,8 @@
         477,
         457,
         430,
-        406
+        406,
+        380
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -19920,7 +19920,14 @@
         "Tionna Herron": "DeSoto HS",
         "Anissa Gutierrez": "Mansfield Summit HS",
         "Femme Masudi": "",
-        "Sonya Morris": "Incarnate Word HS"
+        "Sonya Morris": "Incarnate Word HS",
+        "Aliyah Matharu": "Bishop McNamara",
+        "Audrey Warren": "Boswell",
+        "Joanne Allen-Taylor": "Cypress Falls",
+        "Kobe King-Hawea": "",
+        "Kyndall Hunter": "Cypress Creek HS",
+        "Latasha Lattimore": "Royal Crown Academic School",
+        "Lauren Ebo": "Riverdale Baptist"
       },
       "indexed": 550
     },
