@@ -19692,7 +19692,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        451,
         421,
         401,
         377,
@@ -19713,7 +19712,8 @@
       ],
       "completed": [
         493,
-        463
+        463,
+        451
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -19745,7 +19745,12 @@
         "Mia Scott": "Angleton",
         "Rachel Wells": "Melissa",
         "Sophia Simpson": "Barbers Hill",
-        "Vanessa Quiroga": "Mary Carroll"
+        "Vanessa Quiroga": "Mary Carroll",
+        "Alyssa Washington": "Abilene",
+        "Bella Dayton": "Wylie",
+        "Estelle Czech": "Downers Grove",
+        "Jordyn Whitaker": "Jacksonville",
+        "Ryan Brown": "Independence"
       },
       "indexed": 557
     },
@@ -19753,7 +19758,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        406,
         380,
         356,
         331,
@@ -19806,7 +19810,8 @@
       "completed": [
         477,
         457,
-        430
+        430,
+        406
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -19834,7 +19839,10 @@
         "Gisella Maul": "Cedar Park",
         "Khadija Faye": "Father Lopez Catholic HS [Fla.]",
         "Shaylee Gonzales": "Mesquite HS",
-        "Tionna Herron": "DeSoto HS"
+        "Tionna Herron": "DeSoto HS",
+        "Anissa Gutierrez": "Mansfield Summit HS",
+        "Femme Masudi": "",
+        "Sonya Morris": "Incarnate Word HS"
       },
       "indexed": 550
     },

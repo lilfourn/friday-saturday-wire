@@ -25,6 +25,21 @@
     "clusterId": "787e9c395bac5cfe"
   },
   {
+    "id": "1bfa2e0365c96d95",
+    "title": "\"They Didn't Get You To Be A Role Player\" - NBA Fans Blast Kevin Durant For Going At Reporter Over His Lack of Shot Attempts",
+    "url": "https://www.sportskeeda.com/basketball/news-they-didn-t-get-you-to-be-a-role-player-nba-fans-blast-kevin-durant-for-going-at-reporter-over-his-lack-shot-attempts",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-21T04:22:30.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "1bfa2e0365c96d95"
+  },
+  {
     "id": "7062d7b56400a52d",
     "title": "2026 Texas Longhorns - Boise State Broncos Football Postmortem: Offense",
     "url": "https://on3.com/teams/texas-longhorns/news/2026-texas-longhorns-boise-state-football-postmortem-offense/",
@@ -96,6 +111,24 @@
     "athletes": [
       "Smith Orogbo"
     ],
+    "clusterId": "787e9c395bac5cfe"
+  },
+  {
+    "id": "7b30f85c63b005bd",
+    "title": "Texas Longhorns EDGE Entering Transfer Portal After CFP Win",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-edge-entering-transfer-031057193.html",
+    "source": "Texas Longhorns On SI videos",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T03:10:57.000Z",
+    "snippet": "The Texas Longhorns are being hit with more transfer portal news after the first round of the College Football Playoff.",
+    "image": {
+      "url": "https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/48eae04a9e3fa4fb7fa6fdf0e7cf95b4.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
     "clusterId": "787e9c395bac5cfe"
   },
   {
@@ -21099,50 +21132,5 @@
       "Arch Manning"
     ],
     "clusterId": "0d637c153d2f75f9"
-  },
-  {
-    "id": "0ece639d8642fb66",
-    "title": "Kevin Durant says relationship with Texas ‘perfect’ as he returns to Austin with Rockets",
-    "url": "https://www.nytimes.com/athletic/7717793/2026/10/23/kevin-durant-rockets-spurs-austin-texas-longhorns/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-basketball/team/texas-longhorns-college-basketball/",
-    "kind": "article",
-    "publishedAt": "2026-10-23T18:14:35.000Z",
-    "snippet": "Durant starred for a season at the University of Texas.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/23134638/GettyImages-73485151-scaled.jpg"
-    },
-    "topics": [],
-    "feedId": "athletic-texas-mbb",
-    "entities": [
-      "Kevin Durant"
-    ],
-    "clusterId": "0ece639d8642fb66"
-  },
-  {
-    "id": "f1da1ba31d879ebd",
-    "title": "Arch Manning vs. Ole Miss is just the latest Manning family rivalry",
-    "url": "https://www.nytimes.com/athletic/7715165/2026/10/23/arch-manning-family-ole-miss/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-23T11:00:31.000Z",
-    "snippet": "The Mannings already rooted against Peyton's alma mater, Tennessee, when the Longhorns beat the Vols in September.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/22165617/GettyImages-2297279065.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning",
-      "Ole Miss",
-      "Tennessee"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "f1da1ba31d879ebd"
   }
 ]
