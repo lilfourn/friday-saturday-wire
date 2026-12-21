@@ -2489,20 +2489,7 @@
         "Tayler Termeer",
         "Thomas Morrison"
       ],
-      "events": [
-        {
-          "date": "2026-12-19",
-          "endDate": "2026-12-20",
-          "sport": "Golf",
-          "title": "PNC Championship",
-          "venue": "Orlando, FL",
-          "fieldUrl": "https://www.pgatour.com/pgatour-champions/tournaments/2026/pnc-championship/S2026600/field",
-          "fieldId": "S2026600",
-          "athletes": [
-            "Justin Leonard"
-          ]
-        }
-      ]
+      "events": []
     },
     "MLB": {
       "names": [
@@ -19850,7 +19837,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        445,
         417,
         391,
         354,
@@ -19871,7 +19857,8 @@
       ],
       "completed": [
         481,
-        456
+        456,
+        445
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -19884,7 +19871,8 @@
         "Shyla Brown": "",
         "Vivian Lu": "",
         "Bohyun Park": "Ranchview",
-        "Tiffany Cao": "Midlothian"
+        "Tiffany Cao": "Midlothian",
+        "Bentley Cotton": "Westlake"
       },
       "indexed": 555
     },

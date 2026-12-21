@@ -213,6 +213,15 @@
     ],
     "summary": "Will Muschamp is urging the Texas defense to prepare for a physical battle against Boise State in Saturday's first round of the College Football Playoff. Muschamp described the Broncos as a physical team with a well-balanced offense led by quarterback Maddux Madsen and Dylan Riley. Boise State ranks No. 7 nationally in SP+ and averages 214 rushing yards and 256 passing yards per game."
   },
+  "0f527a836a262f62": {
+    "createdAt": "2026-12-21T08:23:17.403Z",
+    "inputHash": "98d730c8547f957c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "Texas edge Smith Orogbo is entering the transfer portal, coach Steve Sarkisian learned during the Longhorns’ 2026 College Football Playoff run. Orogbo, a 6’4, 230-pound Top 40 recruit and No. 5 edge in the 2025 Rivals300, recorded 1.5 sacks and has three years of eligibility left."
+  },
   "10ed659e5d30d47e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "82fafb24cf1e84f2",
@@ -2728,6 +2737,15 @@
       "The Spun"
     ],
     "summary": "Texas beat Boise State 44-18 to reach the College Football Playoff quarterfinals, with quarterback Arch Manning returning after a disrupted recovery. Steve Sarkisian said Texas shut Manning down for the first week after Georgia sacked him three times in the SEC Championship Game. Manning threw 248 yards and three touchdown passes to Ryan Wingo before Texas faced No. 4 Wake Forest in the Rose Bowl on January 1."
+  },
+  "c9081943633218ff": {
+    "createdAt": "2026-12-21T08:23:17.403Z",
+    "inputHash": "d52fc87947e845d1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Texas women's basketball beat No. 10 UCLA 63-52. Booker was named MVP of the Players Era Showcase."
   },
   "ca2b91d1bf3b202b": {
     "createdAt": "2026-12-20T18:39:25.522Z",

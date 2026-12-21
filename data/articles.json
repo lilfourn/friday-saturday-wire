@@ -1,5 +1,26 @@
 [
   {
+    "id": "0f527a836a262f62",
+    "title": "Texas football loses Top 40 recruit to transfer portal",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-football-loses-top-40-080215642.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T08:02:15.000Z",
+    "snippet": "Coach Steve Sarkisian’s Texas Longhorns have long been known as a recruiting powerhouse, a distinction that has helped spark their 2026 College Football…",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/a566658466ac6870aa1e3ab1234ee72b.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "0f527a836a262f62"
+  },
+  {
     "id": "a1f701a3920d41eb",
     "title": "Texas EDGE Smith Orogbo to enter NCAA transfer portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109330/smith-orogbo-ncaa-transfer-portal-texas-longhorns",
@@ -299,13 +320,13 @@
   },
   {
     "id": "c9081943633218ff",
-    "title": "No. 3 Texas Women’s Basketball takes down No. 10 UCLA, 63-52",
+    "title": "No. 3 Women’s Basketball takes down No. 10 UCLA, 63-52",
     "url": "https://texaslonghorns.com/news/2026/12/20/womens-basketball-no-3-texas-womens-basketball-takes-down-no-10-ucla-63-52",
     "source": "TexasLonghorns.com",
     "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
     "kind": "article",
     "publishedAt": "2026-12-21T01:42:00.000Z",
-    "snippet": "Madison Booker named MVP of Players Era Showcase.",
+    "snippet": "Booker named MVP of Players Era Showcase.",
     "image": {
       "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/20/AOL04350-2.jpeg"
     },
@@ -313,10 +334,7 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-wbball",
-    "athletes": [
-      "Madison Booker"
-    ],
-    "clusterId": "99e8361ec7fd780f"
+    "clusterId": "c9081943633218ff"
   },
   {
     "id": "6330c098ec48c206",
@@ -20978,7 +20996,7 @@
     "entities": [
       "Ole Miss"
     ],
-    "clusterId": "0d637c153d2f75f9"
+    "clusterId": "54ea4358241e5359"
   },
   {
     "id": "80ac2b83d87fb1e7",
@@ -21107,30 +21125,5 @@
       "Arch Manning"
     ],
     "clusterId": "2333912e3d5242b8"
-  },
-  {
-    "id": "0d637c153d2f75f9",
-    "title": "Texas hangs on to beat Ole Miss 34-27 after blowing 21-point lead",
-    "url": "https://www.fox7austin.com/sports/texas-stops-ole-miss-beating-them-34-27",
-    "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-10-25T03:50:28.000Z",
-    "snippet": "Arch Manning threw a touchdown pass and had his first two rushing scores of the season, including the tiebreaker in the fourth quarter, and No. 19 Texas held…",
-    "image": {
-      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/10/gettyimages-2301840219-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox7-longhorns-football",
-    "entities": [
-      "Ole Miss",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "0d637c153d2f75f9"
   }
 ]
