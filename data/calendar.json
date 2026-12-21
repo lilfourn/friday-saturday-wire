@@ -19461,7 +19461,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        384,
         366,
         341,
         309,
@@ -19480,7 +19479,8 @@
         485,
         465,
         441,
-        418
+        418,
+        384
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19502,7 +19502,12 @@
         "Randall Fojtasek": "Highland Park",
         "Mason Nome": "Kinkaid",
         "Travis Vick": "Second Baptist School",
-        "Will Jacobe": "Kinkaid"
+        "Will Jacobe": "Kinkaid",
+        "Cole Hammer": "Kinkaid",
+        "Parker Coody": "Plano West",
+        "Pierceson Coody": "Plano West",
+        "Robert Patton": "Arlington Heights",
+        "Will Thomson": "Laurel Springs"
       },
       "indexed": 558
     },

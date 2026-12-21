@@ -1,5 +1,75 @@
 [
   {
+    "id": "34f996e0bddc1261",
+    "title": "Everything Texas coach Steve Sarkisian said about Wake Forest, Rose Bowl week | WATCH",
+    "url": "https://on3.com/teams/texas-longhorns/news/everything-texas-coach-steve-sarkisian-said-wake-forest-rose-bowl-longhorns-cfp/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:55:23.000Z",
+    "snippet": "Steve Sarkisian explains why he's not bummed out his stay in Southern California will be shorter than it usually is for a team like Texas in the Rose Bowl.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/14195803/sark-7.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "clusterId": "805b517b6078993a"
+  },
+  {
+    "id": "c4c12c4651008f67",
+    "title": "Nike terminates partnership with Kevin Durant",
+    "url": "https://sports.yahoo.com/sports-business/articles/nike-terminates-partnership-kevin-durant-225241557.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:52:41.000Z",
+    "snippet": "Nike abruptly terminated its relationship with Houston Rockets star forward Kevin Durant after nearly 20 years, reportedly over a breach of contract.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47b5e554ea61d181"
+  },
+  {
+    "id": "dd9b24283c6f4b9a",
+    "title": "\"It pisses me off\": Sarkisian wants the focus on Texas' title run, not Arch Manning's future",
+    "url": "https://on3.com/teams/texas-longhorns/news/it-pisses-me-off-sarkisian-wants-the-focus-on-texas-title-run-not-arch-mannings-future/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:50:03.000Z",
+    "snippet": "Steve Sarkisian says national speculation about Arch Manning's future makes him laugh, and also \"pisses me off.\"",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/09123907/2026-12-05T210000Z_525092208_MT1USATODAY30521949_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Arch Manning",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "7bae9731d4845f11"
+  },
+  {
     "id": "e5ebd80b6dcfb2bf",
     "title": "Reacting to the Texas Longhorns' CFP Victory Over Boise State",
     "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL4796498749.mp3",
@@ -37,6 +107,28 @@
       "Wake Forest"
     ],
     "clusterId": "805b517b6078993a"
+  },
+  {
+    "id": "283c0a67fba5b73c",
+    "title": "Nike dumps Kevin Durant after 19 years in surprising move",
+    "url": "https://sports.yahoo.com/nba/articles/nike-cuts-ties-kevin-durant-222423189.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:24:23.000Z",
+    "snippet": "Nike's latest drop set the internet ablaze on Monday -- and it wasn't about a new shoe.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/59273f2f8b43fee4fe3b5c98d6c2a959.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47b5e554ea61d181"
   },
   {
     "id": "b431f6246472d560",
@@ -134,7 +226,7 @@
     "sourceHomepage": "https://sports.yahoo.com/nba/",
     "kind": "article",
     "publishedAt": "2026-12-21T21:53:52.000Z",
-    "snippet": "Durant signed with the sports brand in 2007.",
+    "snippet": "Durant, who signed with the sports brand in 2007, has reportedly been dropped after investing in a competing youth basketball league.",
     "topics": [],
     "feedId": "yahoo-nba",
     "entities": [
@@ -323,7 +415,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "649aa0d8a7fcc736"
+    "clusterId": "805b517b6078993a"
   },
   {
     "id": "e2e65dd144c3a884",
@@ -2460,7 +2552,7 @@
       "Will Muschamp",
       "Wake Forest"
     ],
-    "clusterId": "6a70db4a6d912dda"
+    "clusterId": "805b517b6078993a"
   },
   {
     "id": "12d4a4c122851590",
@@ -21014,80 +21106,5 @@
       "Arch Manning"
     ],
     "clusterId": "2ca74bb566389fe7"
-  },
-  {
-    "id": "cd4eee5861ed3042",
-    "title": "Texas turns attention to Arkansas rivalry after another big road win",
-    "url": "https://www.kxan.com/sports-general/horns-report/texas-turns-attention-to-arkansas-rivalry-after-another-big-road-win/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-18T14:00:00.000Z",
-    "snippet": "Texas is closing in on a College Football Playoff berth, but the Longhorns aren't overlooking an old rival standing in their way.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26319192750656.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Arkansas"
-    ],
-    "clusterId": "cd4eee5861ed3042"
-  },
-  {
-    "id": "3aba8164fceecc7e",
-    "title": "Mandel's Mailbag: Can Dabo Swinney actually fix Clemson? Has Texas earned our trust?",
-    "url": "https://www.nytimes.com/athletic/7790895/2026/11/18/texas-clemson-dabo-swinney-trusted-denial-mandels-mailbag/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-18T11:00:39.000Z",
-    "snippet": "Plus, what USC should do with Lincoln Riley, why Iowa's Playoff case falls short and more of your college football questions.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/17202923/GettyImages-2297184648-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "clusterId": "3aba8164fceecc7e"
-  },
-  {
-    "id": "e1bc2a9196782242",
-    "title": "What's next for UTEP? Is Texas a CFP Lock? Did Castellanos save Texas Tech's Season?",
-    "url": "https://traffic.megaphone.fm/TSITC9849336680.mp3",
-    "source": "Dave Campbell's College Football Podcast",
-    "sourceHomepage": "https://www.davecampbells.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-18T11:00:00.000Z",
-    "snippet": "Host Carter Yates and senior writer Mike Craven preview this week in Texas CFB.",
-    "image": {
-      "url": "https://megaphone-images.spotifycdn.com/podcasts/821f71b0-e2d4-11f1-999e-77acbd98e04b/image/ebae429e5c5c58720cce674085547282.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-dctf-college",
-    "clusterId": "e1bc2a9196782242"
-  },
-  {
-    "id": "570fc82ad2803615",
-    "title": "How Texas Stacks Up To Other CFP Contenders / Texas Longhorns LIVE 128",
-    "url": "https://bleav.com/shows/texas-at-the-voice-of-college-football/episodes/how-texas-stacks-up-to-other-cfp-contenders-texas-longhorn-live-128/",
-    "source": "Texas at The Voice of College Football",
-    "sourceHomepage": "https://bleav.com/shows/texas-at-the-voice-of-college-football/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-18T09:02:00.000Z",
-    "snippet": "Texas Longhorns Live #128 How Texas Stacks Up to Other CFP Contenders Hosts: Matthew Miller & Thomas Bresee (TexasVOCFB) Aired: Tuesday night (post-LSU) Quick…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-voice-of-cfb-texas",
-    "entities": [
-      "LSU"
-    ],
-    "clusterId": "570fc82ad2803615"
   }
 ]
