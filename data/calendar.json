@@ -420,14 +420,6 @@
   },
   "events": [
     {
-      "sport": "Women's Basketball",
-      "title": "Texas vs No. 10 UCLA",
-      "start": "2026-12-20T22:00:00.000Z",
-      "date": "2026-12-20",
-      "venue": "Las Vegas, Nev. , Michelob Ultra Arena",
-      "tv": "ESPN"
-    },
-    {
       "sport": "Men's Basketball",
       "title": "Texas vs Prairie View A&M",
       "start": "2026-12-22T01:00:00.000Z",
@@ -875,16 +867,16 @@
       "venue": "Waimea, Hawaii"
     },
     {
-      "sport": "Men's Golf",
-      "title": "Texas at Amer Ari Invitational",
-      "date": "2027-02-06",
-      "venue": "Waimea, Hawaii"
-    },
-    {
       "sport": "Track & Field / Cross Country",
       "title": "Texas at New Mexico Collegiate Classic",
       "date": "2027-02-06",
       "venue": "Albuquerque, N.M., Albuquerque Convention Center"
+    },
+    {
+      "sport": "Men's Golf",
+      "title": "Texas at Amer Ari Invitational",
+      "date": "2027-02-06",
+      "venue": "Waimea, Hawaii"
     },
     {
       "sport": "Men's Basketball",
@@ -1885,16 +1877,16 @@
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
-      "sport": "Softball",
-      "title": "Texas vs Missouri",
-      "date": "2027-04-10",
-      "venue": "Austin, Texas, Red & Charline McCombs Field"
-    },
-    {
       "sport": "Rowing",
       "title": "Texas vs Longhorn Invite",
       "date": "2027-04-10",
       "venue": "Austin, Texas, Lake Walter E. Long"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas vs Missouri",
+      "date": "2027-04-10",
+      "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "sport": "Softball",
@@ -2223,16 +2215,16 @@
       "venue": "TBA"
     },
     {
-      "sport": "Women's Tennis",
-      "title": "Texas vs NCAA Super Regionals",
-      "date": "2027-05-14",
-      "venue": "TBA"
-    },
-    {
       "sport": "Men's Tennis",
       "title": "Texas vs NCAA Super Regionals",
       "date": "2027-05-14",
       "endDate": "2027-05-16",
+      "venue": "TBA"
+    },
+    {
+      "sport": "Women's Tennis",
+      "title": "Texas vs NCAA Super Regionals",
+      "date": "2027-05-14",
       "venue": "TBA"
     },
     {
@@ -19646,7 +19638,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        438,
         415,
         394,
         368,
@@ -19668,7 +19659,8 @@
       ],
       "completed": [
         488,
-        468
+        468,
+        438
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -19684,7 +19676,15 @@
         "Sebastian Gorzny": "Connections Academy",
         "Pierre-Yves Bailly": "Het Heilig Graf",
         "Rahul Sachdev": "Laurel Springs School",
-        "Timo Legout": "Van Dongen"
+        "Timo Legout": "Van Dongen",
+        "Calvin Wang": "Laurel Springs School",
+        "Cleeve Harper": "Hilton Head Prep (S.C.)",
+        "Eliot Spizzirri": "Laurel Springs School",
+        "Eshan Talluri": "Torrey Pines",
+        "Evin McDonald": "Whitman",
+        "Gilles-Arnaud Bailly": "Atlas College",
+        "Micah Braswell": "Florida Virtual School",
+        "Siem Woldeab": "Helix"
       },
       "indexed": 567
     },
