@@ -1,5 +1,25 @@
 [
   {
+    "id": "dd4b93b4f2212d47",
+    "title": "4-star DB Jaelyn Easterling-Flores set for announcement during Navy All-American Bowl",
+    "url": "https://on3.com/rivals/news/4-star-db-jaelyn-easterling-flores-set-for-announcement-during-navy-all-american-bowl/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T21:00:00.000Z",
+    "snippet": "Goodyear (Ariz.)",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/assets/52/871/871052.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "dd4b93b4f2212d47"
+  },
+  {
     "id": "128f8192b494c253",
     "title": "Steve Sarkisian addresses Arch Manning transfer rumors: 'Part of it makes me laugh, the other part of it pisses me off'",
     "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-addresses-arch-manning-195131716.html",
@@ -273,7 +293,7 @@
     "title": "Volleyball adds setter Cristin Cline",
     "url": "https://texaslonghorns.com/news/2026/12/21/volleyball-adds-kansas-transfer-setter-cristin-cline",
     "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
+    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
     "kind": "article",
     "publishedAt": "2026-12-21T18:30:00.000Z",
     "snippet": "Former Oregon and Kansas setter joins the Longhorns for the 2027 season.",
@@ -283,7 +303,7 @@
     "topics": [
       "texas-athletics"
     ],
-    "feedId": "texaslonghorns-all",
+    "feedId": "texaslonghorns-wvball",
     "clusterId": "640eaccb277451a6"
   },
   {
@@ -21098,32 +21118,5 @@
       "Vince Young"
     ],
     "clusterId": "9bebada9b55be0fb"
-  },
-  {
-    "id": "66952ad730fd7ce3",
-    "title": "Longhorns & Tigers in Baton Rouge",
-    "url": "https://austinhornsfan.com/longhorns-tigers-in-baton-rouge/",
-    "source": "Austin Horns Fan",
-    "sourceHomepage": "https://austinhornsfan.com/",
-    "kind": "article",
-    "publishedAt": "2026-11-14T02:29:38.000Z",
-    "snippet": "No. 7 Texas Longhorns 34, No. 18 Missouri Tigers 20 Arch Manning and the Longhorns played one of their best…",
-    "image": {
-      "url": "https://austinhornsfan.com/wp-content/uploads/2026/11/Cooper-TD-Missouri-Mikala-Compton.png",
-      "width": 624,
-      "height": 416
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "austin-horns-fan",
-    "entities": [
-      "Missouri",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "66952ad730fd7ce3"
   }
 ]

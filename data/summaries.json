@@ -2048,8 +2048,8 @@
     "summary": null
   },
   "805b517b6078993a": {
-    "createdAt": "2026-12-21T14:42:56.448Z",
-    "inputHash": "16e59efc23285038",
+    "createdAt": "2026-12-21T21:15:47.887Z",
+    "inputHash": "439324cbdf8d961e",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines",
@@ -2059,9 +2059,10 @@
       "Burnt Orange Nation",
       "KVUE",
       "Saturday Down South",
-      "Orangebloods"
+      "Orangebloods",
+      "Sportsnaut"
     ],
-    "summary": "Texas and Wake Forest are set to meet in the Rose Bowl for a College Football Playoff quarterfinal. No. 5 Texas opened as a 3.5-point favorite over No. 4 Wake Forest, with a win sending Texas to the semifinals. Interim coach Justin Kramer will lead Wake Forest after Jake Dickert left for Michigan."
+    "summary": "No. 5 Texas opens as a 3.5-point favorite over No. 4 Wake Forest in the Rose Bowl, with a narrow Texas win projected to send the Longhorns to the College Football Playoff semifinals. Wake Forest interim coach Justin Kramer will lead the team after Jake Dickert's exit to Michigan."
   },
   "80bba12cdc52bb50": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3192,6 +3193,15 @@
       "The Daily Texan"
     ],
     "summary": "Texas dropped from the No. 3 playoff seed to No. 5 after its Southeastern Conference Championship loss, giving up a first-round bye and automatic quarterfinal entry. The Longhorns will host No. 12 Boise State Saturday and could meet No. 4 Wake Forest in the Rose Bowl if they advance."
+  },
+  "dd4b93b4f2212d47": {
+    "createdAt": "2026-12-21T21:15:47.887Z",
+    "inputHash": "717e2b27e1787658",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Goodyear (Ariz.) Desert Edge safety Jaelyn Easterling-Flores is set to announce his decision January 9 at the Navy All-American Bowl."
   },
   "dde209c0871abae3": {
     "createdAt": "2026-12-20T04:16:14.669Z",
