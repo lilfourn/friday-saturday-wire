@@ -746,14 +746,14 @@
       "venue": "Austin, Texas, Weller Tennis Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs Texas A&M",
       "start": "2027-01-29T21:00:00.000Z",
       "date": "2027-01-29",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs Texas A&M",
       "start": "2027-01-29T21:00:00.000Z",
       "date": "2027-01-29",
@@ -867,16 +867,16 @@
       "venue": "Waimea, Hawaii"
     },
     {
-      "sport": "Track & Field / Cross Country",
-      "title": "Texas at New Mexico Collegiate Classic",
-      "date": "2027-02-06",
-      "venue": "Albuquerque, N.M., Albuquerque Convention Center"
-    },
-    {
       "sport": "Men's Golf",
       "title": "Texas at Amer Ari Invitational",
       "date": "2027-02-06",
       "venue": "Waimea, Hawaii"
+    },
+    {
+      "sport": "Track & Field / Cross Country",
+      "title": "Texas at New Mexico Collegiate Classic",
+      "date": "2027-02-06",
+      "venue": "Albuquerque, N.M., Albuquerque Convention Center"
     },
     {
       "sport": "Men's Basketball",
@@ -917,6 +917,27 @@
       "tv": "ESPN"
     },
     {
+      "sport": "Softball",
+      "title": "Texas vs Lamar",
+      "start": "2027-02-12T00:00:00.000Z",
+      "date": "2027-02-11",
+      "venue": "Honolulu, Hawai'i, Rainbow Wahine Softball Stadium"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas vs Oregon",
+      "start": "2027-02-12T02:30:00.000Z",
+      "date": "2027-02-11",
+      "venue": "Honolulu, Hawai'i, Rainbow Wahine Softball Stadium"
+    },
+    {
+      "sport": "Track & Field / Cross Country",
+      "title": "Texas at David Hemery-Valentine Invitational",
+      "date": "2027-02-12",
+      "venue": "Boston, Mass., Boston University Track & Tennis Center",
+      "tv": "FloTrack"
+    },
+    {
       "sport": "Track & Field / Cross Country",
       "title": "Texas at Tyson Invitational",
       "date": "2027-02-12",
@@ -931,10 +952,9 @@
     },
     {
       "sport": "Track & Field / Cross Country",
-      "title": "Texas at David Hemery-Valentine Invitational",
-      "date": "2027-02-12",
-      "venue": "Boston, Mass., Boston University Track & Tennis Center",
-      "tv": "FloTrack"
+      "title": "Texas at Tyson Invitational",
+      "date": "2027-02-13",
+      "venue": "Fayetteville, Ark., Randal Tyson Track Center"
     },
     {
       "sport": "Track & Field / Cross Country",
@@ -948,12 +968,6 @@
       "title": "Texas vs Alice and John Wallace Classic",
       "date": "2027-02-13",
       "venue": "Palm Desert, Calif."
-    },
-    {
-      "sport": "Track & Field / Cross Country",
-      "title": "Texas at Tyson Invitational",
-      "date": "2027-02-13",
-      "venue": "Fayetteville, Ark., Randal Tyson Track Center"
     },
     {
       "sport": "Men's Basketball",
@@ -970,14 +984,14 @@
       "venue": "Palm Desert, Calif."
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-14T18:00:00.000Z",
       "date": "2027-02-14",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-14T18:00:00.000Z",
       "date": "2027-02-14",
@@ -998,14 +1012,14 @@
       "venue": "Palm Desert, Calif."
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-15T18:00:00.000Z",
       "date": "2027-02-15",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-15T18:00:00.000Z",
       "date": "2027-02-15",
@@ -1384,25 +1398,25 @@
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
+      "sport": "Men's Swimming and Diving",
+      "title": "Texas vs NCAA Zone D Diving",
+      "date": "2027-03-09",
+      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
+    },
+    {
       "sport": "Women's Swimming and Diving",
       "title": "Texas vs NCAA Zone D Diving",
       "date": "2027-03-09",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
-      "title": "Texas vs NCAA Zone D Diving",
-      "date": "2027-03-09",
-      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
-    },
-    {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs NCAA Zone D Diving",
       "date": "2027-03-10",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs NCAA Zone D Diving",
       "date": "2027-03-10",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
@@ -1877,16 +1891,16 @@
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
-      "sport": "Rowing",
-      "title": "Texas vs Longhorn Invite",
-      "date": "2027-04-10",
-      "venue": "Austin, Texas, Lake Walter E. Long"
-    },
-    {
       "sport": "Softball",
       "title": "Texas vs Missouri",
       "date": "2027-04-10",
       "venue": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "sport": "Rowing",
+      "title": "Texas vs Longhorn Invite",
+      "date": "2027-04-10",
+      "venue": "Austin, Texas, Lake Walter E. Long"
     },
     {
       "sport": "Softball",
@@ -1939,16 +1953,16 @@
       "venue": "Gainesville, Fla., Condron Family Ballpark"
     },
     {
-      "sport": "Women's Golf",
-      "title": "Texas vs SEC Championship Stroke Play",
-      "date": "2027-04-16",
-      "venue": "Belleair, Fla."
-    },
-    {
       "sport": "Softball",
       "title": "Texas at LSU",
       "date": "2027-04-16",
       "venue": "Baton Rouge, La., Tiger Park"
+    },
+    {
+      "sport": "Women's Golf",
+      "title": "Texas vs SEC Championship Stroke Play",
+      "date": "2027-04-16",
+      "venue": "Belleair, Fla."
     },
     {
       "sport": "Women's Tennis",
@@ -1958,12 +1972,6 @@
       "venue": "Austin, Texas, Billingsley Tennis Center"
     },
     {
-      "sport": "Women's Golf",
-      "title": "Texas vs SEC Championship Stroke Play",
-      "date": "2027-04-17",
-      "venue": "Belleair, Fla."
-    },
-    {
       "sport": "Baseball",
       "title": "Texas at Florida",
       "date": "2027-04-17",
@@ -1976,6 +1984,18 @@
       "venue": "Baton Rouge, La., Tiger Park"
     },
     {
+      "sport": "Women's Golf",
+      "title": "Texas vs SEC Championship Stroke Play",
+      "date": "2027-04-17",
+      "venue": "Belleair, Fla."
+    },
+    {
+      "sport": "Women's Golf",
+      "title": "Texas vs SEC Championship Stroke Play",
+      "date": "2027-04-18",
+      "venue": "Belleair, Fla."
+    },
+    {
       "sport": "Softball",
       "title": "Texas at LSU",
       "date": "2027-04-18",
@@ -1986,12 +2006,6 @@
       "title": "Texas at Florida",
       "date": "2027-04-18",
       "venue": "Gainesville, Fla., Condron Family Ballpark"
-    },
-    {
-      "sport": "Women's Golf",
-      "title": "Texas vs SEC Championship Stroke Play",
-      "date": "2027-04-18",
-      "venue": "Belleair, Fla."
     },
     {
       "sport": "Men's Tennis",
@@ -2100,16 +2114,16 @@
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
-      "sport": "Softball",
-      "title": "Texas vs Mississippi State",
-      "date": "2027-04-30",
-      "venue": "Austin, Texas, Red & Charline McCombs Field"
-    },
-    {
       "sport": "Baseball",
       "title": "Texas vs Vanderbilt",
       "date": "2027-04-30",
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas vs Mississippi State",
+      "date": "2027-04-30",
+      "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "sport": "Baseball",
@@ -2136,28 +2150,28 @@
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
-      "sport": "Baseball",
-      "title": "Texas at Oklahoma",
-      "date": "2027-05-06",
-      "venue": "Norman, Okla., Kimrey Family Stadium"
-    },
-    {
       "sport": "Softball",
       "title": "Texas at Auburn",
       "date": "2027-05-06",
       "venue": "Auburn, Ala., Jane B. Moore Field"
     },
     {
-      "sport": "Softball",
-      "title": "Texas at Auburn",
-      "date": "2027-05-07",
-      "venue": "Auburn, Ala., Jane B. Moore Field"
+      "sport": "Baseball",
+      "title": "Texas at Oklahoma",
+      "date": "2027-05-06",
+      "venue": "Norman, Okla., Kimrey Family Stadium"
     },
     {
       "sport": "Baseball",
       "title": "Texas at Oklahoma",
       "date": "2027-05-07",
       "venue": "Norman, Okla., Kimrey Family Stadium"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas at Auburn",
+      "date": "2027-05-07",
+      "venue": "Auburn, Ala., Jane B. Moore Field"
     },
     {
       "sport": "Men's Tennis",
@@ -2173,16 +2187,16 @@
       "venue": "TBA"
     },
     {
-      "sport": "Baseball",
-      "title": "Texas at Oklahoma",
-      "date": "2027-05-08",
-      "venue": "Norman, Okla., Kimrey Family Stadium"
-    },
-    {
       "sport": "Softball",
       "title": "Texas at Auburn",
       "date": "2027-05-08",
       "venue": "Auburn, Ala., Jane B. Moore Field"
+    },
+    {
+      "sport": "Baseball",
+      "title": "Texas at Oklahoma",
+      "date": "2027-05-08",
+      "venue": "Norman, Okla., Kimrey Family Stadium"
     },
     {
       "sport": "Rowing",
@@ -2215,16 +2229,16 @@
       "venue": "TBA"
     },
     {
+      "sport": "Women's Tennis",
+      "title": "Texas vs NCAA Super Regionals",
+      "date": "2027-05-14",
+      "venue": "TBA"
+    },
+    {
       "sport": "Men's Tennis",
       "title": "Texas vs NCAA Super Regionals",
       "date": "2027-05-14",
       "endDate": "2027-05-16",
-      "venue": "TBA"
-    },
-    {
-      "sport": "Women's Tennis",
-      "title": "Texas vs NCAA Super Regionals",
-      "date": "2027-05-14",
       "venue": "TBA"
     },
     {
@@ -18664,7 +18678,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        364,
         336,
         317,
         285,
@@ -18729,7 +18742,8 @@
         462,
         437,
         411,
-        395
+        395,
+        364
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -18857,7 +18871,23 @@
         "Silas Ardoin": "Sam Houston (La.)",
         "Skyler Messinger": "Niwot",
         "Trey Faltine": "Travis",
-        "Tristan Stevens": "Kickapoo"
+        "Tristan Stevens": "Kickapoo",
+        "Austin Wallace": "Flower Mound",
+        "Cam Williams": "Gaither",
+        "Caston Peter": "Stratford",
+        "Cole Quintanilla": "Cedar Park",
+        "Dalton Porter": "Rouse",
+        "Dawson Merryman": "Greenwood",
+        "DJ Petrinsky": "Magnolia West",
+        "Drew Shifflet": "Woden",
+        "Kolby Kubichek": "Bryan",
+        "Lance Ford": "Tivy",
+        "Mason Bryant": "McCallum",
+        "Mike Antico": "Colts Neck",
+        "Palmer Wenzel": "Boerne-Champion",
+        "Peter Geib": "Episcopal",
+        "Ty Madden": "Cypress Ranch",
+        "Zach Zubia": "Strake Jesuit"
       },
       "indexed": 551
     },
@@ -18865,7 +18895,6 @@
       "slug": "football",
       "current": 548,
       "pending": [
-        264,
         242,
         215,
         192,
@@ -18884,7 +18913,8 @@
         405,
         350,
         333,
-        296
+        296,
+        264
       ],
       "schools": {
         "Aaron Butler": "Calabasas",
@@ -19277,7 +19307,52 @@
         "Shane Buechele": "Lamar",
         "Tim Yoder": "Plano",
         "Tre Watson": "Centennial",
-        "Tristian Houston": "North Shore"
+        "Tristian Houston": "North Shore",
+        "Alex Anderson": "Landry-Walker",
+        "Andrew Fitzgerald": "Marcus",
+        "Antwuan Davis": "Bastrop",
+        "Armanti Foreman": "Texas City",
+        "Barrett Chambers": "Westlake",
+        "Blake Nevins": "Cypress Ranch",
+        "Connor Williams": "Coppell",
+        "Davion Curtis": "Temple",
+        "DeShon Elliott": "Rockwall-Heath",
+        "Dorian Leonard": "Longview",
+        "Edwin Freeman": "Bowie",
+        "Eric Cuffee": "Waco",
+        "Eric Gonzalez": "Weslaco",
+        "Garrett Graf": "South Grand Prairie",
+        "Garrett Gray": "Marble Falls",
+        "Garrett Thomas": "Many",
+        "Hayden Bruce": "Rouse",
+        "Holton Hill": "Lamar",
+        "Jack Doyle": "John Paul II",
+        "Jake McMillon": "Abilene",
+        "Jason Hall": "South Grand Prairie",
+        "Jay Harper": "Stratford",
+        "Joe Heironimus": "Westlake",
+        "John Bonney": "Lamar",
+        "John House": "Highland Park",
+        "Jordan Strickland": "Cherokee Trail",
+        "Josh Covey": "East View",
+        "Kaleb Smith": "All-Saints Episcopal",
+        "Kendall Moore": "Simeon",
+        "Lorenzo Joe": "Cooper",
+        "Malik Jefferson": "Poteet",
+        "Michael Dickson": "Kirrawee",
+        "Michael Wilson": "Arlington Martin",
+        "Mitchell Becker": "Clear Creek",
+        "Naashon Hughes": "Harker Heights",
+        "Omar Barakat": "Tascosa",
+        "Poona Ford": "Hilton Head",
+        "Reggie Hemphill-Mapps": "Manvel",
+        "Robert Willis": "Dripping Spring",
+        "Taylor Tesch": "Cypress Woods",
+        "Terrell Cuney": "Jasper",
+        "Toneil Carter": "Langham Creek",
+        "Trenton Hafley": "Burnet",
+        "Trevor Carr": "Tyler",
+        "Tristan Nickelson": "Clear Falls"
       },
       "indexed": 548
     },

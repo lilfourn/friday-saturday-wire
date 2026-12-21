@@ -645,6 +645,15 @@
     ],
     "summary": "No. 5 Texas hosts No. 12 Boise State in Saturday's College Football Playoff opener. The Longhorns listed six players on their initial injury report, with all five secondary starters available and a potential offensive line shuffle."
   },
+  "2590b673f84c0327": {
+    "createdAt": "2026-12-21T22:13:53.789Z",
+    "inputHash": "435284b6bd50499e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Nike terminated its lifetime contract with Houston Rockets star Kevin Durant, effective immediately on Monday."
+  },
   "260c02e3ef6df242": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "28a62799202f6a0b",
@@ -1124,6 +1133,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": "Texas hosts Prairie View A&M on Monday, December 21, 2026, at 7 p.m. CT in Moody Center. The game will air on SEC Network+."
+  },
+  "47b5e554ea61d181": {
+    "createdAt": "2026-12-21T22:13:53.789Z",
+    "inputHash": "792ca7bc54f6d4fd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Nike ended its partnership with Kevin Durant effective immediately, after 19 years. The Houston Rockets star had signed with the brand in 2007 and signed a lifetime contract in 2023, joining Michael Jordan and LeBron James as the only NBA players to do so."
   },
   "47e8cfb6c2e74f90": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1945,6 +1963,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "78126b0294455b72": {
+    "createdAt": "2026-12-21T22:13:53.789Z",
+    "inputHash": "4786783c0540342f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "College coaches, general managers and player agents reacted to the Protect College Sports Act after it passed the U.S. Senate over the weekend. The legislation could bring a major shift in college athletics and intercollegiate football."
   },
   "7824b4cc490b46e2": {
     "createdAt": "2026-12-20T14:17:07.822Z",
@@ -2934,16 +2961,20 @@
     "summary": "No. 3 Texas beat No. 10 UCLA 63-52 on Sunday at Michelob ULTRA Arena in Las Vegas. The Longhorns trailed 29-23 at halftime but outscored UCLA 40-23 after the break, improving to 15-0 with their second ranked win in as many days."
   },
   "c8afbfbdcd407954": {
-    "createdAt": "2026-12-20T21:39:05.659Z",
-    "inputHash": "7c02fd6612edf353",
+    "createdAt": "2026-12-21T22:13:53.789Z",
+    "inputHash": "b10616d968a5a469",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "EssentiallySports",
       "Yardbarker",
       "Gridiron Heroics",
-      "The Spun"
+      "The Spun",
+      "On3",
+      "Inside Texas",
+      "USA TODAY Sports",
+      "Hook 'Em Headlines"
     ],
-    "summary": "Texas beat Boise State 44-18 to reach the College Football Playoff quarterfinals, with quarterback Arch Manning returning after a disrupted recovery. Steve Sarkisian said Texas shut Manning down for the first week after Georgia sacked him three times in the SEC Championship Game. Manning threw 248 yards and three touchdown passes to Ryan Wingo before Texas faced No. 4 Wake Forest in the Rose Bowl on January 1."
+    "summary": "Texas quarterback Arch Manning played after an SEC Championship Game injury left him wearing a sling and raised concerns about his availability. Steve Sarkisian said Manning took mental reps after a week off, then missed no practice reps in preparation for Boise State. Manning threw for 248 yards and three touchdowns in Texas' 44-18 win on December 19, advancing the Longhorns to the CFP quarterfinals."
   },
   "c9081943633218ff": {
     "createdAt": "2026-12-21T08:23:17.403Z",

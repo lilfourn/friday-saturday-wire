@@ -1,5 +1,115 @@
 [
   {
+    "id": "9e3515285bcdb609",
+    "title": "Steve Sarkisian is tired of hearing about where Texas QB Arch Manning will transfer",
+    "url": "https://hookemheadlines.com/steve-sarkisian-tired-hearing-about-where-texas-qb-arch-manning-will-transfer",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:00:01.000Z",
+    "snippet": "Texas head coach Steve Sarkisian doesn't want to hear anything else about where the Longhorns' starting quarterback, Arch Manning, should land after this year.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3000,h_1687,x_0,y_164/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mad4ewrnbnnt8vx27q.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "7bae9731d4845f11"
+  },
+  {
+    "id": "47b5e554ea61d181",
+    "title": "Nike reportedly ends partnership with Kevin Durant",
+    "url": "https://sports.yahoo.com/nba/article/nike-reportedly-ends-partnership-with-kevin-durant-215352642.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T21:53:52.000Z",
+    "snippet": "Durant signed with the sports brand in 2007.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47b5e554ea61d181"
+  },
+  {
+    "id": "78126b0294455b72",
+    "title": "College Coaches, Player Agents react to the Protect College Sports Act and its potential effects on Football",
+    "url": "https://on3.com/teams/texas-longhorns/news/college-coaches-player-agents-react-to-the-protect-college-sports-act-and-its-potential-effects-on-football/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T21:53:44.000Z",
+    "snippet": "With the Protect College Sports Act passing in the U.S. Senate over the weekend, it marked potentially a major movement in college athletics and the…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/28151436/NCAA-Capitol-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "78126b0294455b72"
+  },
+  {
+    "id": "2590b673f84c0327",
+    "title": "Kevin Durant's Lifetime Nike Contract Terminated 'Effective Immediately' Amid Rockets Season",
+    "url": "https://bleacherreport.com/articles/25548034-kevin-durants-lifetime-nike-contract-terminated-effective-immediately-amid-rockets-season",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-21T21:53:39.000Z",
+    "snippet": "Nike made a surprising decision regarding its long-term partnership with Houston Rockets star Kevin Durant on Monday.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2305143009_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "2590b673f84c0327"
+  },
+  {
+    "id": "b8cfc4dcbeff0e8c",
+    "title": "Texas coach Steve Sarkisian hates Arch Manning future speculation: 'Pisses me off'",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-coach-steve-sarkisian-hates-212613443.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T21:26:13.000Z",
+    "snippet": "All the talk about what's next for Arch Manning while Texas is in the College Football Playoff doesn't sit well for Steve Sarkisian.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/d997c15f00706ad4645b030c970ff91ceaaf0b7870f71d5ff601e38c7ea3744a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F68b8a07e00bf4fa08232c691845d8119.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "7bae9731d4845f11"
+  },
+  {
     "id": "dd4b93b4f2212d47",
     "title": "4-star DB Jaelyn Easterling-Flores set for announcement during Navy All-American Bowl",
     "url": "https://on3.com/rivals/news/4-star-db-jaelyn-easterling-flores-set-for-announcement-during-navy-all-american-bowl/",
@@ -44,7 +154,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "7bae9731d4845f11"
   },
   {
     "id": "7cbf0eb282dc0431",
@@ -71,7 +181,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "7bae9731d4845f11"
   },
   {
     "id": "649aa0d8a7fcc736",
@@ -20925,7 +21035,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "cade9c1969ae2423"
+    "clusterId": "8f68f6099da4a458"
   },
   {
     "id": "32a09602a0dd79ec",
@@ -20999,124 +21109,5 @@
       "Arch Manning"
     ],
     "clusterId": "88dce252b76a6f48"
-  },
-  {
-    "id": "8e1f0cc69115cdda",
-    "title": "Texas vs LSU Postgame Instant Reaction",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592221/8592221_2026-08-13-211921.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-15T05:54:14.000Z",
-    "snippet": "Horns247's Jason Suchomel and David Eckert react to Saturday night's clash between No. 6 Texas and No. 21 LSU in Baton Rouge, as Steve Sarkisian and the…",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "entities": [
-      "LSU",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "8e1f0cc69115cdda"
-  },
-  {
-    "id": "5daf4d618557e764",
-    "title": "Texas pulls off 22-21 victory against LSU with seconds left",
-    "url": "https://www.fox7austin.com/sports/no-8-texas-aims-firm-up-cfp-credentials-no-24-lsu",
-    "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-11-15T04:56:44.000Z",
-    "snippet": "The Texas Longhorns pulled off a 22-21 victory against LSU on Saturday night, coming back to win the game with seconds on the clock.",
-    "image": {
-      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/11/gettyimages-2305159613-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox7-longhorns-football",
-    "entities": [
-      "LSU"
-    ],
-    "clusterId": "5daf4d618557e764"
-  },
-  {
-    "id": "cade9c1969ae2423",
-    "title": "Arch Manning leads No. 8 Texas to a late score and a dramatic 22-21 win over No. 24 LSU",
-    "url": "https://www.audacy.com/wwl/sports/texas-lsu-football-score-arch-manning-76cb913366f3574d4971090cffa1452a-1487",
-    "source": "Talk 1370",
-    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
-    "kind": "article",
-    "publishedAt": "2026-11-15T04:52:42.000Z",
-    "snippet": "BATON ROUGE, La.",
-    "image": {
-      "url": "https://www.audacy.com/media-library/texas-lsu-football-231.jpg?id=68688836&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "audacy-talk1370-sports",
-    "entities": [
-      "Arch Manning",
-      "LSU"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "cade9c1969ae2423"
-  },
-  {
-    "id": "aad0de8f780ee36f",
-    "title": "Arch Manning and Texas look Playoff-bound. For Lane Kiffin and LSU, Year 1 is a bust",
-    "url": "https://www.nytimes.com/athletic/7782109/2026/11/14/texas-lsu-score-result-takeaways/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-15T04:30:49.000Z",
-    "snippet": "Manning threw the game-winning TD with three seconds left, battling back from a three-interception night.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/14232357/GettyImages-2305161731.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning",
-      "LSU"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "aad0de8f780ee36f"
-  },
-  {
-    "id": "9bebada9b55be0fb",
-    "title": "Texas vs LSU Preview From the Athletes First Tailgate",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL8740553989.mp3",
-    "source": "The Stampede",
-    "sourceHomepage": "https://cbsaustin.com/sports",
-    "kind": "podcast",
-    "publishedAt": "2026-11-14T04:00:00.000Z",
-    "snippet": "Mack Brown, Vince Young and Bob Ballou preview Saturday's matchup between the Texas Longhorns and LSU Tigers from the Athletes First Tailgate in Baton Rouge!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-the-stampede",
-    "entities": [
-      "LSU",
-      "Wardell Mack",
-      "Mack Brown",
-      "Vince Young"
-    ],
-    "athletes": [
-      "Vince Young"
-    ],
-    "clusterId": "9bebada9b55be0fb"
   }
 ]
