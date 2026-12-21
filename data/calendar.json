@@ -19603,7 +19603,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        420,
         393,
         353,
         343,
@@ -19623,7 +19622,8 @@
       "completed": [
         495,
         461,
-        446
+        446,
+        420
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -19685,7 +19685,21 @@
         "Noah Duperre": "New Albany / Ohio State Diving Club",
         "Peter Paulus IV": "Highland Park / Dallas Mustangs",
         "Sam Artmann": "Home School / Longhorn Aquatics",
-        "Tanner Braunton": "Legend / Mile High Dive Club"
+        "Tanner Braunton": "Legend / Mile High Dive Club",
+        "Alex Zettle": "Carroll Senior / Lakeside Aquatic Club",
+        "Andrew Gawin-Parigini": "Crossroads Flex / Duke Diving",
+        "Andrew Harness": "Villa Park",
+        "Braden Vines": "Midland / City of Midland Swim Team",
+        "Carson Foster": "Sycamore / Mason Manta Rays",
+        "Caspar Corbeau": "Sunset / Tualatin Hills Swim Club",
+        "Charlie Crosby": "Breck-Blake / Hurricanes Swim Team",
+        "Daniel Krueger": "Home School / McFarland Spartan Sharks",
+        "Ethan Harder": "Billings Senior / Billings Aquatic Club",
+        "Ethan Heasley": "Faith Bible Christian / Hillsboro HEAT Swim Team",
+        "Kayde Cross": "Parkway South / Parkway Swim Club",
+        "Paul Degrado": "Bolles School / Bolles School Sharks",
+        "Peter Larson": "Edina / Edina Swim Club",
+        "Will Chan": "Hough [Cornelius, N.C.]/ SwimMac Carolina/Great Lakes Sailfish"
       },
       "indexed": 560
     },

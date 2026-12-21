@@ -1,5 +1,46 @@
 [
   {
+    "id": "311ca37fdc8b582e",
+    "title": "2026-27 SEC Basketball Champion Polymarket odds updated after Week 7",
+    "url": "https://on3.com/pro/news/2026-27-sec-basketball-champion-polymarket-odds-updated-after-week-7/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T15:24:16.000Z",
+    "snippet": "The latest SEC Basketball Champion odds, via Polymarket, are here after Week 7 of the college basketball regular season.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21082735/SEC-mbb-odds-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "311ca37fdc8b582e"
+  },
+  {
+    "id": "36f7ff4560e4ce30",
+    "title": "Texas Dominates Boise State, Advances to Rose Bowl | Texas WBB Shines & NFL Playoff Fallout",
+    "url": "https://www.spreaker.com/episode/texas-dominates-boise-state-advances-to-rose-bowl-texas-wbb-shines-nfl-playoff-fallout--77176819",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-21T15:11:50.000Z",
+    "snippet": "Texas is moving on!",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "36f7ff4560e4ce30"
+  },
+  {
     "id": "2399f4ab6ff45e41",
     "title": "Texas men's basketball vs. Prairie View A&M: Final odds, how to watch, and more",
     "url": "https://hookemheadlines.com/texas-mens-basketball-vs-prairie-view-am-final-odds-how-to-watch-more",
@@ -21078,51 +21119,5 @@
       "Maraad Watson"
     ],
     "clusterId": "d0cfa93bd6855bdd"
-  },
-  {
-    "id": "57f5e55a927a59f1",
-    "title": "As his charity work gains notice, Texas star Colin Simmons gives update on ankle | On Second Thought",
-    "url": "https://traffic.megaphone.fm/SFO6512468723.mp3",
-    "source": "On Second Thought",
-    "sourceHomepage": "https://www.statesman.com/sports/longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-10-29T11:00:00.000Z",
-    "snippet": "Texas star edge rusher Colin Simmons stops by the On Second Thought podcast this week to discuss his philanthropic works and being named to All-State’s Good…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-second-thought",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "57f5e55a927a59f1"
-  },
-  {
-    "id": "abf09df231ec028c",
-    "title": "One Win At A Time",
-    "url": "https://podcasters.spotify.com/pod/show/robbiepricejr/episodes/One-Win-At-A-Time-e3ras1c",
-    "source": "The Longhorn Huddle",
-    "sourceHomepage": "https://thelonghornhuddle.substack.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-10-29T10:00:00.000Z",
-    "snippet": "Ky and Robbie break down Texas' crucial win over Ole Miss, including a dominant day from the defense and a return to the norm for Arch Manning.",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44325493/44325493-1756440971247-b439ccb15c135.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-huddle",
-    "entities": [
-      "Ole Miss",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "abf09df231ec028c"
   }
 ]

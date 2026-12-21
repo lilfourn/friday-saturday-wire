@@ -804,6 +804,15 @@
     ],
     "summary": null
   },
+  "311ca37fdc8b582e": {
+    "createdAt": "2026-12-21T15:38:51.390Z",
+    "inputHash": "01496b3d98bc40f7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Florida and Vanderbilt now top the updated Polymarket odds for the 2026-27 SEC basketball championship after Week 7. Texas, LSU and Alabama are also in the running, while South Carolina, Mississippi State and Georgia are listed at 1% each."
+  },
   "32ca6ab901bd8fc6": {
     "createdAt": "2026-12-20T11:37:29.077Z",
     "inputHash": "8cb0ffdb6b8ad5f4",
@@ -2956,8 +2965,8 @@
     "summary": "Texas Longhorns quarterback Arch Manning is giving back during his busiest time of the season ahead of his first-ever College Football Playoff start."
   },
   "d8414a61fadeb98c": {
-    "createdAt": "2026-12-21T09:16:46.810Z",
-    "inputHash": "62980165a4214125",
+    "createdAt": "2026-12-21T15:38:51.390Z",
+    "inputHash": "bf484383cd642e48",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
@@ -2969,7 +2978,7 @@
       "Our Austin",
       "Burnt Orange Nation"
     ],
-    "summary": "Smith Orogbo plans to seek a new school after two seasons as a Texas edge defender. He appeared in five games, recording three tackles, 1.5 tackles for a loss, 1.5 sacks and a forced fumble. Orogbo was a four-star recruit ranked No. 96 overall in the 2025 class."
+    "summary": "Texas edge Smith Orogbo plans to enter the NCAA transfer portal after two seasons with the Longhorns. He played in five games, recording three tackles, 1.5 tackles for a loss, 1.5 sacks and a forced fumble. Orogbo would be the fifth Longhorn to announce plans to leave when the portal opens January 4."
   },
   "d8a2365998205a3f": {
     "createdAt": "2026-12-18T17:47:21.824Z",
