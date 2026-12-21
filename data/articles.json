@@ -1,5 +1,83 @@
 [
   {
+    "id": "60ebb67e65352539",
+    "title": "Will Muschamp Not Pleased With Texas Defense After CFP Win vs. Boise State",
+    "url": "https://www.si.com/college/texas/football/will-muschamp-not-pleased-with-texas-defense-after-cfp-win-vs-boise-state",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-21T16:00:02.000Z",
+    "snippet": "Texas is coming off a strong win, but Will Muschamp may believe there is still more to fix.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2585,h_1454,x_0,y_304/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mabwm8zehm0e1db7hx.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Will Muschamp",
+      "Boise State"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "a25980bf03cad59b",
+    "title": "Protect College Sports Act: Three changes to know for Texas football and college athletics",
+    "url": "https://on3.com/teams/texas-longhorns/news/protect-college-sports-act-three-changes-to-know-for-texas-football-and-college-athletics/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T15:55:05.000Z",
+    "snippet": "The Protect College Sports Act is headed to Trump's desk.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/09/02083847/Untitled-design-2025-09-02T082703.733.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "b918a73e66cd7927"
+  },
+  {
+    "id": "33359bea3620db3c",
+    "title": "Greg McElroy reacts to Texas’s strong ground game in CFP First Round win",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/greg-mcelroy-reacts-to-texass-strong-ground-game-in-cfp-first-round-win/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T15:30:38.000Z",
+    "snippet": "Greg McElroy had high praise for Texas after the win against Boise State, but it was the rushing attack that stood out for McElroy.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "33359bea3620db3c"
+  },
+  {
+    "id": "62c8b41cb54871ac",
+    "title": "Soccer signs Reese Borer",
+    "url": "https://texaslonghorns.com/news/2026/12/21/soccer-signs-reese-borer",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T15:30:00.000Z",
+    "snippet": "5-foot-6 defender appeared in 67 career matches over four seasons at Nebraska.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/21/Reese_2_16x9.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "clusterId": "62c8b41cb54871ac"
+  },
+  {
     "id": "311ca37fdc8b582e",
     "title": "2026-27 SEC Basketball Champion Polymarket odds updated after Week 7",
     "url": "https://on3.com/pro/news/2026-27-sec-basketball-champion-polymarket-odds-updated-after-week-7/",
@@ -18,6 +96,27 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "311ca37fdc8b582e"
+  },
+  {
+    "id": "b9b611ae60679411",
+    "title": "Reseeding the College Football Playoff bracket: Miami unseats Texas as No. 5 seed entering quarterfinals",
+    "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-reseeding-2026-field-quarterfinals/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T15:23:23.000Z",
+    "snippet": "Georgia commands the top spot while four rested contenders look to reverse a brutal 1-7 quarterfinal record for teams coming off a first-round bye",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/21/20d15893-88af-437f-8378-87f8215010c6/miami-football.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "b9b611ae60679411"
   },
   {
     "id": "36f7ff4560e4ce30",
@@ -336,7 +435,7 @@
   },
   {
     "id": "a1f701a3920d41eb",
-    "title": "Texas EDGE Smith Orogbo to enter the NCAA transfer portal",
+    "title": "Texas EDGE Smith Orogbo to enter NCAA transfer portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109330/smith-orogbo-ncaa-transfer-portal-texas-longhorns",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -11364,9 +11463,9 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "athletes": [
-      "Cari Spears",
       "Nya Bunton",
       "Ramsey Gary",
+      "Cari Spears",
       "Torrey Stafford"
     ],
     "clusterId": "49f995c915c12e7f"
@@ -21013,111 +21112,5 @@
     ],
     "feedId": "pod-longhorn-huddle",
     "clusterId": "a72a186ef2806323"
-  },
-  {
-    "id": "b9b317c85b225b98",
-    "title": "Defensively Speaking with Jason Jones Cedar Ridge",
-    "url": "https://ice42.securenetsystems.net/media/WLATX/ondemand/Defensively-Speaking-with-Jason-Jones-Cedar-Ridge.mp3",
-    "source": "The Westlake Nation Podcast",
-    "sourceHomepage": "https://westlakechaps.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-04T23:57:34.000Z",
-    "snippet": "Westlake's defensive coordinator and strength and conditioning coach is back for another edition of Defensively Speaking.",
-    "image": {
-      "url": "https://cdnrf.securenetsystems.net/file_radio/stations_large/WLATX/podcasts/3263380/coverArt.jpg"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "pod-westlake-nation",
-    "clusterId": "b9b317c85b225b98"
-  },
-  {
-    "id": "2b0f4539abe0f2cd",
-    "title": "Always Prepared with Weston Merriman",
-    "url": "https://ice42.securenetsystems.net/media/WLATX/ondemand/Always-Prepared-with-Weston-Merriman.mp3",
-    "source": "The Westlake Nation Podcast",
-    "sourceHomepage": "https://westlakechaps.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-04T23:57:27.000Z",
-    "snippet": "Weston Merriman knows football, but he's always looking for the edge and his prepartation is key to his performance.",
-    "image": {
-      "url": "https://cdnrf.securenetsystems.net/file_radio/stations_large/WLATX/podcasts/3263379/coverArt.jpg"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "pod-westlake-nation",
-    "clusterId": "2b0f4539abe0f2cd"
-  },
-  {
-    "id": "d5a116c62015dcfe",
-    "title": "Steve Sarkisian Previews Road Test at Missouri",
-    "url": "https://www.spreaker.com/episode/steve-sarkisian-previews-road-test-at-missouri--76144014",
-    "source": "Longhorns Sports Zone",
-    "sourceHomepage": "https://www.iheart.com/podcast/124919598/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-02T23:04:27.000Z",
-    "snippet": "Listen to Steve Sarkisian's weekly press conference on AM 1300 The Zone each Monday, with coverage beginning at 11am!",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6569a886c484a00037b3b8b505917367.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorns-sports-zone",
-    "entities": [
-      "Steve Sarkisian",
-      "Missouri"
-    ],
-    "clusterId": "d5a116c62015dcfe"
-  },
-  {
-    "id": "0172c22d1b750858",
-    "title": "Texas defense overwhelms Mississippi State en route to dominant 31-3 victory",
-    "url": "https://www.kvue.com/article/sports/ncaa/longhorns/texas-longhorns-mississippi-state-bulldogs-football-final-score-recap-arch-manning/269-46e4628d-8622-4495-b2cc-4b3890243293",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-11-01T03:45:03.000Z",
-    "snippet": "The Longhorn defense registered six sacks and a defensive score in Saturday's dominant win over Mississippi State.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KVUE/images/b202c1dd-b39e-4a1a-bd47-7b724b658189/20261101T020740/b202c1dd-b39e-4a1a-bd47-7b724b658189_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-longhorns",
-    "entities": [
-      "Mississippi State"
-    ],
-    "clusterId": "d0cfa93bd6855bdd"
-  },
-  {
-    "id": "d0cfa93bd6855bdd",
-    "title": "Dominant defense leads Texas to 31-3 win against Mississippi State",
-    "url": "https://www.fox7austin.com/news/texas-tries-keep-momentum-going-against-mississippi-state",
-    "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-11-01T03:11:36.000Z",
-    "snippet": "Arch Manning passed for three touchdowns, Maraad Watson returned a fumble 61 yards for a score just before halftime and No. 11 Texas beat Mississippi State…",
-    "image": {
-      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/10/gettyimages-2302909839-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox7-longhorns-football",
-    "entities": [
-      "Mississippi State",
-      "Arch Manning",
-      "Maraad Watson"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Maraad Watson"
-    ],
-    "clusterId": "d0cfa93bd6855bdd"
   }
 ]

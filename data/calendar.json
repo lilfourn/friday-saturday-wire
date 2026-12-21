@@ -19707,7 +19707,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        415,
         394,
         368,
         342,
@@ -19729,7 +19728,8 @@
       "completed": [
         488,
         468,
-        438
+        438,
+        415
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -19753,7 +19753,9 @@
         "Evin McDonald": "Whitman",
         "Gilles-Arnaud Bailly": "Atlas College",
         "Micah Braswell": "Florida Virtual School",
-        "Siem Woldeab": "Helix"
+        "Siem Woldeab": "Helix",
+        "Chih Chi Huang": "Vancouver Learning Network",
+        "Nevin Arimilli": "St. Stephen's Episcopal School"
       },
       "indexed": 567
     },

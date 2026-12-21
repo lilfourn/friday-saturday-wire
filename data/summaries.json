@@ -846,6 +846,15 @@
     ],
     "summary": null
   },
+  "33359bea3620db3c": {
+    "createdAt": "2026-12-21T16:14:45.293Z",
+    "inputHash": "a510b543a5cb5f67",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Texas beat Boise State 44-18 in the opening College Football Playoff round, gaining 205 yards on 39 carries. ESPN analyst Greg McElroy said Derrek Cooper carried 20 times for 143 yards, including a 49-yard touchdown run. Texas next faces Wake Forest in the quarterfinals."
+  },
   "33595399ee4ca2e4": {
     "createdAt": "2026-12-20T19:38:11.247Z",
     "inputHash": "414238bf2605d90b",
@@ -1546,6 +1555,15 @@
       "KXAN"
     ],
     "summary": "Former Texas quarterback Quinn Ewers will make his fourth NFL start Sunday as the Jacksonville Jaguars face the Houston Texans. Jacksonville is looking to clinch the AFC South title with a win."
+  },
+  "62c8b41cb54871ac": {
+    "createdAt": "2026-12-21T16:14:45.293Z",
+    "inputHash": "6cd23d09a09cb822",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Texas soccer signed Reese Borer, a 5-foot-6 defender who appeared in 67 career matches over four seasons at Nebraska."
   },
   "62ca22298b715540": {
     "createdAt": "2026-12-18T22:09:40.435Z",
@@ -2396,6 +2414,16 @@
     ],
     "summary": "Texas kicker Gianni Spetic made three field goals against Boise State, including attempts from 53 and 51 yards, as the Longhorns reached the playoff quarterfinals. He is 25-of-26 this season (96.2 percent), with 17 consecutive makes and five field goals of 50-plus yards. His accuracy could break Jeff Ward's school record of 93.8 percent if he maintains it through the end of the season."
   },
+  "a25980bf03cad59b": {
+    "createdAt": "2026-12-21T16:14:45.293Z",
+    "inputHash": "842b57363d488aab",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "On Texas Football"
+    ],
+    "summary": "The Protect College Sports Act is headed to Trump's desk. Its transfer rules, $49 million cap and coaching limits could affect Texas football and college athletics."
+  },
   "a2b006ac04f35b83": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9fdffb48534f580b",
@@ -2593,6 +2621,15 @@
       "Orangebloods"
     ],
     "summary": null
+  },
+  "b9b611ae60679411": {
+    "createdAt": "2026-12-21T16:14:45.293Z",
+    "inputHash": "c7783e622f8924c0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": "Miami moved to No. 5 in the reseeded College Football Playoff bracket, bumping Texas out of that spot entering the quarterfinals. Georgia holds the No. 1 seed, while four teams with first-round byes look to reverse a 1-7 quarterfinal record."
   },
   "bc3ab08a7e70b1ba": {
     "createdAt": "2026-12-20T05:12:24.031Z",
