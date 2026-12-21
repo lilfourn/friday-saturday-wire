@@ -19935,7 +19935,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        417,
         391,
         354,
         332,
@@ -19956,7 +19955,8 @@
       "completed": [
         481,
         456,
-        445
+        445,
+        417
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -19970,7 +19970,10 @@
         "Vivian Lu": "",
         "Bohyun Park": "Ranchview",
         "Tiffany Cao": "Midlothian",
-        "Bentley Cotton": "Westlake"
+        "Bentley Cotton": "Westlake",
+        "Emily Odwin": "Queens College/Texas Tech University Online K-12",
+        "Faith Kilgore": "Wimberley",
+        "Sophie Guo": "First Academy"
       },
       "indexed": 555
     },

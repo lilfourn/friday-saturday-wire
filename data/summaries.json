@@ -1363,13 +1363,13 @@
     "summary": null
   },
   "5babd089aa00f10a": {
-    "createdAt": "2026-12-20T22:42:16.468Z",
-    "inputHash": "bedebfe3ae906b51",
+    "createdAt": "2026-12-21T17:39:56.967Z",
+    "inputHash": "5e9dad78b85412d9",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
     ],
-    "summary": "Monday's AP Poll Top 25 will follow Week 7, and an early projection includes Kentucky. Kentucky beat North Carolina in the CBS Sports Classic and could return to the Top 25. Michigan State beat Gonzaga in a close contest, Arizona held on for a win over Arkansas, and remaining Sunday games could prompt ranking updates."
+    "summary": "The next AP Poll Top 25 is due Monday after Week 7. The early projection lists Kentucky at 25 after its win over North Carolina in the CBS Sports Classic. Michigan State beat Gonzaga in a close contest, Arizona held on for a win over Arkansas, and UConn is listed at 18 after being 16 the previous week."
   },
   "5bf624048ff4dfc9": {
     "createdAt": "2026-12-21T03:16:17.326Z",
@@ -1688,6 +1688,15 @@
       "Saturday Down South"
     ],
     "summary": "College football analyst Josh Pate says Arch Manning's Texas career has been defined more by potential than production, citing his last name and five-star recruiting reputation. He said a postseason run could change that perception, with Texas set to open the College Football Playoff against Boise State this Saturday. Manning's decision on the NFL draft follows the CFP."
+  },
+  "6929d0af545f0954": {
+    "createdAt": "2026-12-21T17:39:56.967Z",
+    "inputHash": "9197ead099b165b0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
   },
   "69d47c3898f1b812": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2480,16 +2489,17 @@
     "summary": null
   },
   "a4fb55460d323e50": {
-    "createdAt": "2026-12-20T19:38:11.247Z",
-    "inputHash": "7a0b7ae77bcdcd1b",
+    "createdAt": "2026-12-21T17:39:56.967Z",
+    "inputHash": "949d327c48a24d72",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "On3",
       "Saturday Down South",
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "Bucky & BK"
     ],
-    "summary": "Texas beat Boise State 44-18 in the first round of the College Football Playoff, and freshman running back Derrek Cooper rushed for a career-high 143 yards and a touchdown. Cooper had 20 carries and became the second freshman to rush for at least 100 yards in a College Football Playoff game. Texas faces Wake Forest in the Rose Bowl on New Year's Day."
+    "summary": "Texas beat Boise State 44-18 Saturday in the College Football Playoff first round. Freshman running back Derrek Cooper rushed for 143 yards and a touchdown on 20 carries, becoming only the second freshman to rush for 100-plus yards in a College Football Playoff game. Texas faces Wake Forest in the Rose Bowl quarterfinal on New Year's Day."
   },
   "a4fb9839c8ba8912": {
     "createdAt": "2026-12-19T20:09:44.527Z",
@@ -3082,14 +3092,15 @@
     "summary": null
   },
   "de54daf3980fe9b7": {
-    "createdAt": "2026-12-20T18:39:25.522Z",
-    "inputHash": "897b924e528d4a47",
+    "createdAt": "2026-12-21T17:39:56.967Z",
+    "inputHash": "196e211be67e875a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "FanSided",
-      "Athlon Sports"
+      "Athlon Sports",
+      "On Texas Football"
     ],
-    "summary": "Texas beat Boise State 44-18 on Saturday and will face No. 4 Wake Forest in the Rose Bowl in Pasadena, Calif., on New Year's Day. A Rose Bowl win would put the Longhorns two wins away from a national title, with the Orange Bowl on Jan. 14 next. Arch Manning threw for 248 yards and three touchdowns against Boise State."
+    "summary": "Texas beat Boise State 44-18 on Saturday to reach the College Football Playoff quarterfinals. The Longhorns will face No. 4 Wake Forest in the Rose Bowl on New Year's Day, with Arch Manning throwing for 248 yards and three touchdowns in the win. A Rose Bowl victory would put Texas two wins from the national title, followed by the Orange Bowl on Jan. 14 against the Peach Bowl winner."
   },
   "dec7e57f603bee6d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3193,6 +3204,15 @@
     ],
     "summary": null
   },
+  "e42dafccc678f114": {
+    "createdAt": "2026-12-21T17:39:56.967Z",
+    "inputHash": "c44a513e87929158",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
+  },
   "e499e61a92df2c07": {
     "createdAt": "2026-12-19T00:25:42.556Z",
     "inputHash": "2014cf3ecb3ee145",
@@ -3247,6 +3267,15 @@
       "Longhorns On SI"
     ],
     "summary": "Boise radio host John Mallory believes the Broncos can make their College Football Playoff game against Texas competitive despite entering as heavy underdogs. Texas is favored by roughly 20.5 to 21 points. Mallory cited Boise State's history of upsetting powerhouse programs, dating to its 2007 Fiesta Bowl victory over Oklahoma, and Texas' tendency to commit costly turnovers."
+  },
+  "e877aa4a3284189b": {
+    "createdAt": "2026-12-21T17:39:56.967Z",
+    "inputHash": "6d90ec59f0740247",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "On3"
+    ],
+    "summary": null
   },
   "e8ba59ff8934d54c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
