@@ -1,5 +1,26 @@
 [
   {
+    "id": "6330c098ec48c206",
+    "title": "Texas's former glue guy Brock Cunningham celebrating Tech's CFP demise is absolutely everything",
+    "url": "https://hookemheadlines.com/texas-longhorns-former-glue-guy-brock-cunningham-celebrating-techs-cfp-demise-is-absolutely-everything",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T01:10:00.000Z",
+    "snippet": "The former Texas forward Brock Cunningham hasn't let go of his beef with the Longhorns' old Big 12 rival, the Texas Tech Red Raiders, and it's awesome.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4236,h_2382,x_0,y_420/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01mab1ejfae3fhwerpey.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "athletes": [
+      "Brock Cunningham"
+    ],
+    "clusterId": "6330c098ec48c206"
+  },
+  {
     "id": "222060703ab7abeb",
     "title": "Everything Steve Sarkisian Said After Texas' CFP Win Over Boise State",
     "url": "https://www.si.com/college/texas/football/everything-steve-sarkisian-said-after-texas-cfp-win-over-boise-state",
@@ -24,6 +45,26 @@
       "Arch Manning"
     ],
     "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "99e8361ec7fd780f",
+    "title": "No. 3 Texas women's basketball exacts revenge on UCLA, remains unbeaten",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-womens-basketball-enacts-revenge-ucla-remains-unbeaten/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T00:29:31.000Z",
+    "snippet": "Texas is still undefeated after getting back at UCLA for last year's loss in the Final Four.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20182445/texas-6.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "99e8361ec7fd780f"
   },
   {
     "id": "4631d7b2d39d32cb",
@@ -126,6 +167,21 @@
       "Quinn Ewers"
     ],
     "clusterId": "4043c328ecb16e00"
+  },
+  {
+    "id": "b918a73e66cd7927",
+    "title": "What Does the Protect College Sports Act Passing Mean for Texas?",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/3c7d9611-248c-4683-a7f9-8b3d549bca2c/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=3c7d9611-248c-4683-a7f9-8b3d549bca2c&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "snippet": "What Does the Protect College Sports Act Passing Mean for Texas?",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "b918a73e66cd7927"
   },
   {
     "id": "2621c031864c5056",
@@ -1342,6 +1398,24 @@
       "Arch Manning"
     ],
     "clusterId": "6dbb4046792c4f87"
+  },
+  {
+    "id": "2f04f7ef2b914dfe",
+    "title": "Players Era takeaways: Texas' signature defense exacts revenge on UCLA",
+    "url": "https://sports.yahoo.com/general/articles/experts-pick-players-era-elite-111604667.html",
+    "source": "The Athletic",
+    "sourceHomepage": "https://sports.yahoo.com/college-womens-basketball/",
+    "kind": "article",
+    "publishedAt": "2026-12-20T11:16:04.000Z",
+    "snippet": "The Athletic has live coverage of the Notre Dame vs. South Carolina women’s basketball game.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_athletic_articles_169/a4430368d717d45b2d97251e903f40a7.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yahoo-ncaaw",
+    "clusterId": "2f04f7ef2b914dfe"
   },
   {
     "id": "42707492b92f4475",

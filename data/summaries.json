@@ -761,6 +761,15 @@
     ],
     "summary": null
   },
+  "2f04f7ef2b914dfe": {
+    "createdAt": "2026-12-21T01:18:15.024Z",
+    "inputHash": "b0253ff7624fb81f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
+    ],
+    "summary": "No. 3 Texas beat No. 10 UCLA 63-52 Sunday night at the Players Era Showcase, using full-court pressure and on-ball defense to disrupt the Bruins. Bryanna Preston helped force 28 UCLA turnovers, then made a floater at the end of the third quarter to give Texas a two-point lead. UCLA freshman Somto Okafor played a season-high 34 minutes and was the primary defender on Madison Booker."
+  },
   "2f0db707aa6c0a58": {
     "createdAt": "2026-12-20T18:39:25.522Z",
     "inputHash": "3a6479cd70e532fe",
@@ -1509,6 +1518,15 @@
     ],
     "summary": null
   },
+  "6330c098ec48c206": {
+    "createdAt": "2026-12-21T01:18:15.024Z",
+    "inputHash": "b3962d5205c2f159",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
+  },
   "6366cf22e10b742c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "42a2bda2d3ddd06d",
@@ -2168,6 +2186,15 @@
       "The Daily Texan"
     ],
     "summary": "Texas has a path to a College Football Playoff championship, but Sandoval argues the Longhorns’ biggest obstacle is their own consistency. The Longhorns open at home against Boise State, with Wake Forest, without its head coach, next in the quarterfinals if they win. Sandoval says Steve Sarkisian’s team must improve offensive-line protection and run-game consistency while keeping its defense at its best."
+  },
+  "99e8361ec7fd780f": {
+    "createdAt": "2026-12-21T01:18:15.024Z",
+    "inputHash": "f72e7b0b9d5ce6fe",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas women's basketball beat UCLA 63-52 on Sunday in Las Vegas, remaining unbeaten at 15-0. Madison Booker scored 22 points as the No. 3 Longhorns avenged last year's Final Four loss, earning their fifth win against a ranked team."
   },
   "9a1d636f352679dc": {
     "createdAt": "2026-12-20T00:31:40.430Z",

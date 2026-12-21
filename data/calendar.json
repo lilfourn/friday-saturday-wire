@@ -20358,12 +20358,12 @@
       "slug": "wbvball",
       "current": 562,
       "pending": [
-        454,
         443,
         425
       ],
       "completed": [
-        492
+        492,
+        454
       ],
       "schools": {
         "Anna Pavelkova": "Gymnázium Postupicka - Prague",
@@ -20385,7 +20385,9 @@
         "Noa Sonneville": "Arasmus College",
         "Presley Wright": "Highland Park",
         "Savannah Thomas": "Rancho Christian High school",
-        "Vivian Johnson": "Highland Park"
+        "Vivian Johnson": "Highland Park",
+        "Kylie Wickley": "Alamo Heights",
+        "Maddison Parmelly": "Heath"
       },
       "indexed": 562
     }
