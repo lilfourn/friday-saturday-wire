@@ -19880,7 +19880,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        449,
         422,
         400,
         365,
@@ -19906,7 +19905,8 @@
       ],
       "completed": [
         496,
-        471
+        471,
+        449
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -20001,7 +20001,30 @@
         "Salma Dessouky": "Louis D. Brandeis",
         "Stella Roffers": "St. Andrews School Delaware",
         "Sue Holderness": "Myers Park",
-        "Taryn Kooyers": "Klein Oak"
+        "Taryn Kooyers": "Klein Oak",
+        "Alexis Apostolakis": "Westlake / Austin Rowing Club",
+        "Amber Harwood": "The Hollyfield School & Sixth Form Centre",
+        "Anna Jensen": "H.H. Dow High School",
+        "Caitie Huff": "Fredericksburg",
+        "Carly Legenzowski": "John Jay",
+        "Cassandre Korvink-Kucinski": "North Allegheny",
+        "Chloe Hensley": "Cypress Creek",
+        "Elina Dickens": "",
+        "Etta Carpender": "Denver East",
+        "Eva Braasch": "Woodrow Wilson",
+        "Grace Edgar": "Anderson",
+        "Hannah Medcalf": "Kingston Grammar School",
+        "Janet Goode": "North Shore",
+        "Jen Dugdale": "Monarch / Mile High Rowing Club",
+        "Johana Flores": "LD Bell",
+        "Lanie Nitsch": "McAllen Memorial",
+        "Madison Bernal": "Midland Lee",
+        "Mette Nielsen": "Masrelisborg Gymnasium / Aarhus Roklob",
+        "Mikaela Garza": "",
+        "Naomi Geiger": "Lake Highlands / White Rock Rowing Club",
+        "Parker Illingworth": "Roosevelt",
+        "Savannah Foster": "Tivy",
+        "Trinity Letuli": "Franklin"
       },
       "indexed": 564
     },

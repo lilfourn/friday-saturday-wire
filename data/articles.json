@@ -1,5 +1,23 @@
 [
   {
+    "id": "5aba172c0ce35184",
+    "title": "Texas Former Top-5 Edge Recruit Makes Transfer Decision",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-former-top-5-edge-083608811.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T08:36:08.000Z",
+    "snippet": "The Texas Longhorns are still in the hunt for a national championship, but their roster for the 2027 season is beginning to take shape.One of the more highly…",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/fbe7467b8656867c1460bed5ed969c1c.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "0f527a836a262f62"
+  },
+  {
     "id": "0f527a836a262f62",
     "title": "Texas football loses Top 40 recruit to transfer portal",
     "url": "https://sports.yahoo.com/college-football/articles/texas-football-loses-top-40-080215642.html",
@@ -21101,29 +21119,5 @@
       "Arch Manning"
     ],
     "clusterId": "772315ff5d407d23"
-  },
-  {
-    "id": "2333912e3d5242b8",
-    "title": "Texas asked Arch Manning to do less and stumbled on a successful formula",
-    "url": "https://www.nytimes.com/athletic/7722583/2026/10/25/texas-arch-manning-offense-running-game/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-10-25T11:13:25.000Z",
-    "snippet": "Texas rushed for 207 yards — its highest total against a Power 4 opponent this season— on 42 carries.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/10/25091055/2026-10-25T021358Z_490361449_MT1USATODAY30180766_RTRMADP_3_NCAA-FOOTBALL-MISSISSIPPI-AT-TEXAS-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "2333912e3d5242b8"
   }
 ]

@@ -2907,15 +2907,20 @@
     "summary": "Texas Longhorns quarterback Arch Manning is giving back during his busiest time of the season ahead of his first-ever College Football Playoff start."
   },
   "d8414a61fadeb98c": {
-    "createdAt": "2026-12-21T03:16:17.326Z",
-    "inputHash": "070cd4eb96c723b7",
+    "createdAt": "2026-12-21T09:16:46.810Z",
+    "inputHash": "62980165a4214125",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "On3",
-      "Orangebloods"
+      "Orangebloods",
+      "Longhorns On SI",
+      "Texas Longhorns On SI videos",
+      "Longhorns Wire",
+      "Our Austin",
+      "Burnt Orange Nation"
     ],
-    "summary": "Smith Orogbo plans to seek a new school through the NCAA transfer portal after two seasons with Texas. The edge defender played in five games, recording three tackles, 1.5 tackles for a loss, 1.5 sacks and a forced fumble."
+    "summary": "Smith Orogbo plans to seek a new school after two seasons as a Texas edge defender. He appeared in five games, recording three tackles, 1.5 tackles for a loss, 1.5 sacks and a forced fumble. Orogbo was a four-star recruit ranked No. 96 overall in the 2025 class."
   },
   "d8a2365998205a3f": {
     "createdAt": "2026-12-18T17:47:21.824Z",
