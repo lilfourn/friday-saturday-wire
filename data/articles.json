@@ -1,5 +1,23 @@
 [
   {
+    "id": "0fa39775fe9a4cca",
+    "title": "Softball announces full 2027 schedule",
+    "url": "https://texaslonghorns.com/news/2026/12/21/softball-announces-full-2027-schedule",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T00:20:00.000Z",
+    "snippet": "Texas will host 22 games at home at McCombs Field.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/21/fans_sb_vs_arizona_state_ncaa_super_regionals_2026_05_24_balanced_AOL01074.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "clusterId": "0fa39775fe9a4cca"
+  },
+  {
     "id": "fa0199d3c39dd064",
     "title": "\"All h*ll is breaking loose\" - Stephen A. Smith Hints Another Nike Superstar Could Be Next In Line After Kevin Durant Shock Exit",
     "url": "https://www.sportskeeda.com/basketball/news-all-h-ll-breaking-loose-stephen-a-smith-hints-another-nike-superstar-could-be-next-in-line-after-kevin-durant-shock-exit",
@@ -13,6 +31,30 @@
       "Kevin Durant"
     ],
     "clusterId": "fa0199d3c39dd064"
+  },
+  {
+    "id": "9550c828d229ad1b",
+    "title": "Kevin Durant loses rare lifetime Nike partnership after joining rival youth basketball venture",
+    "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-loses-rare-lifetime-000844929.html",
+    "source": "LA Times",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T00:08:44.000Z",
+    "snippet": "Nike abruptly terminated Kevin Durant's lifetime partnership, effective immediately, after the 19-year NBA veteran backed an under-18 league set to compete…",
+    "image": {
+      "url": "https://media.zenfs.com/en/la_times_articles_853/281fdee959341725407ea7a51809d3fb.jpg_up.jpg",
+      "width": 840,
+      "height": 560
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "8139236d39d89edd"
   },
   {
     "id": "6a8c0a34031749c8",
@@ -88,6 +130,27 @@
       "Steve Sarkisian"
     ],
     "clusterId": "290480d73651afdb"
+  },
+  {
+    "id": "248932cbd2588d32",
+    "title": "Texas Advances to Rose Bowl, WBB Notches Big Wins, Cowboys and Texans (all but) Eliminated",
+    "url": "https://www.spreaker.com/episode/texas-advances-to-rose-bowl-wbb-notches-big-wins-cowboys-and-texans-all-but-eliminated--77183272",
+    "source": "The Craig Way Show",
+    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-21T23:31:58.000Z",
+    "snippet": "Craig Way and Jake Herman review the weekend in sports, including Texas' CFP victory over Boise State, a pair of ranked wins for Texas WBB in Las Vegas, a…",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-craig-way",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "248932cbd2588d32"
   },
   {
     "id": "1bdc581c0c5e68df",
@@ -266,6 +329,28 @@
       "Arch Manning"
     ],
     "clusterId": "7bae9731d4845f11"
+  },
+  {
+    "id": "043c311523d5b3dc",
+    "title": "Sark Addresses Arch Transfer Rumors, Wake Forest & Offensive Line Progress",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/598308b3-1a24-4391-8eb7-6463f9b68d3f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=598308b3-1a24-4391-8eb7-6463f9b68d3f&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-21T22:43:44.000Z",
+    "snippet": "Here's the big things Sark talked about in his latest press conference.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/0d4fe318-6c92-419a-843e-b59a327d8a37/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "043c311523d5b3dc"
   },
   {
     "id": "0dd87feff01514ce",
@@ -20982,104 +21067,5 @@
       "Arch Manning"
     ],
     "clusterId": "b8c6fa5aa1fcf98c"
-  },
-  {
-    "id": "ba951b18e13793c8",
-    "title": "No. 5 Texas avoids letdown, routs Arkansas 45-3 on Senior Day",
-    "url": "https://www.kxan.com/sports-general/horns-report/live-updates-no-5-texas-vs-arkansas/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-22T01:59:50.000Z",
-    "snippet": "Arch Manning accounted for three touchdowns and Jelani McDonald recorded a pick-six as the Longhorns extended their winning streak to a season-high five games…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26325851484870.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Arkansas",
-      "Arch Manning",
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Jelani McDonald"
-    ],
-    "clusterId": "ba951b18e13793c8"
-  },
-  {
-    "id": "ec7e18e20d57bd5a",
-    "title": "Arch Manning's Senior Day? Texas Rolls Arkansas 45-3. Five Straight Wins For Texas | LIVE Postgame",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20161520-arch-manning-s-senior-day-texas-rolls-arkansas-45-3-five-straight-wins-for-texas-live-postgame.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-22T01:00:00.000Z",
-    "snippet": "No. 8 Texas wins its fifth straight game, beating Arkansas 45-3 on Senior Day at DKR.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Arch Manning",
-      "Arkansas"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "ec7e18e20d57bd5a"
-  },
-  {
-    "id": "70ebb63cfea79407",
-    "title": "Texas blows out Arkansas 45-3 for its 5th straight win",
-    "url": "https://www.fox7austin.com/sports/texas-dominates-arkansas-45-3-victory",
-    "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-11-22T00:21:23.000Z",
-    "snippet": "Arch Manning threw for two touchdowns and ran for a score, helping No. 8 Texas beat Arkansas 45-3 on Saturday for the Longhorns' fifth consecutive win.",
-    "image": {
-      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/11/gettyimages-2306264647-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox7-longhorns-football",
-    "entities": [
-      "Arkansas",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "70ebb63cfea79407"
-  },
-  {
-    "id": "88f39840843fc4f7",
-    "title": "Arch Manning takes part in Texas senior day. Was Saturday his final home game?",
-    "url": "https://www.nytimes.com/athletic/7801012/2026/11/21/arch-manning-texas-senior-day/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-21T21:17:25.000Z",
-    "snippet": "The quarterback hasn't said whether or not Saturday's Arkansas tilt will be his final regular-season home game with the Longhorns.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/21160856/2026-11-21T171457Z_1919840382_MT1USATODAY30413188_RTRMADP_3_NCAA-FOOTBALL-ARKANSAS-AT-TEXAS-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning",
-      "Arkansas"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "88f39840843fc4f7"
   }
 ]
