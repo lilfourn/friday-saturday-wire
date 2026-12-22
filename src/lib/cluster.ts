@@ -1,3 +1,4 @@
+import { FEED_WEIGHTS } from "../config/feeds";
 import { normalizeTitle } from "./text";
 import type { Article, TopicId } from "./types";
 
@@ -11,12 +12,17 @@ import type { Article, TopicId } from "./types";
  */
 
 export const CLUSTER_CONFIG = {
-  /** Articles further apart than this are never the same story. */
-  windowMs: 48 * 60 * 60 * 1000,
+  /** Articles further apart than this are never the same story: a day later it is a follow-up. */
+  windowMs: 24 * 60 * 60 * 1000,
   /** Minimum weighted Jaccard similarity for a link. */
   linkThreshold: 0.4,
   /** Minimum shared tokens for a link, so two short headlines need real overlap. */
   minShared: 2,
+  /**
+   * Minimum shared tokens that are not part of a tagged name. Two headlines that share only
+   * "Sarkisian" and "Manning" are about the same people, not the same news.
+   */
+  minPlainShared: 1,
   /** Minimum average similarity across two groups being merged (chaining guard). */
   mergeThreshold: 0.3,
   /** Weight of a token that belongs to a tagged entity name (player, coach, opponent). */
@@ -155,7 +161,7 @@ export function assignClusters(articles: Article[]): Map<string, string> {
   }
   rawProfiles.sort((a, b) => a.time - b.time || a.article.id.localeCompare(b.article.id));
 
-  const { windowMs, linkThreshold, minShared, mergeThreshold, entityWeight, maxClusterSize } = CLUSTER_CONFIG;
+  const { windowMs, linkThreshold, minShared, minPlainShared, mergeThreshold, entityWeight, maxClusterSize } = CLUSTER_CONFIG;
   const ids: string[] = new Array(n);
   const times = new Float64Array(n);
   const tokIds: Int32Array[] = new Array(n);
@@ -247,6 +253,7 @@ export function assignClusters(articles: Article[]): Map<string, string> {
   const numTokens = postIdx.length;
   const postCursor = new Int32Array(numTokens);
   const sharedCount = new Int32Array(n);
+  const plainCount = new Int32Array(n);
   const interSum = new Float64Array(n);
   const minSum = new Float64Array(n);
   const touched = new Int32Array(n);
@@ -296,6 +303,7 @@ export function assignClusters(articles: Article[]): Map<string, string> {
         const wj = wList[p]!;
         if (sharedCount[j] === 0) touched[touchedCount++] = j;
         sharedCount[j]!++;
+        if (wi <= 1 && wj <= 1) plainCount[j]!++;
         interSum[j]! += wi >= wj ? wi : wj;
         minSum[j]! += wi <= wj ? wi : wj;
       }
@@ -304,9 +312,11 @@ export function assignClusters(articles: Article[]): Map<string, string> {
     for (let u = 0; u < touchedCount; u++) {
       const j = touched[u]!;
       let sc = sharedCount[j]!;
+      let plain = plainCount[j]!;
       let inter = interSum[j]!;
       let minS = minSum[j]!;
       sharedCount[j] = 0;
+      plainCount[j] = 0;
       interSum[j] = 0;
       minSum[j] = 0;
 
@@ -317,6 +327,7 @@ export function assignClusters(articles: Article[]): Map<string, string> {
           if (jtid === skipTid) {
             const wj = tokWts[j]![q]!;
             sc++;
+            if (skipWi <= 1 && wj <= 1) plain++;
             inter += skipWi >= wj ? skipWi : wj;
             minS += skipWi <= wj ? skipWi : wj;
             break;
@@ -325,7 +336,7 @@ export function assignClusters(articles: Article[]): Map<string, string> {
         }
       }
 
-      if (sc >= minShared) {
+      if (sc >= minShared && plain >= minPlainShared) {
         const union = totI + totalWeights[j]! - minS;
         const score = union === 0 ? 0 : inter / union;
         if (score >= linkThreshold) edges.push({ a: i, b: j, score });
@@ -528,20 +539,27 @@ export function trendingScore(cluster: Cluster, now: Date): number {
   return decay * (cluster.outlets.length + boost);
 }
 
+/** The headline shown comes from this long before the story's newest article, at most. */
+export const LEAD_WINDOW_MS = 12 * HOUR_MS;
+
 /**
- * The article a list shows for a cluster: the earliest written article in the topic, or the
- * earliest item of any kind when the story only has audio or video.
+ * The article a list shows for a cluster. A story ranks by its newest coverage, so it shows a
+ * current headline too: of the articles written in the topic within LEAD_WINDOW_MS of the newest
+ * one, the outlet with the highest feed weight, then the earliest. A story with only audio or
+ * video picks among those.
  */
-export function displayLead(cluster: Cluster, topic?: TopicId): Article {
-  const articles = cluster.articles;
-  let fallback: Article | undefined;
-  for (let i = articles.length - 1; i >= 0; i--) {
-    const a = articles[i]!;
-    if (topic && !a.topics.includes(topic)) continue;
-    if (a.kind === "article") return a;
-    if (!fallback) fallback = a;
+export function displayLead(cluster: Cluster, topic?: TopicId, weights: ReadonlyMap<string, number> = FEED_WEIGHTS): Article {
+  const inTopic = topic ? cluster.articles.filter((a) => a.topics.includes(topic)) : cluster.articles;
+  const written = inTopic.filter((a) => a.kind === "article");
+  const pool = written.length > 0 ? written : inTopic;
+  let best = pool[0]!;
+  const oldest = Date.parse(best.publishedAt) - LEAD_WINDOW_MS;
+  // Newest first, so an equal weight further on is the earlier report.
+  for (const a of pool) {
+    if (Date.parse(a.publishedAt) < oldest) break;
+    if ((weights.get(a.feedId) ?? 0) >= (weights.get(best.feedId) ?? 0)) best = a;
   }
-  return fallback!;
+  return best;
 }
 
 /** One article from each other outlet covering the story, oldest first. */

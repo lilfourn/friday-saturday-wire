@@ -6,6 +6,7 @@ import { BUILD_TIME, type UpcomingGame } from "../lib/streams";
 type Props = UpcomingGame;
 
 const { team, game, href } = Astro.props;
+const guide = href?.startsWith("/");
 const PLACE = { H: "Home", A: "Away", N: "Neutral site" } as const;
 const details = [
   formatGameDate(game.date),
@@ -27,7 +28,7 @@ const kickoffMs = game.kickoff ? Date.parse(game.kickoff) : Number.NaN;
 const countdown = gameDay && kickoffMs > BUILD_TIME.getTime() ? countdownParts(kickoffMs - BUILD_TIME.getTime()) : undefined;
 ---
 
-<Tag class:list={["game", { "game--day": gameDay }]} href={href} rel={href ? "noopener" : undefined}>
+<Tag class:list={["game", { "game--day": gameDay }]} href={href} rel={href && !guide ? "noopener" : undefined}>
   <span class="game-body">
     <span class="game-head">
       {
@@ -53,7 +54,7 @@ const countdown = gameDay && kickoffMs > BUILD_TIME.getTime() ? countdownParts(k
         </span>
       )
     }
-    {href && <span class="game-cta" aria-hidden="true">Schedule &rarr;</span>}
+    {href && <span class="game-cta" aria-hidden="true">{guide ? "Game guide" : "Schedule"} &rarr;</span>}
   </span>
   {href && <span class="chev" aria-hidden="true" />}
 </Tag>

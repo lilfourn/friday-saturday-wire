@@ -7,7 +7,7 @@ import { buildEntityIndex, type ScheduleGame, type TeamEntities, type WestlakeEn
 export const TEXAS_TEAM: TeamEntities = entitiesJson as TeamEntities;
 export const TEXAS_SCHEDULE: ScheduleGame[] = scheduleJson as ScheduleGame[];
 
-const WESTLAKE_OPPONENTS = [...new Set(WESTLAKE_SCHEDULE.map((g) => g.opponent))].sort((a, b) => a.localeCompare(b));
+const WESTLAKE_OPPONENTS = [...new Set(WESTLAKE_SCHEDULE.filter((g) => !g.ambiguous).map((g) => g.opponent))].sort((a, b) => a.localeCompare(b));
 
 export function westlakeEntities(): WestlakeEntities {
   return {

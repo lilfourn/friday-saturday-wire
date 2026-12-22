@@ -67,6 +67,7 @@ export interface MergeOptions {
   feeds: Feed[];
   removedUrls?: string[];
   maxAgeDays?: number;
+  /** Most articles kept, newest first. Westlake stories are kept on top of it. */
   limit?: number;
   topics?: Record<TopicId, Topic>;
   entityIndex?: EntityIndex;
@@ -155,7 +156,10 @@ export function mergeArticles(existing: Article[], incoming: Article[], options:
   }
 
   kept.sort(byNewest);
-  const limited = kept.length > limit ? kept.slice(0, limit) : kept;
+  // Westlake gets a few stories a week and Texas dozens a day, so one shared cap would push
+  // Westlake's season out within days. Only maxAgeDays removes a Westlake story.
+  let others = 0;
+  const limited = kept.length > limit ? kept.filter((a) => a.topics.includes("westlake") || ++others <= limit) : kept;
 
   // Tag entities only for articles surviving the limit cap: roster, staff and opponents, then
   // tracked people not already named.

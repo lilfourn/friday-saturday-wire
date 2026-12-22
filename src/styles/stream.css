@@ -147,6 +147,69 @@
   color: var(--banner-muted);
 }
 
+/* A finished season in the next-game slot (SeasonOver.astro), and a team's results list. */
+
+.season-all summary {
+  width: fit-content;
+  padding: 8px 0 2px;
+  font: 600 14px/1.3 var(--sans);
+  cursor: pointer;
+}
+
+.season .game-t time {
+  white-space: nowrap;
+}
+
+.season-list {
+  display: none;
+}
+
+.results {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.results li {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--rule);
+  font: 400 14.5px/1.35 var(--sans);
+}
+
+.results li:last-child {
+  border-bottom: 0;
+}
+
+.results time,
+.results small {
+  color: var(--muted);
+}
+
+.results small {
+  display: block;
+  font-size: 13px;
+}
+
+.results-o {
+  font-weight: 500;
+}
+
+.results-r {
+  font-variant-numeric: tabular-nums;
+}
+
+.results-r abbr {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.results-r--W abbr {
+  color: var(--brand);
+}
+
 /* Story rings: open Quick at the top of the deck or at one story. */
 
 .rings {
@@ -201,6 +264,11 @@
   border-radius: 50%;
   object-fit: cover;
   background: var(--surface);
+}
+
+/* Portraits are upright photos with the face near the top. */
+.ring-c .ring-face {
+  object-position: 50% 12%;
 }
 
 .ring-play {
@@ -965,6 +1033,16 @@
 
   .game-m {
     font-size: 20px;
+  }
+
+  .season-all {
+    display: none;
+  }
+
+  .season-list {
+    display: block;
+    margin-top: 12px;
+    border-top: 1px solid var(--rule);
   }
 
   .rings {

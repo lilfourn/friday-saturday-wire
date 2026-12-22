@@ -1,8 +1,9 @@
 import { TRACKED_PEOPLE } from "../config/people";
+import { PORTRAITS } from "../config/portraits";
 import { WESTLAKE_COACHES } from "../config/westlake-schedule";
 import { TEXAS_TEAM, westlakeEntities } from "./entity-data";
 import { orderStream } from "./feed";
-import { type ImageSources, imageSources, resizedImageUrl } from "./images";
+import { imageKey, type ImageSources, imageSources, resizedImageUrl } from "./images";
 import { type PersonEntry, peopleDirectory } from "./people";
 import { type QuickCard, type QuickPage, quickCard, quickPages, quickUrls } from "./quick";
 import { rankClusters } from "./rank";
@@ -41,6 +42,8 @@ export interface StoryRing {
   label: string;
   title: string;
   image: ImageSources;
+  /** A photo of the person (src/config/portraits.ts), cropped to the face. */
+  portrait?: boolean;
   /** Opening Quick card photo, warmed on pointer/focus intent before navigation. */
   hero?: ImageSources;
 }
@@ -133,24 +136,31 @@ export function storyRings(key: StreamKey): StoryRings | undefined {
   if (first && first.cards.length > 0) {
     const deckHref = quickUrls(key, 1).page;
     const rings: StoryRing[] = [];
+    /** Pictures already in the row: two people in one story photo must not share it. */
+    const used = new Set<string>();
 
     for (const deck of personDecks()) {
       if (key !== "all" && deck.person.topic !== key) continue;
-      const firstPictured = deck.page.cards.find((card) => card.article.image);
-      if (!firstPictured) continue;
-      // Prefer a CDN-resizable photo for the 64px ring avatar so an unresizable multi-megabyte
-      // image doesn't stall the strip when another recent story in the deck has a resizable one.
-      const avatarCard =
-        deck.page.cards.find((card) => card.article.image && resizedImageUrl(card.article.image.url, RINGS_CONFIG.size * 2)) ??
-        firstPictured;
+      const pictured = deck.page.cards.filter((card) => card.article.image);
+      const firstPictured = pictured[0];
+      const portrait = PORTRAITS[deck.person.name];
+      if (!firstPictured && !portrait) continue;
+      // Without a portrait, prefer a CDN-resizable story photo for the 64px ring avatar so an
+      // unresizable multi-megabyte image doesn't stall the strip.
+      const photos = pictured.map((card) => card.article.image!.url);
+      const resizable = photos.filter((url) => resizedImageUrl(url, RINGS_CONFIG.size * 2));
+      const unused = (url: string) => !used.has(imageKey(url));
+      const avatar = portrait?.url ?? resizable.find(unused) ?? resizable[0] ?? photos.find(unused) ?? photos[0]!;
+      used.add(imageKey(avatar));
       rings.push({
         kind: "person",
         id: deck.page.cards[0]!.id,
         href: personDeckUrl(deck.person.slug),
         label: deck.person.short,
         title: `${deck.person.name}: ${deck.page.total} ${deck.page.total === 1 ? "story" : "stories"}`,
-        image: imageSources(avatarCard.article.image!.url, RINGS_CONFIG.size),
-        ...(firstPictured.image ? { hero: firstPictured.image } : {}),
+        image: imageSources(avatar, RINGS_CONFIG.size),
+        ...(portrait ? { portrait: true } : {}),
+        ...(firstPictured?.image ? { hero: firstPictured.image } : {}),
       });
       if (rings.length >= RINGS_CONFIG.max) break;
     }

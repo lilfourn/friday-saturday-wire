@@ -97,7 +97,19 @@ describe("assignClusters", () => {
     ];
     const ids = assignClusters(articles);
     expect(ids.get("new")).toBe("new");
-    expect(CLUSTER_CONFIG.windowMs).toBe(48 * HOUR);
+    expect(CLUSTER_CONFIG.windowMs).toBe(24 * HOUR);
+  });
+
+  it("needs more than shared names: the same people in different news are different stories", () => {
+    const people = { entities: ["Steve Sarkisian", "Arch Manning"] };
+    const ids = assignClusters([
+      a("health", "Steve Sarkisian breaks silence on Arch Manning's health concern", 20, "EssentiallySports", people),
+      a("rumor1", "Steve Sarkisian addresses Arch Manning transfer rumors", 7, "Inside Texas", people),
+      a("rumor2", "Steve Sarkisian doesn't hold back on Arch Manning transfer rumors", 3, "HEAVY", people),
+    ]);
+    expect(ids.get("health")).toBe("health");
+    expect(ids.get("rumor1")).toBe("rumor1");
+    expect(ids.get("rumor2")).toBe("rumor1");
   });
 
   it("refuses to chain unrelated stories through one shared headline", () => {
@@ -151,24 +163,24 @@ describe("assignClusters", () => {
           return { article, time: Date.parse(article.publishedAt), tokens, weights };
         })
         .sort((x, y) => x.time - y.time || x.article.id.localeCompare(y.article.id));
-      const { windowMs, linkThreshold, minShared, mergeThreshold, maxClusterSize } = CLUSTER_CONFIG;
+      const { windowMs, linkThreshold, minShared, minPlainShared, mergeThreshold, maxClusterSize } = CLUSTER_CONFIG;
       const simPair = (p: (typeof profiles)[number], q: (typeof profiles)[number]) => {
-        let i = 0, j = 0, inter = 0, union = 0, shared = 0;
+        let i = 0, j = 0, inter = 0, union = 0, shared = 0, plain = 0;
         while (i < p.tokens.length || j < q.tokens.length) {
           const ta = p.tokens[i], tb = q.tokens[j];
           if (tb === undefined || (ta !== undefined && ta < tb)) { union += p.weights.get(ta!)!; i++; }
           else if (ta === undefined || tb < ta) { union += q.weights.get(tb)!; j++; }
-          else { const w = Math.max(p.weights.get(ta)!, q.weights.get(tb)!); inter += w; union += w; shared++; i++; j++; }
+          else { const w = Math.max(p.weights.get(ta)!, q.weights.get(tb)!); inter += w; union += w; shared++; if (w === 1) plain++; i++; j++; }
         }
-        return { score: union === 0 ? 0 : inter / union, shared };
+        return { score: union === 0 ? 0 : inter / union, shared, plain };
       };
       const edges: { a: number; b: number; score: number }[] = [];
       const cache = new Map<string, number>();
       for (let i = 0; i < profiles.length; i++) {
         for (let j = i + 1; j < profiles.length && profiles[j]!.time - profiles[i]!.time <= windowMs; j++) {
-          const { score, shared } = simPair(profiles[i]!, profiles[j]!);
+          const { score, shared, plain } = simPair(profiles[i]!, profiles[j]!);
           cache.set(`${i},${j}`, score);
-          if (score >= linkThreshold && shared >= minShared) edges.push({ a: i, b: j, score });
+          if (score >= linkThreshold && shared >= minShared && plain >= minPlainShared) edges.push({ a: i, b: j, score });
         }
       }
       const idOf = (k: number) => profiles[k]!.article.id;
@@ -242,7 +254,18 @@ describe("trending", () => {
 });
 
 describe("displayLead", () => {
-  it("shows the earliest written article, falling back to audio or video only when there is nothing else", () => {
+  it("shows a current headline from the strongest outlet, not the first one published", () => {
+    const [story] = buildClusters([
+      a("first", "Manning health update", 20, "Big", { clusterId: "first", feedId: "big" }),
+      a("weak", "Manning rumors swirl", 9, "Small", { clusterId: "first", feedId: "small" }),
+      a("strong", "Sarkisian addresses Manning rumors", 7, "Big", { clusterId: "first", feedId: "big" }),
+      a("later", "Sarkisian on Manning, again", 4, "Big", { clusterId: "first", feedId: "big" }),
+      a("newest", "Sarkisian heated over rumors", 2, "Small", { clusterId: "first", feedId: "small" }),
+    ]);
+    expect(displayLead(story!, undefined, new Map([["big", 0.9], ["small", 0.3]])).id).toBe("strong");
+  });
+
+  it("shows a written article, falling back to audio or video only when there is nothing else", () => {
     const [mixed] = buildClusters([
       a("pod", "Boise State preview podcast", 5, "Pod", { clusterId: "pod", kind: "podcast" }),
       a("art", "Boise State preview", 3, "KXAN", { clusterId: "pod" }),

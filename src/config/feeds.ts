@@ -262,6 +262,9 @@ export function discoveryFeed(source: DiscoverySource): Feed {
  */
 export const FEEDS: Feed[] = [...RSS_FEEDS, ...DISCOVERY_SOURCES.filter((s) => s.enabled).map(discoveryFeed)];
 
+/** Ranking weight by feed id. */
+export const FEED_WEIGHTS: ReadonlyMap<string, number> = new Map(FEEDS.map((f) => [f.id, f.weight]));
+
 /**
  * Minimum minutes between polls for low-frequency or backfill feeds:
  * - `texaslonghorns-all` polls every run and carries breaking stories across all sports, so the

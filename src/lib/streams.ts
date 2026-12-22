@@ -1,11 +1,12 @@
-import { FEEDS } from "../config/feeds";
+import { FEED_WEIGHTS } from "../config/feeds";
 import { TRACKED_PEOPLE } from "../config/people";
 import { TOPICS } from "../config/topics";
-import { WESTLAKE_COACHES, WESTLAKE_SCHEDULE } from "../config/westlake-schedule";
+import { WESTLAKE_COACHES, WESTLAKE_SCHEDULE, type WestlakeGame } from "../config/westlake-schedule";
 import { buildClusters, type Cluster, topTrendingFromClusters, type TrendingItem } from "./cluster";
 import { ALL_ARTICLES, ARTICLES } from "./data";
 import type { ScheduleGame } from "./entities";
 import { TEXAS_SCHEDULE, TEXAS_TEAM } from "./entity-data";
+import { focusGame, seasonRecord } from "./gameday";
 import { orderStream, paginate, type StreamItem, streamUrls } from "./feed";
 import { nextGame, type RankContext, rankClusters, rankContext } from "./rank";
 import { SIDEARM_BASE } from "./sources/sidearm";
@@ -41,11 +42,6 @@ export function rankingContext(): RankContext {
 
 function getContext(): RankContext {
   if (!cachedContext) {
-    const feedWeights = new Map<string, number>();
-    for (let i = 0; i < FEEDS.length; i++) {
-      const f = FEEDS[i]!;
-      feedWeights.set(f.id, f.weight);
-    }
     cachedContext = rankContext({
       now: BUILD_TIME,
       articles: ARTICLES,
@@ -53,7 +49,7 @@ function getContext(): RankContext {
       schedule: TEXAS_SCHEDULE,
       westlakeCoaches: WESTLAKE_COACHES,
       trackedPeople: TRACKED_PEOPLE,
-      feedWeights,
+      feedWeights: FEED_WEIGHTS,
     });
   }
   return cachedContext;
@@ -135,8 +131,40 @@ export function upcomingGame(key: StreamKey): UpcomingGame | undefined {
     result = game && { team: "Westlake", game };
   } else if (key !== "texas-athletics") {
     const game = nextGame(TEXAS_SCHEDULE, BUILD_TIME);
-    result = game && { team: "Texas", game, href: `${SIDEARM_BASE}/sports/football/schedule` };
+    // Just after a game the guide still covers that one, so the next game links to the schedule.
+    const href = focusGame(TEXAS_SCHEDULE, BUILD_TIME) === game ? "/gameday/" : `${SIDEARM_BASE}/sports/football/schedule`;
+    result = game && { team: "Texas", game, href };
   }
   upcomingGameCache.set(key, result);
   return result;
+}
+
+export interface FinishedSeason {
+  team: string;
+  year: string;
+  /** "13-2" */
+  record: string;
+  last: WestlakeGame;
+  /** "Lost to C.E. King 30-27 in the state semifinal" */
+  lastLine: string;
+  games: readonly WestlakeGame[];
+}
+
+/** Westlake's season once every game on the schedule has a result, until the next schedule is entered. */
+export function finishedSeason(games: readonly WestlakeGame[] = WESTLAKE_SCHEDULE): FinishedSeason | undefined {
+  if (games.length === 0 || games.some((g) => !g.result)) return undefined;
+  const last = [...games].sort((a, b) => b.date.localeCompare(a.date))[0]!;
+  const [, outcome, ours, theirs] = /^([WLT]) (\d+)-(\d+)/.exec(last.result!) ?? [];
+  // Results are typed by hand: show one in another form ("W (forfeit)") as entered.
+  const score = !outcome
+    ? `${last.opponent}, ${last.result}${last.event ? "," : ""}`
+    : outcome === "L" ? `Lost to ${last.opponent} ${theirs}-${ours}` : `${outcome === "W" ? "Beat" : "Tied"} ${last.opponent} ${ours}-${theirs}`;
+  return {
+    team: "Westlake",
+    year: last.date.slice(0, 4),
+    record: seasonRecord(games),
+    last,
+    lastLine: last.event ? `${score} in the ${last.event.charAt(0).toLowerCase()}${last.event.slice(1)}` : score,
+    games,
+  };
 }

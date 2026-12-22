@@ -1,0 +1,118 @@
+---
+import SeasonResults from "../components/SeasonResults.astro";
+import Story from "../components/Story.astro";
+import Threads from "../components/Threads.astro";
+import { TIME_ZONE } from "../config/site";
+import Base from "../layouts/Base.astro";
+import { scoreHeadline } from "../lib/alerts/select";
+import { countdownParts, formatGameDate } from "../lib/dates";
+import { TEXAS_SCHEDULE } from "../lib/entity-data";
+import { eventParts, focusGame, gameMatcher, guideSections, guideStories, kickoffMs, seasonRecord } from "../lib/gameday";
+import { nextGame } from "../lib/rank";
+import { SIDEARM_BASE } from "../lib/sources/sidearm";
+import { allClusters, BUILD_TIME } from "../lib/streams";
+import { hotThreads } from "../lib/threads/data";
+import "../styles/stream.css";
+import "../styles/gameday.css";
+
+const game = focusGame(TEXAS_SCHEDULE, BUILD_TIME);
+const { bowl, round } = eventParts(game?.event);
+const matchup = game && `Texas ${game.location === "A" ? "at" : "vs."} ${game.opponent}`;
+const title = matchup ? (bowl ? `${bowl}: ${matchup}` : matchup) : "Game guide";
+const stories = game ? guideStories(game, TEXAS_SCHEDULE, allClusters(), BUILD_TIME) : [];
+const sections = game ? guideSections(game, TEXAS_SCHEDULE, stories) : [];
+const match = game && gameMatcher(game, TEXAS_SCHEDULE);
+const threads = match ? hotThreads("texas-football", 20).filter(({ thread }) => match(thread.title).game).slice(0, 3) : [];
+
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: TIME_ZONE }).format(BUILD_TIME);
+const days = game ? Math.round((Date.parse(game.date) - Date.parse(today)) / 86_400_000) : -1;
+const badge = days === 0 ? ["today", "Game day"] : days === 1 ? ["tomorrow", "Tomorrow"] : days > 1 ? ["upcoming", `In ${days} days`] : undefined;
+const left = game?.kickoff && !game.result ? kickoffMs(game) - BUILD_TIME.getTime() : 0;
+const place = { H: "Home", A: "Away", N: "Neutral site" } as const;
+const facts = game
+  ? [
+      ["Kickoff", [formatGameDate(game.date), game.time].filter(Boolean).join(", ")],
+      ["TV", game.tv?.replaceAll("/", ", ")],
+      ["Where", game.venue ?? place[game.location]],
+      ["Texas record", seasonRecord(TEXAS_SCHEDULE)],
+    ].filter((f): f is [string, string] => Boolean(f[1]))
+  : [];
+const next = nextGame(TEXAS_SCHEDULE, BUILD_TIME);
+// The first story with a picture opens the page.
+const leadId = sections[0]?.stories.find((s) => s.article.image)?.cluster.id;
+---
+
+<Base title={title} description={game ? `${title}. Kickoff, TV, odds, previews and results for the Longhorns' game.` : "The Longhorns' next game."}>
+  <div class="gameday">
+    {
+      game ? (
+        <header class="gd-hero">
+          <p class="gd-kicker">
+            {!game.result && badge && (
+              <span class="game-badge" data-game-date={game.date} data-badge-kind={badge[0]}>
+                {badge[1]}
+              </span>
+            )}
+            {game.result && <span class="game-badge">Final</span>}
+            {round && <span>{round}</span>}
+          </p>
+          <h1>{bowl ?? matchup}</h1>
+          {bowl && <p class="gd-matchup">{matchup}</p>}
+          {game.result && <p class="gd-final">{scoreHeadline("Texas", game.opponent, game.result) ?? game.result}</p>}
+          {left > 0 && (
+            <div class="game-cd" data-kickoff={game.kickoff} role="timer" aria-label="Time until kickoff">
+              {countdownParts(left).map(([n, unit]) => (
+                <span class="cd-part">
+                  <b class="cd-n">{n}</b>
+                  <span class="cd-u">{unit}</span>
+                </span>
+              ))}
+            </div>
+          )}
+          <dl class="gd-facts">
+            {facts.map(([term, value]) => (
+              <div>
+                <dt>{term}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </header>
+      ) : (
+        <h1>Game guide</h1>
+      )
+    }
+    {
+      next && next !== game && (
+        <p class="gd-next">
+          <b>Next:</b> Texas {next.location === "A" ? "at" : "vs."} {next.opponent}, {formatGameDate(next.date)}
+          {next.event && ` · ${next.event}`}
+        </p>
+      )
+    }
+    {
+      sections.map((section) => (
+        <section class="gd-section">
+          <h2>{section.title}</h2>
+          <ol class="stream">
+            {section.stories.map((s) => (
+              <li class="stream-item" data-id={s.cluster.id}>
+                <Story article={s.article} lead={s.cluster.id === leadId} also={s.also} />
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
+    }
+    {game && sections.length === 0 && <p class="gd-empty">Stories about this game will appear here as outlets publish them.</p>}
+    {threads.length > 0 && <div class="gd-threads"><Threads items={threads} variant="inline" /></div>}
+    <section class="gd-section">
+      <h2>Season so far</h2>
+      <SeasonResults games={TEXAS_SCHEDULE} />
+      <p class="gd-more"><a href={`${SIDEARM_BASE}/sports/football/schedule`} rel="noopener">Official schedule</a></p>
+    </section>
+  </div>
+</Base>
+<script>
+  import "../scripts/top.js";
+</script>

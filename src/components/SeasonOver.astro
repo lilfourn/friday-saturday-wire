@@ -1,0 +1,23 @@
+---
+import { formatGameDate } from "../lib/dates";
+import type { FinishedSeason } from "../lib/streams";
+import SeasonResults from "./SeasonResults.astro";
+
+type Props = FinishedSeason;
+
+const { team, year, record, last, lastLine, games } = Astro.props;
+---
+
+<section class="game season" aria-label={`${team} ${year} season`}>
+  <div class="game-body">
+    <span class="game-head"><span class="game-k">{year} season over</span></span>
+    <span class="game-m">{team} finished {record}</span>
+    <span class="game-t">{lastLine}, <time datetime={last.date}>{formatGameDate(last.date).replace(/^\S+, /, "")}</time></span>
+    <!-- Folded above the stream on phones, open in the desktop rail. -->
+    <details class="season-all">
+      <summary>All results</summary>
+      <SeasonResults games={games} />
+    </details>
+    <div class="season-list"><SeasonResults games={games} /></div>
+  </div>
+</section>

@@ -1,6 +1,6 @@
 import { createServer, type Server } from "node:http";
 import type { AddressInfo } from "node:net";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import type { CalendarData } from "../calendar";
 import type { ScheduleGame, TeamEntities, WestlakeEntities } from "../entities";
 import type { Feed } from "../types";
@@ -385,6 +385,8 @@ describe("runIngest end-to-end efficiency", () => {
 
     const now = new Date("2026-12-17T12:00:00Z");
     const client = new PoliteClient({ userAgent: "FridaySaturdayWire/1.0", feedGapMs: 0, crawlGapMs: 30, concurrency: 16, now: () => now.getTime() });
+    // Fixed per-host durations: measured ones left 15 ms of slack, and a busy CI runner used it up.
+    vi.spyOn(client, "hostActiveMs").mockImplementation((host) => (host === slowSrv.host ? 300 : 5));
     const res = await runIngest({
       feeds: [
         makeFeed({ id: "fast", url: `${fastSrv.base}/feed.xml`, homepage: `${fastSrv.base}/`, articleMeta: "allowed" }),
@@ -400,7 +402,7 @@ describe("runIngest end-to-end efficiency", () => {
       client,
       now,
       sidearmBaseUrl: teamSrv.base,
-      // 195ms budget / 30ms crawlGapMs = 6 pages max after ~3ms feed time; slowSrv takes 300ms (>195ms) and must NOT reduce fastSrv's cap!
+      // (195ms budget - 5ms feed time) / 30ms crawlGapMs = 6 pages; slowSrv takes 300ms (>195ms) and must NOT reduce fastSrv's cap!
       metaHostBudgetMs: 195,
     });
     expect(fastMetaCount).toBe(6);
