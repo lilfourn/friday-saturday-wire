@@ -20048,7 +20048,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        334,
         325,
         307,
         293,
@@ -20069,7 +20068,8 @@
         451,
         421,
         401,
-        377
+        377,
+        334
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20133,7 +20133,12 @@
         "Molly Jacobsen": "Adel-DeSoto-Minburn",
         "Ryleigh White": "Immaculate Heart Academy",
         "Shannon Rhodes": "Brewer",
-        "Taylor Ellsworth": "Georgetown"
+        "Taylor Ellsworth": "Georgetown",
+        "Grace Green": "Birdville",
+        "Kaitlyn Slack": "Liberty",
+        "Miranda Elish": "Crown Point",
+        "Reagan Hathaway": "Olathe Northwest",
+        "Tuesday DerMargosian": "Northwest"
       },
       "indexed": 557
     },

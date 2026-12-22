@@ -1,5 +1,29 @@
 [
   {
+    "id": "cf321c88a9846db4",
+    "title": "There's at least one spot the Horns would never forgive Arch Manning for transferring to",
+    "url": "https://hookemheadlines.com/theres-at-least-one-spot-horns-would-never-forgive-arch-manning-for-transferring-to",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T19:30:00.000Z",
+    "snippet": "Texas quarterback Arch Manning's future is entirely up to him, but if he wants to stay in the Longhorns' good graces, he definitely can't end up here...",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3000,h_1687,x_0,y_62/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01maf5s687zjw9vght8e.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "cf321c88a9846db4"
+  },
+  {
     "id": "a550b8d368f901d7",
     "title": "2026 Playoff FEI Ratings Update: Texas & Wake Forest",
     "url": "https://on3.com/teams/texas-longhorns/news/2026-playoff-fei-ratings-update-texas-wake-forest/",
@@ -21393,24 +21417,6 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "d57228ac5ba3faf8"
-  },
-  {
-    "id": "ba70fed47def20ef",
-    "title": "Alabama tumbles from College Football Playoff rankings, while Iowa nudges into the top 10, Texas remains number 3",
-    "url": "https://www.kxan.com/sports-general/alabama-tumbles-from-college-football-playoff-rankings-while-iowa-nudges-into-the-top-10-texas-remains-number-3/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-02T02:10:32.000Z",
-    "snippet": "Alabama's odds of making the College Football Playoff slipped to nearly nothing Tuesday night, while Iowa started looking like a program that could land in the…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/10/AP25287151716290.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "clusterId": "ba70fed47def20ef"
   },
   {
     "id": "6bba2fbb9fdcee58",
