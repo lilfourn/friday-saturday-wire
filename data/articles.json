@@ -1,5 +1,50 @@
 [
   {
+    "id": "635ba50802a30a26",
+    "title": "Colin Simmons admits NFL Draft noise is \"a little hard\" to ignore, but remains focused on Rose Bowl and Texas Longhorns",
+    "url": "https://on3.com/teams/texas-longhorns/news/colin-simmons-admits-nfl-draft-noise-is-a-little-hard-to-ignore-but-remains-focused-on-rose-bowl-and-texas-longhorns/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T15:28:44.000Z",
+    "snippet": "Colin Simmons admits it's \"a little hard\" to tune out NFL Draft talk.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/15140737/jackson.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
+      "Colin Simmons"
+    ],
+    "clusterId": "635ba50802a30a26"
+  },
+  {
+    "id": "9e0888e903d4b10c",
+    "title": "Current Texas Longhorns won't be affected by Nike's breakup with Kevin Durant",
+    "url": "https://hookemheadlines.com/current-texas-longhorns-wont-be-affected-by-nikes-breakup-with-kevin-durant",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T15:15:00.000Z",
+    "snippet": "Longhorn Legend Kevin Durant is no longer a Nike athlete, but that won't affect current Texas athletes who have signed NIL deals with the major show brand.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4905,h_2759,x_0,y_1521/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01maf2af5amtstjbqxjt.jpg"
+    },
+    "topics": [],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "9e0888e903d4b10c"
+  },
+  {
     "id": "3b38295a48871c5b",
     "title": "Scottie Scheffler is No. 1 and it's a long road to the top for everyone else",
     "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-no-1-long-145449255.html",
@@ -21348,44 +21393,6 @@
       "Georgia"
     ],
     "clusterId": "30bfec1f1eb837be"
-  },
-  {
-    "id": "3a9f3221f8379d41",
-    "title": "No. 3 Texas clinches SEC Championship Game berth with 16-6 win over Texas A&M",
-    "url": "https://www.kxan.com/sports-general/horns-report/live-updates-no-3-texas-vs-texas-am/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-28T06:59:52.000Z",
-    "snippet": "No. 3 Texas leaned on its defense and three Gianni Spetic field goals to defeat rival Texas A&M 16-6, setting up a rematch with No. 1 Georgia in the SEC…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26332168605310.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Texas A&M",
-      "Gianni Spetic",
-      "Georgia"
-    ],
-    "clusterId": "3a9f3221f8379d41"
-  },
-  {
-    "id": "2e20a492cfca8d51",
-    "title": "Texas 16, A&M 6: Defense Dominates, Texas Grinds Out Kyle Field Win | Horns to the SEC Championship",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20192327-texas-16-a-m-6-defense-dominates-texas-grinds-out-kyle-field-win-horns-to-the-sec-championship.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-28T06:00:00.000Z",
-    "snippet": "Texas goes into Kyle Field and wins a rock fight.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "clusterId": "2e20a492cfca8d51"
   },
   {
     "id": "1a7ba5a672832e95",

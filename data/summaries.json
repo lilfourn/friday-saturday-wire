@@ -2043,6 +2043,15 @@
     ],
     "summary": null
   },
+  "635ba50802a30a26": {
+    "createdAt": "2026-12-22T15:41:54.019Z",
+    "inputHash": "bd161ae2274e6a52",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas edge Colin Simmons says it is 'a little hard' to ignore NFL Draft talk as he prepares for the Rose Bowl. Simmons, who won the Lombardi Award and Nagurski Trophy in December, said his focus is on Wake Forest and what his team needs now."
+  },
   "6366cf22e10b742c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "42a2bda2d3ddd06d",
@@ -3025,6 +3034,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Sporting News"
+    ],
+    "summary": null
+  },
+  "9e0888e903d4b10c": {
+    "createdAt": "2026-12-22T15:41:54.019Z",
+    "inputHash": "d380958af295dc69",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
     ],
     "summary": null
   },
