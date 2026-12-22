@@ -195,6 +195,15 @@
     ],
     "summary": "Texas hosts Memphis in men's basketball Wednesday at 8 p.m. CT on ESPN2 at Moody Center."
   },
+  "07d5262126d9253a": {
+    "createdAt": "2026-12-22T21:11:13.831Z",
+    "inputHash": "a084fd9911ad7c9e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas has secured commitments from numerous players for its 2027 roster, but coach Steve Sarkisian said the Longhorns do not plan to announce those decisions publicly. The program will keep player retention private while other programs celebrate it publicly."
+  },
   "07dc579e894f53fc": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "6b2f9ad4f9c38480",
@@ -2311,6 +2320,15 @@
       "The Athletic"
     ],
     "summary": "Texas will have a hard time winning the Rose Bowl without a strong performance from its defense."
+  },
+  "6e27a8852fec10ef": {
+    "createdAt": "2026-12-22T21:11:13.831Z",
+    "inputHash": "90c8ff045d2dfc9c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "No. 5 Texas finished with four penalties for 26 yards against Boise State last Saturday after three flags in the first quarter, one of its least-penalized games this season. The early penalties included a false start and a kick-catch interference call on Kohen Brown. Texas heads into its College Football Playoff contest against No. 4 Wake Forest after averaging 6.21 penalties per game, down from 8.3 last season."
   },
   "6ee671f9c690602a": {
     "createdAt": "2026-12-18T17:47:21.824Z",

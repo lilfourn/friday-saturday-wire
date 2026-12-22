@@ -1,5 +1,83 @@
 [
   {
+    "id": "07d5262126d9253a",
+    "title": "Steve Sarkisian Explains Why Texas Is Keeping Its 2027 Roster Moves Private",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-explains-why-texas-is-keeping-its-2027-roster-moves-private",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-22T21:00:02.000Z",
+    "snippet": "While other programs are publicly celebrating player retention, Texas head coach Steve Sarkisian says the Longhorns have already secured commitments from…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3317,h_1865,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mafhjgjx0k67g4rh9p.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "07d5262126d9253a"
+  },
+  {
+    "id": "3e759dd17dfb93c0",
+    "title": "\"Part of it makes me laugh; the other part of it pi**es me off\": Steve Sarkisian fires back at Arch Manning transfer speculation by analysts",
+    "url": "https://www.sportskeeda.com/college-football/news-part-makes-laugh-part-pi-es-off-steve-sarkisian-fires-back-arch-manning-transfer-speculation-analysts",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-22T20:52:54.000Z",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "b8cfc4dcbeff0e8c"
+  },
+  {
+    "id": "9cbe1b3508bb8c56",
+    "title": "\"Nike Is a Mafia Dressed Up as a Sportswear Company\": Enes Kanter Freedom Blasts Brand After Kevin Durant’s Lifetime Deal Gets Terminated",
+    "url": "https://www.sportskeeda.com/basketball/news-nike-is-mafia-dressed-up-sportswear-company-enes-kanter-freedom-blasts-brand-after-kevin-durant-s-lifetime-deal-gets-terminated",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-22T20:50:52.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "9cbe1b3508bb8c56"
+  },
+  {
+    "id": "6e27a8852fec10ef",
+    "title": "Penalty tracker: Texas plays clean game after rocky start against Boise State",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109363/texas-longhorns-boise-state-broncos-penalties",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T20:41:24.000Z",
+    "snippet": "The No. 5 Texas Longhorns committed three penalties in the first quarter against the Boise State Broncos last Saturday, but ended up with just four total…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310052743.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "6e27a8852fec10ef"
+  },
+  {
     "id": "72fd3012d346e897",
     "title": "No. 3 Women’s Basketball’s Booker named National, SEC Player of the Week",
     "url": "https://texaslonghorns.com/news/2026/12/22/womens-basketball-no-3-womens-basketballs-booker-named-national-sec-player-of-the-week",
@@ -21315,28 +21393,6 @@
     "clusterId": "e7e921bc8b7fc116"
   },
   {
-    "id": "06cc35361a5db4c4",
-    "title": "Brian Kelly's pick for Texas to win SEC Championship may not be the backing the Horns hoped for",
-    "url": "https://hookemheadlines.com/brian-kellys-pick-for-texas-to-win-sec-championship-may-not-be-backing-longhorns-hoped-for",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-02T22:00:02.000Z",
-    "snippet": "Former LSU head coach Brian Kelly is picking Texas over Georgia in the SEC Championship game, but is his support something the Horns actually need... or want?",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4826,h_2714,x_479,y_310/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8vzfmqwr06s3jvnpz.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "LSU",
-      "Georgia"
-    ],
-    "clusterId": "06cc35361a5db4c4"
-  },
-  {
     "id": "03b96aaa18c9be8a",
     "title": "Westlake, Drippings Springs meet in a Central Texas playoff showdown on KBVO",
     "url": "https://www.kxan.com/sports-general/high-school-sports/westlake-drippings-springs-meet-in-a-central-texas-playoff-showdown-on-kbvo/",
@@ -21353,68 +21409,6 @@
     ],
     "feedId": "kxan-high-school",
     "clusterId": "03b96aaa18c9be8a"
-  },
-  {
-    "id": "86b6f7867c431976",
-    "title": "Steve Sarkisian makes major NSD move to flip Oklahoma commit Trenton Blaylock to Texas",
-    "url": "https://hookemheadlines.com/steve-sarkisian-makes-major-nsd-move-to-flip-oklahoma-commit-trenton-blaylock-to-texas",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-02T17:35:05.000Z",
-    "snippet": "The Texas Longhorns just keep winning, and this victory came in the form of flipping a three-star cornerback from their Rivals, the Oklahoma Sooners.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1863,h_1047,x_1092,y_139/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01m8vwn5t129316acz60.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Steve Sarkisian",
-      "Oklahoma"
-    ],
-    "clusterId": "86b6f7867c431976"
-  },
-  {
-    "id": "b985140eda0fb3e5",
-    "title": "Westlake football standouts sign with Texas, Penn",
-    "url": "https://www.kxan.com/sports-general/high-school-sports/westlake-football-standouts-sign-with-texas-penn/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-02T17:32:04.000Z",
-    "snippet": "Two Westlake football players are headed to college, with one staying in Austin to play for the Longhorns and the other heading to the Ivy League.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/INV-001_8839.MXF_.21_04_33_02.Still003.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "clusterId": "b985140eda0fb3e5"
-  },
-  {
-    "id": "b52700d73bdc6b71",
-    "title": "2026 Hero World Challenge predictions, preview, picks: Tiger Woods, Scottie Scheffler headline Bahamas field",
-    "url": "https://www.cbssports.com/golf/news/hero-world-challenge-2026-predictions-field-dates-odds-preview-tiger-woods/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/golf/",
-    "kind": "article",
-    "publishedAt": "2026-12-02T17:24:27.000Z",
-    "snippet": "Woods welcomes 20 players to The Bahamas for his annual event in December",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/02/64ca1b93-8003-412e-9746-7808f4c77bdf/tiger-woods-hero-world-challenge-practice.jpg"
-    },
-    "topics": [],
-    "feedId": "cbssports-golf",
-    "entities": [
-      "Scottie Scheffler"
-    ],
-    "athletes": [
-      "Scottie Scheffler"
-    ],
-    "clusterId": "b52700d73bdc6b71"
   },
   {
     "id": "6bba2fbb9fdcee58",

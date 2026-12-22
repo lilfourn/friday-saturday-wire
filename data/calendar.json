@@ -20260,7 +20260,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        345,
         319,
         281,
         260,
@@ -20286,7 +20285,8 @@
         449,
         422,
         400,
-        365
+        365,
+        345
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -20481,7 +20481,19 @@
         "Miranda Lambert": "Holy Names Academy",
         "Olivia Jackson": "Pasadena Memorial",
         "Rosemarie Marsala": "Estero",
-        "Ruby Briseno": "Richardson"
+        "Ruby Briseno": "Richardson",
+        "Aine McGinn": "St. Cecilia Academy",
+        "Allison Burkhalter": "Miramonte",
+        "Caitlin Shick": "St. Ignatius College Prep",
+        "Diana Cañas": "The Woodlands",
+        "Jill Renly": "University City",
+        "Ljiljana Josic": "Gimnazija Becej",
+        "Maisie Sajbel": "Liberal Arts and Science Academy",
+        "McKenna Michels": "Highland Park",
+        "Merilynn Finley": "Osbourn Park",
+        "Milica Slijepcevic": "Gimnazija Jovan Jovanovic Zmaj",
+        "Sophie Dunn": "National Cathedral School",
+        "Sophie Pendrill": "Scarsdale"
       },
       "indexed": 564
     },
