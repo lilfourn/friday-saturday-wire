@@ -18881,7 +18881,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        336,
         317,
         285,
         248,
@@ -18946,7 +18945,8 @@
         437,
         411,
         395,
-        364
+        364,
+        336
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19090,7 +19090,14 @@
         "Palmer Wenzel": "Boerne-Champion",
         "Peter Geib": "Episcopal",
         "Ty Madden": "Cypress Ranch",
-        "Zach Zubia": "Strake Jesuit"
+        "Zach Zubia": "Strake Jesuit",
+        "Brenden Dixon": "Argyle",
+        "Bryce Elder": "Decatur",
+        "Donny Diaz": "King",
+        "Duke Ellis": "Central Heights",
+        "Kamron Fields": "Lakeview Centennial",
+        "Owen Meaney": "St. Thomas",
+        "Will Swope": "The Woodlands"
       },
       "indexed": 551
     },

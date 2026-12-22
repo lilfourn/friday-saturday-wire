@@ -2315,6 +2315,15 @@
     ],
     "summary": null
   },
+  "795ce29369a4fd4e": {
+    "createdAt": "2026-12-22T07:13:49.748Z",
+    "inputHash": "a415146749119a8b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Our Austin"
+    ],
+    "summary": "Texas players reflected on Vince Young's 2006 Rose Bowl win before the Wake Forest College Football Playoff quarterfinal. The Longhorns' most recent national title game in Pasadena is now the backdrop for the playoff game at the same stadium."
+  },
   "79a72176e938414c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "58c12850fc8d25be",

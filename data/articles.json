@@ -1,5 +1,30 @@
 [
   {
+    "id": "795ce29369a4fd4e",
+    "title": "Texas Players Look Back on Vince Young's 2006 Rose Bowl Win Before Wake Forest Playoff Game",
+    "url": "https://ouraustin.org/news/2026/12/22/texas-2006-rose-bowl-wake-forest-playoff",
+    "source": "Our Austin",
+    "sourceHomepage": "https://ouraustin.org",
+    "kind": "article",
+    "publishedAt": "2026-12-22T07:08:09.226Z",
+    "snippet": "The Longhorns' most recent national title game in Pasadena is now the backdrop for a College Football Playoff quarterfinal at the same stadium.",
+    "image": {
+      "url": "https://images.highwise.com/media/sports_football.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "ouraustin-news",
+    "entities": [
+      "Wake Forest",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Vince Young"
+    ],
+    "clusterId": "795ce29369a4fd4e"
+  },
+  {
     "id": "94faf6588d372e68",
     "title": "No. 2/2 Men's Basketball defeats Prairie View A&M, 117-55",
     "url": "https://texaslonghorns.com/news/2026/12/21/no-2-2-mens-basketball-defeats-prairie-view-am-117-55",
@@ -15653,9 +15678,9 @@
     "publishedAt": "2026-12-11T20:01:01.000Z",
     "snippet": "C.E. King punched its ticket to the state semifinals for a second straight season with a 50-10 rout of district rival Atascocita in the Region III final, the…",
     "image": {
-      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "westlake"
@@ -21350,27 +21375,6 @@
       "Texas A&M"
     ],
     "clusterId": "203e03d61e2ed194"
-  },
-  {
-    "id": "16bf981eaf3fcdd8",
-    "title": "College Football Playoff rankings: Texas, Tennessee jump Bama as Indiana falls out of bracket",
-    "url": "https://www.nytimes.com/athletic/7807476/2026/11/24/college-football-playoff-bracket-predictions-latest/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-25T01:15:30.000Z",
-    "snippet": "Texas is up to No. 3 in the College Football Playoff rankings, though Alabama fell to No. 6 and Indiana plummeted to 14th.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24201133/2026-11-21T191904Z_1310656050_MT1USATODAY30415420_RTRMADP_3_NCAA-FOOTBALL-INDIANA-AT-WASHINGTON-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Tennessee"
-    ],
-    "clusterId": "16bf981eaf3fcdd8"
   },
   {
     "id": "1a7ba5a672832e95",
