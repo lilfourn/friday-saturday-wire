@@ -1,5 +1,29 @@
 [
   {
+    "id": "0cc57156dd0340b8",
+    "title": "Inside Texas Community Q&A: Derrek Cooper, Getting Over the Hump, More",
+    "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-community-qa-derrek-cooper-getting-over-the-hump-more/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T22:02:14.000Z",
+    "snippet": "It's not the normal bye-week for Texas, with the players getting a two day break at the end of the week before resuming focus on Wake Forest and the Rose Bowl.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21112846/ut_vs_boise_state-7973_cooper.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Derrek Cooper",
+      "Wake Forest"
+    ],
+    "clusterId": "0cc57156dd0340b8"
+  },
+  {
     "id": "eacdedf2b30c9f77",
     "title": "Here’s how much money Kevin Durant will lose after Nike terminated contract with NBA star",
     "url": "https://www.sportingnews.com/us/nba/houston-rockets/news/kevin-durant-money-nike-terminated-contract/09893c125c42dcec1d26ff59",
@@ -17,6 +41,28 @@
       "Kevin Durant"
     ],
     "clusterId": "eacdedf2b30c9f77"
+  },
+  {
+    "id": "4c85159e22a2a263",
+    "title": "Kevin Durant’s breakup with Nike gets ugly as grim reality revealed",
+    "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-breakup-nike-gets-212745694.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T21:27:45.000Z",
+    "snippet": "Nike's dumping of Kevin Durant may be less about basketball and more about dollars and sense.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/52ff2860ebcdcbcbfe5b140053153c51.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "4c85159e22a2a263"
   },
   {
     "id": "80c8491140d05aff",
@@ -188,7 +234,7 @@
     "title": "No. 3 Women’s Basketball’s Booker named National, SEC Player of the Week",
     "url": "https://texaslonghorns.com/news/2026/12/22/womens-basketball-no-3-womens-basketballs-booker-named-national-sec-player-of-the-week",
     "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
+    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
     "kind": "article",
     "publishedAt": "2026-12-22T20:11:00.000Z",
     "snippet": "Booker averaged 29.5 points per game and led Texas to a pair of ranked wins.",
@@ -198,7 +244,7 @@
     "topics": [
       "texas-athletics"
     ],
-    "feedId": "texaslonghorns-all",
+    "feedId": "texaslonghorns-wbball",
     "clusterId": "72fd3012d346e897"
   },
   {
@@ -21353,48 +21399,6 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "17db45cabb5e7ff1"
-  },
-  {
-    "id": "270db908a04e81e7",
-    "title": "What Texas Needs to Do To Beat Georgia in SEC Championship Game! | SEC Signing Day Flips & Headlines",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/1d9767/lockedon.simplecastaudio.com/efd998ec-d4e2-4bd7-9aca-39d585bf38af/episodes/e3931db3-08a1-4e11-83f4-0069baf57962/audio/128/default.mp3?aid=rss_feed&awCollectionId=efd998ec-d4e2-4bd7-9aca-39d585bf38af&awEpisodeId=e3931db3-08a1-4e11-83f4-0069baf57962&feed=GHj4UQQY",
-    "source": "Locked On SEC",
-    "sourceHomepage": "https://lockedonpodcasts.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-03T11:00:00.000Z",
-    "snippet": "SEC recruiting wars heat up, while Texas eyes a seismic upset over Georgia in the SEC Championship Game.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/c537b543-f863-4d10-8f6c-29648fedcda8/abb6b01f-9833-4bda-8051-96e229f57bc2/3000x3000/photo_insert_version_logo_right_2026_12_02t195340695.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-sec",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "270db908a04e81e7"
-  },
-  {
-    "id": "d32503a16113e114",
-    "title": "Goodbye again to A&M, Hello again to Georgia",
-    "url": "https://podcasters.spotify.com/pod/show/robbiepricejr/episodes/Goodbye-again-to-AM--Hello-again-to-Georgia-e3tf6cu",
-    "source": "The Longhorn Huddle",
-    "sourceHomepage": "https://thelonghornhuddle.substack.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-03T11:00:00.000Z",
-    "snippet": "Ky and Robbie discuss the utter ineptitude of Aggie football, the good and bad of the Longhorns' performance in College Station, and preview the massive SEC…",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44325493/44325493-1756440971247-b439ccb15c135.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-huddle",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "d32503a16113e114"
   },
   {
     "id": "03b96aaa18c9be8a",

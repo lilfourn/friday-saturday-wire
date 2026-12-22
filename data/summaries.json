@@ -306,6 +306,15 @@
     ],
     "summary": null
   },
+  "0cc57156dd0340b8": {
+    "createdAt": "2026-12-22T22:17:01.064Z",
+    "inputHash": "9faa0de6061f5b80",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas players will get a two-day break at the end of the week before resuming focus on Wake Forest and the Rose Bowl on January 1. Derrek Cooper is viewed as the feature back moving forward, with Raleek Brown and Michael Terry still important, and a return from Hollywood Smothers worth watching."
+  },
   "0cf159377d686256": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "b50dd4bde47ab7a2",
@@ -1609,6 +1618,15 @@
       "Orangebloods"
     ],
     "summary": "Texas has added Illinois prep star Brock Williams, a tight end in the 2027 recruiting class. He is the highest-rated tight end prospect Texas has signed under Steve Sarkisian and Jeff Banks."
+  },
+  "4c85159e22a2a263": {
+    "createdAt": "2026-12-22T22:17:01.064Z",
+    "inputHash": "5a70b28cbb6a0565",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NY Post Sports"
+    ],
+    "summary": "Nike ended its partnership with Kevin Durant on Monday, closing a 20-year relationship that produced 19 signature shoes. Durant said the termination followed his investment in the youth Futures League, a competitor to Nike’s EYBL, and said he planned to keep supporting his Team Durant in EYBL. His attorney, Alex Spiro, accused Nike of trying to throttle a youth league that is not Nike affiliated."
   },
   "4c885f7884d39186": {
     "createdAt": "2026-12-20T02:38:01.009Z",
