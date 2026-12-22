@@ -252,6 +252,15 @@
     ],
     "summary": "The Kansas City Chiefs added Justin Tucker to their 53-man roster after the Giants tried to sign him. Signing with the Giants would have reunited Tucker with coach John Harbaugh."
   },
+  "0a242410b0947509": {
+    "createdAt": "2026-12-22T16:39:08.320Z",
+    "inputHash": "9c02e99a9a7377f0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "ESPN ranked 26 last-second college football endings since 2000. Michigan State's 26-24 win over Michigan in 2001 is No. 26, while Texas A&M's 74-72 seven-overtime win over LSU in 2018 is No. 18. Vanderbilt's 35-31 win over NC State in 2026, No. 21, followed a game-winning fumble recovery."
+  },
   "0a93e487288a8342": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "34dc63d2a171a116",
@@ -1758,6 +1767,16 @@
       "Hook 'Em Headlines"
     ],
     "summary": "Sedrick Alexander announced he is heading to the transfer portal. Texas will not need him on its roster despite his Austin roots."
+  },
+  "57f09b351ada5504": {
+    "createdAt": "2026-12-22T16:39:08.320Z",
+    "inputHash": "c964f9076bc0df0c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NY Post Sports",
+      "Sportskeeda"
+    ],
+    "summary": "Nike ended its partnership with Kevin Durant after he backed the under-18 Futures Basketball League in violation of his contract. LeBron James also invested in that league, but his Nike deal remains safe while he and the company discuss dissolving his stake. Stephen A. Smith warned that James could face a similar fate if he refuses Nike's message."
   },
   "589489051271597a": {
     "createdAt": "2026-12-18T17:47:21.824Z",
