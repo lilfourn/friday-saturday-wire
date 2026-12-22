@@ -695,6 +695,25 @@
     "clusterId": "07688e2e01a84dd9"
   },
   {
+    "id": "f0e4b14c71120a9e",
+    "title": "Nike ends partnership with Kevin Durant, who says he is 'shocked and saddened' by the move",
+    "url": "https://sports.yahoo.com/nba/article/nike-ends-partnership-with-kevin-durant-who-says-he-is-shocked-and-saddened-by-the-move-023204956.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T21:53:52.000Z",
+    "snippet": "Durant, who signed with the sports brand in 2007, has reportedly been dropped after investing in a competing youth basketball league.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "07688e2e01a84dd9"
+  },
+  {
     "id": "78126b0294455b72",
     "title": "College Coaches, Player Agents react to the Protect College Sports Act and its potential effects on Football",
     "url": "https://on3.com/teams/texas-longhorns/news/college-coaches-player-agents-react-to-the-protect-college-sports-act-and-its-potential-effects-on-football/",
@@ -21058,26 +21077,5 @@
       "Scottie Scheffler"
     ],
     "clusterId": "959e828b286c2978"
-  },
-  {
-    "id": "b1cb9daa1c3257f3",
-    "title": "Texas, Texas A&M rivalry takes center stage with SEC title hopes at stake",
-    "url": "https://www.kxan.com/sports/texas-texas-am-rivalry-takes-center-stage-with-sec-title-hopes-at-stake/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-24T13:30:00.000Z",
-    "snippet": "What goes around comes around, especially during rivalry week in college football.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2025/11/AP25333086998296.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Texas A&M"
-    ],
-    "clusterId": "b1cb9daa1c3257f3"
   }
 ]
