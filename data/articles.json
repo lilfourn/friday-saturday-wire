@@ -1,5 +1,111 @@
 [
   {
+    "id": "eacdedf2b30c9f77",
+    "title": "Here’s how much money Kevin Durant will lose after Nike terminated contract with NBA star",
+    "url": "https://www.sportingnews.com/us/nba/houston-rockets/news/kevin-durant-money-nike-terminated-contract/09893c125c42dcec1d26ff59",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-22T21:34:22.000Z",
+    "snippet": "Nike's decision to terminate Kevin Durant's partnership after 19 years will come at a cost to the Rockets star.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-11/2026-11-17T021143Z_1801003338_MT1USATODAY30364078_RTRMADP_3_NBA-HOUSTON-ROCKETS-AT-MIAMI-HEAT.JPG?itok=A0baq-41"
+    },
+    "topics": [],
+    "feedId": "sporting-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "eacdedf2b30c9f77"
+  },
+  {
+    "id": "80c8491140d05aff",
+    "title": "How College Football Coaches Are Reacting to the PCSA Passing",
+    "url": "https://sports.yahoo.com/college-football/articles/college-football-coaches-reacting-pcsa-212532878.html",
+    "source": "Front Office Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T21:25:32.000Z",
+    "snippet": "Steve Sarkisian says the one-transfer limit forces “more pause” before players leave.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/1efb6f6aba2ed4af1e528023102e79db122b278fd75eb7a192a5241ee628c0c0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffront_office_sports_190%2F225572f54b43f991f22220862c1a873b.jpg_up.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "80c8491140d05aff"
+  },
+  {
+    "id": "6e7578f1e6052d52",
+    "title": "Kevin Durant's Signature Nike Shoe Sales Get Major Boost After Lifetime Contract Terminated",
+    "url": "https://bleacherreport.com/articles/25548321-kevin-durants-signature-nike-shoe-sales-get-major-boost-after-lifetime-contract-terminated",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-22T21:24:02.000Z",
+    "snippet": "Fans are clamoring for Kevin Durant's signature Nike sneakers after news emerged that Nike terminated its 20-year partnership with the Houston Rockets forward.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311131856_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "2590b673f84c0327"
+  },
+  {
+    "id": "f9010932504beb02",
+    "title": "Nike, Kevin Durant's Futures Basketball League Reportedly Discussed Deal Before Contract Terminated",
+    "url": "https://bleacherreport.com/articles/25548322-nike-kevin-durants-futures-basketball-league-reportedly-discussed-deal-contract-terminated",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-22T21:17:20.000Z",
+    "snippet": "Before terminating its lifetime contract with Houston Rockets star Kevin Durant over his involvement with Futures Basketball League, Nike reportedly made an…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311131949_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "7a3db1c362a1f720"
+  },
+  {
+    "id": "acc4d87eb980972b",
+    "title": "Steve Sarkisian Puts His Foot Down as Arch Manning & Co. Forced to Drop Longstanding Rose Bowl Tradition",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-puts-foot-down-210105009.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T21:01:05.000Z",
+    "snippet": "Arch Manning and the Texas Longhorns are headed to the Rose Bowl after a 44-18 win over the Boise State Broncos.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/9ea47f17c30959fdda81601aaed4f4fa.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "acc4d87eb980972b"
+  },
+  {
     "id": "07d5262126d9253a",
     "title": "Steve Sarkisian Explains Why Texas Is Keeping Its 2027 Roster Moves Private",
     "url": "https://www.si.com/college/texas/football/steve-sarkisian-explains-why-texas-is-keeping-its-2027-roster-moves-private",
@@ -341,6 +447,25 @@
       "Arch Manning"
     ],
     "clusterId": "b8cfc4dcbeff0e8c"
+  },
+  {
+    "id": "9485819ef2e7976a",
+    "title": "Kevin Durant's attorney Alex Spiro accuses Nike of 'improperly terminating' lifetime contract",
+    "url": "https://sports.yahoo.com/nba/breaking-news/article/kevin-durants-attorney-alex-spiro-accuses-nike-of-improperly-terminating-lifetime-contract-190317054.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T17:25:08.000Z",
+    "snippet": "Kevin Durant's lawyer, Alex Spiro, is accusing Nike of wrongfully terminating his lifetime contract, taking aim at the sneaker company's declining stock and…",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47b5e554ea61d181"
   },
   {
     "id": "cc4cfeb80f463246",
@@ -21172,7 +21297,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "e7e921bc8b7fc116"
+    "clusterId": "1aa53232d96d8d3a"
   },
   {
     "id": "4c0f9171e80992b4",
@@ -21190,7 +21315,7 @@
       "texas-football"
     ],
     "feedId": "athletic-texas-football",
-    "clusterId": "b7160e4c5108dc81"
+    "clusterId": "4c0f9171e80992b4"
   },
   {
     "id": "4f724d845d473d9c",
@@ -21270,127 +21395,6 @@
       "Georgia"
     ],
     "clusterId": "d32503a16113e114"
-  },
-  {
-    "id": "b7160e4c5108dc81",
-    "title": "Championship Game Picks & Predictions: Indiana-UCLA, Texas-Georgia, Miami-Wake, Utah-Texas Tech",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM5070349305.mp3",
-    "source": "The Joel Klatt Show",
-    "sourceHomepage": "https://www.foxsports.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-03T10:00:00.000Z",
-    "snippet": "Fox Sports’ lead College Football analyst Joel Klatt makes his picks in the final Conference Championship weekend.",
-    "image": {
-      "url": "https://megaphone-images.spotifycdn.com/podcasts/bbc61ce6-4592-11f1-8a6f-b79b94cd6549/image/e1ed6eeae1c2d1bd02e99c921393d91a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-joel-klatt",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "b7160e4c5108dc81"
-  },
-  {
-    "id": "8161c4cc287d26af",
-    "title": "December 3, 2026 - The Longhorn Republic: Can Texas reverse its fortune against Georgia?",
-    "url": "https://podcasters.spotify.com/pod/show/longhorn-republic/episodes/December-3--2026---The-Longhorn-Republic-Can-Texas-reverse-its-fortune-against-Georgia-e3tf3o2",
-    "source": "The Longhorn Republic",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "snippet": "The Texas Longhorns made it to the SEC Championship game, squaring off against the Georgia Bulldogs for the first time this year after playing them three times…",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37075304/37075304-1680013550381-1424c5e9e3236.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-republic",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "8161c4cc287d26af"
-  },
-  {
-    "id": "f37fda6d47a7128a",
-    "title": "Texas's O-Line having question marks for SEC Championship vs. Georgia is a huge concern",
-    "url": "https://hookemheadlines.com/texas-o-line-having-question-marks-for-sec-championship-vs-georgia-is-huge-concern",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-03T01:32:57.000Z",
-    "snippet": "As Texas and Georgia prepare for the SEC Championship game, the last thing the Horns needed was O-Line injuries against the Dawgs' stout defense.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4188,h_2355,x_0,y_72/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8wqdxs0sh4asrd7c6.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "f37fda6d47a7128a"
-  },
-  {
-    "id": "c4ec50aeea620834",
-    "title": "Can Texas FINALLY Beat Georgia? How Sark Beats Kirby Smart | SEC Championship Preview + Predictions",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20211717-can-texas-finally-beat-georgia-how-sark-beats-kirby-smart-sec-championship-preview-predictions.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-12-02T23:00:00.000Z",
-    "snippet": "Texas (10-2) heads to Atlanta to face No. 1 Georgia (11-1) for the SEC Championship.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Georgia",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "c4ec50aeea620834"
-  },
-  {
-    "id": "787154605db7f658",
-    "title": "Texas National Signing Day intel and live reaction: Horns247",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592204/8592204_2026-08-13-215804.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-02T22:20:05.000Z",
-    "snippet": "Horns247 Recruiting Analyst Jason Suchomel is joined by several of our 247Sports recruiting experts to break down Texas football's National Signing Day class.",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "clusterId": "787154605db7f658"
-  },
-  {
-    "id": "e7e921bc8b7fc116",
-    "title": "The latest on Texas' prep for an SEC title showdown with Georgia | Horns247",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592203/8592203_2026-08-13-215703.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-02T22:17:46.000Z",
-    "snippet": "Horns247's Eric Henry, Chip Brown, Jason Suchomel and David Eckert are back with another episode of the Horns247 Podcast.",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "e7e921bc8b7fc116"
   },
   {
     "id": "03b96aaa18c9be8a",

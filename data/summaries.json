@@ -2330,6 +2330,15 @@
     ],
     "summary": "No. 5 Texas finished with four penalties for 26 yards against Boise State last Saturday after three flags in the first quarter, one of its least-penalized games this season. The early penalties included a false start and a kick-catch interference call on Kohen Brown. Texas heads into its College Football Playoff contest against No. 4 Wake Forest after averaging 6.21 penalties per game, down from 8.3 last season."
   },
+  "6e7578f1e6052d52": {
+    "createdAt": "2026-12-22T21:38:18.763Z",
+    "inputHash": "f6c84b57bce83f85",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Nike terminated its lifetime contract with Houston Rockets forward Kevin Durant effective immediately Monday, ending a 20-year partnership. Fans are clamoring for Durant's signature Nike sneakers as sales get a major boost."
+  },
   "6ee671f9c690602a": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "d1d5ac775a0b7cf8",
@@ -2646,6 +2655,15 @@
     ],
     "summary": null
   },
+  "80c8491140d05aff": {
+    "createdAt": "2026-12-22T21:38:18.763Z",
+    "inputHash": "c2742d92478924e5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Front Office Sports"
+    ],
+    "summary": "Coaches are reacting to the Protect College Sports Act, passed Sunday, Dec. 20, which limits players to one transfer between four-year schools without lost eligibility. Nebraska coach Matt Rhule expects a big portal year, while Texas coach Steve Sarkisian says the rule will force more pause before players leave. President Donald Trump could sign the bill on Jan. 1, 2027."
+  },
   "80dde9c6379e7537": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "7ccf0d13634ed9c4",
@@ -2950,6 +2968,19 @@
       "Longhorns On SI"
     ],
     "summary": "Boise State safety Travis Anderson has five interceptions, giving the Broncos one of the nation's most productive takeaway seasons. That creates a dangerous matchup with Texas quarterback Arch Manning, who has struggled with turnovers."
+  },
+  "9485819ef2e7976a": {
+    "createdAt": "2026-12-22T21:38:18.763Z",
+    "inputHash": "e92c48409a24bec8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports",
+      "Sporting News",
+      "NY Post Sports",
+      "Bleacher Report",
+      "USA TODAY Sports"
+    ],
+    "summary": "Nike ended its lifetime partnership with Houston Rockets star Kevin Durant on Monday, making the split effective immediately. Attorney Alex Spiro accused Nike of improperly terminating the 19-year relationship, alleging it was using anti-competitive power against a youth league not affiliated with the company. Durant said he was shocked and saddened to learn the termination followed his investment in a youth basketball league."
   },
   "94cf26494c0343f3": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3422,6 +3453,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Will Muschamp gave heady praise to Texas LBs Rasheem Biles and Justin Cryer and DB Graceson Littleton."
+  },
+  "acc4d87eb980972b": {
+    "createdAt": "2026-12-22T21:38:18.763Z",
+    "inputHash": "2ce56de41bdc24f1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Texas will face Wake Forest in the College Football Playoff quarterfinal on January 1 after beating Boise State 44-18. Coach Steve Sarkisian dropped the Longhorns' longstanding Rose Bowl trip to Disneyland, saying the players can go on their own time and the playoff has forced the team to adjust its preparation."
   },
   "accf8cf9266247da": {
     "createdAt": "2026-12-18T18:17:35.678Z",
@@ -4441,6 +4481,15 @@
       "Longhorns On SI"
     ],
     "summary": "No. 5 Texas will host No. 12 Boise State on Saturday at DKR in the opening round of the College Football Playoff. Boise State has a plan to set a trap for Texas, and the Longhorns need a way to avoid it."
+  },
+  "eacdedf2b30c9f77": {
+    "createdAt": "2026-12-22T21:38:18.763Z",
+    "inputHash": "2bd4fecb460afa61",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": "Nike will end its 19-year partnership with Kevin Durant, costing the Rockets star money."
   },
   "eb1b9c4e611bc314": {
     "createdAt": "2026-12-22T17:11:33.572Z",

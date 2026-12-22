@@ -20501,7 +20501,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        335,
         308,
         271,
         245,
@@ -20520,7 +20519,8 @@
         434,
         409,
         381,
-        358
+        358,
+        335
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -20593,7 +20593,19 @@
         "Nicole Curry": "Episcopal School of Dallas",
         "Peyton McGee": "Mansfield Legacy",
         "Presley Echols": "Highland Park",
-        "Shezan Samanani": "Grapevine"
+        "Shezan Samanani": "Grapevine",
+        "Atu Mshana": "Bishop Lynch",
+        "Cydney Billups": "Mountain Vista",
+        "Cyera Hintzen": "Sachse",
+        "Emily Martin": "Bishop Gorman",
+        "Emma Jett": "Coppell",
+        "Gabriella Missimo": "Southlake Carroll",
+        "Kyra Falcone": "Douglas MacArthur",
+        "Maddie Dorsett": "Prestonwood Christian Academy",
+        "Natalie Weidenbach": "Mount Si",
+        "Tatyana Byars": "Parish Episcopal School",
+        "Taylor Currie": "Cardinal Gibbons",
+        "Tecora Turner": "St. Agnes Academy"
       },
       "indexed": 553
     },
