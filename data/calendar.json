@@ -18881,7 +18881,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        317,
         285,
         248,
         241,
@@ -18946,7 +18945,8 @@
         411,
         395,
         364,
-        336
+        336,
+        317
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19097,7 +19097,24 @@
         "Duke Ellis": "Central Heights",
         "Kamron Fields": "Lakeview Centennial",
         "Owen Meaney": "St. Thomas",
-        "Will Swope": "The Woodlands"
+        "Will Swope": "The Woodlands",
+        "Blair Henley": "Arlington Heights",
+        "Brandon Ivey": "Concorida Lutheran",
+        "Bryce Reagan": "IMG Academy (Fla.)",
+        "Bryson Smith": "San Marino (Calif.)",
+        "Chase Roberts": "Oak Ridge",
+        "David Hamilton": "San Marcos",
+        "Jack Neely": "Churchill",
+        "Masen Hibbeler": "Cypress Ranch",
+        "Matt Whelan": "Taylor",
+        "Matteo Bocchi": "ITE Melloni",
+        "Michael McCann": "Cedar Ridge",
+        "Nico O'Donnell": "Churchill",
+        "Ryan Reynolds": "Ouachita Christian (La.)",
+        "Sam Bertelson": "Midland",
+        "Tate Shaw": "Westlake",
+        "Thomas Burbank": "Monsignor Kelly Catholic",
+        "Turner Gauntt": "Episcopal"
       },
       "indexed": 551
     },

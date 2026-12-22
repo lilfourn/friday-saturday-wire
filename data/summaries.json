@@ -1445,18 +1445,17 @@
     "summary": "Texas hosts Prairie View A&M on Monday, December 21, 2026, at 7 p.m. CT in Moody Center. The game will air on SEC Network+."
   },
   "47b5e554ea61d181": {
-    "createdAt": "2026-12-22T05:38:32.236Z",
-    "inputHash": "84a4daff1f3faff0",
+    "createdAt": "2026-12-22T16:14:45.031Z",
+    "inputHash": "6e5b8dde94c3d570",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yahoo Sports",
       "USA TODAY Sports",
       "Bleacher Report",
-      "LA Times",
       "Sporting News",
       "NY Post Sports"
     ],
-    "summary": "Kevin Durant no longer has a Nike endorsement deal after the company ended their 19-year partnership, effective immediately. Nike signed him in 2007, and he renewed for life in 2023. The split was reportedly tied to his investment in the Futures Basketball League, a youth league set to compete with Nike's programs, and Durant said he was 'shocked and saddened.'"
+    "summary": "Nike ended its partnership with Houston Rockets star Kevin Durant, effective immediately, after a 19-year relationship. Durant, who signed with Nike in 2007 and agreed to a lifetime deal in 2023, reportedly was dropped over his investment in the competing Futures Basketball League. He said he was \"shocked and saddened\" by the move."
   },
   "47e8cfb6c2e74f90": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2864,6 +2863,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": "Texas beat Prairie View A&M 117-55 on Monday in its final non-conference game before the Christmas break. Punch scored a game-high 19 points, and six Longhorns finished in double figures."
+  },
+  "9550c828d229ad1b": {
+    "createdAt": "2026-12-22T16:14:45.031Z",
+    "inputHash": "b0c85d357b68ec1a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "LA Times"
+    ],
+    "summary": "Nike ended Kevin Durant's lifetime partnership on Monday after he backed the 18-and-under Futures Basketball League, an invitation-only venture set to launch in April and compete with Nike's Elite Youth Basketball League. Durant, 38, said he was shocked and saddened by the split, while Nike said he is no longer a Nike athlete."
   },
   "959440728ee5fabf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -4415,6 +4423,15 @@
       "The Athletic"
     ],
     "summary": null
+  },
+  "f76080fb59df773d": {
+    "createdAt": "2026-12-22T16:14:45.031Z",
+    "inputHash": "a97de79127054e0d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Golf Channel"
+    ],
+    "summary": "Scottie Scheffler finished 2026 without a major for the first time since 2023 and with three straight finishes outside the top 10, yet he extended his No. 1 ranking lead. He earned twice as many points as Rory McIlroy and is projected to finish 7.65 points ahead of him. Cameron Young, at No. 3, beat Scheffler by six shots at Doral after winning The Players Championship."
   },
   "f7f120cfbc83e5e0": {
     "createdAt": "2026-12-20T01:12:28.973Z",

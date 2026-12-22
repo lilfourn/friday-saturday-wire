@@ -1,5 +1,29 @@
 [
   {
+    "id": "f76080fb59df773d",
+    "title": "2027 PGA Tour preview: Can anyone slow down Scottie Scheffler?",
+    "url": "https://sports.yahoo.com/golf/articles/2027-pga-tour-preview-anyone-153004303.html",
+    "source": "Golf Channel",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T15:30:04.000Z",
+    "snippet": "Under the Official World Golf Ranking formula, Scheffler lost nearly twice as many ranking points as anyone earned in 2026 and still widened the gap.",
+    "image": {
+      "url": "https://media.zenfs.com/en/golf_channel_versant_464/a29464df9796e06c9dbe835d784feace.jpg",
+      "width": 500,
+      "height": 281
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "f76080fb59df773d"
+  },
+  {
     "id": "635ba50802a30a26",
     "title": "Colin Simmons admits NFL Draft noise is \"a little hard\" to ignore, but remains focused on Rose Bowl and Texas Longhorns",
     "url": "https://on3.com/teams/texas-longhorns/news/colin-simmons-admits-nfl-draft-noise-is-a-little-hard-to-ignore-but-remains-focused-on-rose-bowl-and-texas-longhorns/",
@@ -24,6 +48,57 @@
       "Colin Simmons"
     ],
     "clusterId": "635ba50802a30a26"
+  },
+  {
+    "id": "1ac77fbb8df55a4e",
+    "title": "Sark Talks Arch Manning, Texas Prepares for Wake Forest & Cowboys Face Uncertain Future",
+    "url": "https://www.spreaker.com/episode/sark-talks-arch-manning-texas-prepares-for-wake-forest-cowboys-face-uncertain-future--77194400",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-22T15:19:29.000Z",
+    "snippet": "The Texas Longhorns are moving on to the Rose Bowl, and Steve Sarkisian is breaking down the challenges ahead!",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "1ac77fbb8df55a4e"
+  },
+  {
+    "id": "de097029a3eb7ab8",
+    "title": "Tyler Horka: Texas' Run Game Shines, Defensive Concerns & Ryan Wingo's Playoff Surge",
+    "url": "https://www.spreaker.com/episode/tyler-horka-texas-run-game-shines-defensive-concerns-ryan-wingo-s-playoff-surge--77194264",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-22T15:17:33.000Z",
+    "snippet": "Did Texas show enough against Boise State to feel confident heading into the Rose Bowl?",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Ryan Wingo",
+      "Boise State"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "de097029a3eb7ab8"
   },
   {
     "id": "9e0888e903d4b10c",
@@ -763,7 +838,7 @@
   },
   {
     "id": "9550c828d229ad1b",
-    "title": "'Shocked and saddened': Kevin Durant loses lifetime Nike partnership after joining rival youth hoops venture",
+    "title": "'Heartbreaking': Kevin Durant loses lifetime Nike partnership after joining rival youth hoops venture",
     "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-loses-rare-lifetime-000844929.html",
     "source": "LA Times",
     "sourceHomepage": "https://sports.yahoo.com/nba/",
@@ -783,7 +858,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "47b5e554ea61d181"
+    "clusterId": "9550c828d229ad1b"
   },
   {
     "id": "6a8c0a34031749c8",
@@ -21327,72 +21402,6 @@
       "Sean Miller"
     ],
     "clusterId": "e3406c75d21f898b"
-  },
-  {
-    "id": "0e161c6042fc65e8",
-    "title": "Texas holds off Texas A&M, secures SEC championship appearance",
-    "url": "https://thedailytexan.com/2026/11/28/texas-holds-off-texas-am-secures-sec-championship-appearance/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-11-28T19:31:10.000Z",
-    "snippet": "A man who has nothing to lose is the most dangerous.",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/11/11-27-26_FBvTAMU_YsaMendoza_9-1200x800.jpg",
-      "width": 1200,
-      "height": 800
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "entities": [
-      "Texas A&M"
-    ],
-    "clusterId": "0e161c6042fc65e8"
-  },
-  {
-    "id": "b75f14bf6e3cf86c",
-    "title": "Texas Longhorns news roundup: Isaiah Johnson crowned MVP, Lone Star trophy stays in Austin, more",
-    "url": "https://hookemheadlines.com/texas-longhorns-news-roundup-isaiah-johnson-crowned-mvp-lone-star-trophy-stays-in-austin-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-11-28T15:30:00.000Z",
-    "snippet": "It has started to feel like every Texas team is on a hot streak, and that has included Longhorn football, both men's and women's basketball teams, and more.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5854,h_3292,x_0,y_29/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8haj19yd9wtwmj3tn.jpg"
-    },
-    "topics": [
-      "texas-football",
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "athletes": [
-      "Isaiah Johnson"
-    ],
-    "clusterId": "b75f14bf6e3cf86c"
-  },
-  {
-    "id": "30bfec1f1eb837be",
-    "title": "Texas Longhorns set to face their biggest kryptonite in SEC Championship game",
-    "url": "https://hookemheadlines.com/texas-longhorns-set-to-face-their-biggest-kryptonite-in-sec-championship-game",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-11-28T11:00:02.000Z",
-    "snippet": "The Texas Longhorns have to face the Georgia Bulldogs in the SEC Championship game, and that has been this team's biggest hurdle since joining the conference.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5146,h_2894,x_0,y_378/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8g5kdndxgh17zdf9g.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "30bfec1f1eb837be"
   },
   {
     "id": "1a7ba5a672832e95",
