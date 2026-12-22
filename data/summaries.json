@@ -204,6 +204,15 @@
     ],
     "summary": null
   },
+  "07ef2ff742814302": {
+    "createdAt": "2026-12-22T12:39:27.730Z",
+    "inputHash": "6d2c6c8c45141c63",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas beat Boise State 44-18 in the opening round of the College Football Playoff, with quarterback Arch Manning throwing for 248 yards and three touchdowns without an interception. Manning completed 22 of 31 passes and improved to 15-1 as a starter in Austin. He has 3,998 yards, 37 touchdowns and eight interceptions across 16 home starts as Texas prepares for a Rose Bowl game against No. 4 Wake Forest."
+  },
   "088ede0c769b33e6": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4ccbdcebe9ab44f8",

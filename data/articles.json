@@ -1,5 +1,29 @@
 [
   {
+    "id": "07ef2ff742814302",
+    "title": "The numbers make the case for Arch Manning’s home dominance at Texas",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109347/arch-manning-home-record-texas-longhorns",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T12:24:00.000Z",
+    "snippet": "If Saturday, in fact, represents the last chapter of Texas Longhorns quarterback Arch Manning’s legacy at Darrell K Royal-Texas Memorial Stadium, then the…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758269.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "07ef2ff742814302"
+  },
+  {
     "id": "0fa8228f81823bfb",
     "title": "3 things Steve Sarkisian has to get going for Texas to defeat Wake Forest in CFP quarterfinals",
     "url": "https://hookemheadlines.com/3-things-steve-sarkisian-has-to-get-going-for-texas-to-defeat-wake-forest-in-cfp-quarterfinals",
@@ -21368,27 +21392,6 @@
       "Arch Manning"
     ],
     "clusterId": "31f668ee8013e9f5"
-  },
-  {
-    "id": "f9b69beedfc4d821",
-    "title": "Emmett Mosley V: Why He Left Stanford, the Best Athlete in His Family & Texas’ Stacked WR Room",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20124777-emmett-mosley-v-why-he-left-stanford-the-best-athlete-in-his-family-texas-stacked-wr-room.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-25T23:00:00.000Z",
-    "snippet": "Texas wide receiver Emmett Mosley V joins 3rd & Longhorn to talk about why he left Stanford for the Forty Acres, the toughest part of the move (hint: it’s the…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Emmett Mosley V"
-    ],
-    "athletes": [
-      "Emmett Mosley V"
-    ],
-    "clusterId": "f9b69beedfc4d821"
   },
   {
     "id": "1a7ba5a672832e95",
