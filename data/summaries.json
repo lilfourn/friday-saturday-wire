@@ -2470,13 +2470,14 @@
     "summary": null
   },
   "8139236d39d89edd": {
-    "createdAt": "2026-12-22T00:31:10.463Z",
-    "inputHash": "88a8e4f9ef5f4c83",
+    "createdAt": "2026-12-22T06:43:55.082Z",
+    "inputHash": "ad15c132c32d5ec4",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "CBS Sports"
+      "CBS Sports",
+      "Yahoo Sports"
     ],
-    "summary": "Nike ended its lifetime contract with Kevin Durant on Monday, three years after signing him in 2023. The split came over Durant's investment in a youth basketball league."
+    "summary": "Nike ended its lifetime contract with Kevin Durant on Monday, three years after the deal was signed in 2023. Durant reportedly was dropped after investing in a competing youth basketball league. He signed with Nike in 2007."
   },
   "817583cca9fd6cde": {
     "createdAt": "2026-12-18T17:47:21.824Z",
