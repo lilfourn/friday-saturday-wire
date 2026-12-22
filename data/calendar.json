@@ -19613,7 +19613,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        261,
         216,
         198,
         31,
@@ -19633,7 +19632,8 @@
         370,
         339,
         324,
-        277
+        277,
+        261
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19706,7 +19706,12 @@
         "James Banks III": "La Lumiere School [Ind.]",
         "Joe Schwartz": "Vanguard College Prep",
         "Mohamed Bamba": "Westtown School [Pa.]",
-        "Ryan McClurg": "Seven Lakes HS"
+        "Ryan McClurg": "Seven Lakes HS",
+        "Jarrett Allen": "St. Stephen's Episcopal School",
+        "Kendal Yancy": "Berkner HS",
+        "Mareik Isom": "Bowie HS",
+        "Shaquille Cleare": "The Village School [Texas]",
+        "Tevin Mack": "Dreher HS"
       },
       "indexed": 552
     },
@@ -19714,7 +19719,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        366,
         341,
         309,
         278,
@@ -19733,7 +19737,8 @@
         465,
         441,
         418,
-        384
+        384,
+        366
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19760,7 +19765,13 @@
         "Parker Coody": "Plano West",
         "Pierceson Coody": "Plano West",
         "Robert Patton": "Arlington Heights",
-        "Will Thomson": "Laurel Springs"
+        "Will Thomson": "Laurel Springs",
+        "Cash Carter": "Highland Park",
+        "Christoffer Bring": "Herlufsholm School",
+        "Drew Jones": "Decatur High School",
+        "Hunter Ostrom": "Bishop Kelly",
+        "Nick Costello": "Westlake High School",
+        "Scott Roden": "Highland Park"
       },
       "indexed": 558
     },

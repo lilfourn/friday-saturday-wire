@@ -1420,19 +1420,19 @@
     "summary": "Boise State plays Texas on Saturday in Austin in its second College Football Playoff appearance. Blalock argues the 12-team bracket is the right size because both Boise State and Texas went 10-2 before conference championships and would have been left out of a four-team field. The author also says the 24-team format starting next season would dilute the value of regular-season games."
   },
   "48902dd24935385e": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "4a4343648002091d",
+    "createdAt": "2026-12-22T09:14:08.480Z",
+    "inputHash": "e98f7bed7345712e",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Inside Texas Football",
       "Longhorns On SI",
-      "ESPN",
       "On Texas Football",
       "HEAVY",
-      "Saturday Down South"
+      "Saturday Down South",
+      "Locked On Longhorns"
     ],
-    "summary": "No. 5 Texas beat No. 12 Boise State 44-18 on Saturday in the opening round of the 2026 College Football Playoff. Receiver Ryan Wingo scored three touchdowns and said Texas still has a long way to go. Texas will play ACC champion Wake Forest in the 2027 Rose Bowl in Pasadena, California."
+    "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the first round of the 2026 College Football Playoff. Ryan Wingo scored three touchdowns, and Derrek Cooper had a career high with 20 carries for 143 yards. Texas is set to return to Pasadena, California, for the 2027 Rose Bowl against ACC champion Wake Forest."
   },
   "48f07b45c5ce48bc": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2110,18 +2110,16 @@
     "summary": "Texas beat Boise State 44-18 in the College Football Playoff to reach the Rose Bowl against Wake Forest. Steve Sarkisian and Will Muschamp said the ACC champions will be a challenge, with Wake Forest averaging a country-high 42.6 points and quarterback Gio Lopez third in Heisman Trophy voting after throwing 25 touchdown passes and two interceptions in 13 games. Texas and Wake Forest play New Year’s Day at 8:00 p.m. ET on ESPN."
   },
   "6a8c0a34031749c8": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "ba6419669a60d99c",
+    "createdAt": "2026-12-22T09:14:08.480Z",
+    "inputHash": "9cf2e43cdbb172f9",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "KVUE",
-      "USA TODAY Sports",
       "NY Post Sports",
-      "Sporting News",
-      "Yahoo Sports",
-      "NBC Sports Philadelphia"
+      "NBC Sports Philadelphia",
+      "NBC Sports Boston"
     ],
-    "summary": "Nike terminated its relationship with Houston Rockets star Kevin Durant on Monday after nearly 20 years together. Durant signed with the brand in 2007 and secured a lifetime contract in 2023. He was reportedly dropped after investing in a competing youth basketball league and said he was shocked and saddened by the move."
+    "summary": "Nike ended its business relationship with Kevin Durant after nearly 20 years together. Durant signed a lifetime contract with Nike in 2023, joining only Michael Jordan and LeBron James in securing such a deal."
   },
   "6b0e14fab669b1bd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2375,17 +2373,18 @@
     "summary": null
   },
   "7cbf0eb282dc0431": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "0f94385236fe4ab8",
+    "createdAt": "2026-12-22T09:14:08.480Z",
+    "inputHash": "9a0e5fc1a5fd5327",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "On3",
       "USA TODAY Sports",
       "Hook 'Em Headlines",
-      "HEAVY"
+      "HEAVY",
+      "EssentiallySports"
     ],
-    "summary": "Texas coach Steve Sarkisian was frustrated by speculation over quarterback Arch Manning’s future, saying the talk distracts from the Longhorns’ championship run. Manning’s plans remain unknown as Texas prepares for its College Football Playoff quarterfinal against Wake Forest in the Rose Bowl on Jan. 1."
+    "summary": "Texas coach Steve Sarkisian said Arch Manning transfer rumors make him laugh and anger him, arguing the focus should be on the Longhorns’ national championship run. Manning’s future remains uncertain as Texas prepares for its Jan. 1 College Football Playoff quarterfinal against Wake Forest in the Rose Bowl. He completed 22 of 31 passes for 248 yards and three touchdowns in Saturday’s win over Boise State."
   },
   "7d42dad0b96c82ee": {
     "createdAt": "2026-12-20T23:13:13.447Z",
