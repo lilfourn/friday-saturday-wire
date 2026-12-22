@@ -861,6 +861,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 in the College Football Playoff opening round, but Fox Sports analyst Joel Klatt said the Longhorns still had more to show. Texas rushed for 205 yards and Arch Manning threw three touchdown passes without an interception, though the team committed two turnovers. Texas faces Wake Forest in the Rose Bowl on New Year’s Day."
   },
+  "28b5f12e208dc2d9": {
+    "createdAt": "2026-12-22T13:13:27.271Z",
+    "inputHash": "ed7bcd4a929f6938",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HITC"
+    ],
+    "summary": "Jordan Spieth raised the floor of his game on the PGA Tour in 2026 despite failing to record a top-10 finish. He made 20 cuts in 23 starts and finished in the top 25 11 times. With sponsor exemptions set to disappear in 2028, Spieth must secure his place at golf's top table by playing well in 2027."
+  },
   "290480d73651afdb": {
     "createdAt": "2026-12-20T08:16:16.607Z",
     "inputHash": "53c5a463278e13ef",
@@ -1273,6 +1282,15 @@
       "Lindy's Sports"
     ],
     "summary": "Texas has developed a stronger rushing attack ahead of the Rose Bowl. Derek Cooper ran for 143 yards against Boise State and forced the Broncos' safeties into the box. The Longhorns struggled to reach 100 rushing yards consistently during the 2026 regular season and face fourth-seeded Wake Forest in Pasadena on Jan. 1."
+  },
+  "3da7c2f736d32ef7": {
+    "createdAt": "2026-12-22T13:13:27.271Z",
+    "inputHash": "6683406e3f0df8a4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SwimSwam"
+    ],
+    "summary": "Jack Aikins moved from Virginia to Texas in May and is swimming more yardage with Bowman at Texas Pro Group. Earlier this month at the US Open, he won the 200 back in 1:55.82, finished fourth in the 100 in 53.8 and tied for 12th in the 50 back in 25.2. Aikins says his speed was not quite there, but his endurance felt good in LCM in Austin."
   },
   "3dc319617a0ad52e": {
     "createdAt": "2026-12-18T17:47:21.824Z",

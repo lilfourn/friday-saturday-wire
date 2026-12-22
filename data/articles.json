@@ -1,5 +1,47 @@
 [
   {
+    "id": "28b5f12e208dc2d9",
+    "title": "Why Jordan Spieth could win again in 2027 after big positive this year that some golf fans missed",
+    "url": "https://sports.yahoo.com/golf/articles/why-jordan-spieth-could-win-123000967.html",
+    "source": "HITC",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T12:30:00.000Z",
+    "snippet": "Jordan Spieth has been in the golfing doldrums for far too long now, and he is without a PGA Tour win since April 2022.",
+    "image": {
+      "url": "https://media.zenfs.com/en/hitc_articles_832/65695759834775cf927e5402e33ee448.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Jordan Spieth"
+    ],
+    "athletes": [
+      "Jordan Spieth"
+    ],
+    "clusterId": "28b5f12e208dc2d9"
+  },
+  {
+    "id": "3da7c2f736d32ef7",
+    "title": "Jack Aikins on Training with Texas Pro Group: “I’m swimming so much more than I ever have”",
+    "url": "https://swimswam.com/jack-aikins-on-training-with-texas-pro-group-im-swimming-so-much-more-than-i-ever-have/",
+    "source": "SwimSwam",
+    "sourceHomepage": "https://swimswam.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T12:24:23.000Z",
+    "snippet": "By Coleman Hodges on SwimSwam Earlier this month at the US Open, Jack Aikins won the 200 back, swimming to a 1:55.82.",
+    "image": {
+      "url": "https://www.swimswam.com/wp-content/uploads/2026/08/Jack-Aikins-By-Jack-Spitser-DSC03554-1-640x427.jpg",
+      "width": 640,
+      "height": 427
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "swimswam",
+    "clusterId": "3da7c2f736d32ef7"
+  },
+  {
     "id": "07ef2ff742814302",
     "title": "The numbers make the case for Arch Manning’s home dominance at Texas",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109347/arch-manning-home-record-texas-longhorns",
@@ -14,7 +56,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Arch Manning"
     ],
@@ -21346,52 +21388,6 @@
       "Texas A&M"
     ],
     "clusterId": "3e4d3966b9a8f5c4"
-  },
-  {
-    "id": "ede7f56a6e392049",
-    "title": "Texas football grateful ahead of Texas A&M game",
-    "url": "https://www.kxan.com/sports-general/texas-football-grateful-ahead-of-texas-am-game/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-27T01:40:23.000Z",
-    "snippet": "As Texas football gears up for the regular season finale against rival Texas A&M, they do so feeling grateful during the Thanksgiving holiday.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26319178623107.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Texas A&M"
-    ],
-    "clusterId": "ede7f56a6e392049"
-  },
-  {
-    "id": "31f668ee8013e9f5",
-    "title": "What Does Marcel Reed Have For Texas?",
-    "url": "https://podcasters.spotify.com/pod/show/robbiepricejr/episodes/What-Does-Marcel-Reed-Have-For-Texas-e3t206o",
-    "source": "The Longhorn Huddle",
-    "sourceHomepage": "https://thelonghornhuddle.substack.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-26T11:00:00.000Z",
-    "snippet": "Ky and Robbie break down Texas' dominant win over Arkansas, including Arch Manning's most complete performance of the year, and preview the upcoming rivalry…",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44325493/44325493-1756440971247-b439ccb15c135.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-huddle",
-    "entities": [
-      "Arkansas",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "31f668ee8013e9f5"
   },
   {
     "id": "1a7ba5a672832e95",
