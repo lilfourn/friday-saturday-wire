@@ -1,5 +1,26 @@
 [
   {
+    "id": "cf9eebb88e47d9db",
+    "title": "Texas’ Steve Sarkisian Turns Heads With Christmas Gifts for Longhorns",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-steve-sarkisian-turns-heads-083903436.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T08:39:03.000Z",
+    "snippet": "Texas Longhorns head coach Steve Sarkisian apparently has pretty good taste when it comes to Christmas shopping for his football team.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/7e2a6b9b865d4d44216d415b0d93c3e4.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "9912e9c7f05fb32e"
+  },
+  {
     "id": "795ce29369a4fd4e",
     "title": "Texas Players Look Back on Vince Young's 2006 Rose Bowl Win Before Wake Forest Playoff Game",
     "url": "https://ouraustin.org/news/2026/12/22/texas-2006-rose-bowl-wake-forest-playoff",
@@ -44,7 +65,7 @@
     "title": "No. 2/2 Men's Basketball defeats Prairie View A&M, 117-55",
     "url": "https://texaslonghorns.com/news/2026/12/21/no-2-2-mens-basketball-defeats-prairie-view-am-117-55",
     "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
+    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
     "kind": "article",
     "publishedAt": "2026-12-22T05:25:00.000Z",
     "snippet": "Punch posts a game-high 19 points to lead six Longhorns in double-figure scoring on Monday.",
@@ -54,7 +75,7 @@
     "topics": [
       "texas-athletics"
     ],
-    "feedId": "texaslonghorns-all",
+    "feedId": "texaslonghorns-mbball",
     "clusterId": "2399f4ab6ff45e41"
   },
   {
@@ -21354,24 +21375,6 @@
     ],
     "feedId": "pod-horns247",
     "clusterId": "2a52fa48c48bbb00"
-  },
-  {
-    "id": "3c208412d194ab40",
-    "title": "November 25, 2026 - Texas closes the regular season against A&M",
-    "url": "https://podcasters.spotify.com/pod/show/longhorn-republic/episodes/November-25--2026---Texas-closes-the-regular-season-against-AM-e3t10ir",
-    "source": "The Longhorn Republic",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-25T16:18:58.000Z",
-    "snippet": "The No. 3 Texas Longhorns are at this point a lock for the College Football Playoff.",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37075304/37075304-1680013550381-1424c5e9e3236.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-republic",
-    "clusterId": "3c208412d194ab40"
   },
   {
     "id": "1a7ba5a672832e95",
