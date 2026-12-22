@@ -20795,7 +20795,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        363,
         347,
         327,
         304,
@@ -20818,7 +20817,8 @@
         436,
         404,
         382,
-        375
+        375,
+        363
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -20870,7 +20870,9 @@
         "Skylar Fields": "Ridge Point",
         "Sydney Petersen": "Dike-New Hartford",
         "Adhu Malual": "Elsa Morante High School",
-        "Morgan O'Brien": "Libertyville HS"
+        "Morgan O'Brien": "Libertyville HS",
+        "Ashley Shook": "Plainfield Central",
+        "Capri Davis": "Lake Ridge"
       },
       "indexed": 554
     },

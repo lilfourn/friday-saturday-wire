@@ -1,5 +1,23 @@
 [
   {
+    "id": "4e60bc2c275a6ea0",
+    "title": "Predicting the offensive transfer portal needs for Texas",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109378/texas-longhorns-transfer-portal-needs-offense",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T23:07:38.000Z",
+    "snippet": "We’re still a few weeks out from the transfer portal opening, and with the Texas Longhorns still alive in the College Football Playoff, the full roster picture…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308151408.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "clusterId": "4e60bc2c275a6ea0"
+  },
+  {
     "id": "534b2a030844db43",
     "title": "The College Football Playoff Has Changed What the Rose Bowl Means for Texas",
     "url": "https://www.si.com/college/texas/football/the-college-football-playoff-has-changed-what-the-rose-bowl-means-for-texas",
@@ -118,7 +136,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Arch Manning"
     ],
@@ -14603,9 +14621,9 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "athletes": [
-      "Cari Spears",
       "Nya Bunton",
       "Ramsey Gary",
+      "Cari Spears",
       "Torrey Stafford"
     ],
     "clusterId": "49f995c915c12e7f"
@@ -21361,31 +21379,6 @@
       "Ohio State"
     ],
     "clusterId": "12ceeeef22d4602a"
-  },
-  {
-    "id": "7a2c9b7cc9f69f20",
-    "title": "Looking back, looking forward: the season continues",
-    "url": "https://thedailytexan.com/2026/12/03/looking-back-looking-forward-the-season-continues/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T05:02:20.000Z",
-    "snippet": "Football: After going 10-2 in the regular season, achieving marquee wins against Ohio State, LSU and Ole Miss, Texas football is set to compete in the…",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/12-3-26_SportsLBLF_YsaMendoza_17.jpg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-sports",
-    "entities": [
-      "Ohio State",
-      "LSU",
-      "Ole Miss"
-    ],
-    "clusterId": "7a2c9b7cc9f69f20"
   },
   {
     "id": "56d20d27a2b77fba",
