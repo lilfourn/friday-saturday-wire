@@ -1862,19 +1862,13 @@
     "summary": null
   },
   "6198ce50ddc8d333": {
-    "createdAt": "2026-12-21T22:38:27.706Z",
-    "inputHash": "357d2962282d743f",
+    "createdAt": "2026-12-22T05:13:14.749Z",
+    "inputHash": "8932367efb6102fb",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Yardbarker",
-      "The Stampede",
-      "CBS Austin",
-      "Inside Texas Football",
-      "Inside Texas",
-      "Orangebloods",
-      "Longhorns On SI"
+      "Yardbarker"
     ],
-    "summary": "Steve Sarkisian said Monday that Texas' December break first gave players a few days off before the Boise State matchup."
+    "summary": "Texas Longhorns coach Steve Sarkisian said Monday that their December break began with a few days off for players."
   },
   "61b5d873e8d34937": {
     "createdAt": "2026-12-18T20:37:10.304Z",

@@ -20537,7 +20537,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        388,
         369,
         340,
         314,
@@ -20558,7 +20557,8 @@
         491,
         469,
         433,
-        413
+        413,
+        388
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -20588,7 +20588,11 @@
         "Grace Thomas": "",
         "Marlee Zein": "Fort Bend Dulles HS",
         "Nicole Khirin": "",
-        "Nicole Rivkin": ""
+        "Nicole Rivkin": "",
+        "Allura Zamarripa": "",
+        "Bella Zamarripa": "",
+        "Kylie Collins": "",
+        "Peyton Stearns": ""
       },
       "indexed": 568
     },
