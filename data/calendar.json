@@ -20724,7 +20724,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        340,
         314,
         272,
         257,
@@ -20745,7 +20744,8 @@
         433,
         413,
         388,
-        369
+        369,
+        340
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -20784,7 +20784,10 @@
         "Fernanda Labraña": "",
         "Lulu Sun": "Laurel Springs",
         "Marta Perez Mur": "Deutsch Schule Tenerife",
-        "Tijana Spasojevic": "Gimnazija Crnjanski"
+        "Tijana Spasojevic": "Gimnazija Crnjanski",
+        "Adri Nagy": "Vorosmarty Mihaly Gimnazium",
+        "Bianca Turati": "Liceo Scientifico Leonardo Da Vinci",
+        "Lexi Ryngler": "Calabasas"
       },
       "indexed": 568
     },

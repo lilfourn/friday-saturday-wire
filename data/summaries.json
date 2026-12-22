@@ -1738,6 +1738,15 @@
     ],
     "summary": null
   },
+  "534b2a030844db43": {
+    "createdAt": "2026-12-22T23:11:16.470Z",
+    "inputHash": "c0df76330a440f7d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "53ada8bc42df3b1f": {
     "createdAt": "2026-12-22T13:38:53.225Z",
     "inputHash": "2ad2149f7cbad28d",
@@ -2656,6 +2665,15 @@
     ],
     "summary": null
   },
+  "7ffc534e803b1058": {
+    "createdAt": "2026-12-22T23:11:16.470Z",
+    "inputHash": "bb84e2185d15c36d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas could face trouble in the College Football Playoff without star wide receiver Ryan Wingo. His absence from practice has raised concerns, and quarterback Arch Manning could be affected as well."
+  },
   "805b517b6078993a": {
     "createdAt": "2026-12-21T21:15:47.887Z",
     "inputHash": "439324cbdf8d961e",
@@ -3028,6 +3046,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": "Texas beat Prairie View A&M 117-55 on Monday in its final non-conference game before the Christmas break. Punch scored a game-high 19 points, and six Longhorns finished in double figures."
+  },
+  "952a35c5b8af99d6": {
+    "createdAt": "2026-12-22T23:11:16.470Z",
+    "inputHash": "31915d6e6b0e6ed0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Iowa's win over Tennessee was the weekend's most-watched College Football Playoff first-round game, drawing 14.1 million viewers and peaking at 18.2 million. Indiana's game at BYU drew 11.2 million, with a 12.1 million peak. Boise State at Texas and Texas Tech at Miami each drew 7.9 million."
   },
   "9550c828d229ad1b": {
     "createdAt": "2026-12-22T16:14:45.031Z",
@@ -4411,6 +4438,16 @@
       "Longhorns On SI"
     ],
     "summary": "Boise radio host John Mallory believes the Broncos can make their College Football Playoff game against Texas competitive despite entering as heavy underdogs. Texas is favored by roughly 20.5 to 21 points. Mallory cited Boise State's history of upsetting powerhouse programs, dating to its 2007 Fiesta Bowl victory over Oklahoma, and Texas' tendency to commit costly turnovers."
+  },
+  "e835841b59e1a27b": {
+    "createdAt": "2026-12-22T23:11:16.470Z",
+    "inputHash": "2cc666d9a2636869",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas coach Steve Sarkisian says speculation about quarterback Arch Manning’s future amuses and angers him during the Longhorns’ championship run. Manning has thrown for 6,233 yards and 52 touchdowns with 19 interceptions, and no transfer decision has been publicly announced. Texas is three wins from a national championship and plays Wake Forest in the Rose Bowl in Pasadena."
   },
   "e877aa4a3284189b": {
     "createdAt": "2026-12-21T17:39:56.967Z",
