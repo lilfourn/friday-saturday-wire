@@ -2728,6 +2728,7 @@
         "Garret Guillemette",
         "Hoby Milner",
         "Ivan Melendez",
+        "Jack Neely",
         "Jack O'Dowd",
         "Jared Southard",
         "Jared Spencer",
@@ -13733,58 +13734,6 @@
       "events": [
         {
           "sport": "NBA",
-          "start": "2026-12-22T00:00:00.000Z",
-          "date": "2026-12-21",
-          "title": "New York Knicks at Cleveland Cavaliers",
-          "athletes": [
-            "Jarrett Allen",
-            "Jaylon Tyson"
-          ],
-          "venue": "Rocket Arena"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-22T00:30:00.000Z",
-          "date": "2026-12-21",
-          "title": "Portland Trail Blazers at Brooklyn Nets",
-          "athletes": [
-            "Jayson Kent"
-          ],
-          "venue": "Barclays Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-22T00:30:00.000Z",
-          "date": "2026-12-21",
-          "title": "Chicago Bulls at Miami Heat",
-          "athletes": [
-            "Dailyn Swain"
-          ],
-          "venue": "Kaseya Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-22T01:00:00.000Z",
-          "date": "2026-12-21",
-          "title": "Milwaukee Bucks at San Antonio Spurs",
-          "athletes": [
-            "Jericho Sims",
-            "Myles Turner"
-          ],
-          "venue": "Frost Bank Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-22T03:00:00.000Z",
-          "date": "2026-12-21",
-          "title": "Indiana Pacers at Los Angeles Lakers",
-          "athletes": [
-            "Arthur Kaluma"
-          ],
-          "venue": "Crypto.com Arena"
-        },
-        {
-          "sport": "NBA",
           "start": "2026-12-23T00:00:00.000Z",
           "date": "2026-12-22",
           "title": "Toronto Raptors at Washington Wizards",
@@ -18099,6 +18048,7 @@
         "Aaron Ross",
         "Aaron Williams",
         "Adonai Mitchell",
+        "Adrian Colbert",
         "Adrian Phillips",
         "Alex Okafor",
         "Alfred Collins",
@@ -18149,6 +18099,7 @@
         "DeMarvion Overshown",
         "Denzel Okafor",
         "Derek Kerstetter",
+        "Derick Roberson",
         "Derrick Johnson",
         "DeShon Elliott",
         "Devin Duvernay",
@@ -18184,6 +18135,7 @@
         "Jaydon Blue",
         "Jaylan Ford",
         "Jaylon Guilbeau",
+        "Jean Delance",
         "Jerrin Thompson",
         "John Chiles",
         "John Harris",
@@ -18260,18 +18212,6 @@
         "Zuri Henry"
       ],
       "events": [
-        {
-          "sport": "NFL",
-          "title": "New England Patriots at Kansas City Chiefs",
-          "athletes": [
-            "Brenden Schooler",
-            "Jared Wiley",
-            "Justin Tucker",
-            "Xavier Worthy"
-          ],
-          "start": "2026-12-22T01:15:00.000Z",
-          "date": "2026-12-21"
-        },
         {
           "sport": "NFL",
           "title": "Houston Texans at Philadelphia Eagles",
@@ -20146,7 +20086,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        305,
         269,
         247,
         210,
@@ -20199,7 +20138,8 @@
         406,
         380,
         356,
-        331
+        331,
+        305
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20251,7 +20191,12 @@
         "Lashann Higgs": "Cedar Ridge",
         "Shae Routt": "Akins",
         "Sophie Taylor": "Westwood",
-        "Sug Sutton": "Parkway North"
+        "Sug Sutton": "Parkway North",
+        "Danni Williams": "Clovis",
+        "Destiny Littleton": "The Bishop's School",
+        "Jatarie White": "Providence Day",
+        "Olamide Aborowa": "Neumann-Goretti [Pa.]",
+        "Sedona Prince": "Liberty Hill"
       },
       "indexed": 550
     },

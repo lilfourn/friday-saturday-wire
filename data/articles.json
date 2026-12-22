@@ -1,5 +1,30 @@
 [
   {
+    "id": "c92ebd48260a3d2f",
+    "title": "Steve Sarkisian Fires Back at Speculation About Arch Manning Leaving Texas",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-fires-back-at-speculation-about-arch-manning-leaving-texas",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-22T20:00:03.000Z",
+    "snippet": "Steve Sarkisian opened up about Arch Manning's future at Texas.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3180,h_1788,x_942,y_12/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maffqzqne70bepzchx.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "b8cfc4dcbeff0e8c"
+  },
+  {
     "id": "cf321c88a9846db4",
     "title": "There's at least one spot the Horns would never forgive Arch Manning for transferring to",
     "url": "https://hookemheadlines.com/theres-at-least-one-spot-horns-would-never-forgive-arch-manning-for-transferring-to",
@@ -183,7 +208,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "b8cfc4dcbeff0e8c"
   },
   {
     "id": "cc4cfeb80f463246",
@@ -655,7 +680,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "b8cfc4dcbeff0e8c"
   },
   {
     "id": "28b5f12e208dc2d9",
@@ -969,7 +994,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "b8cfc4dcbeff0e8c"
   },
   {
     "id": "113a2afb9ed6befd",
@@ -1211,7 +1236,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "b8cfc4dcbeff0e8c"
   },
   {
     "id": "0fa39775fe9a4cca",
@@ -1498,7 +1523,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "b8cfc4dcbeff0e8c"
   },
   {
     "id": "34f996e0bddc1261",
@@ -1568,7 +1593,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "b8cfc4dcbeff0e8c"
   },
   {
     "id": "043c311523d5b3dc",
@@ -1757,7 +1782,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "b8cfc4dcbeff0e8c"
   },
   {
     "id": "47b5e554ea61d181",
@@ -1899,7 +1924,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "128f8192b494c253"
+    "clusterId": "b8cfc4dcbeff0e8c"
   },
   {
     "id": "dd4b93b4f2212d47",
@@ -21399,24 +21424,6 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "3bcb7fa5984504ef"
-  },
-  {
-    "id": "d57228ac5ba3faf8",
-    "title": "3 winners and 2 losers from Texas men's basketball 1st ranked win of season vs. Louisville",
-    "url": "https://hookemheadlines.com/3-winners-and-2-losers-from-texas-mens-basketball-1st-ranked-win-of-season-vs-louisville",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-02T04:24:36.000Z",
-    "snippet": "The Texas Longhorns earned their No. 5 ranking, and they further proved that by defeating the No. 7 Louisville Cardinals in the SEC/ACC Men's Challenge.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3707,h_2085,x_385,y_118/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01m8tezvbwgaq0veygqw.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "d57228ac5ba3faf8"
   },
   {
     "id": "6bba2fbb9fdcee58",
