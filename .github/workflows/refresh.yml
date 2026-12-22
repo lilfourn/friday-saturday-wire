@@ -13,6 +13,8 @@ concurrency:
 
 permissions:
   contents: write
+  # One issue lists the news sources that are down (scripts/source-health.ts).
+  issues: write
 
 jobs:
   refresh:
@@ -72,6 +74,13 @@ jobs:
           fi
 
       - run: npm run ingest
+
+      # Opens, updates or closes one issue listing sources with no successful fetch in a day.
+      # A problem here must never hold up the news.
+      - run: npm run source-health
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       # Hot threads on the Surly Horns fan board: four listing pages, 10 s apart.
       - run: npm run threads

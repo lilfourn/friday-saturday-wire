@@ -1,0 +1,32 @@
+---
+import { formatGameDate } from "../lib/dates";
+
+interface Props {
+  games: readonly { date: string; opponent: string; location: "H" | "A" | "N"; result?: string; event?: string }[];
+}
+
+const played = Astro.props.games.filter((g) => g.result).sort((a, b) => b.date.localeCompare(a.date));
+// "Fri., Dec. 11" without the weekday.
+const day = (date: string) => formatGameDate(date).replace(/^\S+, /, "");
+const NAMES = { W: "Win", L: "Loss", T: "Tie" } as const;
+---
+
+<ol class="results">
+  {
+    played.map((g) => {
+      const outcome = g.result!.charAt(0) as keyof typeof NAMES;
+      return (
+        <li>
+          <time datetime={g.date}>{day(g.date)}</time>
+          <span class="results-o">
+            {g.location === "A" ? "at" : "vs."} {g.opponent}
+            {g.event && <small>{g.event}</small>}
+          </span>
+          <span class:list={["results-r", `results-r--${outcome}`]}>
+            <abbr title={NAMES[outcome]}>{outcome}</abbr> {g.result!.slice(2)}
+          </span>
+        </li>
+      );
+    })
+  }
+</ol>

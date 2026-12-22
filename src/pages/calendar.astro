@@ -17,6 +17,8 @@ const range = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric",
 const months = [...new Set(events.flatMap((event) => [event.date, event.endDate ?? event.date])
   .map((date) => date.slice(0, 7)).filter((month) => month >= today.slice(0, 7)))].sort();
 const sports = [...new Set(events.map((event) => event.sport))].sort();
+// Opens on Texas teams, or on everything when they have nothing coming up (July).
+const texasFirst = events.some((event) => !event.athletes);
 const dateLabel = new Intl.DateTimeFormat("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
 const monthLabel = new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
 const current = Object.values(rosters).flat();
@@ -51,7 +53,7 @@ const stories = ALL_ARTICLES.map((story) => ({
         <datalist id="athletes">{athletes.map((name) => <option value={name} />)}</datalist>
         <select aria-label="Sport or league">
           <option value="">All sports</option>
-          <option value="college">Texas teams</option>
+          <option value="college" selected={texasFirst}>Texas teams</option>
           <option value="pro">In the pros</option>
           <option value="tournaments">Tournaments</option>
           {sports.map((sport) => <option>{sport}</option>)}
@@ -108,6 +110,12 @@ const stories = ALL_ARTICLES.map((story) => ({
     rows: Array.from(day.querySelectorAll("article"), (row) => ({ row, text: normalize(row.textContent!) })),
   }));
   let limit = 14;
+  // The page opens on Texas teams. Typing a name searches the pros too, and clearing it goes back,
+  // unless the reader has picked a sport.
+  let picked = false;
+  const opening = Array.from(sport!.options).find((option) => option.defaultSelected)?.value ?? "";
+  sport!.addEventListener("input", () => { picked = true; });
+  input.addEventListener("input", () => { if (!picked) sport!.value = input.value.trim() ? "" : opening; });
   function filter() {
     const query = normalize(input.value.trim());
     const chosen = sport!.value;

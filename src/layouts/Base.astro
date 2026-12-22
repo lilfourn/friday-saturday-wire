@@ -33,6 +33,7 @@ const sections = [
 ];
 const menuNav = [
   ...sections,
+  { href: "/gameday/", label: "Game guide", current: section === "gameday" },
   { href: "/quick/", label: "Quick: one story per screen", current: section === "quick" },
   { href: "/alerts/", label: "Alerts", current: section === "alerts" },
   { href: "/search/", label: "Search", current: section === "search" },

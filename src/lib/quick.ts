@@ -60,7 +60,7 @@ function primaryTopic(article: Article): TopicId {
 
 /**
  * Quick shows the 30-sec read on the card, so when the stream's lead has none it shows the
- * earliest article in the story (in the deck's topic, articles before video and podcasts) that
+ * newest article in the story (in the deck's topic, articles before video and podcasts) that
  * has one. A summary always sits beside the article it was written from.
  */
 export function quickArticle(item: StreamItem, topic?: TopicId): { article: Article; summary?: StorySummary } {
@@ -69,14 +69,14 @@ export function quickArticle(item: StreamItem, topic?: TopicId): { article: Arti
   const articles = item.cluster.articles;
   if (articles.length <= 1) return { article: item.article };
 
-  // Articles first (oldest to newest), then non-article items (oldest to newest), zero allocations.
-  for (let i = articles.length - 1; i >= 0; i--) {
+  // Articles first (newest to oldest), then non-article items (newest to oldest), zero allocations.
+  for (let i = 0; i < articles.length; i++) {
     const a = articles[i]!;
     if (a.kind !== "article" || (topic && !a.topics.includes(topic))) continue;
     const summary = summaryFor(a);
     if (summary) return { article: a, summary };
   }
-  for (let i = articles.length - 1; i >= 0; i--) {
+  for (let i = 0; i < articles.length; i++) {
     const a = articles[i]!;
     if (a.kind === "article" || (topic && !a.topics.includes(topic))) continue;
     const summary = summaryFor(a);

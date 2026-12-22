@@ -39,7 +39,7 @@
     const tick = () => {
       const left = kickoff - Date.now();
       if (left <= 0) {
-        if (left < -4.5 * H) clearInterval(timer), (cd.closest(".game").hidden = true);
+        if (left < -4.5 * H) clearInterval(timer), ((cd.closest(".game") ?? cd).hidden = true);
         else cd.textContent = "Underway";
         return;
       }

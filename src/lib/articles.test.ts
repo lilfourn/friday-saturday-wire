@@ -141,6 +141,16 @@ describe("mergeArticles", () => {
     expect(result.map((a) => a.url)).toEqual(many.slice(0, 5).map((a) => a.url));
   });
 
+  it("never lets Texas stories push Westlake stories out of the cap", () => {
+    const texas = Array.from({ length: 8 }, (_, i) =>
+      article({ url: `https://local.example.com/t${i}`, title: `Texas football item ${i}`, publishedAt: new Date(NOW.getTime() - i * 60_000).toISOString() }),
+    );
+    const westlake = article({ url: "https://local.example.com/w", title: "Westlake Chaps football advances", publishedAt: new Date(NOW.getTime() - 40 * DAY).toISOString() });
+    const expired = article({ url: "https://local.example.com/w-old", title: "Westlake Chaps football opens", publishedAt: new Date(NOW.getTime() - 61 * DAY).toISOString() });
+    const result = mergeArticles([...texas, westlake, expired], [], { ...options, limit: 5 });
+    expect(result.map((a) => a.url)).toEqual([...texas.slice(0, 5), westlake].map((a) => a.url));
+  });
+
   it("is idempotent and deterministic, so unchanged runs produce no diff", () => {
     const titles = ["Texas football wins", "Texas football loses", "Westlake football advances", "Texas basketball wins", "City council"];
     const arbArticle = fc

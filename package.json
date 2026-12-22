@@ -9,6 +9,7 @@
     "dev": "astro dev",
     "ingest": "tsx scripts/ingest.ts",
     "threads": "tsx scripts/threads.ts",
+    "source-health": "tsx scripts/source-health.ts",
     "summarize": "tsx --env-file-if-exists=.env.local scripts/summarize.ts",
     "alerts": "tsx --env-file-if-exists=.env.local scripts/alerts.ts",
     "send-alerts": "tsx --env-file-if-exists=.env.local scripts/send-alerts.ts",

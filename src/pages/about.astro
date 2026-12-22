@@ -1,5 +1,6 @@
 ---
 import { FEEDS } from "../config/feeds";
+import { PORTRAITS } from "../config/portraits";
 import { DISCLAIMER, SITE_NAME } from "../config/site";
 import Base from "../layouts/Base.astro";
 import "../styles/prose.css";
@@ -47,6 +48,7 @@ const sources = [...sourceMap.values()];
       <a href="#sources">Sources</a>
       <a href="#terms">Terms</a>
       <a href="#minors">Minors</a>
+      <a href="#photos">Photo credits</a>
     </nav>
 
     <h2 id="policy">How it works</h2>
@@ -101,6 +103,19 @@ const sources = [...sourceMap.values()];
       <li>We only link to reporting a publisher has already published.</li>
       <li>We don't link stories about named Westlake student-athletes that involve crime, discipline or medical details.</li>
       <li>There are no comments, accounts or user submissions.</li>
+    </ul>
+
+    <h2 id="photos">Photo credits</h2>
+    <p>The round portraits above the headlines are from Wikimedia Commons, cropped to a circle.</p>
+    <ul>
+      {
+        Object.entries(PORTRAITS).map(([name, photo]) => (
+          <li>
+            <a href={photo.page} rel="noopener">{name}</a>: {photo.by},{" "}
+            {photo.licenseUrl ? <a href={photo.licenseUrl} rel="license noopener">{photo.license}</a> : photo.license.toLowerCase()}
+          </li>
+        ))
+      }
     </ul>
 
     <h2 id="affiliation">Not affiliated</h2>

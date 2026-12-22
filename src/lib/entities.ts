@@ -77,7 +77,7 @@ const COMMON_SURNAMES = new Set(
 );
 
 /** Schools whose name extends an opponent's ("Georgia Tech" is not "Georgia"). */
-const LONGER_SCHOOL_AFTER = /^(\s+(State|Tech|Southern|Atlantic|International|A&M|Christian|Baptist|Gulf Coast|Valley)\b|\s*[-–]\s*\p{Lu})/u;
+const LONGER_SCHOOL_AFTER = /^(\s+(State|Tech|Southern|Atlantic|International|A&M|Christian|Baptist|Gulf Coast|Valley|Titans)\b|\s*[-–]\s*\p{Lu})/u;
 const LONGER_SCHOOL_BEFORE = /\b(North|South|East|West|Central|Northern|Southern|Eastern|Western|Middle|Northwest|Southeast)\s+$/;
 
 function escape(phrase: string): string {

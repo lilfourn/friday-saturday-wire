@@ -109,6 +109,18 @@ function gap(server: TestServer, before: string, after: string): number {
   return hit(server, after).arrived - hit(server, before).finished!;
 }
 
+describe("PoliteClient.hostActiveMs", () => {
+  it("counts only the time spent on that host", async () => {
+    const slow = await startServer({ robots: { status: 404 }, delayMs: 200 });
+    const fast = await startServer({ robots: { status: 404 } });
+    const polite = client();
+    await Promise.all([slow, fast].map((s) => polite.get(`${s.base}/a`, "*/*", { purpose: "feed" })));
+    expect(polite.hostActiveMs(slow.host)).toBeGreaterThanOrEqual(150);
+    expect(polite.hostActiveMs(fast.host)).toBeLessThan(polite.hostActiveMs(slow.host));
+    expect(polite.hostActiveMs("unused.example")).toBe(0);
+  });
+});
+
 describe("PoliteClient robots.txt", () => {
   it("throws RobotsDisallowedError without sending a disallowed request", async () => {
     const server = await startServer({ robots: { status: 200, body: "User-agent: *\nDisallow: /private/\n" } });
@@ -165,7 +177,8 @@ describe("PoliteClient robots.txt", () => {
 
   it("treats a robots.txt timeout as disallow-all", async () => {
     const server = await startServer({ robots: "hang" });
-    const polite = client({ robotsTimeoutMs: 100 });
+    // Long enough for a busy machine to deliver the request before the client gives up on it.
+    const polite = client({ robotsTimeoutMs: 750 });
     const started = performance.now();
     await expect(polite.get(`${server.base}/story`, "*/*", { purpose: "feed" })).rejects.toBeInstanceOf(RobotsDisallowedError);
     expect(performance.now() - started).toBeLessThan(2000);

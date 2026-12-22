@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { PORTRAITS } from "../config/portraits";
 import { resizedImageUrl } from "./images";
 import { quickPages } from "./quick";
 import { featuredPeople, personDecks, personDeckUrl, RINGS_CONFIG, ringLabel, storyRings } from "./rings";
@@ -66,11 +67,15 @@ describe("storyRings", () => {
           if (key !== "all") expect(deck.person.topic).toBe(key);
           const firstPictured = deck.page.cards.find((c) => c.image);
           expect(ring.hero).toEqual(firstPictured?.image);
-          // When any card in the person's deck has a resizable photo, the 64px ring picks a resizable one.
-          const resizable = deck.page.cards.find(
-            (c) => c.article.image && resizedImageUrl(c.article.image.url, RINGS_CONFIG.size * 2),
-          );
-          if (resizable) expect(ring.image.src).toBe(resizedImageUrl(resizable.article.image!.url, RINGS_CONFIG.size * 2));
+          const portrait = PORTRAITS[deck.person.name];
+          expect(Boolean(ring.portrait)).toBe(Boolean(portrait));
+          if (portrait) expect(ring.image.src).toBe(portrait.url);
+          else {
+            // When any card in the deck has a resizable photo, the 64px ring picks a resizable one.
+            const photos = deck.page.cards.flatMap((c) => (c.article.image ? [c.article.image.url] : []));
+            const resized = photos.flatMap((url) => resizedImageUrl(url, RINGS_CONFIG.size * 2) ?? []);
+            expect(resized.length ? resized : photos).toContain(ring.image.src);
+          }
         } else {
           seenStory = true;
           expect(ring.href).toBe(`${rings.deckHref}#s-${ring.id}`);
@@ -79,7 +84,23 @@ describe("storyRings", () => {
           expect(ring.hero).toEqual(match?.image);
         }
       }
+      const people = rings.rings.filter((r) => r.kind === "person");
+      const withPortrait = people.filter((r) => r.portrait);
+      expect(new Set(withPortrait.map((r) => r.image.src)).size, `${key}: one face per ring`).toBe(withPortrait.length);
       expect(rings.deckHero).toEqual(page.cards.find((c) => c.image)?.image);
+    }
+  });
+});
+
+describe("PORTRAITS", () => {
+  it("belong to featured people and carry the credit their license needs", () => {
+    const featured = featuredPeople();
+    for (const [name, p] of Object.entries(PORTRAITS)) {
+      expect(featured, name).toContain(name);
+      expect(p.url, name).toMatch(/^https:\/\/[a-z]+\.wikimedia\.org\//);
+      expect(p.page, name).toMatch(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+      expect(p.by.length, name).toBeGreaterThan(0);
+      if (/^CC BY/.test(p.license)) expect(p.licenseUrl, name).toMatch(/^https:\/\/creativecommons\.org\//);
     }
   });
 });

@@ -59,7 +59,7 @@ const MIN_HALF_LIFE = Math.min(...Object.values(RANK_CONFIG.halfLifeHours));
 export interface RankContext {
   now: Date;
   /** Feed weight by feed id. */
-  feedWeights: Map<string, number>;
+  feedWeights: ReadonlyMap<string, number>;
   /** Importance by entity name. */
   importance: Map<string, number>;
   /** Topics that had article (not audio/video) coverage in the last onlyCoverageHours. */
@@ -98,7 +98,7 @@ export function nextGame(schedule: ScheduleGame[], now: Date): ScheduleGame | un
   for (let i = 0; i < schedule.length; i++) {
     const g = schedule[i]!;
     if (g.result) continue;
-    // Without a kickoff, noon Central stands in; +12 hours is the end of that day.
+    // Without a kickoff, 18:00 UTC stands in (noon CST, 1 p.m. CDT); +12 hours is the end of that day.
     const start = Date.parse(g.kickoff ?? `${g.date}T18:00:00Z`);
     const grace = (g.kickoff ? 4 : 12) * HOUR_MS;
     if (start + grace >= nowMs && start < bestStart) {
@@ -120,7 +120,7 @@ export function rankContext(input: {
   schedule: ScheduleGame[];
   westlakeCoaches?: string[];
   trackedPeople?: readonly Pick<TrackedPerson, "name" | "group">[];
-  feedWeights: Map<string, number>;
+  feedWeights: ReadonlyMap<string, number>;
 }): RankContext {
   const { now, articles, team, schedule, westlakeCoaches = [], trackedPeople = [], feedWeights } = input;
   const c = RANK_CONFIG;
