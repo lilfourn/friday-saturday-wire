@@ -20563,7 +20563,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        352,
         344,
         322,
         279,
@@ -20582,7 +20581,8 @@
         466,
         447,
         419,
-        390
+        390,
+        352
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -20653,7 +20653,12 @@
         "Julia Cook": "Bryan",
         "Morgan Menninger": "Olentangy Liberty",
         "Paola Pineda": "",
-        "Sydney Silver": "Saint Mary's Academy"
+        "Sydney Silver": "Saint Mary's Academy",
+        "Ella Tierney": "",
+        "Emily Reese": "",
+        "Grace Ritch": "John Cooper School",
+        "Holly Jansen": "West Potomac",
+        "Miranda Heckman": "Granada High School"
       },
       "indexed": 559
     },

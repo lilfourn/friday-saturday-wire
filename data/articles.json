@@ -1,5 +1,27 @@
 [
   {
+    "id": "8139236d39d89edd",
+    "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
+    "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T14:04:28.000Z",
+    "snippet": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/21/edd98602-065b-45f6-ad21-cdc115a047e3/durant-getty.png"
+    },
+    "topics": [],
+    "feedId": "cbssports-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "7a3db1c362a1f720"
+  },
+  {
     "id": "eab30967057f786c",
     "title": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups",
     "url": "https://sports.yahoo.com/nfl/articles/andy-reid-defends-final-field-130910101.html",
@@ -1030,28 +1052,6 @@
       "Boise State"
     ],
     "clusterId": "60ebb67e65352539"
-  },
-  {
-    "id": "8139236d39d89edd",
-    "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
-    "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nba/",
-    "kind": "article",
-    "publishedAt": "2026-12-21T22:30:34.000Z",
-    "snippet": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/21/edd98602-065b-45f6-ad21-cdc115a047e3/durant-getty.png"
-    },
-    "topics": [],
-    "feedId": "cbssports-nba",
-    "entities": [
-      "Kevin Durant"
-    ],
-    "athletes": [
-      "Kevin Durant"
-    ],
-    "clusterId": "7a3db1c362a1f720"
   },
   {
     "id": "9e9026c2a4a78710",
