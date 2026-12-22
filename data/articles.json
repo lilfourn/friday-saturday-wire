@@ -1,5 +1,26 @@
 [
   {
+    "id": "7da9e4af8a160962",
+    "title": "Longhorns' Smith Orogbo Plans Portal Move With Three Years Left",
+    "url": "https://www.yardbarker.com/college_football/articles/longhorns_smith_orogbo_plans_portal_move_with_three_years_left/s1_17810_44745742",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-22T01:36:01.000Z",
+    "snippet": "AUSTIN, Texas — Texas Longhorns edge rusher Smith Orogbo plans to enter the NCAA transfer portal, On3 reported Sunday night, ending a two-season run in Austin.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Smith Orogbo"
+    ],
+    "athletes": [
+      "Smith Orogbo"
+    ],
+    "clusterId": "7da9e4af8a160962"
+  },
+  {
     "id": "57ee0e5efcd966e2",
     "title": "Longhorns Daily News: WR Ryan Wingo makes Texas football program history in CFP win over Boise State",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109342/ryan-wingo-college-football-playoff-history",
@@ -1681,7 +1702,7 @@
   },
   {
     "id": "6fe798c843860d10",
-    "title": "NFL news, live updates: Jaguars, Panthers clinch their divisions; Drake London, Carnell Tate, Bijan Robinson exit with injuries in Week 15",
+    "title": "NFL news, live updates: Steelers to start QB Will Howard in Week 16 as Mason Rudolph suffers hamstring injury; Amon-Ra St. Brown, Bijan Robinson get positive injury updates",
     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html",
     "source": "Yahoo Sports",
     "sourceHomepage": "https://sports.yahoo.com/nfl/",
@@ -21058,21 +21079,5 @@
       "Texas A&M"
     ],
     "clusterId": "b1cb9daa1c3257f3"
-  },
-  {
-    "id": "188d38f636a538bb",
-    "title": "Texas Crushes Arkansas 45-3: Arch's Best Game & Sark Peaking in November | 3rd & Longhorn",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20169868-texas-crushes-arkansas-45-3-arch-s-best-game-sark-peaking-in-november-3rd-longhorn.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-23T23:00:00.000Z",
-    "snippet": "From the opening drive to the fourth-quarter backups, Texas dominated Arkansas 45-3.",
-    "topics": [],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "188d38f636a538bb"
   }
 ]
