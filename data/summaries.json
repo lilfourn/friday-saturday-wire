@@ -3166,6 +3166,16 @@
     ],
     "summary": "Colin Simmons says his focus is Texas's Rose Bowl game with Wake Forest on January 1, not NFL Draft talk. Texas advanced with a 44-18 first-round win over Boise State, and Simmons finished the season with 35 tackles, 10.5 sacks and two forced fumbles."
   },
+  "d48e674d368f6efd": {
+    "createdAt": "2026-12-22T01:41:23.739Z",
+    "inputHash": "2c8e0aade97f5611",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas beat Boise State 44-18 Saturday in the College Football Playoff First Round, with Ryan Wingo setting a program postseason record with three touchdown receptions. His 22-yard and 26-yard touchdown catches helped Texas build a 24-0 halftime lead. Wingo caught seven passes for 105 yards, and Texas (11-3) faces Wake Forest at 7pm Central on Jan. 1 in the Rose Bowl on ESPN."
+  },
   "d56232097ef73fc9": {
     "createdAt": "2026-12-21T13:13:19.139Z",
     "inputHash": "1a9c44999b7b2b43",

@@ -19992,7 +19992,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        356,
         331,
         305,
         269,
@@ -20045,7 +20044,8 @@
         457,
         430,
         406,
-        380
+        380,
+        356
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20083,7 +20083,14 @@
         "Kobe King-Hawea": "",
         "Kyndall Hunter": "Cypress Creek HS",
         "Latasha Lattimore": "Royal Crown Academic School",
-        "Lauren Ebo": "Riverdale Baptist"
+        "Lauren Ebo": "Riverdale Baptist",
+        "Ashley Chevalier": "Sierra Canyon",
+        "Celeste Taylor": "Long Island Lutheran",
+        "Charli Collier": "Barbers Hill",
+        "Elyssa Coleman": "Atascocita",
+        "Karisma Ortiz": "Archbishop Mitty",
+        "Kyra Lambert": "Samuel Clemens",
+        "Precious Johnson": "Sterling"
       },
       "indexed": 550
     },

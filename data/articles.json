@@ -1,5 +1,55 @@
 [
   {
+    "id": "57ee0e5efcd966e2",
+    "title": "Longhorns Daily News: WR Ryan Wingo makes Texas football program history in CFP win over Boise State",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109342/ryan-wingo-college-football-playoff-history",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T01:14:22.000Z",
+    "snippet": "Texas football wide receiver Ryan Wingo, a junior this season, caught a total of seven passes for 105 yards in what was a program postseason-record three…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310740780.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Ryan Wingo",
+      "Boise State"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "57ee0e5efcd966e2"
+  },
+  {
+    "id": "d48e674d368f6efd",
+    "title": "Longhorns Daily News: WR Ryan Wingo makes Texas football program history in CFP win over Boise State",
+    "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-wr-ryan-011422400.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T01:14:22.000Z",
+    "snippet": "Texas football wide receiver Ryan Wingo, a junior this season, caught a total of seven passes for 105 yards in what was a program postseason-record three…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/48d5140530ec5f7c9def551276982381.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Ryan Wingo",
+      "Boise State"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "57ee0e5efcd966e2"
+  },
+  {
     "id": "1ef42521d5126e70",
     "title": "Jaylon Tyson being out of Cavs rotation isn’t ‘a long-term thing’",
     "url": "https://sports.yahoo.com/nba/articles/jaylon-tyson-being-cavs-rotation-005900446.html",
@@ -17,6 +67,31 @@
       "Jaylon Tyson"
     ],
     "clusterId": "1ef42521d5126e70"
+  },
+  {
+    "id": "154d846960ecbb4b",
+    "title": "Texas HC Steve Sarkisian Drops Heated Response to Arch Manning Transfer Rumors",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-hc-steve-sarkisian-drops-005206841.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T00:52:06.000Z",
+    "snippet": "Texas head coach Steve Sarkisian had enough of the Arch Manning transfer rumors hijacking the Longhorns playoff run talks.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/9bcd2078e64f636f0f3415c5e4f46161.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "7bae9731d4845f11"
   },
   {
     "id": "0fa39775fe9a4cca",
@@ -20999,66 +21074,5 @@
       "Steve Sarkisian"
     ],
     "clusterId": "188d38f636a538bb"
-  },
-  {
-    "id": "fe41d63bb481ef86",
-    "title": "Sark previews Texas A&M | SEC title game outlook | Horns247 Podcast",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592199/8592199_2026-08-13-215339.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-23T19:59:30.000Z",
-    "snippet": "Horns247's David Eckert and Jason Suchomel give their instant reaction to Steve Sarkisian's Monday presser as Texas A&M week is underway.",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "entities": [
-      "Texas A&M",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "fe41d63bb481ef86"
-  },
-  {
-    "id": "0e7347ebfa992138",
-    "title": "SEC Championship Game scenarios: How Texas can join Georgia in Atlanta",
-    "url": "https://www.kxan.com/sports-general/horns-report/sec-championship-game-scenarios-how-texas-can-join-georgia-in-atlanta/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-23T00:12:18.000Z",
-    "snippet": "No. 5 Texas enters the final week of the regular season with a chance to face No. 1 Georgia in the SEC Championship Game.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP24247646231219.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "0e7347ebfa992138"
-  },
-  {
-    "id": "4f158b2d697cdef5",
-    "title": "College Football Playoff bracket predictions: A bye for Texas, a bye-bye for Indiana",
-    "url": "https://www.nytimes.com/athletic/7802061/2026/11/22/college-football-playoff-bracket-predictions-texas-indiana/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-22T08:27:12.000Z",
-    "snippet": "Could we see an Oregon-Miami first round matchup?",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22030413/GettyImages-2306277665-scaled-e1795334680574.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "clusterId": "4f158b2d697cdef5"
   }
 ]
