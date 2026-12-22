@@ -427,13 +427,13 @@
     "summary": "Texas safety Jelani McDonald is dealing with an injury ahead of the CFP but has not missed a game this season."
   },
   "1bc4d04264ee01e5": {
-    "createdAt": "2026-12-21T19:10:54.778Z",
-    "inputHash": "fe1e5e1b957d17de",
+    "createdAt": "2026-12-22T01:15:13.516Z",
+    "inputHash": "5672904d553e6ff9",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yahoo Sports"
     ],
-    "summary": "Atlanta Falcons running back Bijan Robinson is day-to-day after injuring his knee in Sunday's 22-21 win over the Washington Commanders. Coach Kevin Stefanski said Monday the knee had no structural damage but was stiff and swollen. Robinson left in the fourth quarter after recording 68 yards on 23 carries and a lost fumble."
+    "summary": "Atlanta Falcons running back Bijan Robinson is day-to-day after injuring his knee in Sunday's 22-21 win over the Washington Commanders. Coach Kevin Stefanski said Monday the knee sustained no structural damage, but it remains stiff and swollen, and Stefanski will see how it responds over the next couple days."
   },
   "1c3323fbc3224dab": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -525,6 +525,15 @@
       "The Daily Texan"
     ],
     "summary": "Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday at Darrell K Royal-Texas Memorial Stadium, the first home playoff game in Austin since December 2024. The No. 5 Longhorns and Boise State are meeting for the first time. A win could send Texas to the Rose Bowl for the first time since 2011."
+  },
+  "1ef42521d5126e70": {
+    "createdAt": "2026-12-22T01:15:13.516Z",
+    "inputHash": "2a48f0e289209f3a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Cleveland Cavaliers coach Kenny Atkinson says Jaylon Tyson will return to the rotation, and his time out of it is not permanent. Tyson has shot 27% from three this season after 44.6% last year, and his defensive energy has also dipped. Craig Porter Jr. and Thomas Bryant have taken some of his minutes."
   },
   "1fbd2fe193b664ec": {
     "createdAt": "2026-12-18T17:47:21.824Z",

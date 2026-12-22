@@ -1,5 +1,24 @@
 [
   {
+    "id": "1ef42521d5126e70",
+    "title": "Jaylon Tyson being out of Cavs rotation isn’t ‘a long-term thing’",
+    "url": "https://sports.yahoo.com/nba/articles/jaylon-tyson-being-cavs-rotation-005900446.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T00:59:00.000Z",
+    "snippet": "“He’ll be back.”",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/0a3f0da037f22cace13ae6475547013f.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "athletes": [
+      "Jaylon Tyson"
+    ],
+    "clusterId": "1ef42521d5126e70"
+  },
+  {
     "id": "0fa39775fe9a4cca",
     "title": "Softball announces full 2027 schedule",
     "url": "https://texaslonghorns.com/news/2026/12/21/softball-announces-full-2027-schedule",
@@ -21041,31 +21060,5 @@
     ],
     "feedId": "athletic-texas-football",
     "clusterId": "4f158b2d697cdef5"
-  },
-  {
-    "id": "b8c6fa5aa1fcf98c",
-    "title": "No. 5 Texas trounces Arkansas on senior day | Horns247 Instant Reaction",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/8592222/8592222_2026-08-13-212122.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-22T02:52:27.000Z",
-    "snippet": "Horns247's Eric Henry and Jason Suchomel give their instant reaction to No. 5 Texas' clash with Arkansas at home on Senior Day as Arch Manning, Steve Sarkisian…",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "entities": [
-      "Arkansas",
-      "Arch Manning",
-      "Steve Sarkisian"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "b8c6fa5aa1fcf98c"
   }
 ]

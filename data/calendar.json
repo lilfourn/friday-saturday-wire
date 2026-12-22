@@ -19909,7 +19909,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        401,
         377,
         334,
         325,
@@ -19930,7 +19929,8 @@
         493,
         463,
         451,
-        421
+        421,
+        401
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -19974,7 +19974,17 @@
         "Courtney Day": "Glenda Dawson",
         "Lou Gilbert": "Staley",
         "Maddie Pomykalski": "Lincoln Way East",
-        "Mya Holmes": "Texas City"
+        "Mya Holmes": "Texas City",
+        "Brianna Cantu": "Clear Creek",
+        "Carlee Ratcliff": "New Boston",
+        "Hailey Dolcini": "Fortuna",
+        "Janae Jefferson": "Nimitz Senior",
+        "JJ Smith": "George Ranch",
+        "Lauren Burke": "Marist",
+        "Logan Hulon": "Dripping Springs",
+        "Mary Iakopo": "Los Alamitos",
+        "McKenzie Parker": "Willis",
+        "Shea O'Leary": "Valencia"
       },
       "indexed": 557
     },
