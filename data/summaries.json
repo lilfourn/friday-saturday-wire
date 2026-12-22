@@ -144,6 +144,20 @@
     ],
     "summary": "Texas beat Boise State 44-18 in the first round of the 2026 College Football Playoff on Saturday, December 19. The No. 5 Longhorns won by 26 points and advanced to Pasadena. Derrek Cooper and Ryan Wingo delivered breakout performances."
   },
+  "07688e2e01a84dd9": {
+    "createdAt": "2026-12-22T00:31:10.463Z",
+    "inputHash": "27b483df90804a98",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NBC Sports Philadelphia",
+      "Yahoo Sports",
+      "Sporting News",
+      "NY Post Sports",
+      "USA TODAY Sports",
+      "KVUE"
+    ],
+    "summary": "Nike abruptly ended its business relationship with Kevin Durant on Monday, making him no longer a Nike athlete effective immediately. The Houston Rockets star had been with the brand for nearly 20 years and signed a lifetime contract in 2023. His investment in the competing Futures Basketball League was a major factor in the split."
+  },
   "07b10d6c8905b437": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "f7cd087a4d2ecd95",
@@ -778,6 +792,15 @@
       "ProFootball Talk on NBC Sports"
     ],
     "summary": "The Giants tried to sign Justin Tucker, and the Chiefs added him to their 53-man roster because of that interest. Signing with the Giants would have reunited Tucker with coach John Harbaugh."
+  },
+  "2cd2781839e213e5": {
+    "createdAt": "2026-12-22T00:31:10.463Z",
+    "inputHash": "5bcd65a1cc6cf007",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Kevin Durant asked Rockets coach Ime Udoka for more shot attempts and a rotation that he likes. Houston is 21-8 with the NBA's number one offense, and fans surveyed were divided over whether Durant needs more attempts."
   },
   "2d65c4d4c1f4c54b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1431,13 +1454,13 @@
     "summary": null
   },
   "5babd089aa00f10a": {
-    "createdAt": "2026-12-21T17:39:56.967Z",
-    "inputHash": "5e9dad78b85412d9",
+    "createdAt": "2026-12-22T00:31:10.463Z",
+    "inputHash": "17d9cd15910bfa45",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
     ],
-    "summary": "The next AP Poll Top 25 is due Monday after Week 7. The early projection lists Kentucky at 25 after its win over North Carolina in the CBS Sports Classic. Michigan State beat Gonzaga in a close contest, Arizona held on for a win over Arkansas, and UConn is listed at 18 after being 16 the previous week."
+    "summary": "An early projection returns Kentucky to the Top 25 after an unranked week and places UConn at 18, down from 16. Kentucky beat North Carolina in the CBS Sports Classic, and the AP Poll Top 25 releases Monday."
   },
   "5bf624048ff4dfc9": {
     "createdAt": "2026-12-21T03:16:17.326Z",
@@ -2110,6 +2133,15 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "8139236d39d89edd": {
+    "createdAt": "2026-12-22T00:31:10.463Z",
+    "inputHash": "88a8e4f9ef5f4c83",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": "Nike ended its lifetime contract with Kevin Durant on Monday, three years after signing him in 2023. The split came over Durant's investment in a youth basketball league."
   },
   "817583cca9fd6cde": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3705,6 +3737,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas defeated TCU in four sets last Saturday to reach its 21st consecutive NCAA Tournament Sweet 16, the longest streak in NCAA women’s volleyball history. Top-ranked, undefeated Nebraska (33-0) faces Texas (17-9) for an Elite Eight spot, with first serve scheduled for approximately 8pm Central on Friday, Dec. 11, at the Bob Devaney Sports Center in Lincoln, Nebraska, on ESPN2."
+  },
+  "fbcb8d79d6b49210": {
+    "createdAt": "2026-12-22T00:31:10.463Z",
+    "inputHash": "3c09ff9cb98cc98c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Nike cut ties with Houston Rockets star Kevin Durant on Monday over his support of the Futures Basketball League, a direct competitor to Nike's long-running AAU circuit."
   },
   "fc0307cdfaffae0f": {
     "createdAt": "2026-12-18T17:47:21.824Z",

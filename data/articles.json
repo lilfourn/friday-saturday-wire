@@ -1,5 +1,95 @@
 [
   {
+    "id": "fa0199d3c39dd064",
+    "title": "\"All h*ll is breaking loose\" - Stephen A. Smith Hints Another Nike Superstar Could Be Next In Line After Kevin Durant Shock Exit",
+    "url": "https://www.sportskeeda.com/basketball/news-all-h-ll-breaking-loose-stephen-a-smith-hints-another-nike-superstar-could-be-next-in-line-after-kevin-durant-shock-exit",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-22T00:11:09.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "fa0199d3c39dd064"
+  },
+  {
+    "id": "6a8c0a34031749c8",
+    "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together",
+    "url": "https://www.kvue.com/article/news/nation-world/kevin-durant-nike-deal-terminated/507-69c175cb-b2ed-4ba2-b987-52505735f659",
+    "source": "KVUE",
+    "sourceHomepage": "https://www.kvue.com/sports",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:51:05.000Z",
+    "snippet": "Kevin Durant’s business relationship with Nike came to a sudden end after the sneaker giant terminated its deal with the Houston Rockets star.",
+    "image": {
+      "url": "https://media.tegna-media.com/assets/CCT/images/b5941803-6fc8-4fe2-ba57-ccade026cb98/20261221T234001/b5941803-6fc8-4fe2-ba57-ccade026cb98_750x422.jpg"
+    },
+    "topics": [],
+    "feedId": "kvue-sports",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "07688e2e01a84dd9"
+  },
+  {
+    "id": "fbcb8d79d6b49210",
+    "title": "Kevin Durant's NBA, Endorsement Career Earnings Reportedly Revealed As Lifetime Nike Contract Ends",
+    "url": "https://bleacherreport.com/articles/25548053-kevin-durants-nba-endorsement-career-earnings-reportedly-revealed-lifetime-nike-contract-ends",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:50:00.000Z",
+    "snippet": "Nike cut ties with Houston Rockets star Kevin Durant on Monday due to his support of the Futures Basketball League, a direct competitor to Nike's long-running…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2309864703_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "fbcb8d79d6b49210"
+  },
+  {
+    "id": "cd75f4c108558474",
+    "title": "Video: Football player media availability (Dec. 21)",
+    "url": "https://texaslonghorns.com/news/2026/12/21/video-football-player-media-availability-dec-21",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/football",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:43:00.000Z",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/21/Screenshot_2026-12-21_at_5.45.31_PM.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "texaslonghorns-football",
+    "clusterId": "cd75f4c108558474"
+  },
+  {
+    "id": "8a22b4ad5d551420",
+    "title": "Video: Steve Sarkisian media availability (Dec. 21)",
+    "url": "https://texaslonghorns.com/news/2026/12/21/football-video-steve-sarkisian-media-availability-dec-21",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/football",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:42:00.000Z",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/21/sark_KBC04968__1_.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "texaslonghorns-football",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "290480d73651afdb"
+  },
+  {
     "id": "1bdc581c0c5e68df",
     "title": "\"Lawsuit incoming from KD\", \"Too scared to terminate Bron\" - NBA Fans Raise Eyebrows At Nike’s LeBron James Loyalty Following Kevin Durant Split",
     "url": "https://www.sportskeeda.com/basketball/news-lawsuit-incoming-kd-too-scared-terminate-bron-nba-fans-raise-eyebrows-at-nike-s-lebron-james-loyalty-following-kevin-durant-split",
@@ -83,6 +173,31 @@
     "clusterId": "a197927db2b26432"
   },
   {
+    "id": "c1ea45a2d418396c",
+    "title": "Texas’ Steve Sarkisian Doesn’t Hold Back on Arch Manning Transfer Rumors",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-steve-sarkisian-doesn-t-231155955.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:11:55.000Z",
+    "snippet": "Texas Longhorns head coach Steve Sarkisian doesn't hold back on quarterback Arch Manning's transfer speculation amid College Football Playoff run.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/d8a2e9bd3a791082d6cb44d29eefe46a.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "7bae9731d4845f11"
+  },
+  {
     "id": "34f996e0bddc1261",
     "title": "Everything Texas coach Steve Sarkisian said about Wake Forest, Rose Bowl week | WATCH",
     "url": "https://on3.com/teams/texas-longhorns/news/everything-texas-coach-steve-sarkisian-said-wake-forest-rose-bowl-longhorns-cfp/",
@@ -123,7 +238,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "47b5e554ea61d181"
+    "clusterId": "07688e2e01a84dd9"
   },
   {
     "id": "dd9b24283c6f4b9a",
@@ -205,7 +320,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "47b5e554ea61d181"
+    "clusterId": "8139236d39d89edd"
   },
   {
     "id": "9e9026c2a4a78710",
@@ -248,7 +363,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "47b5e554ea61d181"
+    "clusterId": "07688e2e01a84dd9"
   },
   {
     "id": "b431f6246472d560",
@@ -267,7 +382,7 @@
     "entities": [
       "Kevin Durant"
     ],
-    "clusterId": "47b5e554ea61d181"
+    "clusterId": "07688e2e01a84dd9"
   },
   {
     "id": "d41616cb8b688107",
@@ -314,6 +429,28 @@
     "clusterId": "f83ecca3387b742e"
   },
   {
+    "id": "2cd2781839e213e5",
+    "title": "SB Nation Reacts results: Does Kevin Durant need more shot attempts?",
+    "url": "https://sports.yahoo.com/nba/articles/sb-nation-reacts-results-does-221428084.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T22:14:28.000Z",
+    "snippet": "KD lobbied Ime Udoka for shot attempts.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/7d0c74a5a9ca9cbfa7ed8840c0d4e363.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "2cd2781839e213e5"
+  },
+  {
     "id": "9e3515285bcdb609",
     "title": "Steve Sarkisian is tired of hearing about where Texas QB Arch Manning will transfer",
     "url": "https://hookemheadlines.com/steve-sarkisian-tired-hearing-about-where-texas-qb-arch-manning-will-transfer",
@@ -355,7 +492,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "47b5e554ea61d181"
+    "clusterId": "07688e2e01a84dd9"
   },
   {
     "id": "78126b0294455b72",
@@ -711,6 +848,25 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "e8b1dad72cf5f6b7"
+  },
+  {
+    "id": "07688e2e01a84dd9",
+    "title": "Nike terminates relationship with Kevin Durant after nearly 20 years together",
+    "url": "https://sports.yahoo.com/sports-business/articles/nike-terminates-relationship-kevin-durant-183744985.html",
+    "source": "NBC Sports Philadelphia",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:37:44.000Z",
+    "snippet": "Durant signed a lifetime contract with Nike in 2023, joining only Michael Jordan and LeBron James in securing such a deal.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "07688e2e01a84dd9"
   },
   {
     "id": "7f3dcf1001a5476f",
@@ -1118,7 +1274,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "a25980bf03cad59b",
@@ -4274,7 +4430,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "710de55ace487c07"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "dcd122343ec1e801",
@@ -4395,7 +4551,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "c13cd22415d9fe8d"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "86619008f3eb51bb",
@@ -20852,7 +21008,7 @@
       "Arch Manning",
       "Jelani McDonald"
     ],
-    "clusterId": "29d6b3e62aa08ba2"
+    "clusterId": "ba951b18e13793c8"
   },
   {
     "id": "ec7e18e20d57bd5a",
@@ -20925,169 +21081,5 @@
       "Arch Manning"
     ],
     "clusterId": "88f39840843fc4f7"
-  },
-  {
-    "id": "29d6b3e62aa08ba2",
-    "title": "Texas to honor 38 players on Senior Day against Arkansas",
-    "url": "https://www.kxan.com/sports-general/horns-report/texas-to-honor-38-players-on-senior-day-against-arkansas/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-21T14:00:00.000Z",
-    "snippet": "No. 5 Texas will recognize 38 players Saturday against Arkansas, as head coach Steve Sarkisian reflects on their contributions to the program and the…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26305811802359.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Arkansas",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "29d6b3e62aa08ba2"
-  },
-  {
-    "id": "4f2d2d24d8f7e5b9",
-    "title": "Texas positioning for CFP rankings with rival Arkansas ready to play spoiler",
-    "url": "https://www.kxan.com/sports-general/horns-report/texas-positioning-for-cfp-rankings-with-rival-arkansas-ready-to-play-spoiler/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-21T14:00:00.000Z",
-    "snippet": "No. 5 Texas enters Saturday's rivalry matchup against Arkansas riding a four-game winning streak, but the Longhorns know another loss to an unranked opponent…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26298022501328.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Arkansas"
-    ],
-    "clusterId": "4f2d2d24d8f7e5b9"
-  },
-  {
-    "id": "1a7ba5a672832e95",
-    "title": "3 and Out with Tony Salazar Pieper",
-    "url": "https://ice42.securenetsystems.net/media/WLATX/ondemand/3-and-Out-with-Tony-Salazar-Pieper.mp3",
-    "source": "The Westlake Nation Podcast",
-    "sourceHomepage": "https://westlakechaps.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-20T21:09:39.000Z",
-    "snippet": "Coach Salazar reviews the shutout win over Hays in the Bi-District Championship and how his team made the most of their final game at Chaparral Stadium in 2026.",
-    "image": {
-      "url": "https://cdnrf.securenetsystems.net/file_radio/stations_large/WLATX/podcasts/3277040/coverArt.jpg"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "pod-westlake-nation",
-    "entities": [
-      "Tony Salazar"
-    ],
-    "clusterId": "1a7ba5a672832e95"
-  },
-  {
-    "id": "0f3a475243d596b4",
-    "title": "Relentless Effort with Colton Fromberg",
-    "url": "https://ice42.securenetsystems.net/media/WLATX/ondemand/Relentless-Effort-with-Colton-Fromberg.mp3",
-    "source": "The Westlake Nation Podcast",
-    "sourceHomepage": "https://westlakechaps.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-20T21:09:00.000Z",
-    "snippet": "Colton Fromberg may be an undersized defensive lineman, but his intelltigence and his effort far outweighs his stature.",
-    "image": {
-      "url": "https://cdnrf.securenetsystems.net/file_radio/stations_large/WLATX/podcasts/3277038/coverArt.jpg"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "pod-westlake-nation",
-    "clusterId": "0f3a475243d596b4"
-  },
-  {
-    "id": "d0120af5e857669d",
-    "title": "Sarkisian hopes to send Texas seniors out in style against Arkansas",
-    "url": "https://www.kxan.com/sports-general/horns-report/sarkisian-hopes-to-send-texas-seniors-out-in-style-against-arkansas/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-20T14:00:00.000Z",
-    "snippet": "No. 5 Texas hosts longtime rival Arkansas on Senior Day, with 38 Longhorns set to be honored and SEC Championship Game hopes still on the line.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26319173423697.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Arkansas"
-    ],
-    "clusterId": "d0120af5e857669d"
-  },
-  {
-    "id": "ad288ad4b25d0c5d",
-    "title": "Texas embraces 'new week, new challenge' mentality ahead of Arkansas matchup",
-    "url": "https://www.kxan.com/sports-general/horns-report/texas-embraces-new-week-new-challenge-mentality-ahead-of-arkansas-matchup/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-20T02:55:05.000Z",
-    "snippet": "Riding a four-game winning streak, No. 5 Texas looks to avoid another rivalry setback as Steve Sarkisian emphasizes a \"new week, new challenge\" mentality ahead…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/10/AP26298023265068.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Arkansas",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "ad288ad4b25d0c5d"
-  },
-  {
-    "id": "3136c0265d05c91f",
-    "title": "Jermaine Bishop Jr. on Texas’ Loaded WR Room, Football IQ & Learning from Everyone Around Him",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20152262-jermaine-bishop-jr-on-texas-loaded-wr-room-football-iq-learning-from-everyone-around-him.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-11-19T23:00:00.000Z",
-    "snippet": "Texas freshman wide receiver Jermaine Bishop Jr. joins Lifetime Longhorn Derrick Johnson and Nick Shuley on 3rd & Longhorn.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Jermaine Bishop Jr."
-    ],
-    "athletes": [
-      "Derrick Johnson"
-    ],
-    "clusterId": "3136c0265d05c91f"
-  },
-  {
-    "id": "f611d4bfd7a137dc",
-    "title": "Central Texas high school football playoffs: Area-round matchups",
-    "url": "https://www.kxan.com/sports/central-texas-high-school-football-playoffs-area-round-matchups/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/high-school-sports/",
-    "kind": "article",
-    "publishedAt": "2026-11-19T22:48:06.000Z",
-    "snippet": "Sixteen Central Texas high school football teams remain in the UIL playoffs, with Westlake, Lake Travis, Hutto and more looking to advance to the regional…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2025/09/GettyImages-1333572454.jpg?w=900"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "kxan-high-school",
-    "clusterId": "f611d4bfd7a137dc"
   }
 ]
