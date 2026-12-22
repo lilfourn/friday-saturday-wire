@@ -1,5 +1,47 @@
 [
   {
+    "id": "3b38295a48871c5b",
+    "title": "Scottie Scheffler is No. 1 and it's a long road to the top for everyone else",
+    "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-no-1-long-145449255.html",
+    "source": "Associated Press",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T14:54:49.000Z",
+    "snippet": "(AP) — Scottie Scheffler didn't win a major for the first time since 2023.",
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "3b38295a48871c5b"
+  },
+  {
+    "id": "0c9464ee053d40f1",
+    "title": "How Texas coach Steve Sarkisian goes from 'it looks like s***' to something better",
+    "url": "https://on3.com/teams/texas-longhorns/news/how-texas-coach-steve-sarkisian-navigates-what-to-do-what-he-has-cfp-playoff/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T14:46:59.000Z",
+    "snippet": "College football is a game of easier said than done.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/22084021/sark-7.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "0c9464ee053d40f1"
+  },
+  {
     "id": "8139236d39d89edd",
     "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
     "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
@@ -21328,7 +21370,7 @@
       "Gianni Spetic",
       "Georgia"
     ],
-    "clusterId": "2907509b8f0f9f09"
+    "clusterId": "3a9f3221f8379d41"
   },
   {
     "id": "2e20a492cfca8d51",
@@ -21344,55 +21386,6 @@
     ],
     "feedId": "pod-3rd-and-longhorn",
     "clusterId": "2e20a492cfca8d51"
-  },
-  {
-    "id": "2907509b8f0f9f09",
-    "title": "Longhorns clinch spot in SEC Championship Game with win over Texas A&M",
-    "url": "https://www.kvue.com/article/sports/ncaa/longhorns/texas-longhorns-am-aggies-football-final-score-recap-arch-manning-sec-championship/269-9cb0dab3-be8d-4ed4-9ec5-9c0d2912805f",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-11-28T04:51:36.000Z",
-    "snippet": "The Longhorns topped the Aggies in a defensive struggle, earning them a trip to Atlanta for the SEC Championship next Saturday.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KVUE/images/bdf0197c-04ef-4543-a723-338cf31c6cc4/20261128T031508/bdf0197c-04ef-4543-a723-338cf31c6cc4_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-longhorns",
-    "entities": [
-      "Texas A&M"
-    ],
-    "clusterId": "2907509b8f0f9f09"
-  },
-  {
-    "id": "6f7ce53bb2183f09",
-    "title": "Arch Manning and No. 5 Texas grind past Texas A&M 16-6 to clinch an SEC title game spot",
-    "url": "https://www.audacy.com/talk1370/sports/texas-aggies-score-aa47b5b3991d1453abfe622bfdf5a89a-2678552781",
-    "source": "Talk 1370",
-    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
-    "kind": "article",
-    "publishedAt": "2026-11-28T04:13:48.000Z",
-    "snippet": "COLLEGE STATION, Texas (AP) — Arch Manning threw a touchdown pass early and Gianni Spetic made two second-half field goals to help No. 5 Texas beat Texas A&M…",
-    "image": {
-      "url": "https://www.audacy.com/media-library/texas-texas-a-m-football.jpg?id=68788215&width=1200&height=800&coordinates=0%2C0%2C0%2C1",
-      "width": 1200,
-      "height": 800
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "audacy-talk1370-sports",
-    "entities": [
-      "Arch Manning",
-      "Texas A&M",
-      "Gianni Spetic"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "6f7ce53bb2183f09"
   },
   {
     "id": "1a7ba5a672832e95",

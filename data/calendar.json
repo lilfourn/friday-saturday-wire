@@ -20666,7 +20666,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        369,
         340,
         314,
         272,
@@ -20687,7 +20686,8 @@
         469,
         433,
         413,
-        388
+        388,
+        369
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -20721,7 +20721,12 @@
         "Allura Zamarripa": "",
         "Bella Zamarripa": "",
         "Kylie Collins": "",
-        "Peyton Stearns": ""
+        "Peyton Stearns": "",
+        "Anna Turati": "Liceo Scientifico Leonardo Da Vinci",
+        "Fernanda Labraña": "",
+        "Lulu Sun": "Laurel Springs",
+        "Marta Perez Mur": "Deutsch Schule Tenerife",
+        "Tijana Spasojevic": "Gimnazija Crnjanski"
       },
       "indexed": 568
     },
@@ -20729,7 +20734,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        375,
         363,
         347,
         327,
@@ -20752,7 +20756,8 @@
         452,
         436,
         404,
-        382
+        382,
+        375
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -20802,7 +20807,9 @@
         "Nalani Iosia": "Redondo Union",
         "Naomi Cabello": "East Ridge",
         "Skylar Fields": "Ridge Point",
-        "Sydney Petersen": "Dike-New Hartford"
+        "Sydney Petersen": "Dike-New Hartford",
+        "Adhu Malual": "Elsa Morante High School",
+        "Morgan O'Brien": "Libertyville HS"
       },
       "indexed": 554
     },

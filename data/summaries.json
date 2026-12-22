@@ -279,6 +279,15 @@
     ],
     "summary": "The Inside Texas staff discussed priorities and predictions for Texas' first-round College Football Playoff game against Boise State on Saturday, September 19. Contributors focused heavily on the Longhorns' offensive line, pass protection and giving quarterback Arch Manning more time in the pocket. Several named player health or offensive-line improvements as the top priority during the bye week."
   },
+  "0c9464ee053d40f1": {
+    "createdAt": "2026-12-22T15:13:05.802Z",
+    "inputHash": "af718862b2655e45",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "0cf159377d686256": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "b50dd4bde47ab7a2",
@@ -1264,6 +1273,15 @@
       "Yardbarker"
     ],
     "summary": null
+  },
+  "3b38295a48871c5b": {
+    "createdAt": "2026-12-22T15:13:05.802Z",
+    "inputHash": "1f35a469c91f4a76",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Associated Press"
+    ],
+    "summary": "Scottie Scheffler ended 2026 with a bigger lead at No. 1 in the world, despite not winning a major for the first time since 2023. He lost nearly twice as many ranking points as anyone earned under the Official World Golf Ranking formula, yet his lead over Rory McIlroy will reach 7.65 points when the final rankings are published next week. Cameron Young is at No. 3."
   },
   "3c830b3192dd0bdb": {
     "createdAt": "2026-12-18T17:47:21.824Z",
