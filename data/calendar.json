@@ -19986,7 +19986,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        342,
         316,
         273,
         249,
@@ -20008,7 +20007,8 @@
         438,
         415,
         394,
-        368
+        368,
+        342
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20038,7 +20038,9 @@
         "Richard Ciamarra": "Xavier",
         "Jacob Bullard": "Calabasas",
         "Leighton Allen": "Laurel Springs School",
-        "Payton Holden": "Austin Tennis Academy"
+        "Payton Holden": "Austin Tennis Academy",
+        "Christian Sigsgaard": "Zealand Business School",
+        "Yuya Ito": "St. Peter's College (Australia)"
       },
       "indexed": 567
     },

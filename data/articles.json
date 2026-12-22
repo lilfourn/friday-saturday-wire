@@ -1,5 +1,28 @@
 [
   {
+    "id": "a550b8d368f901d7",
+    "title": "2026 Playoff FEI Ratings Update: Texas & Wake Forest",
+    "url": "https://on3.com/teams/texas-longhorns/news/2026-playoff-fei-ratings-update-texas-wake-forest/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T18:54:53.000Z",
+    "snippet": "The playoff edition of FEI is here.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/16124946/2026-11-28T212759Z_212306826_MT1USATODAY30466881_RTRMADP_3_NCAA-FOOTBALL-DUKE-AT-WAKE-FOREST-e1797447011877.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "a550b8d368f901d7"
+  },
+  {
     "id": "0f0d8272db73f81b",
     "title": "Why Steve Sarkisian is secure in the public perception Texas football's roster management",
     "url": "https://on3.com/teams/texas-longhorns/news/why-steve-sarkisian-secure-public-perception-texas-roster-management/",
@@ -21388,24 +21411,6 @@
     ],
     "feedId": "kxan-horns-report",
     "clusterId": "ba70fed47def20ef"
-  },
-  {
-    "id": "c7448acfd377fa58",
-    "title": "Texas idling in the latest CFP rankings is far from bad news for the Longhorns",
-    "url": "https://hookemheadlines.com/texas-idling-in-latest-cfp-rankings-is-far-from-bad-news-for-longhorns",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-02T00:30:17.000Z",
-    "snippet": "Even without any vertical movement, the Texas Longhorns are still in an ideal position for the College Football Playoff ahead of the SEC Championship.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6000,h_3375,x_0,y_625/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8t0xm69pktrjw6ccq.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "c7448acfd377fa58"
   },
   {
     "id": "6bba2fbb9fdcee58",
