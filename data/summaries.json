@@ -768,6 +768,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 in the first round of the 2026 College Football Playoff to return to the Rose Bowl. Steve Sarkisian discussed the Longhorns' resurgent rushing attack, Arch Manning's toughness and what returning to Pasadena meant to him."
   },
+  "2278c0b6aada1cb1": {
+    "createdAt": "2026-12-22T22:39:29.977Z",
+    "inputHash": "ee1d2b29142f90e1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "LeBron James will miss the Philadelphia 76ers' game against Kevin Durant and the Houston Rockets on Wednesday while managing a back injury."
+  },
   "229190011fac5b9a": {
     "createdAt": "2026-12-19T14:37:05.881Z",
     "inputHash": "f44b16e3c1b738c0",
@@ -1815,14 +1824,14 @@
     "summary": "Sedrick Alexander announced he is heading to the transfer portal. Texas will not need him on its roster despite his Austin roots."
   },
   "57f09b351ada5504": {
-    "createdAt": "2026-12-22T16:39:08.320Z",
-    "inputHash": "c964f9076bc0df0c",
+    "createdAt": "2026-12-22T22:39:29.977Z",
+    "inputHash": "03be857592aa3d2c",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "NY Post Sports",
       "Sportskeeda"
     ],
-    "summary": "Nike ended its partnership with Kevin Durant after he backed the under-18 Futures Basketball League in violation of his contract. LeBron James also invested in that league, but his Nike deal remains safe while he and the company discuss dissolving his stake. Stephen A. Smith warned that James could face a similar fate if he refuses Nike's message."
+    "summary": "Nike ended its partnership with Kevin Durant after he violated his contract by backing the under-18 Futures Basketball League, which competes with Nike’s AUU pathway. Stephen A. Smith warned that LeBron James, also an FBL investor, could face a similar end to his deal. Nike says nothing has changed with James, while James and Nike discuss whether he must dissolve his FBL stake."
   },
   "589489051271597a": {
     "createdAt": "2026-12-18T17:47:21.824Z",

@@ -1,5 +1,24 @@
 [
   {
+    "id": "2278c0b6aada1cb1",
+    "title": "LeBron James' Status for 76ers vs. Kevin Durant, Rockets Revealed Amid Back Injury Management",
+    "url": "https://bleacherreport.com/articles/25534701-lebron-james-status-76ers-vs-kevin-durant-rockets-revealed-amid-back-injury-management",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-22T22:20:24.000Z",
+    "snippet": "Philadelphia 76ers star forward LeBron James won't take on Kevin Durant and the Houston Rockets on Wednesday.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-11/2305305806_0_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "2278c0b6aada1cb1"
+  },
+  {
     "id": "0cc57156dd0340b8",
     "title": "Inside Texas Community Q&A: Derrek Cooper, Getting Over the Hump, More",
     "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-community-qa-derrek-cooper-getting-over-the-hump-more/",
@@ -21382,25 +21401,6 @@
     "clusterId": "4f724d845d473d9c"
   },
   {
-    "id": "17db45cabb5e7ff1",
-    "title": "Texas Longhorns news roundup: SEC/ACC Challenge results, Sarkisian crushes NSD, and more",
-    "url": "https://hookemheadlines.com/texas-longhorns-news-roundup-sec-acc-challenge-results-sarkisian-crushes-nsd-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-03T11:00:01.000Z",
-    "snippet": "Texas basketball continues rolling, there's a whole group of new Longhorns, and even more that's going on around the 40 Acres.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4086,h_2298,x_985,y_152/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8w58r7qqpx2qw4jyf.jpg"
-    },
-    "topics": [
-      "texas-football",
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "17db45cabb5e7ff1"
-  },
-  {
     "id": "03b96aaa18c9be8a",
     "title": "Westlake, Drippings Springs meet in a Central Texas playoff showdown on KBVO",
     "url": "https://www.kxan.com/sports-general/high-school-sports/westlake-drippings-springs-meet-in-a-central-texas-playoff-showdown-on-kbvo/",
@@ -21417,6 +21417,24 @@
     ],
     "feedId": "kxan-high-school",
     "clusterId": "03b96aaa18c9be8a"
+  },
+  {
+    "id": "b985140eda0fb3e5",
+    "title": "Westlake football standouts sign with Texas, Penn",
+    "url": "https://www.kxan.com/sports-general/high-school-sports/westlake-football-standouts-sign-with-texas-penn/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/high-school-sports/",
+    "kind": "article",
+    "publishedAt": "2026-12-02T17:32:04.000Z",
+    "snippet": "Two Westlake football players are headed to college, with one staying in Austin to play for the Longhorns and the other heading to the Ivy League.",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/INV-001_8839.MXF_.21_04_33_02.Still003.jpg?w=900"
+    },
+    "topics": [
+      "westlake"
+    ],
+    "feedId": "kxan-high-school",
+    "clusterId": "b985140eda0fb3e5"
   },
   {
     "id": "6bba2fbb9fdcee58",

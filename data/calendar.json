@@ -20613,7 +20613,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        344,
         322,
         279,
         254,
@@ -20632,7 +20631,8 @@
         447,
         419,
         390,
-        352
+        352,
+        344
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -20708,7 +20708,15 @@
         "Emily Reese": "",
         "Grace Ritch": "John Cooper School",
         "Holly Jansen": "West Potomac",
-        "Miranda Heckman": "Granada High School"
+        "Miranda Heckman": "Granada High School",
+        "Alison Gibson": "home schooled",
+        "Ashley Pollok": "Kingwood",
+        "Claire Adams": "Carmel",
+        "Jordan Wheeler": "Atascocita",
+        "Kennedy Lohman": "Sacred Heart",
+        "Lauren Case": "Woodstock",
+        "Logan Shiller": "",
+        "Peyton Quattlebaum": "George Ranch"
       },
       "indexed": 559
     },
