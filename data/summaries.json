@@ -1657,6 +1657,21 @@
     ],
     "summary": null
   },
+  "53ada8bc42df3b1f": {
+    "createdAt": "2026-12-22T13:38:53.225Z",
+    "inputHash": "2ad2149f7cbad28d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports",
+      "HEAVY",
+      "Inside Texas",
+      "Hook 'Em Headlines",
+      "USA TODAY Sports",
+      "On3",
+      "Awful Announcing"
+    ],
+    "summary": "Texas coach Steve Sarkisian has grown frustrated with speculation about quarterback Arch Manning’s future during the team’s College Football Playoff run. Sarkisian said Monday the rumors both amuse and anger him, and wants the focus to stay on Texas’ championship push after its 44-18 win over Boise State. No. 4 Wake Forest awaits in Pasadena for the Rose Bowl quarterfinal on New Year’s Day."
+  },
   "53bf702f05139c45": {
     "createdAt": "2026-12-21T12:18:51.675Z",
     "inputHash": "3efad95f655ef3cd",
@@ -4189,6 +4204,15 @@
       "KXAN"
     ],
     "summary": "The Southeastern Conference released Texas' 2027 conference schedule Wednesday, completing the Longhorns' full slate. The schedule includes home games against Michigan, Georgia and Texas A&M."
+  },
+  "eab30967057f786c": {
+    "createdAt": "2026-12-22T13:38:53.225Z",
+    "inputHash": "a70af3fbdfa3ac30",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ProFootball Talk on NBC Sports"
+    ],
+    "summary": "The Chiefs lost 23-20 Monday night after coach Andy Reid chose Justin Tucker's 68-yard field goal attempt over a 50-yard Hail Mary pass by Patrick Mahomes. Tucker missed, and Reid later defended the decision, saying he made a 70-yard field goal in pregame warmups."
   },
   "eaba479695389695": {
     "createdAt": "2026-12-22T03:08:48.776Z",

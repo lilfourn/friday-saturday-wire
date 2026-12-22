@@ -20463,7 +20463,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        358,
         335,
         308,
         271,
@@ -20482,7 +20481,8 @@
         459,
         434,
         409,
-        381
+        381,
+        358
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -20548,7 +20548,14 @@
         "Kelsey Hranicky": "Memorial",
         "Lola Stanley": "Frisco",
         "Morgan Pace": "Duncanville",
-        "Tatiana Fung": "Sunny Hills"
+        "Tatiana Fung": "Sunny Hills",
+        "Bailey Dobbs": "Seven Lakes",
+        "Emily Strouphauer": "Cedar Ridge",
+        "Haley Berg": "Celina",
+        "Nicole Curry": "Episcopal School of Dallas",
+        "Peyton McGee": "Mansfield Legacy",
+        "Presley Echols": "Highland Park",
+        "Shezan Samanani": "Grapevine"
       },
       "indexed": 553
     },

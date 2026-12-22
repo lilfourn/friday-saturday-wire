@@ -1,5 +1,52 @@
 [
   {
+    "id": "eab30967057f786c",
+    "title": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups",
+    "url": "https://sports.yahoo.com/nfl/articles/andy-reid-defends-final-field-130910101.html",
+    "source": "ProFootball Talk on NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T13:09:10.000Z",
+    "snippet": "The Chiefs were given one untimed down from the 50-yard line while trailing 23-20 at the end of the game on Monday night.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Justin Tucker"
+    ],
+    "athletes": [
+      "Justin Tucker"
+    ],
+    "clusterId": "eab30967057f786c"
+  },
+  {
+    "id": "2b649a90a1108823",
+    "title": "Steve Sarkisian dismisses Arch Manning transfer rumors: ‘This is the era we’re in’",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-dismisses-arch-manning-130020711.html",
+    "source": "Awful Announcing",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T13:00:20.000Z",
+    "snippet": "The No. 5 Texas Longhorns just steamrolled the No. 12 Boise State Broncos, 44-18, in the first round of the College Football Playoff, and they’re preparing for…",
+    "image": {
+      "url": "https://media.zenfs.com/en/awful_announcing_173/7cfd52d273b9d95171001c8b7794a2b6.jpg",
+      "width": 2500,
+      "height": 1334
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "128f8192b494c253"
+  },
+  {
     "id": "28b5f12e208dc2d9",
     "title": "Why Jordan Spieth could win again in 2027 after big positive this year that some golf fans missed",
     "url": "https://sports.yahoo.com/golf/articles/why-jordan-spieth-could-win-123000967.html",
@@ -753,7 +800,7 @@
   },
   {
     "id": "1bdc581c0c5e68df",
-    "title": "\"Lawsuit incoming from KD\", \"Too scared to terminate Bron\" - NBA Fans Raise Eyebrows At Nike’s LeBron James Loyalty Following Kevin Durant Split",
+    "title": "\"Too scared to terminate Bron\" - NBA Fans Raise Eyebrows At Nike’s LeBron James Loyalty Following Kevin Durant Split",
     "url": "https://www.sportskeeda.com/basketball/news-lawsuit-incoming-kd-too-scared-terminate-bron-nba-fans-raise-eyebrows-at-nike-s-lebron-james-loyalty-following-kevin-durant-split",
     "source": "Sportskeeda",
     "sourceHomepage": "https://www.sportskeeda.com",
@@ -21346,48 +21393,6 @@
       "Arch Manning"
     ],
     "clusterId": "6f7ce53bb2183f09"
-  },
-  {
-    "id": "8682523fcde7086d",
-    "title": "Texas is going to the SEC title game. Texas A&M is going into a long, long offseason",
-    "url": "https://www.nytimes.com/athletic/7817984/2026/11/27/texas-texas-am-sec-championship-game-clinched/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-28T04:02:04.000Z",
-    "snippet": "Coming off a Playoff appearance in 2025, Texas A&M completed its worst season since 2008 with another inept offensive performance.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/27220506/GettyImages-2307191412-scaled-e1795835130506.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Texas A&M"
-    ],
-    "clusterId": "8682523fcde7086d"
-  },
-  {
-    "id": "3e4d3966b9a8f5c4",
-    "title": "Sarkisian proud of offensive line ahead of tough challenge against Texas A&M defense",
-    "url": "https://www.kxan.com/sports-general/horns-report/sarkisian-proud-of-offensive-line-ahead-of-tough-challenge-against-texas-am-defense/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-27T13:00:00.000Z",
-    "snippet": "Texas A&M has lost its last five games but has allowed just over 22 points per game in the last three.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2024/11/AP24336163449880.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Texas A&M"
-    ],
-    "clusterId": "3e4d3966b9a8f5c4"
   },
   {
     "id": "1a7ba5a672832e95",
