@@ -912,6 +912,15 @@
     ],
     "summary": "Texas improved to 12-0 with an 88-76 win over Memphis Wednesday night at the Moody Center in Austin. Sean Miller praised the crowd and the Longhorns’ free throw shooting, noting they attempted 44, with Marcus going 4-for-4, Matas 11-for-15 and Punch 7-for-10."
   },
+  "29421fbce52fe802": {
+    "createdAt": "2026-12-22T17:38:31.844Z",
+    "inputHash": "69ec6c279ffe7848",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Indiana is heading into the offseason needing at least one quarterback after Josh Hoover and Grant Wilson went out of eligibility. Analyst Bud Elliott said Monday that Texas quarterback Arch Manning could play for the Hoosiers next season, though Manning is not known to be transferring and is focused on winning the national championship."
+  },
   "2a2090170af6b6d6": {
     "createdAt": "2026-12-19T20:36:37.498Z",
     "inputHash": "9a30608852c7fac0",
@@ -1979,6 +1988,15 @@
       "Yardbarker"
     ],
     "summary": "Texas Longhorns coach Steve Sarkisian said Monday that their December break began with a few days off for players."
+  },
+  "619ad639ab5d7ecb": {
+    "createdAt": "2026-12-22T17:38:31.844Z",
+    "inputHash": "a27ff0cd8a4dbab3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
   },
   "61b5d873e8d34937": {
     "createdAt": "2026-12-18T20:37:10.304Z",
@@ -3721,6 +3739,19 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "cc4cfeb80f463246": {
+    "createdAt": "2026-12-22T17:38:31.844Z",
+    "inputHash": "7100d36e69a4216f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports",
+      "NY Post Sports",
+      "Sporting News",
+      "Bleacher Report",
+      "USA TODAY Sports"
+    ],
+    "summary": "Kevin Durant is disputing Nike's decision to end their nearly 20-year partnership. His lawyer, Alex Spiro, accused Nike Tuesday of wrongfully terminating the contract over Durant's backing of a rival youth basketball circuit. Spiro alleges anti-competitive behavior and points to Nike's declining stock, and Durant said he was shocked and saddened."
   },
   "ccb2a25c0d81568f": {
     "createdAt": "2026-12-20T02:38:01.009Z",

@@ -19778,7 +19778,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        341,
         309,
         278,
         253,
@@ -19797,7 +19796,8 @@
         441,
         418,
         384,
-        366
+        366,
+        341
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19830,7 +19830,8 @@
         "Drew Jones": "Decatur High School",
         "Hunter Ostrom": "Bishop Kelly",
         "Nick Costello": "Westlake High School",
-        "Scott Roden": "Highland Park"
+        "Scott Roden": "Highland Park",
+        "Spencer Soosman": "Westlake High School"
       },
       "indexed": 558
     },
