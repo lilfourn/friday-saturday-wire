@@ -20179,7 +20179,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        354,
         332,
         311,
         270,
@@ -20200,7 +20199,8 @@
         456,
         445,
         417,
-        391
+        391,
+        354
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20220,7 +20220,13 @@
         "Sophie Guo": "First Academy",
         "Ashleigh Park": "Sage Hill",
         "Brigitte Thibault": "Ecole Saint-Gabriel",
-        "Sara Kouskova": "Gymnazium Oty Pavla"
+        "Sara Kouskova": "Gymnazium Oty Pavla",
+        "Agathe Laisne": "CNED",
+        "Hailee Cooper": "Montgomery",
+        "Kaitlyn Papp": "Lake Travis",
+        "Kelly Xac": "Tuloso-Midway",
+        "Macy Fox": "Lake Travis",
+        "Maren Cipolla": "Nichols"
       },
       "indexed": 555
     },

@@ -316,6 +316,18 @@
     ],
     "summary": "Texas softball released its full 2027 schedule, which includes 22 home games at McCombs Field."
   },
+  "0fa8228f81823bfb": {
+    "createdAt": "2026-12-22T12:17:43.651Z",
+    "inputHash": "c2daf8505a4b5ee8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines",
+      "Inside Texas",
+      "Longhorns On SI",
+      "SB Nation"
+    ],
+    "summary": null
+  },
   "10ed659e5d30d47e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "82fafb24cf1e84f2",
@@ -2850,12 +2862,13 @@
     "summary": "Texas has a path to a College Football Playoff championship, but Sandoval argues the Longhorns’ biggest obstacle is their own consistency. The Longhorns open at home against Boise State, with Wake Forest, without its head coach, next in the quarterfinals if they win. Sandoval says Steve Sarkisian’s team must improve offensive-line protection and run-game consistency while keeping its defense at its best."
   },
   "9912e9c7f05fb32e": {
-    "createdAt": "2026-12-22T05:38:32.236Z",
-    "inputHash": "15b6c2b30b2afaae",
+    "createdAt": "2026-12-22T12:17:43.651Z",
+    "inputHash": "a9554f6089e593d8",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Longhorns On SI",
-      "On Texas Football"
+      "On Texas Football",
+      "HEAVY"
     ],
     "summary": null
   },
