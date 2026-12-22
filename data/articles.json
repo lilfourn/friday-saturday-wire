@@ -25,6 +25,21 @@
     "clusterId": "795ce29369a4fd4e"
   },
   {
+    "id": "776366c8ac5e34e6",
+    "title": "“The most beautiful bride” - Yordan Alvarez’s wife Monica showers Julia Grosso with praise following dreamy wedding in Punta Cana",
+    "url": "https://www.sportskeeda.com/baseball/news-the-beautiful-bride-yordan-alvarez-s-wife-monica-showers-julia-grosso-praise-following-dreamy-wedding-punta-cana",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-22T05:46:01.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Julia Grosso"
+    ],
+    "clusterId": "776366c8ac5e34e6"
+  },
+  {
     "id": "94faf6588d372e68",
     "title": "No. 2/2 Men's Basketball defeats Prairie View A&M, 117-55",
     "url": "https://texaslonghorns.com/news/2026/12/21/no-2-2-mens-basketball-defeats-prairie-view-am-117-55",
@@ -21357,24 +21372,6 @@
     ],
     "feedId": "pod-longhorn-republic",
     "clusterId": "3c208412d194ab40"
-  },
-  {
-    "id": "203e03d61e2ed194",
-    "title": "Longhorns-Aggies preview with Olin Buchanan of ⁠TexAgs.com⁠ breaking down Texas A&M’s disastrous season | On Second Thought",
-    "url": "https://traffic.megaphone.fm/SFO5794926020.mp3",
-    "source": "On Second Thought",
-    "sourceHomepage": "https://www.statesman.com/sports/longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "snippet": "As the Texas Longhorns prep for what appears to be a lock bid for the College Football Playoff, TexAgs.com columnist Olin Buchanan stops by On Second Thought…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-second-thought",
-    "entities": [
-      "Texas A&M"
-    ],
-    "clusterId": "203e03d61e2ed194"
   },
   {
     "id": "1a7ba5a672832e95",
