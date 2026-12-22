@@ -2324,13 +2324,13 @@
     "summary": "ESPN analyst Jordan Rodgers says Texas quarterback Arch Manning should return for another college season. Rodgers does not think Manning's College Football Playoff performance will improve or hurt his NFL Draft stock. He does not see Manning going in the first two rounds of the 2027 draft based on his tape, citing inconsistent play and a SEC-leading 12 interceptions this season."
   },
   "6fe798c843860d10": {
-    "createdAt": "2026-12-22T02:19:01.566Z",
-    "inputHash": "931134ccb2897437",
+    "createdAt": "2026-12-22T20:38:32.885Z",
+    "inputHash": "2df343cc7e5e584f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yahoo Sports"
     ],
-    "summary": "Pittsburgh will start Will Howard in Week 16 after Mason Rudolph suffered a hamstring injury. Jacksonville clinched the AFC South with a 16-10 win over Houston, improving to 10-4 and guaranteeing home-field advantage in the wild-card round. Baltimore and Pittsburgh finished their meeting in a 13-13 tie."
+    "summary": "Week 15 ended with the Jacksonville Jaguars clinching the AFC South and guaranteeing wild-card home-field advantage with a 16-10 win over the Houston Texans. The Dallas Cowboys, Tampa Bay Buccaneers and Indianapolis Colts were eliminated from playoff contention. Falcons running back Bijan Robinson was ruled out late with a knee injury, though initial testing was positive."
   },
   "7062d7b56400a52d": {
     "createdAt": "2026-12-21T04:41:02.322Z",
@@ -2377,6 +2377,15 @@
       "SEC Country"
     ],
     "summary": "Texas and Boise State meet in the College Football Playoff on Saturday for the first time. Both beat Texas State during the 2026 regular season, but Texas won 59-7 while Boise State prevailed 46-45. Texas allowed 38 fewer points in its game, and the Longhorns have five victories over opponents in the final CFP Top 25."
+  },
+  "72fd3012d346e897": {
+    "createdAt": "2026-12-22T20:38:32.885Z",
+    "inputHash": "1fcd3c6a06606003",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Booker was named national and SEC player of the week after averaging 29.5 points per game and leading Texas to two ranked wins."
   },
   "7330f4af3610ba19": {
     "createdAt": "2026-12-18T17:47:21.824Z",

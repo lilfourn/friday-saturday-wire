@@ -20204,7 +20204,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        332,
         311,
         270,
         251,
@@ -20225,7 +20224,8 @@
         445,
         417,
         391,
-        354
+        354,
+        332
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20251,7 +20251,8 @@
         "Kaitlyn Papp": "Lake Travis",
         "Kelly Xac": "Tuloso-Midway",
         "Macy Fox": "Lake Travis",
-        "Maren Cipolla": "Nichols"
+        "Maren Cipolla": "Nichols",
+        "Emilee Hoffman": "Vista Del Lago"
       },
       "indexed": 555
     },
