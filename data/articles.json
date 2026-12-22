@@ -1,5 +1,129 @@
 [
   {
+    "id": "113a2afb9ed6befd",
+    "title": "Holiday Treat: No. 2 Texas Basketball Handles Prairie View A&M",
+    "url": "https://on3.com/teams/texas-longhorns/news/holiday-treat-no-2-texas-basketball-handles-prairie-view-am/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T03:01:42.000Z",
+    "snippet": "The No. 2 Texas Longhorns find little resistance in their final non-conference game before the Christmas break.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/17084609/matas.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "2399f4ab6ff45e41"
+  },
+  {
+    "id": "561d69ba305e4152",
+    "title": "4 biggest winners from the Texas Longhorns' destruction of the Prairie View A&M Panthers",
+    "url": "https://hookemheadlines.com/4-biggest-winners-from-texas-longhorns-destruction-of-prairie-view-am-panthers",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "snippet": "The Texas men's basketball team just obliterated Prairie View A&M in Sean Miller and the Longhorns' penultimate non-conference game of the season.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_8192,h_4608,x_0,y_333/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01madsghb68zt17mfkgq.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Sean Miller"
+    ],
+    "clusterId": "561d69ba305e4152"
+  },
+  {
+    "id": "271182164d005d44",
+    "title": "OTF Clubhouse: Texas Advances to Rose Bowl, Wake Forest Awaits | Arch Manning",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/1a39fcd7-bffe-4a47-8b56-6f35b380d67d/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=1a39fcd7-bffe-4a47-8b56-6f35b380d67d&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-22T02:47:36.000Z",
+    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "8e0758bd3581661c"
+  },
+  {
+    "id": "1311c3ad8cf3742f",
+    "title": "Steve Sarkisian PRESS CONFERENCE | Texas Longhorns | College Football Playoff",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/d3951516-7200-44f3-aeef-73af2c6bb69a/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=d3951516-7200-44f3-aeef-73af2c6bb69a&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-22T02:44:21.000Z",
+    "snippet": "Steve Sarkisian PRESS CONFERENCE | Texas Longhorns | College Football Playoff Hosted by Simplecast, an AdsWizz company.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "9912e9c7f05fb32e"
+  },
+  {
+    "id": "df2521d9790c408b",
+    "title": "2026 Texas Longhorns - Boise State Broncos Football Postmortem: Defense/Special Teams",
+    "url": "https://on3.com/teams/texas-longhorns/news/2026-texas-longhorns-boise-state-broncos-football-postmortem-defense-special-teams/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T02:34:05.000Z",
+    "snippet": "In his postgame press conference, Texas defensive coordinator Will Muschamp was displeased with the defense's performance against an outmatched Boise State…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/04082719/bevo.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State",
+      "Will Muschamp"
+    ],
+    "clusterId": "7062d7b56400a52d"
+  },
+  {
+    "id": "b431f6246472d560",
+    "title": "Why Nike is terminating partnership with Kevin Durant despite 'lifetime' deal",
+    "url": "https://www.sportingnews.com/us/nba/houston-rockets/news/nike-terminating-partnership-kevin-durant/a6e5f0ed10cbd732d6f95b3d",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-22T01:45:00.000Z",
+    "snippet": "Nike made the announcement Monday despite Durant having a lifetime deal with the organization.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-10/Kevin%20Durant%20%282%29.jpg?itok=lhN5A3gE"
+    },
+    "topics": [],
+    "feedId": "sporting-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "07688e2e01a84dd9"
+  },
+  {
     "id": "7da9e4af8a160962",
     "title": "Longhorns' Smith Orogbo Plans Portal Move With Three Years Left",
     "url": "https://www.yardbarker.com/college_football/articles/longhorns_smith_orogbo_plans_portal_move_with_three_years_left/s1_17810_44745742",
@@ -169,7 +293,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "8139236d39d89edd"
+    "clusterId": "7a3db1c362a1f720"
   },
   {
     "id": "6a8c0a34031749c8",
@@ -245,6 +369,32 @@
       "Steve Sarkisian"
     ],
     "clusterId": "8a22b4ad5d551420"
+  },
+  {
+    "id": "3cd88f5f22a13150",
+    "title": "Why Texas Longhorns new rushing identity changes entire Rose Bowl equation",
+    "url": "https://sports.yahoo.com/college-football/articles/why-texas-longhorns-rushing-identity-233300853.html",
+    "source": "Lindy's Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T23:33:00.000Z",
+    "snippet": "Arch Manning’s healthy throwing arm grabs the headlines, yet Derek Cooper’s emergence gives the Longhorns the physical dimension they lacked all fall.",
+    "image": {
+      "url": "https://media.zenfs.com/en/lindy_s_sports_articles_490/4b1c2a4a02cb9afc89eb9e78b2396821.jpg",
+      "width": 3840,
+      "height": 2561
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "3cd88f5f22a13150"
   },
   {
     "id": "248932cbd2588d32",
@@ -520,7 +670,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "8139236d39d89edd"
+    "clusterId": "7a3db1c362a1f720"
   },
   {
     "id": "9e9026c2a4a78710",
@@ -561,25 +711,6 @@
       "Kevin Durant"
     ],
     "athletes": [
-      "Kevin Durant"
-    ],
-    "clusterId": "07688e2e01a84dd9"
-  },
-  {
-    "id": "b431f6246472d560",
-    "title": "Why Nike is terminating partnership with Kevin Durant despite 'lifetime' deal",
-    "url": "https://www.sportingnews.com/us/nba/houston-rockets/news/nike-terminating-partnership-kevin-durant/a6e5f0ed10cbd732d6f95b3d",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-21T22:24:00.000Z",
-    "snippet": "Nike made the announcement Monday despite Durant having a lifetime deal with the organization.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-10/Kevin%20Durant%20%282%29.jpg?itok=lhN5A3gE"
-    },
-    "topics": [],
-    "feedId": "sporting-news",
-    "entities": [
       "Kevin Durant"
     ],
     "clusterId": "07688e2e01a84dd9"
@@ -693,6 +824,25 @@
       "Kevin Durant"
     ],
     "clusterId": "07688e2e01a84dd9"
+  },
+  {
+    "id": "7a3db1c362a1f720",
+    "title": "Nike ends partnership with Kevin Durant, who points to investment in youth basketball league as inciting issue",
+    "url": "https://sports.yahoo.com/nba/article/nike-ends-partnership-with-kevin-durant-who-points-to-investment-in-youth-basketball-league-as-inciting-issue-025344602.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T21:53:52.000Z",
+    "snippet": "Durant, who signed with the sports brand in 2007, has reportedly been dropped after investing in a competing youth basketball league.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "7a3db1c362a1f720"
   },
   {
     "id": "f0e4b14c71120a9e",
@@ -21104,6 +21254,74 @@
     "clusterId": "959e828b286c2978"
   },
   {
+    "id": "4f158b2d697cdef5",
+    "title": "College Football Playoff bracket predictions: A bye for Texas, a bye-bye for Indiana",
+    "url": "https://www.nytimes.com/athletic/7802061/2026/11/22/college-football-playoff-bracket-predictions-texas-indiana/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-11-22T08:27:12.000Z",
+    "snippet": "Could we see an Oregon-Miami first round matchup?",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22030413/GettyImages-2306277665-scaled-e1795334680574.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "clusterId": "4f158b2d697cdef5"
+  },
+  {
+    "id": "70ebb63cfea79407",
+    "title": "Texas blows out Arkansas 45-3 for its 5th straight win",
+    "url": "https://www.fox7austin.com/sports/texas-dominates-arkansas-45-3-victory",
+    "source": "FOX 7 Austin",
+    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
+    "kind": "article",
+    "publishedAt": "2026-11-22T00:21:23.000Z",
+    "snippet": "Arch Manning threw for two touchdowns and ran for a score, helping No. 8 Texas beat Arkansas 45-3 on Saturday for the Longhorns' fifth consecutive win.",
+    "image": {
+      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/11/gettyimages-2306264647-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "fox7-longhorns-football",
+    "entities": [
+      "Arkansas",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "70ebb63cfea79407"
+  },
+  {
+    "id": "88f39840843fc4f7",
+    "title": "Arch Manning takes part in Texas senior day. Was Saturday his final home game?",
+    "url": "https://www.nytimes.com/athletic/7801012/2026/11/21/arch-manning-texas-senior-day/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-11-21T21:17:25.000Z",
+    "snippet": "The quarterback hasn't said whether or not Saturday's Arkansas tilt will be his final regular-season home game with the Longhorns.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/21160856/2026-11-21T171457Z_1919840382_MT1USATODAY30413188_RTRMADP_3_NCAA-FOOTBALL-ARKANSAS-AT-TEXAS-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Arch Manning",
+      "Arkansas"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "88f39840843fc4f7"
+  },
+  {
     "id": "1a7ba5a672832e95",
     "title": "3 and Out with Tony Salazar Pieper",
     "url": "https://ice42.securenetsystems.net/media/WLATX/ondemand/3-and-Out-with-Tony-Salazar-Pieper.mp3",
@@ -21144,6 +21362,27 @@
     "clusterId": "0f3a475243d596b4"
   },
   {
+    "id": "1d4e186f9b927606",
+    "title": "2026 Playoffs Week 2: Westlake vs SA Pieper",
+    "url": "https://www.fox7austin.com/video/fmc-ib2d13lstgc5sck5",
+    "source": "FOX 7 Austin",
+    "sourceHomepage": "https://www.fox7austin.com/tag/high-school",
+    "kind": "article",
+    "publishedAt": "2026-11-20T03:57:59.000Z",
+    "snippet": "In week two of high school football playoffs, Westlake took the win against SA Pieper 59-14 on Thursday night!",
+    "image": {
+      "url": "https://static-media.fox.com/fmcv3/prod/fts/5obatlajdklwidpd/ejgbv8658vyt6o39.jpg"
+    },
+    "topics": [
+      "westlake"
+    ],
+    "feedId": "fox7-high-school",
+    "entities": [
+      "Pieper"
+    ],
+    "clusterId": "1d4e186f9b927606"
+  },
+  {
     "id": "f611d4bfd7a137dc",
     "title": "Central Texas high school football playoffs: Area-round matchups",
     "url": "https://www.kxan.com/sports/central-texas-high-school-football-playoffs-area-round-matchups/",
@@ -21163,6 +21402,63 @@
       "Lake Travis"
     ],
     "clusterId": "f611d4bfd7a137dc"
+  },
+  {
+    "id": "3878a64dd6f11bdf",
+    "title": "College Football Playoff odds: Wake Forest, Texas, Utah, Indiana make moves",
+    "url": "https://www.nytimes.com/athletic/7790087/2026/11/18/college-football-playoff-odds-wake-forest-texas-utah-indiana/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-11-18T17:27:19.000Z",
+    "snippet": "There are 11 teams favored to make the College Football Playoff while two Big 12 teams appear to be fighting for the last at-large spot.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/18121100/GettyImages-2305120301-scaled-e1795021893143.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "3878a64dd6f11bdf"
+  },
+  {
+    "id": "3aba8164fceecc7e",
+    "title": "Mandel's Mailbag: Can Dabo Swinney actually fix Clemson? Has Texas earned our trust?",
+    "url": "https://www.nytimes.com/athletic/7790895/2026/11/18/texas-clemson-dabo-swinney-trusted-denial-mandels-mailbag/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-11-18T11:00:39.000Z",
+    "snippet": "Plus, what USC should do with Lincoln Riley, why Iowa's Playoff case falls short and more of your college football questions.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/17202923/GettyImages-2297184648-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "clusterId": "3aba8164fceecc7e"
+  },
+  {
+    "id": "04f4a96b3a589475",
+    "title": "DHS secretary Markwayne Mullin defends flying to LSU-Texas game amid ground stop fallout",
+    "url": "https://www.nytimes.com/athletic/7791088/2026/11/17/lsu-texas-markwayne-mullin-faa-ground-stop/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-11-18T04:21:54.000Z",
+    "snippet": "Mullin said he never would have flown to Saturday's college football game if doing so would have disrupted broader air travel.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/17225447/GettyImages-2305013107-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "clusterId": "04f4a96b3a589475"
   },
   {
     "id": "e05de924bf357ac0",

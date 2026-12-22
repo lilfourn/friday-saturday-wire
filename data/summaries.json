@@ -9,13 +9,20 @@
     "summary": "Tony Kornheiser says Arch Manning has not shown enough to be ready for the NFL yet and could use an extra college year. Manning joined the Texas Longhorns two years ago as one of the top quarterback prospects, with the expectation that his standout play would lead to a top draft pick."
   },
   "024033dd02ed094f": {
-    "createdAt": "2026-12-19T17:37:33.118Z",
-    "inputHash": "8174f661e7fd0b37",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "85cd5fd24d26d151",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "Action Network",
+      "CBS Sports",
+      "Yahoo Sports",
+      "Hook 'Em Headlines",
+      "AZCentral | The Arizona Republic",
+      "The Sporting News",
+      "Sporting News"
     ],
-    "summary": null
+    "summary": "Texas hosts Boise State on Saturday afternoon in the first round of the College Football Playoff. Both teams' coaches have playoff experience, and Texas is trying to avoid a monumental upset."
   },
   "024693edff99b7c0": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -34,6 +41,19 @@
       "KXAN"
     ],
     "summary": "Two Longhorn commits will take the field in UIL state title games in what will be their final high school game."
+  },
+  "0355bdce0aa5040a": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "b7d466880d67f6b1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ESPN",
+      "The Big Lead",
+      "CBS Sports",
+      "Hook 'Em Headlines",
+      "On Texas Football"
+    ],
+    "summary": "Boise State quarterback Maddux Madsen suffered an apparent head injury in the first half of Saturday's College Football Playoff game at Texas. The fifth-year senior entered the medical blue tent and had thrown for 2,847 yards and 21 touchdowns this season."
   },
   "038b1809ba184d3d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -106,18 +126,17 @@
     "summary": null
   },
   "072d46c24d2b318a": {
-    "createdAt": "2026-12-20T01:39:49.505Z",
-    "inputHash": "273cf2447f9f8981",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "d8f5077871fd3df4",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Inside Texas Football",
       "The Daily Texan",
       "Austin Horns Fan",
-      "Burnt Orange Nation",
-      "Sportsnaut"
+      "Yardbarker"
     ],
-    "summary": "No. 5 Texas hosts No. 12 Boise State in its College Football Playoff opener at Darrell K Royal-Texas Memorial Stadium. The Longhorns enter as heavy favorites, with all five secondary starters available and a potential offensive line shuffle."
+    "summary": "Texas enters its College Football Playoff opener against Boise State as a heavy favorite. The Longhorns have all five secondary starters available but could shuffle their offensive line. No. 5 Texas hosts No. 12 Boise State in the first round on Saturday."
   },
   "07598bec3cf43f7c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -208,6 +227,16 @@
     ],
     "summary": null
   },
+  "09c876e621278eef": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "67af95860091e647",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "ProFootball Talk on NBC Sports"
+    ],
+    "summary": "The Kansas City Chiefs added Justin Tucker to their 53-man roster after the Giants tried to sign him. Signing with the Giants would have reunited Tucker with coach John Harbaugh."
+  },
   "0a93e487288a8342": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "34dc63d2a171a116",
@@ -271,6 +300,16 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas and Nebraska met again in the NCAA Tournament three years after the Longhorns swept the Cornhuskers for a second consecutive national championship. Nebraska entered Friday's regional semifinal undefeated, while Texas lost in four sets and finished its season at 17-10. The defeat ended Texas's run at the Sweet 16 and marked its most losses in a season since 2003."
+  },
+  "113a2afb9ed6befd": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "aebfeab12a31aaa0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas stayed perfect Monday with a 117-55 win over Prairie View A&M at the Moody Center in Austin. David Punch led the No. 2 Longhorns with 19 points, and six Texas players scored in double digits. Texas will face East Texas A&M in its final non-conference game on Tuesday, December 29th, at the Moody Center."
   },
   "12a23223d66d5308": {
     "createdAt": "2026-12-20T05:12:24.031Z",
@@ -598,6 +637,21 @@
     ],
     "summary": "The Chaps beat Dripping Springs 41-22 to win the Region IV Championship. They led only 21-14 at halftime."
   },
+  "222060703ab7abeb": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "7bd12cacd5e3ddc3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI",
+      "Yardbarker",
+      "Inside Texas Football",
+      "On Texas Football",
+      "ClutchPoints",
+      "Inside Texas",
+      "Saturday Down South"
+    ],
+    "summary": "Texas beat Boise State 44-18 in the first round of the 2026 College Football Playoff to return to the Rose Bowl. Steve Sarkisian discussed the Longhorns' resurgent rushing attack, Arch Manning's toughness and what returning to Pasadena meant to him."
+  },
   "229190011fac5b9a": {
     "createdAt": "2026-12-19T14:37:05.881Z",
     "inputHash": "f44b16e3c1b738c0",
@@ -820,6 +874,21 @@
     ],
     "summary": "Kevin Durant asked Rockets coach Ime Udoka for more shot attempts and a rotation that he likes. Houston is 21-8 with the NBA's number one offense, and fans surveyed were divided over whether Durant needs more attempts."
   },
+  "2cdf45aa721c506c": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "3d35da411263d936",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI",
+      "The Daily Texan",
+      "KXAN",
+      "Yardbarker",
+      "ClutchPoints",
+      "Inside Texas",
+      "Bleacher Report"
+    ],
+    "summary": "No. 5 Texas defeated No. 12 Boise State 44-18 Saturday in the College Football Playoff first round and advanced to the Rose Bowl. Arch Manning threw three touchdown passes to Ryan Wingo, powering the Longhorns past the Broncos."
+  },
   "2d65c4d4c1f4c54b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "453fa61bae7dbd06",
@@ -904,6 +973,16 @@
     ],
     "summary": "Florida and Vanderbilt now top the updated Polymarket odds for the 2026-27 SEC basketball championship after Week 7. Texas, LSU and Alabama are also in the running, while South Carolina, Mississippi State and Georgia are listed at 1% each."
   },
+  "3146d3f2188de0d9": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "12c912f9066c66a2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports",
+      "Bleacher Report"
+    ],
+    "summary": "Scottie Scheffler has been named PGA Tour Player of the Year, also known as the Jack Nicklaus Award, for a fifth consecutive season. His five straight honors tie Tiger Woods for the longest streak in the award's history."
+  },
   "31947649c2faef44": {
     "createdAt": "2026-12-21T18:15:22.243Z",
     "inputHash": "b1069348b4192e28",
@@ -985,6 +1064,17 @@
     ],
     "summary": "Texas hosts Boise State on Saturday in a first-round College Football Playoff game. The Longhorns are seeking their second trip to the CFP quarterfinals in three years."
   },
+  "34f996e0bddc1261": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "9e7a36517886ff58",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "Longhorns On SI",
+      "SB Nation"
+    ],
+    "summary": null
+  },
   "350b4118a6ec0c9d": {
     "createdAt": "2026-12-20T03:14:51.711Z",
     "inputHash": "d9560a02877cfaaf",
@@ -993,6 +1083,17 @@
       "FOX 7 Austin"
     ],
     "summary": "Texas beat Boise State 44-18 on Saturday in the opening round of the 2026 College Football Playoff. The Longhorns moved one step closer to a national championship with the win."
+  },
+  "3575020e3010c82e": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "74be9287f612a259",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "TexasLonghorns.com",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas senior offensive lineman Trevor Goosby won the 2026 Capital One Orange Bowl-FWAA Courage Award. The fourth-year left tackle overcame open-heart surgery as a teenager and multiple other injuries, and became the first Texas player to win the award."
   },
   "36e053e5f4338a94": {
     "createdAt": "2026-12-20T17:15:25.458Z",
@@ -1029,6 +1130,16 @@
       "Saturday Down South"
     ],
     "summary": "Texas took a 7-0 lead over Boise State late in the first quarter of its first-round College Football Playoff game. Arch Manning threw a 22-yard touchdown pass to Ryan Wingo with 39 seconds left, capping an 8-play, 83-yard drive and marking his first playoff touchdown pass."
+  },
+  "38f44d3f05ab19c3": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "1ff0276bc35ba74c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Athlon Sports",
+      "FanSided"
+    ],
+    "summary": "Arch Manning asked Texas fans to follow the Longhorns to the Rose Bowl after Texas advanced to the College Football Playoff quarterfinals. No. 5 Texas beat No. 12 Boise State 44-18, with Manning throwing for 248 yards and three touchdowns. Texas will face No. 4 Wake Forest on New Year’s Day."
   },
   "399ab8a182a720f7": {
     "createdAt": "2026-12-18T20:12:35.285Z",
@@ -1094,13 +1205,14 @@
     "summary": "Texas safety Zelus Hicks will enter the NCAA transfer portal when it opens in January, with three seasons of eligibility remaining. Hicks appeared in just six snaps during his two seasons at Texas, all in the win over Sam Houston. He is the fourth current Longhorn intending to enter the portal, joining dismissed linebacker Ty’Anthony Smith."
   },
   "4043c328ecb16e00": {
-    "createdAt": "2026-12-20T23:13:13.447Z",
-    "inputHash": "4260fea12164a569",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "fafe2ef98e4b813f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Sporting News"
+      "Sporting News",
+      "USA TODAY Sports"
     ],
-    "summary": null
+    "summary": "The Texans lost to the Jacksonville Jaguars on Sunday as their difficult season continued. C.J. Stroud was embarrassed after the defeat. Quinn Ewers will start Week 15 for Jacksonville after Trevor Lawrence was ruled out with a concussion."
   },
   "4054131735046f58": {
     "createdAt": "2026-12-19T23:10:15.460Z",
@@ -1148,6 +1260,18 @@
       "Longhorns On SI"
     ],
     "summary": "Texas jumped to No. 2 in the AP poll after an overtime win over Miami. The Longhorns remain undefeated in their second season under Sean Miller."
+  },
+  "46231507538fce1a": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "b56d6644ef91c8d5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "SB Nation",
+      "Inside Texas",
+      "The Athletic"
+    ],
+    "summary": "Texas hosts Boise State in the opening round of the College Football Playoff. The game is set for 2:30 p.m. Central on TNT, with streaming on HBO Max. The Broncos earned the Group of Six spot by beating San Diego State to win the new-look Pac-12."
   },
   "4631d7b2d39d32cb": {
     "createdAt": "2026-12-21T00:36:07.933Z",
@@ -1205,6 +1329,21 @@
     ],
     "summary": "Boise State plays Texas on Saturday in Austin in its second College Football Playoff appearance. Blalock argues the 12-team bracket is the right size because both Boise State and Texas went 10-2 before conference championships and would have been left out of a four-team field. The author also says the 24-team format starting next season would dilute the value of regular-season games."
   },
+  "48902dd24935385e": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "4a4343648002091d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "Inside Texas Football",
+      "Longhorns On SI",
+      "ESPN",
+      "On Texas Football",
+      "HEAVY",
+      "Saturday Down South"
+    ],
+    "summary": "No. 5 Texas beat No. 12 Boise State 44-18 on Saturday in the opening round of the 2026 College Football Playoff. Receiver Ryan Wingo scored three touchdowns and said Texas still has a long way to go. Texas will play ACC champion Wake Forest in the 2027 Rose Bowl in Pasadena, California."
+  },
   "48f07b45c5ce48bc": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "b7a44c7fe3113353",
@@ -1243,14 +1382,14 @@
     "summary": null
   },
   "4a5fa241c30926cd": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "624e37e9d9ddd234",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "240f0810e1fc376f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "TexasLonghorns.com",
       "Hook 'Em Headlines"
     ],
-    "summary": "No. 3 Texas women's basketball beat Little Rock 99-49, earning its 13th win of the season. Preston scored a career high, and Preston and Booker combined for 50 points."
+    "summary": "Texas women's basketball hosts Little Rock Wednesday at the Moody Center as the Longhorns return to action."
   },
   "4b658a2ba9246598": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1314,6 +1453,17 @@
       "Inside Texas"
     ],
     "summary": "Texas linebacker Rasheem Biles is among the finalists for the inaugural CFP Community Champion Award. The honor recognizes volunteer work supporting the education and development of K-12 students. Biles launched the Dr3am Foundation in September 2025 to support youth with mental and behavioral health challenges in Columbus and beyond, and he funded a $20,000 grant cycle for greater Austin families."
+  },
+  "501ed0b42520a8ea": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "bc5ffc51e29450e2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints",
+      "Saturday Down South",
+      "Yardbarker"
+    ],
+    "summary": "Texas quarterback Arch Manning could shape the Longhorns’ College Football Playoff chances, with Desmond Howard saying he can quiet his doubters. Howard believes a dominant playoff run can improve Manning’s perception. Texas enters the playoff as the No. 5 seed."
   },
   "5055664256b86edf": {
     "createdAt": "2026-12-18T19:09:50.107Z",
@@ -1396,6 +1546,19 @@
       "Inside Texas"
     ],
     "summary": "Illinois takes No. 1 overall in the latest 2027 bracketology after Houston's first loss, with Houston, Texas and Vanderbilt also on the projected top line. The tournament field will grow from 68 to 76 teams this season, while the Pac-12's return raises automatic bids from 31 to 32."
+  },
+  "55ade922d50ee8ce": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "41d2bbd806383068",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports",
+      "ProFootball Talk on NBC Sports",
+      "Yahoo Sports",
+      "SB Nation",
+      "Bleacher Report"
+    ],
+    "summary": "Jacksonville Jaguars quarterback Trevor Lawrence will miss the game against Houston because he has not cleared concussion protocol after playing Monday night. He suffered the concussion in last week's win over the Pittsburgh Steelers. Quinn Ewers will start as the Jaguars look to clinch the AFC South."
   },
   "55d8330cfe7a97d4": {
     "createdAt": "2026-12-20T06:41:02.251Z",
@@ -1710,18 +1873,14 @@
     "summary": "Texas football players Rasheem Biles, Jelani McDonald and Colin Simmons were named to Walter Camp's First-Team All-America on Friday evening. Biles and McDonald are seniors, while Simmons is a junior, and the Walter Camp Foundation announced the honors."
   },
   "6371f29ecbd54680": {
-    "createdAt": "2026-12-19T08:13:23.639Z",
-    "inputHash": "c0960d272921f712",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "3997439a7f67df03",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Austin",
-      "Inside Texas Football",
-      "Inside Texas",
-      "Orangebloods",
-      "Longhorns On SI",
-      "The Longhorn Republic"
+      "The Stampede"
     ],
-    "summary": "Geoff Collins joined Mack Brown and Bob Ballou to preview the first-round playoff game between No. 5 Texas and No. 12 Boise State in Austin on Saturday. Collins also broke down the rest of the College Football Playoff field and discussed his experience working for Brown. Boise State is nearly a three-touchdown underdog."
+    "summary": null
   },
   "640eaccb277451a6": {
     "createdAt": "2026-12-21T19:10:54.778Z",
@@ -1841,6 +2000,20 @@
       "Saturday Down South"
     ],
     "summary": "Texas beat Boise State 44-18 in the College Football Playoff to reach the Rose Bowl against Wake Forest. Steve Sarkisian and Will Muschamp said the ACC champions will be a challenge, with Wake Forest averaging a country-high 42.6 points and quarterback Gio Lopez third in Heisman Trophy voting after throwing 25 touchdown passes and two interceptions in 13 games. Texas and Wake Forest play New Year’s Day at 8:00 p.m. ET on ESPN."
+  },
+  "6a8c0a34031749c8": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "ba6419669a60d99c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "KVUE",
+      "USA TODAY Sports",
+      "NY Post Sports",
+      "Sporting News",
+      "Yahoo Sports",
+      "NBC Sports Philadelphia"
+    ],
+    "summary": "Nike terminated its relationship with Houston Rockets star Kevin Durant on Monday after nearly 20 years together. Durant signed with the brand in 2007 and secured a lifetime contract in 2023. He was reportedly dropped after investing in a competing youth basketball league and said he was shocked and saddened by the move."
   },
   "6b0e14fab669b1bd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2071,15 +2244,32 @@
     ],
     "summary": "NFL Network draft analyst Daniel Jeremiah suggested Notre Dame as a potential landing spot for Arch Manning if the quarterback waits another year to declare for the NFL draft."
   },
+  "7bbb7ca8bf661186": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "c841e08be36b2a43",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods",
+      "Longhorns On SI",
+      "Inside Texas",
+      "Burnt Orange Nation",
+      "Inside Texas Football",
+      "On Texas Football"
+    ],
+    "summary": null
+  },
   "7cbf0eb282dc0431": {
-    "createdAt": "2026-12-21T20:14:41.868Z",
-    "inputHash": "9de348fd069640c9",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "0f94385236fe4ab8",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
-      "On3"
+      "On3",
+      "USA TODAY Sports",
+      "Hook 'Em Headlines",
+      "HEAVY"
     ],
-    "summary": "Texas coach Steve Sarkisian pushed back on speculation about Arch Manning’s future before the Longhorns’ CFP quarterfinal against Wake Forest. He said Manning’s future should not overshadow the team’s national championship run. Manning has not said whether he will return, enter the NFL Draft or join the transfer portal before the Jan. 1 Rose Bowl game."
+    "summary": "Texas coach Steve Sarkisian was frustrated by speculation over quarterback Arch Manning’s future, saying the talk distracts from the Longhorns’ championship run. Manning’s plans remain unknown as Texas prepares for its College Football Playoff quarterfinal against Wake Forest in the Rose Bowl on Jan. 1."
   },
   "7d42dad0b96c82ee": {
     "createdAt": "2026-12-20T23:13:13.447Z",
@@ -2098,6 +2288,17 @@
       "Yardbarker"
     ],
     "summary": "Texas edge rusher Smith Orogbo plans to enter the NCAA transfer portal, ending his two-season run in Austin. He has three years left."
+  },
+  "7e2faf5ff2b51cf6": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "6fe14733215ecf72",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Austin",
+      "The Stampede",
+      "Longhorns On SI"
+    ],
+    "summary": "Mack Brown, Vince Young and Bob Ballou discussed Texas' win over Boise State in the first round of the College Football Playoff on \"THE STAMPEDE: A Podcast on the Texas Longhorns.\" Texas advanced to the Rose Bowl. Will Muschamp was not pleased with the Longhorns' defense after the win."
   },
   "7e4061697a010f6d": {
     "createdAt": "2026-12-18T18:17:35.678Z",
@@ -2188,6 +2389,16 @@
     ],
     "summary": null
   },
+  "8277b02b34dd56db": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "862aa73ae4f1dbe8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods",
+      "TexasLonghorns.com"
+    ],
+    "summary": "Texas hosts Prairie View A&M at the Moody Center on Monday, December 21, 2026. The game starts at 7 p.m. CT and airs on SEC Network+."
+  },
   "837258e5e7b4118d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "1d9c56e715a7d8e4",
@@ -2214,6 +2425,43 @@
       "CBS Sports"
     ],
     "summary": null
+  },
+  "867cbba2b8dcfa6f": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "cff499e67558bc60",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "KXAN",
+      "On3",
+      "Longhorns On SI",
+      "Orangebloods",
+      "Burnt Orange Nation",
+      "SB Nation",
+      "Longhorns Wire",
+      "Sporting News"
+    ],
+    "summary": "Texas beat Boise State 44-18 in the College Football Playoff first round, advancing to the quarterfinals. The Longhorns led 24-0 at halftime, with Ryan Wingo scoring his third touchdown. Texas will face Wake Forest in the Rose Bowl on January 1."
+  },
+  "86984e98e2933e1b": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "30ab146cfe44543a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas right-hander Brett Crossland will undergo Tommy John surgery after a UCL injury Tuesday, leaving the Longhorns without the sophomore from Arizona for the 2027 season."
+  },
+  "87966fcfeacd1347": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "8726c72c67f0e09e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods",
+      "Burnt Orange Nation"
+    ],
+    "summary": "No. 5 Texas opens as a 3.5-point favorite over No. 4 Wake Forest after beating Boise State on Saturday."
   },
   "87bd11a8ffa870c1": {
     "createdAt": "2026-12-20T04:16:14.669Z",
@@ -2411,6 +2659,16 @@
     ],
     "summary": "No. 5 Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday, December 19, 2026. The game kicks off at 3:30 p.m. ET at Darrell K Royal-Texas Memorial Stadium, and the winner will face No. 4 Wake Forest in the Rose Bowl on New Year’s Day. Texas enters at 10-3, and the teams will meet for the first time."
   },
+  "95cc83dae5106072": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "2ee3338b52e3439e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI",
+      "SEC Country"
+    ],
+    "summary": "Texas faces Boise State Saturday, with its defensive front needing a strong performance against the Broncos' offense. Edge rusher Colin Simmons has one of his biggest challenges of the season, while quarterback Arch Manning will draw considerable attention."
+  },
   "964b3bc01d352039": {
     "createdAt": "2026-12-19T19:58:53.619Z",
     "inputHash": "cdde05aec23bb140",
@@ -2501,6 +2759,20 @@
     ],
     "summary": null
   },
+  "9be832c2df17b888": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "085c68961a4335b7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "KVUE",
+      "Inside Texas",
+      "On3",
+      "Saturday Down South",
+      "CBS Sports",
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas will face No. 4 Wake Forest in a College Football Playoff quarterfinal at the Rose Bowl. The No. 5 Longhorns return to the site of their last national title, won two decades ago. Interim coach Justin Kramer will lead Wake Forest after Jake Dickert left for Michigan."
+  },
   "9c90e166d2b29a34": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "6525e0cac205c2eb",
@@ -2527,6 +2799,16 @@
       "SB Nation"
     ],
     "summary": "Kansas City signed Justin Tucker off the practice squad, putting Tucker and Harrison Butker on the 53-man roster. Tucker has handled kicking duties for the last two games. Special teams coordinator Dave Toub said the Chiefs cannot use both kickers on game day and plan to return to Butker if Tucker fails, with four regular-season games left."
+  },
+  "9d4b3161c2b66892": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "3c374d57fc7cfdef",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports",
+      "Sporting News"
+    ],
+    "summary": "Texas starting quarterback Arch Manning's future remains uncertain, and the NFL is not his only option. His camp held preliminary conversations earlier this season with other programs about a potential transfer for 2027 ahead of the Longhorns' first-round game against Boise State."
   },
   "9d9345cd4db4b1bc": {
     "createdAt": "2026-12-19T19:36:38.730Z",
@@ -2622,6 +2904,22 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas kicker Gianni Spetic made three field goals against Boise State, including attempts from 53 and 51 yards, as the Longhorns reached the playoff quarterfinals. He is 25-of-26 this season (96.2 percent), with 17 consecutive makes and five field goals of 50-plus yards. His accuracy could break Jeff Ward's school record of 93.8 percent if he maintains it through the end of the season."
+  },
+  "a1f701a3920d41eb": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "bba99c8fe1b19258",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "Our Austin",
+      "Longhorns Wire",
+      "Texas Longhorns On SI videos",
+      "Longhorns On SI",
+      "Orangebloods",
+      "Inside Texas",
+      "On3"
+    ],
+    "summary": "Texas sophomore edge Smith Orogbo plans to enter the NCAA transfer portal when it opens January 4, making him the fifth Longhorn to announce plans to leave. He has three seasons of eligibility remaining and recorded 1.5 sacks and a forced fumble in two seasons at Texas."
   },
   "a25980bf03cad59b": {
     "createdAt": "2026-12-21T16:14:45.293Z",
@@ -2754,6 +3052,17 @@
     ],
     "summary": "Texas beat Boise State 44-18 in the first round of the College Football Playoff and advanced to the Rose Bowl. The No. 5 seeded Longhorns improved to 11-3, and Arch Manning threw three touchdown passes to Ryan Wingo. Texas will face No. 4 Wake Forest in Pasadena on January 1."
   },
+  "ac68d5771aeb7b4f": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "e3b5af39e745a316",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "Orangebloods",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Will Muschamp gave heady praise to Texas LBs Rasheem Biles and Justin Cryer and DB Graceson Littleton."
+  },
   "accf8cf9266247da": {
     "createdAt": "2026-12-18T18:17:35.678Z",
     "inputHash": "5ae86880d7ba791d",
@@ -2865,11 +3174,12 @@
     "summary": "Miami moved to No. 5 in the reseeded College Football Playoff bracket, bumping Texas out of that spot entering the quarterfinals. Georgia holds the No. 1 seed, while four teams with first-round byes look to reverse a 1-7 quarterfinal record."
   },
   "bc3ab08a7e70b1ba": {
-    "createdAt": "2026-12-20T05:12:24.031Z",
-    "inputHash": "a5c33fc3b44a4062",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "4c8c2c0b99858c01",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation"
+      "Burnt Orange Nation",
+      "Horns247 Podcast"
     ],
     "summary": null
   },
@@ -2881,6 +3191,18 @@
       "Golf.com"
     ],
     "summary": "Scottie Scheffler tied Tiger Woods' record for consecutive PGA Tour Player of the Year awards with his fifth straight honor. He won three tournaments in 2026, including the Tour Championship, but did not win a major."
+  },
+  "bdae372e9d527329": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "97df574ffbdc62b8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "The Morning Kick-Off",
+      "Hook 'Em Headlines",
+      "SEC Country"
+    ],
+    "summary": "Most Inside Texas staff members are picking Texas for a comfortable win over Boise State in the first round of the College Football Playoff. Only one is picking a victory by fewer than two touchdowns."
   },
   "be39d10cc1f0d43f": {
     "createdAt": "2026-12-20T08:37:26.963Z",
@@ -3007,6 +3329,17 @@
       "Bleacher Report"
     ],
     "summary": "Yaxel Lendeborg said in a new video that he disliked the Golden State Warriors when Kevin Durant left the Oklahoma City Thunder to join them ahead of the 2016-17 season."
+  },
+  "c6d8466cddc2d027": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "4d0950eee54e2969",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report",
+      "ClutchPoints",
+      "USA TODAY Sports"
+    ],
+    "summary": "Texas beat Boise State 44-18 in its College Football Playoff opener. Arch Manning said he did not feel hampered by any injury during the first-round win. The debate over Manning's NFL draft stock remained unsettled after an inconsistent regular season."
   },
   "c74031ab64f0d69e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3158,13 +3491,14 @@
     "summary": null
   },
   "d3ccfd88958dd50f": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "212980ea411c0f62",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "10d27929f0495f9c",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "TexasLonghorns.com"
+      "TexasLonghorns.com",
+      "Hook 'Em Headlines"
     ],
-    "summary": "Texas beat Memphis 88-76 on Wednesday night in men's basketball. Vokietaitis recorded his seventh double-double of the season, with 27 points and 13 rebounds."
+    "summary": "Texas beat Memphis 88-76 at the Moody Center on Wednesday night. Vokietaitis recorded his seventh double-double of the season with 27 points and 13 rebounds."
   },
   "d41616cb8b688107": {
     "createdAt": "2026-12-21T22:38:27.706Z",
@@ -3478,16 +3812,15 @@
     "summary": null
   },
   "e499e61a92df2c07": {
-    "createdAt": "2026-12-19T00:25:42.556Z",
-    "inputHash": "2014cf3ecb3ee145",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "8f7cb0f0017b394c",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Burnt Orange Nation",
-      "On Texas Football",
-      "Longhorns On SI"
+      "On Texas Football"
     ],
-    "summary": null
+    "summary": "Steve Sarkisian still believes he can better use Texas wide receiver Cam Coleman's skills after 13 games, despite Coleman not living up to his billing as the top player in the transfer portal."
   },
   "e4de7e41fb83f2db": {
     "createdAt": "2026-12-19T00:25:42.556Z",
@@ -3516,6 +3849,19 @@
       "Bleacher Report"
     ],
     "summary": "Michigan is reportedly hiring Wake Forest's defensive coordinator ahead of the Demon Deacons' CFP game against Texas. Jake Dickert is reuniting with both of his coordinators from Wake Forest."
+  },
+  "e67eb266783ec964": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "212588b39ca1d319",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI",
+      "Inside Texas Football",
+      "Yardbarker",
+      "The Longhorn Republic",
+      "College Football News"
+    ],
+    "summary": "Texas and Boise State are approaching finances, recruiting and talent retention differently as they prepare for a College Football Playoff game. Boise State visits Texas on Saturday at 3:30 p.m. ET in the first round. The Broncos are 11-2, while the Longhorns are 10-3."
   },
   "e6836b6f55578aa8": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3596,8 +3942,8 @@
     "summary": null
   },
   "ea5f1912ebff8119": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "cab733355d5472db",
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "3ca9b35604c048fd",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "TexasLonghorns.com",
@@ -3605,10 +3951,20 @@
       "Orangebloods",
       "Burnt Orange Nation",
       "On Texas Football",
-      "KXAN",
+      "KXAN"
+    ],
+    "summary": "The Southeastern Conference released Texas' 2027 conference schedule Wednesday, completing the Longhorns' full slate. The schedule includes home games against Michigan, Georgia and Texas A&M."
+  },
+  "eaba479695389695": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "b6fa00f006ef3e04",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "Inside Texas Football",
       "Longhorns On SI"
     ],
-    "summary": "Texas completed its 2027 football schedule when the SEC revealed the conference slate on Wednesday. The slate includes home games against Michigan, Georgia and Texas A&M."
+    "summary": "No. 5 Texas will host No. 12 Boise State on Saturday at DKR in the opening round of the College Football Playoff. Boise State has a plan to set a trap for Texas, and the Longhorns need a way to avoid it."
   },
   "ed4017f2f40a174b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3618,6 +3974,16 @@
       "KXAN"
     ],
     "summary": "Westlake ended its season in the state semifinals after C.E. King rallied from 27-14 behind at halftime. The Chaparrals were held scoreless in the second half for the first time this season."
+  },
+  "ee4193d2326a074b": {
+    "createdAt": "2026-12-22T03:08:48.776Z",
+    "inputHash": "0e470a077def0b0e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods",
+      "Longhorns On SI"
+    ],
+    "summary": "Texas is close to agreeing to a home-and-home series with Illinois as it builds its non-conference schedule for next season."
   },
   "ee7a7e95bc048ce7": {
     "createdAt": "2026-12-18T17:47:21.824Z",

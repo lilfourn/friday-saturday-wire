@@ -20147,7 +20147,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        400,
         365,
         345,
         319,
@@ -20173,7 +20172,8 @@
         496,
         471,
         449,
-        422
+        422,
+        400
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -20324,7 +20324,21 @@
         "Sophia Calabrese": "Shaker Heights",
         "Sophia Schalk": "Westlake",
         "Susanna Cassidy": "Benenden School",
-        "Susanna Temming": "Luzac College Hilversum"
+        "Susanna Temming": "Luzac College Hilversum",
+        "Aspa Christodoulidis": "Lycée Francais de Varsovie",
+        "Ava Craycroft": "Highland Park",
+        "Caitlin Esse": "New Canaan",
+        "Fernanda Ceballos Lara": "Instituto Tepeyac",
+        "Francesca Raggi": "Winter Park",
+        "Kaitlin Porter": "Hilton Head Preparatory School",
+        "Katelyn Bouthillette": "The Woodlands",
+        "Katie Casey": "Rowlett",
+        "Lisa Gutfleisch": "Heidelberg College",
+        "Mari Daly": "Tabor Academy",
+        "Marissa Murray": "Claremont Secondary School / Canadian Sport School",
+        "Marlowe Eldridge": "James Madison Memorial",
+        "Michaela Fearey": "",
+        "Milica Mitrovic": "Deerfield Academy"
       },
       "indexed": 564
     },
