@@ -1198,15 +1198,16 @@
     "summary": null
   },
   "34f996e0bddc1261": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "9e7a36517886ff58",
+    "createdAt": "2026-12-22T18:16:02.893Z",
+    "inputHash": "8ab4cc636f8b7948",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Longhorns On SI",
-      "SB Nation"
+      "SB Nation",
+      "On Texas Football"
     ],
-    "summary": null
+    "summary": "Steve Sarkisian said No. 5-seed Texas is making a shorter, football-focused trip to Southern California for its Rose Bowl game against No. 4-seed Wake Forest. The Longhorns practice Monday through Wednesday, take Christmas off, and will start game week Dec. 26, with the game on the 1st. Sarkisian said the setting will still feel like the Rose Bowl."
   },
   "350b4118a6ec0c9d": {
     "createdAt": "2026-12-20T03:14:51.711Z",
@@ -2264,6 +2265,16 @@
       "Talk 1370"
     ],
     "summary": "Texas finalized its 2027 football schedule Wednesday, with seven games at Darrell K Royal-Texas Memorial Stadium, the Oklahoma matchup in Dallas, four road games and two byes. The Longhorns open Aug. 28 against New Mexico State and host Michigan in Austin Sept. 4. They close the regular season Friday, Nov. 26, against Texas A&M in the Lone Star Showdown."
+  },
+  "6b6dd506cf82b454": {
+    "createdAt": "2026-12-22T18:16:02.893Z",
+    "inputHash": "e4b836595a3b99ca",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker",
+      "On Texas Football"
+    ],
+    "summary": "The Rose Bowl between the Texas Longhorns and Wake Forest Demon Deacons could be the final game of Arch Manning’s college football career."
   },
   "6cb04dbf1fdcfeed": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3593,6 +3604,16 @@
     ],
     "summary": "The SEC has released the Texas Longhorns' 2027 football schedule, as the team still has the College Football Playoff ahead of it."
   },
+  "c1e23c4f3899bc96": {
+    "createdAt": "2026-12-22T18:16:02.893Z",
+    "inputHash": "804444ff2c3a06b4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports",
+      "Yahoo Sports"
+    ],
+    "summary": "LeBron James is reportedly preparing to step away from the Futures Basketball League after Kevin Durant's fallout with Nike. Paolo Banchero is also expected to end his involvement with the league, which competes with Nike's Elite Youth Basketball League. Nike ended its partnership with Durant on Monday, three years into a lifetime contract signed in 2023."
+  },
   "c251a8e0e7e28f8c": {
     "createdAt": "2026-12-20T17:15:25.458Z",
     "inputHash": "3b715cacd9133936",
@@ -3646,6 +3667,15 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "c5239deed2cf58f9": {
+    "createdAt": "2026-12-22T18:16:02.893Z",
+    "inputHash": "948558c07042d5fb",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Gridiron Heroics"
+    ],
+    "summary": "Arch Manning says he has thoroughly enjoyed his time at Texas, praising the city, education, passionate fans, balance across sports, teammates, coaches and academic advisers. The 11-3 Longhorns face 12-1 Wake Forest in the College Football Playoff quarterfinal at the Rose Bowl on Jan. 1. A win keeps their title run alive, while Manning can return to Austin for 2027, enter the transfer portal or head to the NFL Draft."
   },
   "c52cdfe253b5d472": {
     "createdAt": "2026-12-18T17:47:21.824Z",

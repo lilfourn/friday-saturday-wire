@@ -1,5 +1,76 @@
 [
   {
+    "id": "c5239deed2cf58f9",
+    "title": "Texas QB Arch Manning Reveals What Makes His Time in Austin So Special",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-reveals-175426075.html",
+    "source": "Gridiron Heroics",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T17:54:26.000Z",
+    "snippet": "The 11-3 Texas Longhorns will face the Wake Forest Demon Deacons in the College Football Playoff quarterfinal at the Rose Bowl on Jan. 1.",
+    "image": {
+      "url": "https://media.zenfs.com/en/gridiron_heroics_307/0ca62b15bd9b5ad5ed2a56432d2579c9.jpg",
+      "width": 2560,
+      "height": 1711
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "c5239deed2cf58f9"
+  },
+  {
+    "id": "8139236d39d89edd",
+    "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
+    "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T17:45:41.000Z",
+    "snippet": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/21/edd98602-065b-45f6-ad21-cdc115a047e3/durant-getty.png"
+    },
+    "topics": [],
+    "feedId": "cbssports-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "7a3db1c362a1f720"
+  },
+  {
+    "id": "6ca8296fe2a21697",
+    "title": "CFP PRACTICE REACTIONS! | Steve Sarkisian | Arch Manning | Texas Football | Practice",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/f164ebde-3956-448c-940d-8d4d731d130b/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=f164ebde-3956-448c-940d-8d4d731d130b&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-22T17:26:48.000Z",
+    "snippet": "OTF is LIVE reacting to Tuesday's CFP practice media window, the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "128f8192b494c253"
+  },
+  {
     "id": "cc4cfeb80f463246",
     "title": "Kevin Durant’s lawyer accuses Nike of wrongfully terminating lifetime contract",
     "url": "https://sports.yahoo.com/nba/breaking-news/article/kevin-durants-lawyer-accuses-nike-of-wrongfully-terminating-lifetime-contract-173447249.html",
@@ -20,7 +91,7 @@
   },
   {
     "id": "619ad639ab5d7ecb",
-    "title": "Ryan Wingo not present, Hollywood Smothers warms up at Tuesday's Texas practice",
+    "title": "Ryan Wingo not present, Hollywood Smothers warms up at Tuesday's Texas practice | Observations",
     "url": "https://on3.com/teams/texas-longhorns/news/wide-receiver-ryan-wingo-not-present-tuesday-texas-rose-bowl-practice/",
     "source": "Inside Texas",
     "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
@@ -46,6 +117,28 @@
     "clusterId": "619ad639ab5d7ecb"
   },
   {
+    "id": "c1e23c4f3899bc96",
+    "title": "LeBron James to back away from youth basketball league after Kevin Durant Nike drama, per report",
+    "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T17:01:40.000Z",
+    "snippet": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/22/0d83da6f-75e0-4648-959d-70b6cd4272b9/lebron-getty.png"
+    },
+    "topics": [],
+    "feedId": "cbssports-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "7a3db1c362a1f720"
+  },
+  {
     "id": "653a9a83b3b0f69d",
     "title": "How much money Scottie Scheffler made per tournament and for every shot on the PGA Tour in 2026",
     "url": "https://sports.yahoo.com/golf/articles/much-money-scottie-scheffler-made-170000380.html",
@@ -66,6 +159,28 @@
       "Scottie Scheffler"
     ],
     "clusterId": "653a9a83b3b0f69d"
+  },
+  {
+    "id": "fbb0266ee8c450e6",
+    "title": "Bucky & BK - 12/22/26 - Hour 2 - Steve Sarkisian Checks His Ego, Are the Chiefs in Trouble, Nike Cuts Ties with Kevin Durant",
+    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/3815567a-23c7-41a7-a686-abfd4ca17980/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=3815567a-23c7-41a7-a686-abfd4ca17980&feed=geZ_6X0f",
+    "source": "Bucky & BK",
+    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
+    "kind": "podcast",
+    "publishedAt": "2026-12-22T16:59:49.000Z",
+    "snippet": "The guys open up Hour #2 with some more Texas Football conversation.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-bucky-and-bk",
+    "entities": [
+      "Steve Sarkisian",
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "fbb0266ee8c450e6"
   },
   {
     "id": "29421fbce52fe802",
@@ -174,6 +289,29 @@
       "Kevin Durant"
     ],
     "clusterId": "fa0199d3c39dd064"
+  },
+  {
+    "id": "fd9aa599b28d046e",
+    "title": "Coffee and Football: Rose Bowl vs Wake Forest | Arch Manning | Steve Sarkisian",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/9d6be386-796c-4251-b619-8dd1c8fa4712/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=9d6be386-796c-4251-b619-8dd1c8fa4712&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-22T16:13:58.000Z",
+    "snippet": "OTF's Coffee and Football: is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "649aa0d8a7fcc736"
   },
   {
     "id": "0a242410b0947509",
@@ -358,28 +496,6 @@
     "clusterId": "0c9464ee053d40f1"
   },
   {
-    "id": "8139236d39d89edd",
-    "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
-    "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nba/",
-    "kind": "article",
-    "publishedAt": "2026-12-22T14:04:28.000Z",
-    "snippet": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/21/edd98602-065b-45f6-ad21-cdc115a047e3/durant-getty.png"
-    },
-    "topics": [],
-    "feedId": "cbssports-nba",
-    "entities": [
-      "Kevin Durant"
-    ],
-    "athletes": [
-      "Kevin Durant"
-    ],
-    "clusterId": "7a3db1c362a1f720"
-  },
-  {
     "id": "eab30967057f786c",
     "title": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups",
     "url": "https://sports.yahoo.com/nfl/articles/andy-reid-defends-final-field-130910101.html",
@@ -492,7 +608,7 @@
       "Steve Sarkisian",
       "Wake Forest"
     ],
-    "clusterId": "649aa0d8a7fcc736"
+    "clusterId": "0fa8228f81823bfb"
   },
   {
     "id": "82612c0a0f8c464f",
@@ -801,7 +917,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "8e0758bd3581661c"
+    "clusterId": "649aa0d8a7fcc736"
   },
   {
     "id": "1311c3ad8cf3742f",
@@ -953,6 +1069,28 @@
       "Jaylon Tyson"
     ],
     "clusterId": "1ef42521d5126e70"
+  },
+  {
+    "id": "6b6dd506cf82b454",
+    "title": "Arch Manning reflects on Texas career ahead of Rose Bowl",
+    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_reflects_on_texas_career_ahead_of_rose_bowl/s1_127_44745642",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-22T00:56:18.000Z",
+    "snippet": "There is a chance that the Rose Bowl between the Texas Longhorns and Wake Forest Demon Deacons is the final game of Arch Manning’s college football career.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "8e0758bd3581661c"
   },
   {
     "id": "154d846960ecbb4b",
@@ -21146,7 +21284,7 @@
     "athletes": [
       "Vince Young"
     ],
-    "clusterId": "1d9a521e29f1b476"
+    "clusterId": "2db78f0f6586ee45"
   },
   {
     "id": "3bcb7fa5984504ef",
@@ -21277,141 +21415,6 @@
       "Georgia"
     ],
     "clusterId": "b8493e8d84f8826c"
-  },
-  {
-    "id": "1d9a521e29f1b476",
-    "title": "Jim Donnan Previews Texas vs Georgia in the SEC Championship Game",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL7721119076.mp3",
-    "source": "The Stampede",
-    "sourceHomepage": "https://cbsaustin.com/sports",
-    "kind": "podcast",
-    "publishedAt": "2026-12-01T22:14:00.000Z",
-    "snippet": "Former Georgia head coach Jim Donnan joins Mack Brown, Vince Young and Bob Ballou to preview Texas vs Georgia in Saturday's SEC Championship Game.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-the-stampede",
-    "entities": [
-      "Georgia",
-      "Wardell Mack",
-      "Mack Brown",
-      "Vince Young"
-    ],
-    "athletes": [
-      "Vince Young"
-    ],
-    "clusterId": "1d9a521e29f1b476"
-  },
-  {
-    "id": "41ef9c94b685d017",
-    "title": "Texas Longhorns football offseason transfer portal tracker: Departures, returns, and more",
-    "url": "https://hookemheadlines.com/texas-longhorns-football-offseason-transfer-portal-tracker-departures-returns-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-01T17:00:02.000Z",
-    "snippet": "All of the latest updates on Texas's roster movement as head coach Steve Sarkisian and the Longhorns hit the postseason and the transfer portal flies into…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4022,h_2262,x_0,y_1349/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8s4q7hrssz54q36f6.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "41ef9c94b685d017"
-  },
-  {
-    "id": "0295bb262621950a",
-    "title": "Does Will Muschamp know Georgia better than Georgia knows Will Muschamp?",
-    "url": "https://thedailytexan.com/2026/11/30/does-will-muschamp-know-georgia-better-than-georgia-knows-will-muschamp/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-01T05:07:16.000Z",
-    "snippet": "With the 2026 Southeastern Conference Championship matchup between Texas and Georgia fast approaching, everyone seems to have the same question: Is Texas…",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/11/11-30-26_MediaAvailDefense_YsaMendoza.jpg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "entities": [
-      "Will Muschamp",
-      "Georgia"
-    ],
-    "clusterId": "0295bb262621950a"
-  },
-  {
-    "id": "e9632d9f77f8ee7d",
-    "title": "One last shot at redemption: Texas looks to make history against Georgia",
-    "url": "https://www.kxan.com/sports-general/horns-report/one-last-shot-at-redemption-texas-looks-to-make-history-against-georgia/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-01T01:34:06.000Z",
-    "snippet": "Two years ago, Texas was one defensive stop away from capturing an SEC championship in its inaugural season in the conference.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP24247646231219.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "e9632d9f77f8ee7d"
-  },
-  {
-    "id": "4fefc9cb45b4ef9c",
-    "title": "Horns get a cherry on top of 2027 class ahead of Signing Day from 4-star Derwin Fields",
-    "url": "https://hookemheadlines.com/horns-get-a-cherry-on-top-of-2027-class-ahead-of-signing-day-from-4-star-derwin-fields",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-11-30T22:00:01.000Z",
-    "snippet": "Maybe Derwin Fields' commitment shouldn't have come as big of a surprise as it was with stars like Colin Simmons already suiting up for the Longhorns.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3163,h_1779,x_1423,y_33/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01m8q4f8s5rmr87ed6m0.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "4fefc9cb45b4ef9c"
-  },
-  {
-    "id": "27f6792002a8e97c",
-    "title": "3 former Texas Longhorns who realized the grass wasn't greener in the transfer portal",
-    "url": "https://hookemheadlines.com/3-former-texas-longhorns-who-realized-grass-wasnt-greener-in-transfer-portal",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-11-30T18:00:01.000Z",
-    "snippet": "Life is pretty good on the 40 Acres right now for Steve Sarkisian and the Texas football team, and these former Longhorns might be regretting their decisions.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5037,h_2833,x_1138,y_261/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8pkm86ers6gebz8vg.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "27f6792002a8e97c"
   },
   {
     "id": "1a7ba5a672832e95",
