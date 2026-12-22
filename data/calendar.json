@@ -20600,7 +20600,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        382,
         375,
         363,
         347,
@@ -20623,7 +20622,8 @@
         474,
         452,
         436,
-        404
+        404,
+        382
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -20666,7 +20666,14 @@
         "Logan Eggleston": "Brentwood",
         "Melanie Parra": "UANL Tigres",
         "Saige Ka'aha'aina-Torres": "'Iolani",
-        "Zoe Fleck": "Sierra Canyon"
+        "Zoe Fleck": "Sierra Canyon",
+        "Brionne Butler": "Boling",
+        "Jhenna Gabriel": "Maryknoll",
+        "Madison Williams": "Mansfield Lake Ridge",
+        "Nalani Iosia": "Redondo Union",
+        "Naomi Cabello": "East Ridge",
+        "Skylar Fields": "Ridge Point",
+        "Sydney Petersen": "Dike-New Hartford"
       },
       "indexed": 554
     },

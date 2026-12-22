@@ -1,5 +1,100 @@
 [
   {
+    "id": "94faf6588d372e68",
+    "title": "No. 2/2 Men's Basketball defeats Prairie View A&M, 117-55",
+    "url": "https://texaslonghorns.com/news/2026/12/21/no-2-2-mens-basketball-defeats-prairie-view-am-117-55",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T05:25:00.000Z",
+    "snippet": "Punch posts a game-high 19 points to lead six Longhorns in double-figure scoring on Monday.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/21/bench_reaction_image_vs_Prairie_View.JPG"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "clusterId": "2399f4ab6ff45e41"
+  },
+  {
+    "id": "3b4bf4be54779ebf",
+    "title": "Kevin Durant addresses Nike breakup: ‘Shocked and saddened’",
+    "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-addresses-nike-breakup-051855800.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T05:18:55.000Z",
+    "snippet": "Nike must not have gotten the memo that Dec. 11 was “Breakup Day.”",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/bdf746af3e308a89fc088d2800be5391.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47b5e554ea61d181"
+  },
+  {
+    "id": "4c7ffd3692451fa1",
+    "title": "Ex-Lakers guard takes ‘dumpster fire’ Nike to task after stunning Kevin Durant dismissal",
+    "url": "https://sports.yahoo.com/sports-business/articles/ex-lakers-guard-takes-dumpster-050803761.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T05:08:03.000Z",
+    "snippet": "Nike’s decision to end its 19-year relationship with Kevin Durant has caught the internet by storm on Monday, and that includes former Los Angeles Lakers guard…",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/774488adaf852fc37c744a5da202f074.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "4c7ffd3692451fa1"
+  },
+  {
+    "id": "ebb980dbef0e609b",
+    "title": "\"Elite Timing\", \"Recruiting KD\" - NBA Fans Spot Kyrie Irving's Sneaky Move to Promote His Youth Basketball Circuit Right After Kevin Durant-Nike Split",
+    "url": "https://www.sportskeeda.com/basketball/news-elite-timing-recruiting-kd-nba-fans-spot-kyrie-irving-s-sneaky-move-promote-his-youth-basketball-circuit-right-after-kevin-durant-nike-split",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-22T04:56:00.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "ebb980dbef0e609b"
+  },
+  {
+    "id": "0f593c31b30dbd56",
+    "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
+    "url": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T04:46:38.000Z",
+    "snippet": "The Longhorns deployed some alliteration to the visiting Broncos after a 44-18 win.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "0f593c31b30dbd56"
+  },
+  {
     "id": "a7c8161970c95268",
     "title": "The 2006 Rose Bowl through the eyes of current Longhorns",
     "url": "https://www.kxan.com/sports-general/horns-report/the-2006-rose-bowl-through-the-eyes-of-current-longhorns/",
@@ -338,13 +433,13 @@
   },
   {
     "id": "9550c828d229ad1b",
-    "title": "Kevin Durant loses rare lifetime Nike partnership after joining rival youth basketball venture",
+    "title": "'Shocked and saddened': Kevin Durant loses lifetime Nike partnership after joining rival youth hoops venture",
     "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-loses-rare-lifetime-000844929.html",
     "source": "LA Times",
     "sourceHomepage": "https://sports.yahoo.com/nba/",
     "kind": "article",
     "publishedAt": "2026-12-22T00:08:44.000Z",
-    "snippet": "Nike abruptly terminated Kevin Durant's lifetime partnership, effective immediately, after the 19-year NBA veteran backed an under-18 league set to compete…",
+    "snippet": "Nike abruptly terminated Kevin Durant's lifetime deal after the 19-year NBA veteran backed an under-18 league set to compete with Nike's EYBL.",
     "image": {
       "url": "https://media.zenfs.com/en/la_times_articles_853/281fdee959341725407ea7a51809d3fb.jpg_up.jpg",
       "width": 840,
@@ -396,7 +491,7 @@
     "entities": [
       "Kevin Durant"
     ],
-    "clusterId": "fbcb8d79d6b49210"
+    "clusterId": "47b5e554ea61d181"
   },
   {
     "id": "cd75f4c108558474",
@@ -735,7 +830,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "47b5e554ea61d181"
+    "clusterId": "7a3db1c362a1f720"
   },
   {
     "id": "9e9026c2a4a78710",
@@ -907,7 +1002,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "47b5e554ea61d181"
+    "clusterId": "7a3db1c362a1f720"
   },
   {
     "id": "f0e4b14c71120a9e",
@@ -3401,24 +3496,6 @@
     "clusterId": "c251a8e0e7e28f8c"
   },
   {
-    "id": "0f593c31b30dbd56",
-    "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
-    "url": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T16:39:54.000Z",
-    "snippet": "The Longhorns deployed some alliteration to the visiting Broncos after a 44-18 win.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a5767b0284a6f317"
-  },
-  {
     "id": "248ac57113e2dd8e",
     "title": "Steve Sarkisian on Arch Manning after Texas playoff win: 'I don't think I've coached anybody tougher'",
     "url": "https://on3.com/news/steve-sarkisian-on-arch-manning-after-texas-playoff-win-i-dont-think-ive-coached-anybody-tougher/",
@@ -5004,7 +5081,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "c13cd22415d9fe8d"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "86619008f3eb51bb",
@@ -21294,87 +21371,6 @@
       "Tennessee"
     ],
     "clusterId": "16bf981eaf3fcdd8"
-  },
-  {
-    "id": "cf8b9be2729b9d55",
-    "title": "Texas vs Texas A&M Preview + Former Aggies Coach R.C. Slocum on the Rivalry & His Life in Football",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL5432471861.mp3",
-    "source": "The Stampede",
-    "sourceHomepage": "https://cbsaustin.com/sports",
-    "kind": "podcast",
-    "publishedAt": "2026-11-24T21:37:00.000Z",
-    "snippet": "Former Texas A&M head coach R.C. Slocum joins Mack Brown and Bob Ballou to discuss the rivalry between the Longhorns and the Aggies, break down this season's…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-the-stampede",
-    "entities": [
-      "Texas A&M",
-      "Wardell Mack",
-      "Mack Brown"
-    ],
-    "clusterId": "cf8b9be2729b9d55"
-  },
-  {
-    "id": "959e828b286c2978",
-    "title": "Scottie Scheffler, Cameron Young and Wyndham Clark headline PGA Tour Player of the Year award nominees",
-    "url": "https://www.cbssports.com/golf/news/pga-tour-player-of-the-year-award-2026-nominees-scottie-scheffler-cameron-young-wyndham-clark/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/golf/",
-    "kind": "article",
-    "publishedAt": "2026-11-24T19:55:26.000Z",
-    "snippet": "Scheffler can join Tiger Woods as the only player to win the award in five straight seasons",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/11/24/1860d78d-6de1-4469-8ad7-a787b739e6fd/scottie-scheffler-smile-usa-hat.jpg"
-    },
-    "topics": [],
-    "feedId": "cbssports-golf",
-    "entities": [
-      "Scottie Scheffler"
-    ],
-    "athletes": [
-      "Scottie Scheffler"
-    ],
-    "clusterId": "959e828b286c2978"
-  },
-  {
-    "id": "b1cb9daa1c3257f3",
-    "title": "Texas, Texas A&M rivalry takes center stage with SEC title hopes at stake",
-    "url": "https://www.kxan.com/sports/texas-texas-am-rivalry-takes-center-stage-with-sec-title-hopes-at-stake/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-24T13:30:00.000Z",
-    "snippet": "What goes around comes around, especially during rivalry week in college football.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2025/11/AP25333086998296.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Texas A&M"
-    ],
-    "clusterId": "b1cb9daa1c3257f3"
-  },
-  {
-    "id": "4f158b2d697cdef5",
-    "title": "College Football Playoff bracket predictions: A bye for Texas, a bye-bye for Indiana",
-    "url": "https://www.nytimes.com/athletic/7802061/2026/11/22/college-football-playoff-bracket-predictions-texas-indiana/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-22T08:27:12.000Z",
-    "snippet": "Could we see an Oregon-Miami first round matchup?",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22030413/GettyImages-2306277665-scaled-e1795334680574.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "clusterId": "4f158b2d697cdef5"
   },
   {
     "id": "1a7ba5a672832e95",

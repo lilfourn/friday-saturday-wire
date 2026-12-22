@@ -298,6 +298,15 @@
     ],
     "summary": "Texas Longhorns EDGE Smith Orogbo is entering the transfer portal. The 6'4, 230-pound defender was a Top 40 recruit and the No. 5 EDGE in the 2025 Rivals300. He recorded 1.5 sacks with Texas and has three years of eligibility left."
   },
+  "0f593c31b30dbd56": {
+    "createdAt": "2026-12-22T05:38:32.236Z",
+    "inputHash": "830276e04251c20f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ESPN"
+    ],
+    "summary": "Texas beat Boise State 44-18 in its College Football Playoff win. The Longhorns then trolled the visiting Broncos with the phrase \"Bronco busters.\""
+  },
   "0fa39775fe9a4cca": {
     "createdAt": "2026-12-22T00:47:33.581Z",
     "inputHash": "565783d2cb1bbfc6",
@@ -1379,13 +1388,18 @@
     "summary": "Texas hosts Prairie View A&M on Monday, December 21, 2026, at 7 p.m. CT in Moody Center. The game will air on SEC Network+."
   },
   "47b5e554ea61d181": {
-    "createdAt": "2026-12-21T22:13:53.789Z",
-    "inputHash": "792ca7bc54f6d4fd",
+    "createdAt": "2026-12-22T05:38:32.236Z",
+    "inputHash": "84a4daff1f3faff0",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Yahoo Sports"
+      "Yahoo Sports",
+      "USA TODAY Sports",
+      "Bleacher Report",
+      "LA Times",
+      "Sporting News",
+      "NY Post Sports"
     ],
-    "summary": "Nike ended its partnership with Kevin Durant effective immediately, after 19 years. The Houston Rockets star had signed with the brand in 2007 and signed a lifetime contract in 2023, joining Michael Jordan and LeBron James as the only NBA players to do so."
+    "summary": "Kevin Durant no longer has a Nike endorsement deal after the company ended their 19-year partnership, effective immediately. Nike signed him in 2007, and he renewed for life in 2023. The split was reportedly tied to his investment in the Futures Basketball League, a youth league set to compete with Nike's programs, and Durant said he was 'shocked and saddened.'"
   },
   "47e8cfb6c2e74f90": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1484,6 +1498,15 @@
       "The Athletic"
     ],
     "summary": null
+  },
+  "4c7ffd3692451fa1": {
+    "createdAt": "2026-12-22T05:38:32.236Z",
+    "inputHash": "40503764694463f9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NY Post Sports"
+    ],
+    "summary": "Nike has ended its 19-year partnership with Kevin Durant, and former Los Angeles Lakers guard Kyle Kuzma called Nike Basketball a 'dumpster fire' on social media. Durant said he was shocked and saddened to learn Nike was terminating him over an investment in a youth basketball league. Nike's statement said Durant was no longer its athlete, effective immediately."
   },
   "4c81c8c7ecaec97c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1792,18 +1815,15 @@
     "summary": "ESPN’s Field Yates released mock draft 1.0 for the 2027 NFL class, projecting four quarterbacks in the first round, all in the top 10 and two in the top five. Oklahoma State quarterback Drew Mestemaker leads his projection, followed by Ohio State receiver Jeremiah Smith and Texas EDGE Colin Simmons. The draft is set for Thursday, April 29 through Saturday, May 1 around the National Mall in Washington, D.C."
   },
   "5e9ed1efeb54d314": {
-    "createdAt": "2026-12-21T23:38:21.874Z",
-    "inputHash": "a9ecf9c8e0a5fbf2",
+    "createdAt": "2026-12-22T05:38:32.236Z",
+    "inputHash": "00de1ab387678eed",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic",
       "On Texas Football",
-      "USA TODAY Sports",
-      "Bleacher Report",
-      "ClutchPoints",
-      "Saturday Down South"
+      "The Morning Kick-Off"
     ],
-    "summary": "Texas eliminated Boise State in a first-round College Football Playoff game Saturday and advanced to the quarterfinal. Arch Manning's late first-quarter touchdown pass to Ryan Wingo gave the Longhorns a 7-0 lead."
+    "summary": "Boise State is by far the biggest underdog in its first-round College Football Playoff matchup against Texas, which puts pressure on Arch Manning and the Longhorns."
   },
   "5f1b1e16de5ab99a": {
     "createdAt": "2026-12-20T22:14:38.793Z",
@@ -2744,6 +2764,17 @@
     ],
     "summary": "Texas' Colin Simmons played through a high-ankle sprain down the stretch but is trending toward full strength as the Longhorns open the College Football Playoff against Boise State. Steve Sarkisian and Will Muschamp explained what that means for Texas."
   },
+  "94faf6588d372e68": {
+    "createdAt": "2026-12-22T05:38:32.236Z",
+    "inputHash": "092df8080329f954",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com",
+      "Inside Texas",
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas beat Prairie View A&M 117-55 on Monday in its final non-conference game before the Christmas break. Punch scored a game-high 19 points, and six Longhorns finished in double figures."
+  },
   "959440728ee5fabf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "035b7ea575dec3f4",
@@ -2810,11 +2841,12 @@
     "summary": "Texas has a path to a College Football Playoff championship, but Sandoval argues the Longhorns’ biggest obstacle is their own consistency. The Longhorns open at home against Boise State, with Wake Forest, without its head coach, next in the quarterfinals if they win. Sandoval says Steve Sarkisian’s team must improve offensive-line protection and run-game consistency while keeping its defense at its best."
   },
   "9912e9c7f05fb32e": {
-    "createdAt": "2026-12-21T23:38:21.874Z",
-    "inputHash": "7120dc3e01ad3899",
+    "createdAt": "2026-12-22T05:38:32.236Z",
+    "inputHash": "15b6c2b30b2afaae",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "On Texas Football"
     ],
     "summary": null
   },
