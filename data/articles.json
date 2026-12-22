@@ -1,5 +1,73 @@
 [
   {
+    "id": "0f0d8272db73f81b",
+    "title": "Why Steve Sarkisian is secure in the public perception Texas football's roster management",
+    "url": "https://on3.com/teams/texas-longhorns/news/why-steve-sarkisian-secure-public-perception-texas-roster-management/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T18:21:32.000Z",
+    "snippet": "Texas is working behind the scenes to set the 2027 roster.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/22121606/sark-8.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "9912e9c7f05fb32e"
+  },
+  {
+    "id": "b431f6246472d560",
+    "title": "Why Nike is terminating partnership with Kevin Durant despite 'lifetime' deal",
+    "url": "https://www.sportingnews.com/us/nba/houston-rockets/news/nike-terminating-partnership-kevin-durant/a6e5f0ed10cbd732d6f95b3d",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-22T18:20:00.000Z",
+    "snippet": "Nike made the announcement Monday despite Durant having a lifetime deal with the organization.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-10/Kevin%20Durant%20%282%29.jpg?itok=lhN5A3gE"
+    },
+    "topics": [],
+    "feedId": "sporting-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47b5e554ea61d181"
+  },
+  {
+    "id": "8b27f8e916255599",
+    "title": "Arch Manning reveals conversation with his dad that put Texas’ season turnaround in perspective",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-reveals-conversation-dad-181307227.html",
+    "source": "Gridiron Heroics",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T18:13:07.000Z",
+    "snippet": "Arch Manning was in the car with his dad on Sunday night, talking about the Texas Longhorns.",
+    "image": {
+      "url": "https://media.zenfs.com/en/gridiron_heroics_307/0ca62b15bd9b5ad5ed2a56432d2579c9.jpg",
+      "width": 2560,
+      "height": 1711
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "8b27f8e916255599"
+  },
+  {
     "id": "c5239deed2cf58f9",
     "title": "Texas QB Arch Manning Reveals What Makes His Time in Austin So Special",
     "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-reveals-175426075.html",
@@ -960,25 +1028,6 @@
       "Will Muschamp"
     ],
     "clusterId": "7062d7b56400a52d"
-  },
-  {
-    "id": "b431f6246472d560",
-    "title": "Why Nike is terminating partnership with Kevin Durant despite 'lifetime' deal",
-    "url": "https://www.sportingnews.com/us/nba/houston-rockets/news/nike-terminating-partnership-kevin-durant/a6e5f0ed10cbd732d6f95b3d",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-22T01:45:00.000Z",
-    "snippet": "Nike made the announcement Monday despite Durant having a lifetime deal with the organization.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-10/Kevin%20Durant%20%282%29.jpg?itok=lhN5A3gE"
-    },
-    "topics": [],
-    "feedId": "sporting-news",
-    "entities": [
-      "Kevin Durant"
-    ],
-    "clusterId": "47b5e554ea61d181"
   },
   {
     "id": "7da9e4af8a160962",
@@ -21378,43 +21427,6 @@
       "Dripping Springs"
     ],
     "clusterId": "6bba2fbb9fdcee58"
-  },
-  {
-    "id": "9b19231f20c0aaee",
-    "title": "No. 5 Texas men's basketball final odds and prediction vs. No. 7 Louisville in SEC/ACC Challenge",
-    "url": "https://hookemheadlines.com/no-5-texas-longhorns-mens-basketball-final-odds-and-prediction-vs-no-7-louisville-in-sec-acc-challenge",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-01T23:10:00.000Z",
-    "snippet": "The undefeated and No. 5-ranked Texas Longhorns are set to clash with the one-loss and No. 7 Louisville Cardinals in an SEC/ACC Challenge matchup.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7516,h_4227,x_353,y_274/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8swrzteq84b46fp1d.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "9b19231f20c0aaee"
-  },
-  {
-    "id": "b8493e8d84f8826c",
-    "title": "Longhorns Silence Aggies 16-6 | Texas Defense Is DIFFERENT | Horns Clinch SEC Title Game Spot",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20210002-longhorns-silence-aggies-16-6-texas-defense-is-different-horns-clinch-sec-title-game-spot.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-12-01T23:00:00.000Z",
-    "snippet": "Texas goes into College Station, beats Texas A&M 16-6, and earns a spot in the SEC Championship Game against Georgia.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Texas A&M",
-      "Georgia"
-    ],
-    "clusterId": "b8493e8d84f8826c"
   },
   {
     "id": "1a7ba5a672832e95",

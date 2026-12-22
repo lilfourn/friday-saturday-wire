@@ -315,6 +315,18 @@
     ],
     "summary": "Will Muschamp is urging the Texas defense to prepare for a physical battle against Boise State in Saturday's first round of the College Football Playoff. Muschamp described the Broncos as a physical team with a well-balanced offense led by quarterback Maddux Madsen and Dylan Riley. Boise State ranks No. 7 nationally in SP+ and averages 214 rushing yards and 256 passing yards per game."
   },
+  "0f0d8272db73f81b": {
+    "createdAt": "2026-12-22T18:37:45.888Z",
+    "inputHash": "e8fa41a95a03a56c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "HEAVY",
+      "On Texas Football",
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "0f527a836a262f62": {
     "createdAt": "2026-12-21T14:42:56.448Z",
     "inputHash": "e2e532fb9ecce44d",
@@ -344,14 +356,11 @@
     "summary": "Texas softball released its full 2027 schedule, which includes 22 home games at McCombs Field."
   },
   "0fa8228f81823bfb": {
-    "createdAt": "2026-12-22T12:17:43.651Z",
-    "inputHash": "c2daf8505a4b5ee8",
+    "createdAt": "2026-12-22T18:37:45.888Z",
+    "inputHash": "d3d65cbd12365398",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Hook 'Em Headlines",
-      "Inside Texas",
-      "Longhorns On SI",
-      "SB Nation"
+      "Hook 'Em Headlines"
     ],
     "summary": null
   },
@@ -2733,6 +2742,15 @@
       "Inside Texas"
     ],
     "summary": "Texas rolled past Boise State 44-18 in Austin in a playoff game. The Longhorns established a running game with Derrek Cooper and helped Arch Manning find open receivers. Boise State also dealt with bad injury luck in the loss."
+  },
+  "8b27f8e916255599": {
+    "createdAt": "2026-12-22T18:37:45.888Z",
+    "inputHash": "7f10b9ea28c1d0dd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Gridiron Heroics"
+    ],
+    "summary": "Arch Manning said a drive with his father after Texas' 27-24 loss to Florida changed his perspective on the season. The Longhorns were 4-2 and Manning had fumbled late, but Steve Sarkisian stayed with him and Texas won its next six. Texas now waits for No. 4 Wake Forest on New Year's Day, with two wins separating the No. 5 seed from the national championship game."
   },
   "8c8bf9ff9085b9ce": {
     "createdAt": "2026-12-18T17:47:21.824Z",
