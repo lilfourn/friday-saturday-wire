@@ -1,5 +1,49 @@
 [
   {
+    "id": "7a3ce9373c0922d0",
+    "title": "Kevin Durant releases statement in response to Nike terminating lifetime contract: 'Shocked and saddened'",
+    "url": "https://sports.yahoo.com/nba/article/kevin-durant-releases-statement-in-response-to-nike-terminating-lifetime-contract-shocked-and-saddened-032639312.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T03:26:39.000Z",
+    "snippet": "Durant seemingly confirmed that the brand dissolved the partnership due to his investment in a youth basketball league that is a competitor to Nike's EYBL.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47b5e554ea61d181"
+  },
+  {
+    "id": "53ada8bc42df3b1f",
+    "title": "Steve Sarkisian Loses Patience With Arch Manning’s Future Speculation Amid Texas’ Playoff Run",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-loses-patience-arch-030653332.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T03:06:53.000Z",
+    "snippet": "Steve Sarkisian has had enough.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/1dacf91ef6fcbe09517c9b1767c88cd4.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "128f8192b494c253"
+  },
+  {
     "id": "113a2afb9ed6befd",
     "title": "Holiday Treat: No. 2 Texas Basketball Handles Prairie View A&M",
     "url": "https://on3.com/teams/texas-longhorns/news/holiday-treat-no-2-texas-basketball-handles-prairie-view-am/",
@@ -21423,42 +21467,6 @@
       "Wake Forest"
     ],
     "clusterId": "3878a64dd6f11bdf"
-  },
-  {
-    "id": "3aba8164fceecc7e",
-    "title": "Mandel's Mailbag: Can Dabo Swinney actually fix Clemson? Has Texas earned our trust?",
-    "url": "https://www.nytimes.com/athletic/7790895/2026/11/18/texas-clemson-dabo-swinney-trusted-denial-mandels-mailbag/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-18T11:00:39.000Z",
-    "snippet": "Plus, what USC should do with Lincoln Riley, why Iowa's Playoff case falls short and more of your college football questions.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/17202923/GettyImages-2297184648-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "clusterId": "3aba8164fceecc7e"
-  },
-  {
-    "id": "04f4a96b3a589475",
-    "title": "DHS secretary Markwayne Mullin defends flying to LSU-Texas game amid ground stop fallout",
-    "url": "https://www.nytimes.com/athletic/7791088/2026/11/17/lsu-texas-markwayne-mullin-faa-ground-stop/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-18T04:21:54.000Z",
-    "snippet": "Mullin said he never would have flown to Saturday's college football game if doing so would have disrupted broader air travel.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/17225447/GettyImages-2305013107-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "clusterId": "04f4a96b3a589475"
   },
   {
     "id": "e05de924bf357ac0",

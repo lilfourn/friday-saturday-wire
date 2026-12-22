@@ -20346,7 +20346,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        381,
         358,
         335,
         308,
@@ -20365,7 +20364,8 @@
         478,
         459,
         434,
-        409
+        409,
+        381
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -20424,7 +20424,14 @@
         "Madison Hogue": "Tesoro",
         "Savannah Madden": "Scripps Ranch",
         "Sydney Nobles": "Southlake Carroll",
-        "Teni Akindoju": "Burnaby Central"
+        "Teni Akindoju": "Burnaby Central",
+        "Jennessa Groves": "Palos Verdes",
+        "Julia Grosso": "Burnaby Central",
+        "Kailey Smith": "El Toro",
+        "Kelsey Hranicky": "Memorial",
+        "Lola Stanley": "Frisco",
+        "Morgan Pace": "Duncanville",
+        "Tatiana Fung": "Sunny Hills"
       },
       "indexed": 553
     },
