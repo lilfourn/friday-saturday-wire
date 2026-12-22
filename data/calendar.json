@@ -19665,7 +19665,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        216,
         198,
         31,
         29,
@@ -19685,7 +19684,8 @@
         339,
         324,
         277,
-        261
+        261,
+        216
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19763,7 +19763,14 @@
         "Kendal Yancy": "Berkner HS",
         "Mareik Isom": "Bowie HS",
         "Shaquille Cleare": "The Village School [Texas]",
-        "Tevin Mack": "Dreher HS"
+        "Tevin Mack": "Dreher HS",
+        "Cameron Ridley": "Bush",
+        "Connor Lammert": "Churchill",
+        "Danny Newsome": "Langham Creek",
+        "Demarcus Holland": "Naaman Forest",
+        "Isaiah Taylor": "The Village School [Texas]",
+        "Javan Felix": "St. Augustine",
+        "Prince Ibeh": "Naaman Forest"
       },
       "indexed": 552
     },

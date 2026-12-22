@@ -1,7 +1,91 @@
 [
   {
+    "id": "653a9a83b3b0f69d",
+    "title": "How much money Scottie Scheffler made per tournament and for every shot on the PGA Tour in 2026",
+    "url": "https://sports.yahoo.com/golf/articles/much-money-scottie-scheffler-made-170000380.html",
+    "source": "HITC",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T17:00:00.000Z",
+    "snippet": "Scottie Scheffler has completely dominated professional golf since his first PGA Tour win back in February 2022.",
+    "image": {
+      "url": "https://media.zenfs.com/en/hitc_articles_832/e4e6494abea89610e388c8b98184e81a.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "653a9a83b3b0f69d"
+  },
+  {
+    "id": "6d051134f86bc88d",
+    "title": "College Basketball: Week 8 Transfer Portal Power Rankings",
+    "url": "https://on3.com/news/college-basketball-week-8-transfer-portal-power-rankings/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T16:47:36.000Z",
+    "snippet": "Two players averaging more than 25 points, the nation's leader in steals, and key pieces on two unbeaten teams.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/22103420/IMG_6062.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "6d051134f86bc88d"
+  },
+  {
+    "id": "3da7c2f736d32ef7",
+    "title": "Jack Aikins on Training with Texas Pro Group: “I’m swimming so much more than I ever have”",
+    "url": "https://swimswam.com/jack-aikins-on-training-with-texas-pro-group-im-swimming-so-much-more-than-i-ever-have/",
+    "source": "SwimSwam",
+    "sourceHomepage": "https://swimswam.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T16:27:23.000Z",
+    "snippet": "By Coleman Hodges on SwimSwam Earlier this month at the US Open, Jack Aikins won the 200 back, swimming to a 1:55.82.",
+    "image": {
+      "url": "https://www.swimswam.com/wp-content/uploads/2026/08/Jack-Aikins-By-Jack-Spitser-DSC03554-1-640x427.jpg",
+      "width": 640,
+      "height": 427
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "swimswam",
+    "clusterId": "3da7c2f736d32ef7"
+  },
+  {
+    "id": "eb1b9c4e611bc314",
+    "title": "Scottie Scheffler Faces Massive Tax Bill After Dominant 2026 Season",
+    "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-faces-massive-tax-162324353.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T16:23:24.000Z",
+    "snippet": "In the 2026 PGA Tour season, many top players earned large sums of money from golf.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/78d2dc6a39f3881a5826278dc664a0e0.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "eb1b9c4e611bc314"
+  },
+  {
     "id": "57f09b351ada5504",
-    "title": "Stephen A. Smith hints at LeBron James drama after Kevin Durant’s shocking Nike exit: ‘You know who’",
+    "title": "Stephen A. Smith hints at LeBron James drama after Kevin Durant’s shocking Nike exit: ‘All hell breaking loose’",
     "url": "https://sports.yahoo.com/nba/articles/stephen-smith-hints-lebron-james-161451664.html",
     "source": "NY Post Sports",
     "sourceHomepage": "https://sports.yahoo.com/nba/",
@@ -293,26 +377,6 @@
       "Jordan Spieth"
     ],
     "clusterId": "28b5f12e208dc2d9"
-  },
-  {
-    "id": "3da7c2f736d32ef7",
-    "title": "Jack Aikins on Training with Texas Pro Group: “I’m swimming so much more than I ever have”",
-    "url": "https://swimswam.com/jack-aikins-on-training-with-texas-pro-group-im-swimming-so-much-more-than-i-ever-have/",
-    "source": "SwimSwam",
-    "sourceHomepage": "https://swimswam.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-22T12:24:23.000Z",
-    "snippet": "By Coleman Hodges on SwimSwam Earlier this month at the US Open, Jack Aikins won the 200 back, swimming to a 1:55.82.",
-    "image": {
-      "url": "https://www.swimswam.com/wp-content/uploads/2026/08/Jack-Aikins-By-Jack-Spitser-DSC03554-1-640x427.jpg",
-      "width": 640,
-      "height": 427
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "swimswam",
-    "clusterId": "3da7c2f736d32ef7"
   },
   {
     "id": "07ef2ff742814302",
@@ -21341,66 +21405,6 @@
       "Texas A&M"
     ],
     "clusterId": "1e33146b4f4c4d18"
-  },
-  {
-    "id": "2b3bd621db9c77f7",
-    "title": "Texas volleyball earns No. 5 seed, will face Pepperdine in NCAA Tournament",
-    "url": "https://www.kxan.com/sports-general/horns-report/texas-volleyball-earns-no-5-seed-will-face-pepperdine-in-ncaa-tournament/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-30T02:47:06.000Z",
-    "snippet": "The Longhorns are making their 23rd consecutive NCAA Tournament appearance and will open postseason play against Pepperdine on Friday in Fort Worth.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/08/AP25356440174676.jpg?w=900"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "kxan-horns-report",
-    "clusterId": "2b3bd621db9c77f7"
-  },
-  {
-    "id": "fadd0ac7c42ff4eb",
-    "title": "Texas men's basketball lands No. 1 overall 2027 prospect Beckham Black",
-    "url": "https://www.kxan.com/sports-general/horns-report/texas-mens-basketball-lands-no-1-overall-2027-prospect-beckham-black/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-11-30T01:14:39.000Z",
-    "snippet": "Beckham Black, ESPN's top-ranked prospect in the 2027 recruiting class, becomes the second No. 1 overall recruit Texas men's basketball coach Sean Miller has…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26314101198459.jpg?w=900"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Sean Miller"
-    ],
-    "clusterId": "fadd0ac7c42ff4eb"
-  },
-  {
-    "id": "4ec88b6fe978ca8c",
-    "title": "Early odds for SEC Championship have Texas Longhorns stumbling vs. Georgia Bulldogs",
-    "url": "https://hookemheadlines.com/early-odds-for-sec-championship-have-texas-longhorns-stumbling-vs-georgia-bulldogs",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-11-30T00:00:00.000Z",
-    "snippet": "The Texas Longhorns aren't favored over the Georgia Bulldogs in the SEC Championship game, as the pair vie for ideal spots in the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2720,h_1530,x_0,y_153/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m8mk2rnqm8vt8vw8kj.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "4ec88b6fe978ca8c"
   },
   {
     "id": "1a7ba5a672832e95",

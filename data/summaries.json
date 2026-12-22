@@ -2116,6 +2116,15 @@
     ],
     "summary": "Wake Forest will face Texas in the Rose Bowl on Jan. 1 without head coach Jake Dickert, who was introduced as Michigan’s head coach last Thursday. In a fan survey, 86% of voters said Wake Forest should have allowed him to coach in the College Football Playoff. The Deacs are No. 4 seeds and 3.5-point underdogs."
   },
+  "653a9a83b3b0f69d": {
+    "createdAt": "2026-12-22T17:11:33.572Z",
+    "inputHash": "620cf09e4b556f2d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HITC"
+    ],
+    "summary": "Scottie Scheffler earned $31,937,525 across 21 events in 2026, averaging $1,520,835 per tournament. He recorded 5,559 strokes and earned $5,745 for every shot, finishing the season with wins at the FedEx St. Jude Championship and Tour Championship."
+  },
   "66939b640a164ec6": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4ea1cd7192d019b7",
@@ -2246,6 +2255,15 @@
       "The Daily Texan"
     ],
     "summary": "The No. 1 Georgia Bulldogs beat No. 5 Texas 34-17 on Dec. 5 in the final SEC Championship Game at Mercedes-Benz Stadium. Georgia became the first team to win three consecutive SEC titles since Alabama's 2014-2016 run. Conference championship games were eliminated to accommodate a 24-team playoff extension set to take effect for the 2027-2028 season."
+  },
+  "6d051134f86bc88d": {
+    "createdAt": "2026-12-22T17:11:33.572Z",
+    "inputHash": "5ec40001942e1f5e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
   },
   "6dbb4046792c4f87": {
     "createdAt": "2026-12-20T11:37:29.077Z",
@@ -4287,6 +4305,15 @@
       "Longhorns On SI"
     ],
     "summary": "No. 5 Texas will host No. 12 Boise State on Saturday at DKR in the opening round of the College Football Playoff. Boise State has a plan to set a trap for Texas, and the Longhorns need a way to avoid it."
+  },
+  "eb1b9c4e611bc314": {
+    "createdAt": "2026-12-22T17:11:33.572Z",
+    "inputHash": "82ba31a5df9c7406",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": null
   },
   "ed12d3c7e1b8522a": {
     "createdAt": "2026-12-22T03:17:31.878Z",
