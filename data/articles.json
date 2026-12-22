@@ -1,5 +1,26 @@
 [
   {
+    "id": "a7c8161970c95268",
+    "title": "The 2006 Rose Bowl through the eyes of current Longhorns",
+    "url": "https://www.kxan.com/sports-general/horns-report/the-2006-rose-bowl-through-the-eyes-of-current-longhorns/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T04:08:24.000Z",
+    "snippet": "With another impressive campaign under head coach Steve Sarkisian, the Longhorns are back in the Rose Bowl.",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2023/06/AP060104012749.jpg?w=900"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "kxan-horns-report",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "a7c8161970c95268"
+  },
+  {
     "id": "7a3ce9373c0922d0",
     "title": "Kevin Durant releases statement in response to Nike terminating lifetime contract: 'Shocked and saddened'",
     "url": "https://sports.yahoo.com/nba/article/kevin-durant-releases-statement-in-response-to-nike-terminating-lifetime-contract-shocked-and-saddened-032639312.html",
@@ -1267,6 +1288,25 @@
     "title": "Nike terminates relationship with Kevin Durant after nearly 20 years together",
     "url": "https://sports.yahoo.com/sports-business/articles/nike-terminates-relationship-kevin-durant-183744985.html",
     "source": "NBC Sports Philadelphia",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T18:37:44.000Z",
+    "snippet": "Durant signed a lifetime contract with Nike in 2023, joining only Michael Jordan and LeBron James in securing such a deal.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "07688e2e01a84dd9"
+  },
+  {
+    "id": "4bb0446d5fd5ab33",
+    "title": "Nike terminates relationship with Kevin Durant after nearly 20 years together",
+    "url": "https://sports.yahoo.com/sports-business/articles/nike-terminates-relationship-kevin-durant-183744736.html",
+    "source": "NBC Sports Boston",
     "sourceHomepage": "https://sports.yahoo.com/nba/",
     "kind": "article",
     "publishedAt": "2026-12-21T18:37:44.000Z",
@@ -21298,6 +21338,27 @@
     "clusterId": "959e828b286c2978"
   },
   {
+    "id": "b1cb9daa1c3257f3",
+    "title": "Texas, Texas A&M rivalry takes center stage with SEC title hopes at stake",
+    "url": "https://www.kxan.com/sports/texas-texas-am-rivalry-takes-center-stage-with-sec-title-hopes-at-stake/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
+    "kind": "article",
+    "publishedAt": "2026-11-24T13:30:00.000Z",
+    "snippet": "What goes around comes around, especially during rivalry week in college football.",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2025/11/AP25333086998296.jpg?w=900"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "kxan-horns-report",
+    "entities": [
+      "Texas A&M"
+    ],
+    "clusterId": "b1cb9daa1c3257f3"
+  },
+  {
     "id": "4f158b2d697cdef5",
     "title": "College Football Playoff bracket predictions: A bye for Texas, a bye-bye for Indiana",
     "url": "https://www.nytimes.com/athletic/7802061/2026/11/22/college-football-playoff-bracket-predictions-texas-indiana/",
@@ -21314,56 +21375,6 @@
     ],
     "feedId": "athletic-texas-football",
     "clusterId": "4f158b2d697cdef5"
-  },
-  {
-    "id": "70ebb63cfea79407",
-    "title": "Texas blows out Arkansas 45-3 for its 5th straight win",
-    "url": "https://www.fox7austin.com/sports/texas-dominates-arkansas-45-3-victory",
-    "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-11-22T00:21:23.000Z",
-    "snippet": "Arch Manning threw for two touchdowns and ran for a score, helping No. 8 Texas beat Arkansas 45-3 on Saturday for the Longhorns' fifth consecutive win.",
-    "image": {
-      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/11/gettyimages-2306264647-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox7-longhorns-football",
-    "entities": [
-      "Arkansas",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "70ebb63cfea79407"
-  },
-  {
-    "id": "88f39840843fc4f7",
-    "title": "Arch Manning takes part in Texas senior day. Was Saturday his final home game?",
-    "url": "https://www.nytimes.com/athletic/7801012/2026/11/21/arch-manning-texas-senior-day/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-21T21:17:25.000Z",
-    "snippet": "The quarterback hasn't said whether or not Saturday's Arkansas tilt will be his final regular-season home game with the Longhorns.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/21160856/2026-11-21T171457Z_1919840382_MT1USATODAY30413188_RTRMADP_3_NCAA-FOOTBALL-ARKANSAS-AT-TEXAS-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning",
-      "Arkansas"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "88f39840843fc4f7"
   },
   {
     "id": "1a7ba5a672832e95",
@@ -21446,27 +21457,6 @@
       "Lake Travis"
     ],
     "clusterId": "f611d4bfd7a137dc"
-  },
-  {
-    "id": "3878a64dd6f11bdf",
-    "title": "College Football Playoff odds: Wake Forest, Texas, Utah, Indiana make moves",
-    "url": "https://www.nytimes.com/athletic/7790087/2026/11/18/college-football-playoff-odds-wake-forest-texas-utah-indiana/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-11-18T17:27:19.000Z",
-    "snippet": "There are 11 teams favored to make the College Football Playoff while two Big 12 teams appear to be fighting for the last at-large spot.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/11/18121100/GettyImages-2305120301-scaled-e1795021893143.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "3878a64dd6f11bdf"
   },
   {
     "id": "e05de924bf357ac0",

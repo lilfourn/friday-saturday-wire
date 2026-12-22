@@ -20439,7 +20439,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        390,
         352,
         344,
         322,
@@ -20458,7 +20457,8 @@
         494,
         466,
         447,
-        419
+        419,
+        390
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -20522,7 +20522,14 @@
         "Kyla Leibel": "Ecole Secondaire Notre Dame / Red Deer Catalina Swim Club",
         "Mary Smutny": "Cutler Bay Academy of Advanced / South Florida Aquatic Club",
         "Morgan Brophy": "Chaparral / Scottsdale Aquatic Club",
-        "Sadie Runeman": "Westwood / Longhorn Aquatics"
+        "Sadie Runeman": "Westwood / Longhorn Aquatics",
+        "Chloe Bishop": "Jupiter Classical Academy",
+        "Evie Pfeifer": "Parkway West",
+        "Grace Ariola": "Normal",
+        "Julia Cook": "Bryan",
+        "Morgan Menninger": "Olentangy Liberty",
+        "Paola Pineda": "",
+        "Sydney Silver": "Saint Mary's Academy"
       },
       "indexed": 559
     },

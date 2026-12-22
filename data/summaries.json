@@ -778,13 +778,13 @@
     "summary": "No. 5 Texas hosts No. 12 Boise State in Saturday's College Football Playoff opener. The Longhorns listed six players on their initial injury report, with all five secondary starters available and a potential offensive line shuffle."
   },
   "2590b673f84c0327": {
-    "createdAt": "2026-12-21T22:13:53.789Z",
-    "inputHash": "435284b6bd50499e",
+    "createdAt": "2026-12-22T04:17:20.489Z",
+    "inputHash": "8d102874acd2b3b0",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Bleacher Report"
     ],
-    "summary": "Nike terminated its lifetime contract with Houston Rockets star Kevin Durant, effective immediately on Monday."
+    "summary": null
   },
   "260c02e3ef6df242": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3126,6 +3126,15 @@
     ],
     "summary": "No. 5 Texas defeated No. 12 Boise State 44-18 on Saturday in the College Football Playoff first round to advance. Arch Manning threw three touchdown passes to Ryan Wingo, while Boise State lost starting quarterback Maddux Madsen to injury. The Broncos trailed 24-0 at halftime and had earned the final Group of Six playoff berth over schools including USC and Alabama."
   },
+  "a7c8161970c95268": {
+    "createdAt": "2026-12-22T04:17:20.489Z",
+    "inputHash": "0511647a131fc1f0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "KXAN"
+    ],
+    "summary": "The Longhorns are back in the Rose Bowl after another impressive campaign under head coach Steve Sarkisian."
+  },
   "a8e53dc834ebebcd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "5f3cd772356de4e7",
@@ -3497,20 +3506,14 @@
     "summary": "No. 3 Texas beat No. 10 UCLA 63-52 on Sunday at Michelob ULTRA Arena in Las Vegas. The Longhorns trailed 29-23 at halftime but outscored UCLA 40-23 after the break, improving to 15-0 with their second ranked win in as many days."
   },
   "c8afbfbdcd407954": {
-    "createdAt": "2026-12-21T22:13:53.789Z",
-    "inputHash": "b10616d968a5a469",
+    "createdAt": "2026-12-22T04:17:20.489Z",
+    "inputHash": "46e6b1974c99eecd",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "EssentiallySports",
-      "Yardbarker",
-      "Gridiron Heroics",
-      "The Spun",
-      "On3",
-      "Inside Texas",
-      "USA TODAY Sports",
-      "Hook 'Em Headlines"
+      "Yardbarker"
     ],
-    "summary": "Texas quarterback Arch Manning played after an SEC Championship Game injury left him wearing a sling and raised concerns about his availability. Steve Sarkisian said Manning took mental reps after a week off, then missed no practice reps in preparation for Boise State. Manning threw for 248 yards and three touchdowns in Texas' 44-18 win on December 19, advancing the Longhorns to the CFP quarterfinals."
+    "summary": "Texas quarterback Arch Manning returned to play in the College Football Playoff after Georgia sacked him three times in the SEC Championship Game. Coach Steve Sarkisian said Texas shut Manning down for one week and he completed every practice rep before a 44-18 win over Boise State. Manning threw for 248 yards and three touchdowns as Texas advanced to face Wake Forest in the Rose Bowl on January 1."
   },
   "c9081943633218ff": {
     "createdAt": "2026-12-21T08:23:17.403Z",
