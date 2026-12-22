@@ -19779,7 +19779,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        353,
         343,
         323,
         280,
@@ -19799,7 +19798,8 @@
         461,
         446,
         420,
-        393
+        393,
+        353
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -19897,7 +19897,15 @@
         "Tim Connery": "Christ the King Catholic",
         "Trey Jackson": "Vista Ridge",
         "Victor Tremblay": "Kingwood",
-        "Zac Van Zandt": "Crespi Carmelite / CCAT"
+        "Zac Van Zandt": "Crespi Carmelite / CCAT",
+        "Austin Katz": "Riverview",
+        "Chris Staka": "Aptos",
+        "Jake Sannem": "La Salle College",
+        "JohnThomas Larson": "Minnesota Online",
+        "Luke Bowman": "Cypress Ranch",
+        "Matthew Tannenberger": "The Woodlands",
+        "Parker Neri": "Upper Arlington",
+        "Sam Pomajevich": "Stonewall Jackson"
       },
       "indexed": 560
     },
@@ -19905,7 +19913,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        368,
         342,
         316,
         273,
@@ -19927,7 +19934,8 @@
         468,
         438,
         415,
-        394
+        394,
+        368
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -19954,7 +19962,10 @@
         "Siem Woldeab": "Helix",
         "Chih Chi Huang": "Vancouver Learning Network",
         "Nevin Arimilli": "St. Stephen's Episcopal School",
-        "Richard Ciamarra": "Xavier"
+        "Richard Ciamarra": "Xavier",
+        "Jacob Bullard": "Calabasas",
+        "Leighton Allen": "Laurel Springs School",
+        "Payton Holden": "Austin Tennis Academy"
       },
       "indexed": 567
     },
@@ -19962,7 +19973,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        377,
         334,
         325,
         307,
@@ -19983,7 +19993,8 @@
         463,
         451,
         421,
-        401
+        401,
+        377
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20037,7 +20048,17 @@
         "Logan Hulon": "Dripping Springs",
         "Mary Iakopo": "Los Alamitos",
         "McKenzie Parker": "Willis",
-        "Shea O'Leary": "Valencia"
+        "Shea O'Leary": "Valencia",
+        "Ariana Adams": "Magnolia West",
+        "Bailey Williams": "Murrieta Valley",
+        "Colleen Sullivan": "Poway",
+        "Kaitlyn Washington": "Atascocita",
+        "London Marder": "Atascocita",
+        "MK Tedder": "Spain Park",
+        "Molly Jacobsen": "Adel-DeSoto-Minburn",
+        "Ryleigh White": "Immaculate Heart Academy",
+        "Shannon Rhodes": "Brewer",
+        "Taylor Ellsworth": "Georgetown"
       },
       "indexed": 557
     },
@@ -20045,7 +20066,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        331,
         305,
         269,
         247,
@@ -20098,7 +20118,8 @@
         430,
         406,
         380,
-        356
+        356,
+        331
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20143,7 +20164,14 @@
         "Elyssa Coleman": "Atascocita",
         "Karisma Ortiz": "Archbishop Mitty",
         "Kyra Lambert": "Samuel Clemens",
-        "Precious Johnson": "Sterling"
+        "Precious Johnson": "Sterling",
+        "Isabel Palmer": "Centre of Excellence",
+        "Jada Underwood": "Horn",
+        "Joyner Holmes": "Cedar Hill",
+        "Lashann Higgs": "Cedar Ridge",
+        "Shae Routt": "Akins",
+        "Sophie Taylor": "Westwood",
+        "Sug Sutton": "Parkway North"
       },
       "indexed": 550
     },
