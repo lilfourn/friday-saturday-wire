@@ -20708,7 +20708,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        271,
         245,
         219,
         196,
@@ -20727,7 +20726,8 @@
         381,
         358,
         335,
-        308
+        308,
+        271
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -20819,7 +20819,12 @@
         "Katie Glenn": "Rouse",
         "Kayra Dollas": "Lutheran of Orange County",
         "Nakia Graham": "Westwood",
-        "Paige Hooper": "Monsignor Kelly Catholic"
+        "Paige Hooper": "Monsignor Kelly Catholic",
+        "Erin Moudy": "Lake Highlands",
+        "Mikayla Flores": "Bonita",
+        "Morgan Murphy": "Plano West",
+        "Olivia Brook": "Memorial",
+        "Taylor Braun": "Grapevine"
       },
       "indexed": 553
     },

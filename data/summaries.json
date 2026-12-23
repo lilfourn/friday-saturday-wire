@@ -305,6 +305,15 @@
     ],
     "summary": "Ahead of Texas' CFP game against Boise State Saturday, college football Hall of Famer Aaron Taylor warned that the Longhorns' injury-hit offensive line could threaten Arch Manning's championship run."
   },
+  "0b0f066a347eb9f8": {
+    "createdAt": "2026-12-23T15:38:16.401Z",
+    "inputHash": "3d94cf8d425a2699",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "0c026a1f97a52de8": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "45c3db3916c0fa3e",
@@ -1746,6 +1755,15 @@
     ],
     "summary": "Texas' No. 3 women's basketball team beat UTRGV 102-51. Breya Cunningham posted her fifth double-double of the season with 25 points and 12 rebounds."
   },
+  "51a2c8afeb3282ed": {
+    "createdAt": "2026-12-23T15:38:16.401Z",
+    "inputHash": "e7436e523b7ba71e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas defensive coordinator Will Muschamp identified turnovers and explosive plays as the two most determining factors in postseason football. He called turnovers a team responsibility after Texas went three straight games without forcing one and lost two of them. The Longhorns went minus-1 in turnover margin but plus-8 in explosives against Boise State."
+  },
   "5210791b0b6b647c": {
     "createdAt": "2026-12-20T22:42:16.468Z",
     "inputHash": "8306bf734047ffb9",
@@ -2944,6 +2962,15 @@
     ],
     "summary": "Texas quarterback Arch Manning said Monday he was fine, days after a photo circulating on social media showed him with his right arm. The update came before the Boise State game."
   },
+  "8f0b858d157b9031": {
+    "createdAt": "2026-12-23T15:38:16.401Z",
+    "inputHash": "1f1067ef07d4d0c9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas has key roster decisions at every position in its 2027 outlook, with Arch Manning and other potential returners shaping the plan."
+  },
   "9024c4841a8cd684": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "19e44519c6dd82a3",
@@ -3594,6 +3621,16 @@
       "Bleacher Report"
     ],
     "summary": null
+  },
+  "ab94a8bb0ba31c3b": {
+    "createdAt": "2026-12-23T15:38:16.401Z",
+    "inputHash": "39aa48cf0a509e0c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas beat Boise State 44-18 on Saturday to reach the College Football Playoff quarterfinals. Freshman running back Derrek Cooper rushed for 143 yards and a touchdown, setting career highs in carries, yards and longest run for the second straight game. His 143 yards were the most by a first-year player in a CFP game."
   },
   "aba9ec66fb859e3b": {
     "createdAt": "2026-12-20T00:50:09.673Z",

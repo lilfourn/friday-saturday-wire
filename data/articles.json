@@ -1,5 +1,121 @@
 [
   {
+    "id": "51a2c8afeb3282ed",
+    "title": "Will Muschamp identifies the two statistics that win in postseason football",
+    "url": "https://on3.com/teams/texas-longhorns/news/will-muschamp-identifies-the-two-statistics-that-win-in-postseason-football/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T15:32:38.000Z",
+    "snippet": "Texas' defensive coordinator knows the importance of turnovers and explosives when it comes to taking down the best of the best in the postseason.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/22102817/ut_vs_florida-7091_muschamp.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Will Muschamp"
+    ],
+    "clusterId": "51a2c8afeb3282ed"
+  },
+  {
+    "id": "8f0b858d157b9031",
+    "title": "Two Key Returners, Major Questions and Portal Targets: Inside Texas’ Roster Outlook",
+    "url": "https://on3.com/teams/texas-longhorns/news/two-key-returners-major-questions-and-portal-targets-inside-texas-roster-outlook/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T15:17:08.000Z",
+    "snippet": "Texas’ 2027 roster outlook features key decisions at every position, with Arch Manning and other potential returners shaping the plan.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/02103331/sark-3.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "8f0b858d157b9031"
+  },
+  {
+    "id": "3a463813f7fceea3",
+    "title": "Texas freshmen tracker: Longhorns RB Derrek Cooper makes history in CFP first-round win over Boise State",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109389/derrek-cooper-freshen-tracker-texas-boise-state",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T15:16:00.000Z",
+    "snippet": "Two weeks after establishing career highs against Georgia in the (final) SEC Championship game, freshman running back Derrek Cooper made College Football…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310050601.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Derrek Cooper",
+      "Boise State",
+      "Georgia"
+    ],
+    "clusterId": "3a463813f7fceea3"
+  },
+  {
+    "id": "ab94a8bb0ba31c3b",
+    "title": "Texas freshmen tracker: Longhorns RB Derrek Cooper makes history in CFP first-round win over Boise State",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-freshmen-tracker-longhorns-rb-151600287.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T15:16:00.000Z",
+    "snippet": "Cooper ran for 143 yards against the Broncos.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/c38d9e969521baafc25dafcff5ed88ef.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Derrek Cooper",
+      "Boise State"
+    ],
+    "clusterId": "3a463813f7fceea3"
+  },
+  {
+    "id": "0b0f066a347eb9f8",
+    "title": "The Texas Player Behind Derrek Cooper’s Longest Touchdown Against Boise State",
+    "url": "https://www.si.com/college/texas/football/the-texas-player-behind-derrek-cooper-longest-touchdown-against-boise-state",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-23T15:00:01.000Z",
+    "snippet": "The Texas Longhorns have one player emerging with a key role heading deeper into the postseason.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4812,h_2706,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maftqxrjg9ynvfjp6q.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Derrek Cooper",
+      "Boise State"
+    ],
+    "clusterId": "0b0f066a347eb9f8"
+  },
+  {
     "id": "564557e578d239db",
     "title": "Can Texas win the National Championship with a \"run'n'screen\" offense?",
     "url": "https://on3.com/teams/texas-longhorns/news/can-texas-win-the-national-championship-with-a-runnscreen-offense/",
@@ -21282,109 +21398,7 @@
       "Torrey Stafford",
       "Henley Anderson"
     ],
-    "clusterId": "74a80b53eaf69d00"
-  },
-  {
-    "id": "74a80b53eaf69d00",
-    "title": "Video: No. 15 Volleyball NCAA Tournament First Round Postmatch Press Conference (Dec. 4)",
-    "url": "https://texaslonghorns.com/news/2026/12/4/video-no-15-volleyball-ncaa-tournament-first-round-postmatch-press-conference-dec-4",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
-    "kind": "article",
-    "publishedAt": "2026-12-05T01:06:00.000Z",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/7/VB_Presser_rd1.png"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wvball",
-    "clusterId": "74a80b53eaf69d00"
-  },
-  {
-    "id": "47951c3c7b2587e4",
-    "title": "Henley Anderson's NCAA Tournament debut leads Texas to first-round win vs. Pepperdine",
-    "url": "https://hookemheadlines.com/henley-andersons-ncaa-tournament-debut-leads-texas-to-first-round-win-vs-pepperdine",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-05T00:15:00.000Z",
-    "snippet": "The Texas Longhorns are dancing, and their first win in the NCAA Tournament was led by none other than the freshman star Henley Anderson.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7395,h_4159,x_0,y_173/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m91qckdehnejjb8wqb.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "athletes": [
-      "Henley Anderson"
-    ],
-    "clusterId": "47951c3c7b2587e4"
-  },
-  {
-    "id": "b3f4946763596f8d",
-    "title": "Looking ahead to Texas men’s tennis’ spring season",
-    "url": "https://thedailytexan.com/2026/12/04/looking-ahead-to-texas-mens-tennis-spring-season/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-05T00:13:37.000Z",
-    "snippet": "This fall season, Texas men’s tennis saw some of the toughest competition in the state.",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/12-3-26_MTNChip_Caleb-Grijalva_-17-1-1.jpg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "daily-texan-sports",
-    "clusterId": "b3f4946763596f8d"
-  },
-  {
-    "id": "5552760de89e2e0e",
-    "title": "SEC Championship preview: Texas needs its most complete performance against Georgia",
-    "url": "https://thedailytexan.com/2026/12/04/sec-championship-preview-texas-needs-its-most-complete-performance-against-georgia/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T23:55:17.000Z",
-    "snippet": "Since joining the Southeastern Conference, Georgia has been a thorn in Texas’ side.",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2025/11/11-15-25_FbVGeorgia_CharliePartheymuller-11.jpg",
-      "width": 2001,
-      "height": 1501
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "5552760de89e2e0e"
-  },
-  {
-    "id": "6e1607045e0bb09e",
-    "title": "Texas Studios: The magic behind the broadcast",
-    "url": "https://thedailytexan.com/2026/12/04/texas-studios-the-magic-behind-the-broadcast/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T23:48:58.000Z",
-    "snippet": "Texas sports fans go through a variety of emotions watching Texas football defeat an opponent week after week or witnessing Texas women’s basketball’s March…",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/12-3-26_Texas-Studios-Feature_Courtesy-of-Texas-Athletics.jpg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "texas-football",
-      "texas-athletics"
-    ],
-    "feedId": "daily-texan-sports",
-    "clusterId": "6e1607045e0bb09e"
+    "clusterId": "8ceba241acc312bb"
   },
   {
     "id": "56d20d27a2b77fba",
