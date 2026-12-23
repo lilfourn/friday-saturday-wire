@@ -20351,7 +20351,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        319,
         281,
         260,
         239,
@@ -20377,7 +20376,8 @@
         422,
         400,
         365,
-        345
+        345,
+        319
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -20584,7 +20584,28 @@
         "Merilynn Finley": "Osbourn Park",
         "Milica Slijepcevic": "Gimnazija Jovan Jovanovic Zmaj",
         "Sophie Dunn": "National Cathedral School",
-        "Sophie Pendrill": "Scarsdale"
+        "Sophie Pendrill": "Scarsdale",
+        "Alexis Lelon": "Noble & Greenough School",
+        "Alice Bowyer": "Bishop Rawstorne",
+        "Ashley Jacobs": "Martin",
+        "Barb Klavin": "H.B. Plant",
+        "Blair Bartholomew": "Cedar Ridge",
+        "Eden Norris": "Brentwood",
+        "Elysse Brenner": "Edmond Memorial",
+        "Emory Smith": "River Bluff",
+        "Evelyn Selz": "Cy-Fair Senior",
+        "Fanny Bon": "Sint Nicholaas Liceum",
+        "Grace Coffee": "Carroll Senior",
+        "Hilary Salvas": "San Rafael",
+        "Jenny Warren": "LaPoynor",
+        "Julia Ho": "Albuquerque Academy",
+        "Julia Van Witzenburg": "Woodrow Wilson",
+        "Kay Murphy": "Duxbury",
+        "Kendall Chapman": "Winter Park",
+        "Lauren Mufarreh": "St. Ignatius",
+        "Margaret Dail": "James Madison",
+        "Neve Gallagher": "Western Albemarle",
+        "Olivia Unkle": "Georgetown"
       },
       "indexed": 564
     },

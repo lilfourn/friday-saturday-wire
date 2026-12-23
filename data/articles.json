@@ -1,5 +1,27 @@
 [
   {
+    "id": "6b6dd506cf82b454",
+    "title": "Arch Manning reflects on Texas career ahead of Rose Bowl",
+    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_reflects_on_texas_career_ahead_of_rose_bowl/s1_127_44745642",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-23T06:24:58.000Z",
+    "snippet": "There is a chance that the Rose Bowl between the Texas Longhorns and Wake Forest Demon Deacons is the final game of Arch Manning’s college football career.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "6b6dd506cf82b454"
+  },
+  {
     "id": "982050df620bdd10",
     "title": "Texas Longhorns Football Offensive Line Transfer Portal Rankings",
     "url": "https://www.orangebloods.com/2026/12/23/texas-transfer-portal-rankings/",
@@ -18,28 +40,6 @@
     ],
     "feedId": "orangebloods",
     "clusterId": "4e60bc2c275a6ea0"
-  },
-  {
-    "id": "6b6dd506cf82b454",
-    "title": "Arch Manning reflects on Texas career ahead of Rose Bowl",
-    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_reflects_on_texas_career_ahead_of_rose_bowl/s1_127_44745642",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-23T04:15:20.000Z",
-    "snippet": "There is a chance that the Rose Bowl between the Texas Longhorns and Wake Forest Demon Deacons is the final game of Arch Manning’s college football career.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning",
-      "Wake Forest"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "6b6dd506cf82b454"
   },
   {
     "id": "9b71e1209b3e2382",
