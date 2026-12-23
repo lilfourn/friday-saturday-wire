@@ -20190,7 +20190,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        293,
         290,
         250,
         237,
@@ -20211,7 +20210,8 @@
         377,
         334,
         325,
-        307
+        307,
+        293
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20289,7 +20289,12 @@
         "Janna Roberts": "Pearland",
         "Ki'Audra Hayter": "Garrison",
         "Malory Schattle": "Salado",
-        "Macy Smith": "Lytle"
+        "Macy Smith": "Lytle",
+        "Ciera Schick": "Los Osos",
+        "Erica Wright": "Huntington",
+        "Kristen Clark": "Foster",
+        "Paige von Sprecken": "Yorba Linda",
+        "Randel Leahy": "Santiago"
       },
       "indexed": 557
     },
@@ -20297,7 +20302,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        210,
         184,
         130,
         95,
@@ -20350,7 +20354,8 @@
         331,
         305,
         269,
-        247
+        247,
+        210
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20417,7 +20422,13 @@
         "Rellah Boothe": "IMG Academy",
         "Brianna Taylor": "Spring Dekaney",
         "Kelsey Lang": "The Woodlands",
-        "Tasia Foman": "Duncanville"
+        "Tasia Foman": "Duncanville",
+        "Brady Sanders": "Godley HS",
+        "Celina Rodrigo": "Hillgrove HS",
+        "Diani Akigbogun": "Regis Jesuit HS",
+        "Empress Davenport": "Duncanville HS",
+        "Imani Boyette": "Windward School",
+        "Sara Hattis": "Cleveland HS"
       },
       "indexed": 550
     },
