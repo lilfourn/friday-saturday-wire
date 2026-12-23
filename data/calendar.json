@@ -19752,7 +19752,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        29,
         27,
         26,
         24,
@@ -19772,7 +19771,8 @@
         261,
         216,
         198,
-        31
+        31,
+        29
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19864,7 +19864,12 @@
         "Myles Turner": "Euless Trinity HS",
         "Tarale Murry": "Lehman",
         "Damarcus Croaker": "Jones",
-        "Martez Walker": "Pershing"
+        "Martez Walker": "Pershing",
+        "Andrew Dick": "Sherman",
+        "Dean Melchionni": "Germantown Academy",
+        "Ioannis Papapetrou": "Florida Air Academy [Fla.]",
+        "Julien Lewis": "La Marque",
+        "Myck Kabongo": "St. Benedict's Prep [N.J.]"
       },
       "indexed": 552
     },
