@@ -20802,7 +20802,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        245,
         219,
         196,
         129,
@@ -20821,7 +20820,8 @@
         358,
         335,
         308,
-        271
+        271,
+        245
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -20918,7 +20918,13 @@
         "Mikayla Flores": "Bonita",
         "Morgan Murphy": "Plano West",
         "Olivia Brook": "Memorial",
-        "Taylor Braun": "Grapevine"
+        "Taylor Braun": "Grapevine",
+        "Cara Connatser": "Centennial",
+        "Isabelle Kerr": "St. Andrew's Episcopal",
+        "Jasmine Hart": "Keller Fossil Ridge",
+        "Julia Dyche": "Southlake Carroll",
+        "Monique Iannella": "Woodville",
+        "Paige Brown": "Jackson"
       },
       "indexed": 553
     },
@@ -20926,7 +20932,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        254,
         235,
         204,
         174,
@@ -20945,7 +20950,8 @@
         352,
         344,
         322,
-        279
+        279,
+        254
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -21047,7 +21053,15 @@
         "Kaitlin Harty": "Beverly",
         "Rebecca Millard": "JSerra Catholic",
         "Sam Sutton": "Anderson",
-        "Sammie Hashbarger": "McKinney"
+        "Sammie Hashbarger": "McKinney",
+        "Brynne Wong": "Corona del Mar",
+        "Jordan Surhoff": "St. Paul's School for Girls",
+        "Madisyn Cox": "Lubbock",
+        "Maggie D'Innocenzo": "Andover",
+        "MaKayla Markey": "Valley Center",
+        "Rebecca Baxley": "Analy",
+        "Smacker Miles": "Bolles Academy (Fla.)",
+        "Tasija Karosas": "St. Andrew's (Fla.)"
       },
       "indexed": 559
     },

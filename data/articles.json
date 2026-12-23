@@ -1,5 +1,24 @@
 [
   {
+    "id": "e2aa013b288b61f3",
+    "title": "Kevin Durant Wears Nike Shoes vs. 76ers in Photos After Lifetime Contract Terminated",
+    "url": "https://bleacherreport.com/articles/25548551-kevin-durant-wears-nike-shoes-vs-76ers-photos-after-lifetime-contract-terminated",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-23T23:10:11.000Z",
+    "snippet": "All Kevin Durant has known during his NBA career is Nike shoes, and that's not going to change for Wednesday's game against the Philadelphia 76ers.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311131856_0_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "5afe16e60cc15b12"
+  },
+  {
     "id": "11bcd3b6c47cf17f",
     "title": "Reports coming out of the 40 Acres will ease concerns about Ryan Wingo vs. Wake Forest",
     "url": "https://hookemheadlines.com/reports-coming-out-of-40-acres-will-ease-concerns-about-ryan-wingo-vs-wake-forest",
@@ -498,7 +517,7 @@
     "entities": [
       "Kevin Durant"
     ],
-    "clusterId": "f9010932504beb02"
+    "clusterId": "5afe16e60cc15b12"
   },
   {
     "id": "9e9bd25ca5cf253b",
@@ -1476,7 +1495,7 @@
     "entities": [
       "Kevin Durant"
     ],
-    "clusterId": "f9010932504beb02"
+    "clusterId": "7a3db1c362a1f720"
   },
   {
     "id": "acc4d87eb980972b",
@@ -21317,26 +21336,6 @@
       "Georgia"
     ],
     "clusterId": "38a02fb00c8a0e0f"
-  },
-  {
-    "id": "af3cc78616dbd601",
-    "title": "Texas football falls short in final SEC Championship",
-    "url": "https://thedailytexan.com/2026/12/06/texas-football-falls-short-in-final-sec-championship/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T06:01:19.000Z",
-    "snippet": "Texas football has a fighting spirit.",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/12-5-26_SECChampionshipv.Georgia_YsaMendoza_9-1200x800.jpg",
-      "width": 1200,
-      "height": 800
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "clusterId": "af3cc78616dbd601"
   },
   {
     "id": "e97f2b3852eefce7",
