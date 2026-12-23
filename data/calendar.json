@@ -19877,7 +19877,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        253,
         232,
         194,
         169,
@@ -19896,7 +19895,8 @@
         366,
         341,
         309,
-        278
+        278,
+        253
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19935,7 +19935,10 @@
         "Parker Sexton": "Memphis University School",
         "Steven Chervony": "Pinecrest School",
         "Doug Ghim": "Buffalo Grove",
-        "Scottie Scheffler": "Highland Park"
+        "Scottie Scheffler": "Highland Park",
+        "Gavin Hall": "Pittsford Mendon",
+        "Kalena Preus": "Punahou School",
+        "Taylor Funk": "Ponte Vedra"
       },
       "indexed": 558
     },

@@ -20,6 +20,24 @@
     "clusterId": "2d67b5b4bf21885f"
   },
   {
+    "id": "be2877b82a69180b",
+    "title": "The Championship Ceiling of Texas’ “Run ’n’ Screen” Offense | IT Live",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/baf8d64c-f75a-46f6-9dc8-dc391956ba59/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=baf8d64c-f75a-46f6-9dc8-dc391956ba59&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T18:16:25.000Z",
+    "snippet": "How far can the Texas offense's play style go in the CFP?",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/45e4588b-175c-490d-b1fa-ac71ea95808a/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "clusterId": "be2877b82a69180b"
+  },
+  {
     "id": "888f1d9d14fc76f1",
     "title": "ESPN updates BPI rankings for each SEC basketball team after Week 7",
     "url": "https://on3.com/news/espn-updates-bpi-rankings-for-each-sec-basketball-team-after-week-7/",
@@ -61,6 +79,27 @@
     "clusterId": "22e461652cb5794b"
   },
   {
+    "id": "5ffb9d3237ab06e8",
+    "title": "Texas’ Defensive Booms and Busts Against Boise State",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/40a1e16d-b55c-4842-8c01-a0b8b350bacc/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=40a1e16d-b55c-4842-8c01-a0b8b350bacc&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T18:00:00.000Z",
+    "snippet": "Let's see the good and bad from Texas' win over Boise State.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/93a40f25-e3e0-4787-b1e8-0c7f183084ba/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "5ffb9d3237ab06e8"
+  },
+  {
     "id": "32681b731df08a8f",
     "title": "Cavs Jaylon Tyson to miss time with ankle injury",
     "url": "https://sports.yahoo.com/nba/articles/jaylon-tyson-miss-time-ankle-174300608.html",
@@ -78,6 +117,21 @@
       "Jaylon Tyson"
     ],
     "clusterId": "32681b731df08a8f"
+  },
+  {
+    "id": "287ee8582b2b8818",
+    "title": "Bucky & BK - 12/23/26 - Hour 1 - Bucky & BK's Christmas Spectacular from Sue Patrick, Texas Football Injury Updates, Do the Cowboys Have their Next Head Coach?",
+    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/634198c5-497a-4291-b4ec-cd1104504a27/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=634198c5-497a-4291-b4ec-cd1104504a27&feed=geZ_6X0f",
+    "source": "Bucky & BK",
+    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T17:38:57.000Z",
+    "snippet": "Merry Christmas and Happy Holidays to you and yours!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-bucky-and-bk",
+    "clusterId": "287ee8582b2b8818"
   },
   {
     "id": "5afe16e60cc15b12",
@@ -20450,7 +20504,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "45593d4ae04fb885",
@@ -20844,7 +20898,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "1f7f75108ad0cf5c",
@@ -20881,7 +20935,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "af3cc78616dbd601",
@@ -20901,7 +20955,7 @@
       "texas-football"
     ],
     "feedId": "daily-texan-football",
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "3231e7be6166d5dd",
@@ -21042,7 +21096,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "8e8aa4350c34559c",
@@ -21090,7 +21144,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "6834f9038de53ee3",
@@ -21111,7 +21165,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "25ef6e7b017c86e0",
@@ -21176,7 +21230,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "ae5789e55041a78b",
@@ -21197,7 +21251,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "207b1d14249c0897",
@@ -21218,7 +21272,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "682dfdeb8771697d"
+    "clusterId": "207b1d14249c0897"
   },
   {
     "id": "e5f66171b435ec26",
@@ -21292,69 +21346,6 @@
       "Georgia"
     ],
     "clusterId": "2bfbf868e72fd9e7"
-  },
-  {
-    "id": "7fe5bc461c06bba0",
-    "title": "Texas Longhorns fall to Georgia in SEC Championship game",
-    "url": "https://www.fox7austin.com/sports/texas-longhorns-fall-georgia-sec-championship-game",
-    "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-12-06T00:54:19.000Z",
-    "snippet": "Texas climbed back from a 24-3 deficit and had more than 10 minutes to erase a seven-point Georgia lead.",
-    "image": {
-      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/12/sec.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox7-longhorns-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "682dfdeb8771697d"
-  },
-  {
-    "id": "682dfdeb8771697d",
-    "title": "4 Quick Takeaways After Texas Falls to Georgia in SEC Championship",
-    "url": "https://www.si.com/college/texas/football/4-quick-takeaways-after-texas-falls-to-georgia-in-sec-championship",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T00:50:38.000Z",
-    "snippet": "The Texas Longhorns put together a valiant second-half effort but lost once again to Georgia in the SEC Championship.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4806,h_2703,x_0,y_11/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m94bnje5a3vw1zk392.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "682dfdeb8771697d"
-  },
-  {
-    "id": "01d7f180516c96ee",
-    "title": "2 deplorable losers and 2 winners in Texas Longhorns' failed comeback vs. Georgia Bulldogs",
-    "url": "https://hookemheadlines.com/2-deplorable-losers-and-2-winners-in-texas-longhorns-failed-comeback-vs-georgia-bulldogs",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T00:50:10.000Z",
-    "snippet": "Once again, the Texas Longhorns fell short of toppling the Georgia Bulldogs in the SEC Championship game.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4977,h_2799,x_0,y_244/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m94b6caqvpfseh77r9.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "01d7f180516c96ee"
   },
   {
     "id": "e97f2b3852eefce7",
