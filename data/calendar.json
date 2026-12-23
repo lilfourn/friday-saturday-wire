@@ -20063,7 +20063,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        325,
         307,
         293,
         290,
@@ -20084,7 +20083,8 @@
         421,
         401,
         377,
-        334
+        334,
+        325
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20153,7 +20153,15 @@
         "Kaitlyn Slack": "Liberty",
         "Miranda Elish": "Crown Point",
         "Reagan Hathaway": "Olathe Northwest",
-        "Tuesday DerMargosian": "Northwest"
+        "Tuesday DerMargosian": "Northwest",
+        "Bekah Alcozer": "Belton",
+        "Brooke Bolinger": "Yucaipa",
+        "Chloe Romero": "Academy of Careers & Exploration",
+        "Elicia Espinosa": "Valor Christian",
+        "Jaden Hoelker": "Billy Ryan",
+        "Janna Roberts": "Pearland",
+        "Ki'Audra Hayter": "Garrison",
+        "Malory Schattle": "Salado"
       },
       "indexed": 557
     },
