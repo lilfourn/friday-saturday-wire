@@ -1431,6 +1431,15 @@
     ],
     "summary": "Scottie Scheffler ended 2026 with a bigger lead at No. 1 in the world, despite not winning a major for the first time since 2023. He lost nearly twice as many ranking points as anyone earned under the Official World Golf Ranking formula, yet his lead over Rory McIlroy will reach 7.65 points when the final rankings are published next week. Cameron Young is at No. 3."
   },
+  "3c1ab389e263d078": {
+    "createdAt": "2026-12-23T22:12:31.239Z",
+    "inputHash": "0733e699a89cd3e2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "3c830b3192dd0bdb": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "88083a8e00fe6dfc",
@@ -2398,6 +2407,15 @@
       "Longhorns On SI"
     ],
     "summary": "David Punch is becoming indispensable to Sean Miller's Texas Longhorns. His ability to impact games without scoring and complement Matas Vokietaitis has given the team a dimension it lacked last season."
+  },
+  "66f22cdb5bb3ddec": {
+    "createdAt": "2026-12-23T22:12:31.239Z",
+    "inputHash": "5dc4ce6e464da242",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": "Texas freshman running back Derrek Cooper has made College Football Playoff history after one playoff game and could do it again in the Rose Bowl."
   },
   "672eb358329e5ae4": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3912,6 +3930,15 @@
     ],
     "summary": "Tickets for a Texas-Boise State playoff game dropped to $99 ahead of the Dec. 26 kickoff. TicketIQ's get-in price fell 56 percent in a week, and Visit Austin hopes cheaper seats bring visitors to hotels and restaurants during a slow December."
   },
+  "b78247299a6e0fac": {
+    "createdAt": "2026-12-23T22:12:31.239Z",
+    "inputHash": "9116a4f456b4ec04",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "b9b611ae60679411": {
     "createdAt": "2026-12-21T16:14:45.293Z",
     "inputHash": "c7783e622f8924c0",
@@ -4453,6 +4480,15 @@
     ],
     "summary": "Sean Miller joined Jon Rothstein on \"Inside College Basketball Now\" on Dec. 15 to discuss the Longhorns' 11-0 start. He also spoke with John Fanta on NBC Sports' \"Fanta in 60\" about the same unbeaten start."
   },
+  "dc7576876b9450f2": {
+    "createdAt": "2026-12-23T22:12:31.239Z",
+    "inputHash": "33b757091299f78f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Colin Cowherd has floated Arch Manning as a potential New York Jets quarterback if the Texas player declares for the 2027 NFL Draft. Manning has not decided between the pros and a final college season, while the Jets are 5-9, in their 16th straight season without a playoff berth and projected to have three first-round picks."
+  },
   "dcaf6983b4a7eec3": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "e2cfd73ac01bf82a",
@@ -4563,6 +4599,15 @@
       "Orangebloods"
     ],
     "summary": "Colin Simmons has prompted a debate over who ranks as the greatest defensive player in Texas Longhorns football history. Derrick Johnson has stood atop the mountain for the last two decades, and Earl Thomas is probably the only player who has come close to making Simmons question that."
+  },
+  "df8b41e484e31436": {
+    "createdAt": "2026-12-23T22:12:31.239Z",
+    "inputHash": "1a2c8c870d91ac65",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns Wire"
+    ],
+    "summary": null
   },
   "dfc5c3ea96d8bbc7": {
     "createdAt": "2026-12-18T17:47:21.824Z",

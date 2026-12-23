@@ -1,5 +1,137 @@
 [
   {
+    "id": "f469554ed8f8c7f6",
+    "title": "Cam Coleman's Future, Texas' RB Rotation & Portal Implications | IT Q&A",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/91731884-a5d9-4a38-ae88-3527ebb26eee/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=91731884-a5d9-4a38-ae88-3527ebb26eee&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T22:00:00.000Z",
+    "snippet": "Eric answers your Texas football questions.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/9b9bcb31-496c-4a4b-87e9-0a5f0789a7b8/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Cam Coleman"
+    ],
+    "clusterId": "f469554ed8f8c7f6"
+  },
+  {
+    "id": "df8b41e484e31436",
+    "title": "Texas kicker Gianni Spetic closing in on history during CFP run",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-kicker-gianni-spetic-closing-215710020.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T21:57:10.000Z",
+    "snippet": "With the Rose Bowl on the horizon and two more possible CFP games after, Texas kicker Gianni Spetic is closing in on a Longhorns record.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/92b97e655551600e61e76c70eeec8c9c7b831b6865c4de34de87cb8928bee130/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2Feefe589ae430ff9c1712c7c730cce944.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Gianni Spetic"
+    ],
+    "clusterId": "df8b41e484e31436"
+  },
+  {
+    "id": "dc7576876b9450f2",
+    "title": "Colin Cowherd: Arch Manning the ideal Christmas gift for New York Jets",
+    "url": "https://on3.com/pro/news/colin-cowherd-arch-manning-the-ideal-christmas-gift-for-new-york-jets/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T21:52:51.000Z",
+    "snippet": "Fox Sports’ Colin Cowherd is ready to put Arch Manning on the New York Jets next season, should the Texas QB declare for the 2027 NFL Draft.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/23155354/2026-11-28T002721Z_1793350266_MT1USATODAY30459000_RTRMADP_3_NCAA-FOOTBALL-TEXAS-AT-TEXAS-A-AMP-M-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "dc7576876b9450f2"
+  },
+  {
+    "id": "b78247299a6e0fac",
+    "title": "Texas WR Cam Coleman Lands New NIL Deal Before Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/texas-wr-cam-coleman-lands-new-nil-deal-before-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-23T21:41:13.000Z",
+    "snippet": "Texas Longhorns wide receiver Cam Coleman continues to capitalize on NIL opportunities.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3049,h_1715,x_2011,y_74/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01magjj82p8hjc11frea.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Cam Coleman"
+    ],
+    "clusterId": "b78247299a6e0fac"
+  },
+  {
+    "id": "66f22cdb5bb3ddec",
+    "title": "Texas' Derrek Cooper could make College Football Playoff history again in Rose Bowl",
+    "url": "https://www.yardbarker.com/college_football/articles/texas_derrek_cooper_could_make_college_football_playoff_history_again_in_rose_bowl/s1_13132_44753703",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-23T21:36:43.000Z",
+    "snippet": "Just one game into the College Football Playoff, Texas freshman running back Derrek Cooper has already made history.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Derrek Cooper"
+    ],
+    "clusterId": "66f22cdb5bb3ddec"
+  },
+  {
+    "id": "3c1ab389e263d078",
+    "title": "Will Muschamp is in rare form. It's good news for Texas ahead of the Rose Bowl",
+    "url": "https://on3.com/teams/texas-longhorns/news/will-muschamp-rare-form-good-news-for-texas-rose-bowl-wake-forest-longhorns/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T21:35:34.000Z",
+    "snippet": "A football game's not a football game til Will Muschamp shows up for it.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/23152519/musch-2.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Will Muschamp"
+    ],
+    "clusterId": "3c1ab389e263d078"
+  },
+  {
     "id": "7d381293f56fcc06",
     "title": "Ravens film study: Ethan Burke, T.J. Tampa carving out 2027 roles",
     "url": "https://sports.yahoo.com/nfl/articles/ravens-film-study-ethan-burke-202645135.html",
@@ -408,7 +540,7 @@
     "entities": [
       "Will Muschamp"
     ],
-    "clusterId": "1405b909d285f78b"
+    "clusterId": "74bb44a64e76eaf9"
   },
   {
     "id": "51a2c8afeb3282ed",
@@ -818,6 +950,24 @@
       "Wake Forest"
     ],
     "clusterId": "9b71e1209b3e2382"
+  },
+  {
+    "id": "74bb44a64e76eaf9",
+    "title": "OTF Clubhouse: Will Muschamp Press Conference Reactions | Texas Football | Rose Bowl",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/d7b5545d-4071-4072-bec8-9fd52e62db4e/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=d7b5545d-4071-4072-bec8-9fd52e62db4e&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T03:00:00.000Z",
+    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Will Muschamp"
+    ],
+    "clusterId": "74bb44a64e76eaf9"
   },
   {
     "id": "6b0933920295a3a3",
@@ -1349,6 +1499,21 @@
       "Steve Sarkisian"
     ],
     "clusterId": "07d5262126d9253a"
+  },
+  {
+    "id": "af5280982b19127f",
+    "title": "\"THERE'S NO BETTER MOTIVATOR THAN A.O.B. - ASS ON BENCH\" | Texas Football | Rose Bowl",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/d02897db-5b7b-4b1b-a66b-21778cb2f12f/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=d02897db-5b7b-4b1b-a66b-21778cb2f12f&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-22T21:00:00.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "af5280982b19127f"
   },
   {
     "id": "3e759dd17dfb93c0",
@@ -17976,9 +18141,9 @@
     "publishedAt": "2026-12-11T20:01:01.000Z",
     "snippet": "C.E. King punched its ticket to the state semifinals for a second straight season with a 50-10 rout of district rival Atascocita in the Region III final, the…",
     "image": {
-      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=2000&height=1500&coordinates=111%2C0%2C111%2C0",
-      "width": 2000,
-      "height": 1500
+      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "westlake"
@@ -20695,7 +20860,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "c4bf1b17fc2b5aa9"
+    "clusterId": "38a02fb00c8a0e0f"
   },
   {
     "id": "45593d4ae04fb885",
@@ -20740,7 +20905,7 @@
     "entities": [
       "Steve Sarkisian"
     ],
-    "clusterId": "8e8aa4350c34559c"
+    "clusterId": "dca2606039281824"
   },
   {
     "id": "a901d5866408bdd1",
@@ -21089,7 +21254,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "c4bf1b17fc2b5aa9"
+    "clusterId": "38a02fb00c8a0e0f"
   },
   {
     "id": "1f7f75108ad0cf5c",
@@ -21126,7 +21291,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "c4bf1b17fc2b5aa9"
+    "clusterId": "38a02fb00c8a0e0f"
   },
   {
     "id": "af3cc78616dbd601",
@@ -21146,7 +21311,7 @@
       "texas-football"
     ],
     "feedId": "daily-texan-football",
-    "clusterId": "c4bf1b17fc2b5aa9"
+    "clusterId": "af3cc78616dbd601"
   },
   {
     "id": "3231e7be6166d5dd",
@@ -21164,178 +21329,6 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "clusterId": "3231e7be6166d5dd"
-  },
-  {
-    "id": "9e052ec48ab32f8c",
-    "title": "Predicting just how far Texas falls in CFP ranking after losing SEC Championship",
-    "url": "https://hookemheadlines.com/predicting-just-how-far-texas-falls-in-cfp-ranking-after-losing-sec-championship",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T04:38:13.000Z",
-    "snippet": "The Longhorns fell to the Georgia Bulldogs in the SEC title game, but it came far from knocking Texas out of this season's College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4908,h_2760,x_0,y_344/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m94j8jxpzfk4hbbmv0.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "9e052ec48ab32f8c"
-  },
-  {
-    "id": "4134f12b0af36c1a",
-    "title": "Texas' Disaster Start Ruined Any Possible Chance at Winning an SEC Championship",
-    "url": "https://www.si.com/college/texas/football/texas-disaster-start-ruined-any-possible-chance-at-winning-an-sec-championship",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T04:30:00.000Z",
-    "snippet": "The Texas Longhorns' poor start doomed any chance at beating the Georgia Bulldogs.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4842,h_2723,x_0,y_100/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m94frmanhtt76zeznv.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "4134f12b0af36c1a"
-  },
-  {
-    "id": "dbabe316781fc9cd",
-    "title": "No. 15 Volleyball tops No. 17 TCU, advances to 21st straight Sweet 16",
-    "url": "https://texaslonghorns.com/news/2026/12/5/no-15-volleyball-tops-no-17-tcu-advances-to-21st-straight-sweet-16",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
-    "kind": "article",
-    "publishedAt": "2026-12-06T04:17:00.000Z",
-    "snippet": "Longhorns defeat No. 17 TCU in four sets to advance to NCAA Regional Semifinals against top-seeded Nebraska.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/5/Horns_Win.png"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wvball",
-    "clusterId": "dbabe316781fc9cd"
-  },
-  {
-    "id": "d5670974ae105897",
-    "title": "Georgia wanted Arch Manning. It came out a winner with Gunner Stockton instead",
-    "url": "https://www.nytimes.com/athletic/7839531/2026/12/05/gunner-stockton-georgia-arch-manning-texas/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T03:56:18.000Z",
-    "snippet": "Would you rather have Manning or Stockton at quarterback?",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05221122/2026-12-05T210000Z_1986246918_MT1USATODAY30521686_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Georgia",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "d5670974ae105897"
-  },
-  {
-    "id": "9c0cd63701898c40",
-    "title": "Texas Longhorns Report Card: Grading Every Position Group in Loss to Georgia",
-    "url": "https://www.si.com/college/texas/football/texas-longhorns-report-card-grading-every-position-group-in-loss-to-georgia",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T03:40:00.000Z",
-    "snippet": "Texas lost the final SEC Championship to the Georgia Bulldogs.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1641,h_923,x_0,y_80/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m94j2m4hhrpwe1wqvr.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "9c0cd63701898c40"
-  },
-  {
-    "id": "4a994460790e13f5",
-    "title": "Georgia Takes Down Texas 34-17 | SEC Championship Recap | What Has to Change Before the Playoff?",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20229369-georgia-takes-down-texas-34-17-sec-championship-recap-what-has-to-change-before-the-playoff.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-12-06T03:00:00.000Z",
-    "snippet": "Texas lost the SEC Championship 34-17, but the real story is what this game showed about the playoff.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "c4bf1b17fc2b5aa9"
-  },
-  {
-    "id": "8e8aa4350c34559c",
-    "title": "Everything Steve Sarkisian and Texas Players Said After SEC Championship Loss",
-    "url": "https://www.si.com/college/texas/football/everything-steve-sarkisian-and-texas-players-said-after-sec-championship-loss",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T03:00:00.000Z",
-    "snippet": "Here's everything Texas head coach Steve Sarkisian, Arch Manning and Justin Cryer said after the Longhorns' loss to Georgia in the SEC Championship.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4842,h_2723,x_0,y_140/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m94jgm6w504y6a3wc4.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Steve Sarkisian",
-      "Arch Manning",
-      "Justin Cryer",
-      "Georgia"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "8e8aa4350c34559c"
-  },
-  {
-    "id": "c4bf1b17fc2b5aa9",
-    "title": "No. 3 Texas falls to No. 1 Georgia 34-17 in final SEC Championship Game",
-    "url": "https://www.kxan.com/sports-general/horns-report/live-updates-no-3-texas-vs-no-1-georgia/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T02:34:15.000Z",
-    "snippet": "No. 3 Texas' six-game winning streak came to an end with a 34-17 loss to No. 1 Georgia, putting the Longhorns' first-round bye in the College Football Playoff…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP26340037970026.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "c4bf1b17fc2b5aa9"
   },
   {
     "id": "e97f2b3852eefce7",
