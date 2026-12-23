@@ -3906,20 +3906,20 @@
     "summary": "Texas women's basketball beat No. 10 UCLA 63-52. Booker was named MVP of the Players Era Showcase."
   },
   "c92ebd48260a3d2f": {
-    "createdAt": "2026-12-22T20:14:29.199Z",
-    "inputHash": "59e32ed0a5ff8cfc",
+    "createdAt": "2026-12-23T02:19:12.013Z",
+    "inputHash": "20e340ff5f8a0415",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Longhorns On SI",
+      "Sportskeeda",
       "On Texas Football",
       "Awful Announcing",
       "EssentiallySports",
       "HEAVY",
       "Inside Texas",
-      "Hook 'Em Headlines",
-      "USA TODAY Sports"
+      "Hook 'Em Headlines"
     ],
-    "summary": "Texas coach Steve Sarkisian expressed frustration over national speculation about Arch Manning's future. He said the talk makes him laugh and \"pisses me off,\" and wants the focus on Texas' College Football Playoff title run."
+    "summary": "Texas coach Steve Sarkisian brushed off speculation about Arch Manning's future at Tuesday's College Football Playoff practice. He said the national transfer discussion made him laugh and frustrated him, and he wanted the focus to stay on the team's title run."
   },
   "ca2b91d1bf3b202b": {
     "createdAt": "2026-12-20T18:39:25.522Z",

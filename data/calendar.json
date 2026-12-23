@@ -19075,7 +19075,6 @@
       "slug": "football",
       "current": 548,
       "pending": [
-        192,
         155,
         121,
         115,
@@ -19094,7 +19093,8 @@
         296,
         264,
         242,
-        215
+        215,
+        192
       ],
       "schools": {
         "Aaron Butler": "Calabasas",
@@ -19610,7 +19610,46 @@
         "Taylor Doyle": "Lake Travis",
         "Trey Gonzales": "Friendswood",
         "Tyler Lee": "Cypress Creek",
-        "Tyler Marriott": "McAllen Memorial"
+        "Tyler Marriott": "McAllen Memorial",
+        "Ben Pruitt": "The Woodlands",
+        "Brandon Allen": "Cedar Park",
+        "Camrhon Hughes": "Harker Heights",
+        "Cedric Reed": "Cleveland",
+        "Chris Giron": "Cypress Woods",
+        "Chris Terry": "A&M Consolidated",
+        "Cody Boswell": "Converse Judson",
+        "Curtis Riser": "DeSoto",
+        "Dakota Haines": "Lago Vista",
+        "Daniel Rodriguez": "Cypress Creek",
+        "Darius James": "Harker Heights",
+        "David Ash": "Belton",
+        "David Thomann": "Winchester",
+        "Demarco Cobbs": "Tulsa Central",
+        "Dererick Giles": "Copperas Cove",
+        "Desmond Harrison": "Oak Ridge [N.C.]",
+        "Devin Huffines": "Home Schooled",
+        "Dominic Espinosa": "Cedar Park",
+        "Duke Catalon": "Eisenhower",
+        "Eddie Aboussie": "Wichita Falls",
+        "Erik Huhn": "Steele",
+        "Geoff Swaim": "Pleasant Valley",
+        "Greg Daniels": "St. Pius X",
+        "Jaxon Shipley": "Brownwood",
+        "John Harris": "Naaman Forest",
+        "Jordan Hicks": "Lakota West",
+        "Josh Turner": "Millwood",
+        "Kennedy Estelle": "Dawson",
+        "M.J. McFarland": "El Dorado",
+        "Malcolm Brown": "Steele",
+        "Malcom Brown": "Brenham",
+        "Michael Davidson": "Strake Jesuit",
+        "Miles Onyegbule": "Arlington",
+        "Mykkele Thompson": "Stevens",
+        "Nate Boyer": "Valley Christian",
+        "Quandre Diggs": "Angleton",
+        "Steve Edmond": "Daingerfield",
+        "Tevin Jackson": "Garland",
+        "William Russ": "Evangel Christian"
       },
       "indexed": 548
     },
@@ -19618,7 +19657,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        198,
         31,
         29,
         27,
@@ -19638,7 +19676,8 @@
         324,
         277,
         261,
-        216
+        216,
+        198
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19723,7 +19762,12 @@
         "Demarcus Holland": "Naaman Forest",
         "Isaiah Taylor": "The Village School [Texas]",
         "Javan Felix": "St. Augustine",
-        "Prince Ibeh": "Naaman Forest"
+        "Prince Ibeh": "Naaman Forest",
+        "Brandon Allums": "Plano West",
+        "Jonathan Holmes": "Antonian College Prep",
+        "Jordan Barnett": "Christian Brothers College HS",
+        "Myles Turner": "Euless Trinity HS",
+        "Tarale Murry": "Lehman"
       },
       "indexed": 552
     },
