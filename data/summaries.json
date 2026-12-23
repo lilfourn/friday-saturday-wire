@@ -2881,6 +2881,15 @@
     ],
     "summary": "Texas rolled past Boise State 44-18 in Austin in a playoff game. The Longhorns established a running game with Derrek Cooper and helped Arch Manning find open receivers. Boise State also dealt with bad injury luck in the loss."
   },
+  "89381e557a46ad84": {
+    "createdAt": "2026-12-23T08:38:31.741Z",
+    "inputHash": "c6323a0a27a44df2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
+  },
   "8b27f8e916255599": {
     "createdAt": "2026-12-22T18:37:45.888Z",
     "inputHash": "7f10b9ea28c1d0dd",

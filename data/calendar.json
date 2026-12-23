@@ -20613,7 +20613,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        308,
         271,
         245,
         219,
@@ -20632,7 +20631,8 @@
         409,
         381,
         358,
-        335
+        335,
+        308
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -20717,7 +20717,14 @@
         "Natalie Weidenbach": "Mount Si",
         "Tatyana Byars": "Parish Episcopal School",
         "Taylor Currie": "Cardinal Gibbons",
-        "Tecora Turner": "St. Agnes Academy"
+        "Tecora Turner": "St. Agnes Academy",
+        "Alexa Adams": "Quartz Hill",
+        "Amber Stearns": "Johnson",
+        "Chelsea Surpris": "Nolan Catholic",
+        "Katie Glenn": "Rouse",
+        "Kayra Dollas": "Lutheran of Orange County",
+        "Nakia Graham": "Westwood",
+        "Paige Hooper": "Monsignor Kelly Catholic"
       },
       "indexed": 553
     },
@@ -20725,7 +20732,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        322,
         279,
         254,
         235,
@@ -20744,7 +20750,8 @@
         419,
         390,
         352,
-        344
+        344,
+        322
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -20828,7 +20835,21 @@
         "Kennedy Lohman": "Sacred Heart",
         "Lauren Case": "Woodstock",
         "Logan Shiller": "",
-        "Peyton Quattlebaum": "George Ranch"
+        "Peyton Quattlebaum": "George Ranch",
+        "Anelise Diener": "Alamo Heights",
+        "Brooke Hansen": "Loveland",
+        "Joanna Evans": "Bishop Michael Eldon",
+        "Kendall Shields": "Vandegrift",
+        "Maxine Wolters": "",
+        "Meghan O'Brien": "Concord Carlisle",
+        "Mimi Schneider": "Fenwick",
+        "Murphy Bromberg": "Bexley",
+        "Nora McCullagh": "Charlotte Catholic",
+        "Olivia Anderson": "Edina",
+        "Quinn Carrozza": "Home Schooled",
+        "Remedy Rule": "Western Albemarle",
+        "Sofia Rauzi": "Cedar Ridge",
+        "Victoria Edwards": "Westlake"
       },
       "indexed": 559
     },

@@ -1,5 +1,26 @@
 [
   {
+    "id": "89381e557a46ad84",
+    "title": "Wake Forest vs. Texas playoff tickets: See the latest prices, seats, time for CFP Quarterfinal game at Rose Bowl",
+    "url": "https://www.sportingnews.com/us/tickets/news/wake-forest-texas-playoff-tickets-cfp-quarterfinal-rose-bowl/32c3c36347080ce9eeb098db",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-23T08:30:01.000Z",
+    "snippet": "Wake Forest and Texas will meet in the CFP Quarterfinals at the Rose Bowl.",
+    "image": {
+      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/Split%20%286%29.png?itok=prjUqYF9"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "89381e557a46ad84"
+  },
+  {
     "id": "6b6dd506cf82b454",
     "title": "Arch Manning reflects on Texas career ahead of Rose Bowl",
     "url": "https://www.yardbarker.com/college_football/articles/arch_manning_reflects_on_texas_career_ahead_of_rose_bowl/s1_127_44745642",
@@ -21358,27 +21379,6 @@
     ],
     "feedId": "texaslonghorns-wbball",
     "clusterId": "976f0c797797db9a"
-  },
-  {
-    "id": "ad297db2efbd52a7",
-    "title": "Blake Gideon's lengthy recruitment of 3-star Jeovanni Henley finally pays off for Texas",
-    "url": "https://hookemheadlines.com/blake-gideons-lengthy-recruitment-of-3-star-jeovanni-henley-finally-pays-off-for-texas",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T18:00:00.000Z",
-    "snippet": "The Texas Longhorns just flipped three-star defensive back Jeovanni Henley from his home-state team, and it's thanks to assistant coach Blake Gideon.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7475,h_4204,x_0,y_188/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01m9117326pdedb7aev2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Blake Gideon"
-    ],
-    "clusterId": "ad297db2efbd52a7"
   },
   {
     "id": "56d20d27a2b77fba",
