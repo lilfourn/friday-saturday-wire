@@ -20498,7 +20498,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        260,
         239,
         199,
         177,
@@ -20524,7 +20523,8 @@
         365,
         345,
         319,
-        281
+        281,
+        260
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -20770,7 +20770,31 @@
         "Sara Neaves": "Bowie",
         "Sarah Cadman": "Kingston Collegiate and Vocational Institute",
         "Shannon Barry": "Ursuline Academy",
-        "Sydney Ortiz": "Klein Collins"
+        "Sydney Ortiz": "Klein Collins",
+        "Abbi Hearell": "Era",
+        "Alejandra Acosta": "Silva Health Magnet",
+        "Amy Louise Smith": "College Park",
+        "Anastasiya Byelousova": "Clark",
+        "Chloe Wilson": "Falls City",
+        "Emily Walker": "",
+        "Emma Whalen": "Hingham",
+        "Gabriella Zarragoitia": "Red Lion Area Senior",
+        "Gia Doonan": "Tabor Academy",
+        "Hannah Schilberg": "West Brook",
+        "Inga Gasbakk": "Oslo Private Gymnasium",
+        "Jazmin Shenouda": "Hinsdale Central",
+        "Jessica Robinson": "The Woodlands",
+        "Lauren Nail": "Denis Morris Catholic",
+        "Macy Whiting": "Akins",
+        "Madeline Goss": "Richardson",
+        "Matteson Landau": "Wakeland",
+        "Payton Dreitz": "Salado",
+        "Pippa Loveard": "Wellington Girls College",
+        "Polly Finch": "Menlo School",
+        "Rylee Gladych": "Corona del Mar",
+        "Sara O'Halloran": "St. Ignatius College Prep",
+        "Sara Wong": "Clements",
+        "Szilvia Haide": "Anderson"
       },
       "indexed": 564
     },

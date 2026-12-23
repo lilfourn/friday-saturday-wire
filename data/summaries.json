@@ -449,6 +449,15 @@
     ],
     "summary": "Texas stayed perfect Monday with a 117-55 win over Prairie View A&M at the Moody Center in Austin. David Punch led the No. 2 Longhorns with 19 points, and six Texas players scored in double digits. Texas will face East Texas A&M in its final non-conference game on Tuesday, December 29th, at the Moody Center."
   },
+  "11bcd3b6c47cf17f": {
+    "createdAt": "2026-12-23T22:39:41.101Z",
+    "inputHash": "bff8c88620c1d7fd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas wide receiver Ryan Wingo is reportedly fine despite missing a midweek practice and being spotted in a walking boot before the game against Wake Forest."
+  },
   "12a23223d66d5308": {
     "createdAt": "2026-12-20T05:12:24.031Z",
     "inputHash": "23d9e489100b3218",
@@ -468,13 +477,14 @@
     "summary": "Texas receiver Ryan Wingo caught all seven targets for 105 yards and three touchdowns as the Longhorns beat Boise State 44-18 in the College Football Playoff opener Saturday. Arch Manning threw all three scores, and Wingo became the third player with at least three touchdown catches in a College Football Playoff game. Wingo said he wanted to make up for 2025 after feeling he left Manning out to dry."
   },
   "1405b909d285f78b": {
-    "createdAt": "2026-12-23T16:14:36.400Z",
-    "inputHash": "83a73b78c74c4f10",
+    "createdAt": "2026-12-23T22:39:41.101Z",
+    "inputHash": "ee7773f47dd65662",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "On Texas Football"
     ],
-    "summary": "Will Muschamp said Texas wants to avoid repeating its loss to Alabama in the 2009-10 national championship game. The No. 5 seeded Longhorns can earn a College Football Playoff semifinal berth by beating No. 4 seed Wake Forest in the Rose Bowl. He praised Gio Lopez and said Carlos Hernandez will be one of the tougher receivers Texas must cover."
+    "summary": "Texas defensive coordinator Will Muschamp recalled Texas' loss to Alabama in the 2009-10 national championship as he prepares for the Rose Bowl on New Year's Day. The No. 5 seed Longhorns face No. 4 seed Wake Forest, with a College Football Playoff semifinal berth on the line. Muschamp praised Gio Lopez and credited Rob Ezell with tailoring Wake Forest's offense to the player's strengths."
   },
   "14ea12af018b36b0": {
     "createdAt": "2026-12-18T17:47:21.824Z",
