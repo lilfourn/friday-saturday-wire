@@ -1450,6 +1450,52 @@
     "clusterId": "9912e9c7f05fb32e"
   },
   {
+    "id": "5c7c960105889881",
+    "title": "Texas Longhorns Football: Ewers Gets The W",
+    "url": "https://www.orangebloods.com/2026/12/22/texas-longhorns-football-ewers-gets-the-w/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T08:14:00.000Z",
+    "snippet": "On one hand, former Texas Longhorns quarterback Quinn Ewers went on the road and beat the Houston Texans in Houston in his first career start with Jacksonville.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/22211612/ewrers.jpeg",
+      "width": 612,
+      "height": 408
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Quinn Ewers"
+    ],
+    "athletes": [
+      "Quinn Ewers"
+    ],
+    "clusterId": "5c7c960105889881"
+  },
+  {
+    "id": "8227a65ec21fdbc8",
+    "title": "Texas Longhorns Football: NFL Standouts",
+    "url": "https://www.orangebloods.com/2026/12/22/texas-longhorns-football-nfl-standouts/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T07:21:00.000Z",
+    "snippet": "A number of former Texas Longhorns Football standouts made waves in the NFL on Sunday.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2025/09/23090955/Untitled-design-1-2.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "8227a65ec21fdbc8"
+  },
+  {
     "id": "795ce29369a4fd4e",
     "title": "Texas Players Look Back on Vince Young's 2006 Rose Bowl Win Before Wake Forest Playoff Game",
     "url": "https://ouraustin.org/news/2026/12/22/texas-2006-rose-bowl-wake-forest-playoff",
@@ -21335,45 +21381,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "f0627f6b2b6a79b6"
-  },
-  {
-    "id": "f3bf36ccd345b2a6",
-    "title": "The Longhorns' Biggest Test Yet: One More Shot at the SEC Standard",
-    "url": "https://www.spreaker.com/episode/the-longhorns-biggest-test-yet-one-more-shot-at-the-sec-standard--76856510",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-04T15:16:48.000Z",
-    "snippet": "The Longhorns stand on the doorstep of history as they prepare to face Georgia for the SEC Championship.",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "f3bf36ccd345b2a6"
-  },
-  {
-    "id": "535cfc7da0146704",
-    "title": "4-star Texas signee Montre Jackson is already all about the Horns winning the biggest games",
-    "url": "https://hookemheadlines.com/4-star-texas-signee-montre-jackson-is-already-all-about-longhorns-winning-the-biggest-games",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T15:10:00.000Z",
-    "snippet": "The Texas Longhorns signed a special one when four-star cornerback Montre Jackson put pen to paper on National Signing Day earlier this week.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4319,h_2429,x_2061,y_650/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01m90qp2xvgt7f5dgt1n.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "535cfc7da0146704"
   },
   {
     "id": "56d20d27a2b77fba",

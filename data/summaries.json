@@ -1941,6 +1941,15 @@
     ],
     "summary": "Georgia beat Texas 34-17 in the SEC Championship game, handing the Longhorns another loss to head coach Kirby Smart. Texas trailed 24-10 at halftime and got within a touchdown early in the fourth quarter before Georgia scored 10 unanswered points. The loss leaves Texas with at least one College Football Playoff game left and likely a semifinal against Georgia in Las Vegas."
   },
+  "5c7c960105889881": {
+    "createdAt": "2026-12-23T03:38:58.106Z",
+    "inputHash": "67c1249e3453bec4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": "Quinn Ewers, a former Texas Longhorns quarterback, made his first career start as Jacksonville beat the Houston Texans in Houston. He finished 11 of 23 passes for 80 yards, no touchdowns and an interception."
+  },
   "5c992b4b1164ace4": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "6ab8ba390fae275c",
@@ -2760,6 +2769,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines"
+    ],
+    "summary": null
+  },
+  "8227a65ec21fdbc8": {
+    "createdAt": "2026-12-23T03:38:58.106Z",
+    "inputHash": "d4db899c82be5fbd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
     ],
     "summary": null
   },

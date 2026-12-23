@@ -19775,7 +19775,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        309,
         278,
         253,
         232,
@@ -19794,7 +19793,8 @@
         418,
         384,
         366,
-        341
+        341,
+        309
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19828,7 +19828,10 @@
         "Hunter Ostrom": "Bishop Kelly",
         "Nick Costello": "Westlake High School",
         "Scott Roden": "Highland Park",
-        "Spencer Soosman": "Westlake High School"
+        "Spencer Soosman": "Westlake High School",
+        "Blake Pettle": "Highland Park",
+        "Parker Sexton": "Memphis University School",
+        "Steven Chervony": "Pinecrest School"
       },
       "indexed": 558
     },
@@ -19836,7 +19839,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        323,
         280,
         255,
         238,
@@ -19856,7 +19858,8 @@
         420,
         393,
         353,
-        343
+        343,
+        323
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -19975,7 +19978,17 @@
         "Preston Varozza": "Westwood",
         "Reed Merritt": "Palo Alto",
         "Ryan Harty": "home schooled",
-        "Sam Kline": "Wakeland"
+        "Sam Kline": "Wakeland",
+        "Aitor Fungairino": "Belen Jesuit (Fla.)",
+        "Alex Margherio": "Brother Rice",
+        "Arthur Cheng": "Home Schooled",
+        "Jeff Newkirk": "Matoaca",
+        "Jeremy Nichols": "North Mesquite",
+        "John Shebat": "Oakton",
+        "Mason Tenney": "Lake Travis",
+        "Max Holter": "Fort Collins",
+        "Tate Jackson": "Vista Ridge",
+        "Townley Haas": "Benedictine"
       },
       "indexed": 560
     },
