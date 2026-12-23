@@ -1858,6 +1858,15 @@
     ],
     "summary": "Texas men's basketball beat Prairie View A&M in Sean Miller's penultimate non-conference game of the season."
   },
+  "564557e578d239db": {
+    "createdAt": "2026-12-23T15:12:23.789Z",
+    "inputHash": "5db0e7e8b52f4c95",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas used a safer, conservative strategy against Boise State, running the ball with freshman Derrek Cooper, retooling the offensive line for soundness and throwing perimeter screens."
+  },
   "5669ea9725da9fea": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "0f28199a676f5aa8",

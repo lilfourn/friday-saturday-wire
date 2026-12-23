@@ -20369,7 +20369,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        270,
         251,
         231,
         195,
@@ -20390,7 +20389,8 @@
         391,
         354,
         332,
-        311
+        311,
+        270
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20418,7 +20418,9 @@
         "Macy Fox": "Lake Travis",
         "Maren Cipolla": "Nichols",
         "Emilee Hoffman": "Vista Del Lago",
-        "Maddie Luitwieler": "Cinco Ranch"
+        "Maddie Luitwieler": "Cinco Ranch",
+        "Greta Isabella Voelker": "Karl-Müchler Schule",
+        "Sophia Schubert": "Christian Academy of Knoxville"
       },
       "indexed": 555
     },
@@ -20426,7 +20428,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        281,
         260,
         239,
         199,
@@ -20452,7 +20453,8 @@
         400,
         365,
         345,
-        319
+        319,
+        281
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -20680,7 +20682,25 @@
         "Lauren Mufarreh": "St. Ignatius",
         "Margaret Dail": "James Madison",
         "Neve Gallagher": "Western Albemarle",
-        "Olivia Unkle": "Georgetown"
+        "Olivia Unkle": "Georgetown",
+        "Allyson Hite": "Lake Brantley",
+        "Courtney Crossley": "Winter Park",
+        "Emily Froehlich": "Hamilton Southeastern",
+        "Hannah Thornton": "The Woodlands",
+        "Jenna Bearden": "Los Gatos",
+        "Maddie Prator": "Memorial",
+        "Maddy Lou Nutting": "Point Loma",
+        "Mariam Soufi": "Westminster",
+        "Mary Schumann": "",
+        "Paige Vinnicombe": "St. Ignatius College Prep",
+        "Rachel Fleming": "Richardson",
+        "Rebecca Gehring": "West Potomac",
+        "Sabrina Pham": "Plano West",
+        "Samantha Ennis": "Pine View School",
+        "Sara Neaves": "Bowie",
+        "Sarah Cadman": "Kingston Collegiate and Vocational Institute",
+        "Shannon Barry": "Ursuline Academy",
+        "Sydney Ortiz": "Klein Collins"
       },
       "indexed": 564
     },

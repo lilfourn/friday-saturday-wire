@@ -1,5 +1,29 @@
 [
   {
+    "id": "564557e578d239db",
+    "title": "Can Texas win the National Championship with a \"run'n'screen\" offense?",
+    "url": "https://on3.com/teams/texas-longhorns/news/can-texas-win-the-national-championship-with-a-runnscreen-offense/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T14:55:04.000Z",
+    "snippet": "The Longhorns settled on a safer, conservative strategy against Boise State of running the ball with freshman Derrek Cooper, retooling the offensive line for…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/22155614/Rm1JourQ.jpeg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Boise State",
+      "Derrek Cooper"
+    ],
+    "clusterId": "564557e578d239db"
+  },
+  {
     "id": "e249525e2f1f06ea",
     "title": "Ryan Wingo is Delivering Right on Cue for the Texas Longhorns",
     "url": "https://www.si.com/college/texas/football/ryan-wingo-is-delivering-right-on-cue-for-the-texas-longhorns",
@@ -21361,24 +21385,6 @@
     ],
     "feedId": "daily-texan-sports",
     "clusterId": "6e1607045e0bb09e"
-  },
-  {
-    "id": "8ce77b2641978d33",
-    "title": "Michael Shapiro: What Texas Has to Gain or Lose in SEC Championship",
-    "url": "https://www.spreaker.com/episode/michael-shapiro-what-texas-has-to-gain-or-lose-in-sec-championship--76864902",
-    "source": "The Craig Way Show",
-    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-04T23:33:17.000Z",
-    "snippet": "Austin American-Statesman's Texas Insider Michael Shapiro joins Jake Herman to analyze Saturday's SEC Championship matchup, including the teams' juxtaposition…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-craig-way",
-    "clusterId": "8ce77b2641978d33"
   },
   {
     "id": "56d20d27a2b77fba",
