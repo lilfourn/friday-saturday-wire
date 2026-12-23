@@ -409,13 +409,16 @@
     "summary": "Texas softball released its full 2027 schedule, which includes 22 home games at McCombs Field."
   },
   "0fa8228f81823bfb": {
-    "createdAt": "2026-12-22T18:37:45.888Z",
-    "inputHash": "d3d65cbd12365398",
+    "createdAt": "2026-12-23T17:38:05.251Z",
+    "inputHash": "c2daf8505a4b5ee8",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Hook 'Em Headlines"
+      "Hook 'Em Headlines",
+      "Inside Texas",
+      "Longhorns On SI",
+      "SB Nation"
     ],
-    "summary": null
+    "summary": "Texas coach Steve Sarkisian faces Wake Forest in the College Football Playoff quarterfinals, with a win sending the Longhorns to the semifinals. The game plan will have to revolve around stopping Wake Forest's elite wide receiver."
   },
   "10ed659e5d30d47e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3698,13 +3701,14 @@
     "summary": "Will Muschamp gave heady praise to Texas LBs Rasheem Biles and Justin Cryer and DB Graceson Littleton."
   },
   "acc4d87eb980972b": {
-    "createdAt": "2026-12-22T21:38:18.763Z",
-    "inputHash": "2ce56de41bdc24f1",
+    "createdAt": "2026-12-23T17:38:05.251Z",
+    "inputHash": "6fb6fa5f198efb8f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "EssentiallySports"
+      "EssentiallySports",
+      "On Texas Football"
     ],
-    "summary": "Texas will face Wake Forest in the College Football Playoff quarterfinal on January 1 after beating Boise State 44-18. Coach Steve Sarkisian dropped the Longhorns' longstanding Rose Bowl trip to Disneyland, saying the players can go on their own time and the playoff has forced the team to adjust its preparation."
+    "summary": "Texas head coach Steve Sarkisian has canceled the team's traditional Disneyland trip before the Rose Bowl, saying players can go on their own time. The Longhorns advanced with a 44-18 win over Boise State and prepare for their College Football Playoff quarterfinal against Wake Forest on January 1."
   },
   "accf8cf9266247da": {
     "createdAt": "2026-12-18T18:17:35.678Z",

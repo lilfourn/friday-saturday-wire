@@ -40,6 +40,29 @@
     "clusterId": "9e9bd25ca5cf253b"
   },
   {
+    "id": "d93d93e03fd40d19",
+    "title": "Coffee and Football: Texas vs Wake Forest | Rose Bowl | Arch Manning | Steve Sarkisian",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/8e22ae8d-8418-4415-8ecb-d6a410a8042d/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=8e22ae8d-8418-4415-8ecb-d6a410a8042d&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T16:00:19.000Z",
+    "snippet": "OTF's Coffee and Football: is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "fd9aa599b28d046e"
+  },
+  {
     "id": "1405b909d285f78b",
     "title": "Everything Texas defensive coordinator Will Muschamp said in Rose Bowl press conference",
     "url": "https://on3.com/teams/texas-longhorns/news/everything-will-muschamp-said-rose-bowl-press-conference-longhorns-wake-forest/",
@@ -106,6 +129,54 @@
       "Jordan Spieth"
     ],
     "clusterId": "294d9b51ca98f17e"
+  },
+  {
+    "id": "529ac24624bbc25a",
+    "title": "Texas Prepares for Wake Forest, Sark's Playoff Approach & NBA Christmas Day Preview",
+    "url": "https://www.spreaker.com/episode/texas-prepares-for-wake-forest-sark-s-playoff-approach-nba-christmas-day-preview--77213383",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T15:23:01.000Z",
+    "snippet": "The Morning Kickoff broke down Texas' preparations for its College Football Playoff showdown with Wake Forest, including Steve Sarkisian's thoughts on the…",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "529ac24624bbc25a"
+  },
+  {
+    "id": "0e5babbf1e0b02d2",
+    "title": "Danny Davis: Can Sark Trust Derek Cooper? Ryan Wingo's Rise & Madison Booker's Texas Legacy",
+    "url": "https://www.spreaker.com/episode/danny-davis-can-sark-trust-derek-cooper-ryan-wingo-s-rise-madison-booker-s-texas-legacy--77213320",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T15:20:17.000Z",
+    "snippet": "Is Steve Sarkisian ready to ride the hot hand in Texas' backfield?",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Ryan Wingo",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Ryan Wingo",
+      "Madison Booker"
+    ],
+    "clusterId": "0e5babbf1e0b02d2"
   },
   {
     "id": "8f0b858d157b9031",
@@ -931,7 +1002,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "acc4d87eb980972b"
+    "clusterId": "fd9aa599b28d046e"
   },
   {
     "id": "07d5262126d9253a",
@@ -1536,7 +1607,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "649aa0d8a7fcc736"
+    "clusterId": "fd9aa599b28d046e"
   },
   {
     "id": "0a242410b0947509",
@@ -1833,7 +1904,7 @@
       "Steve Sarkisian",
       "Wake Forest"
     ],
-    "clusterId": "0fa8228f81823bfb"
+    "clusterId": "649aa0d8a7fcc736"
   },
   {
     "id": "82612c0a0f8c464f",
@@ -2188,7 +2259,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "649aa0d8a7fcc736"
+    "clusterId": "8e0758bd3581661c"
   },
   {
     "id": "1311c3ad8cf3742f",
@@ -21025,7 +21096,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "c773b2118ac2836a"
+    "clusterId": "682dfdeb8771697d"
   },
   {
     "id": "ae5789e55041a78b",
@@ -21140,7 +21211,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "c773b2118ac2836a"
+    "clusterId": "8fe846ac4e8674f2"
   },
   {
     "id": "7fe5bc461c06bba0",
@@ -21244,7 +21315,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "c773b2118ac2836a"
+    "clusterId": "8fe846ac4e8674f2"
   },
   {
     "id": "eb3a682bcc748023",
@@ -21265,7 +21336,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "c773b2118ac2836a"
+    "clusterId": "8fe846ac4e8674f2"
   },
   {
     "id": "8fe846ac4e8674f2",
@@ -21286,70 +21357,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "c773b2118ac2836a"
-  },
-  {
-    "id": "d6e208e533586793",
-    "title": "Final Texas-Georgia Injury Report for the SEC Championship Game",
-    "url": "https://www.si.com/college/texas/football/final-texas-georgia-injury-report-for-sec-championship-game",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-05T19:52:40.000Z",
-    "snippet": "The Texas Longhorns and Georgia Bulldogs have faced some notable injury questions ahead of the SEC Championship.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4382,h_2464,x_196,y_201/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m93v0pnxs4edpfrpy6.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "c773b2118ac2836a"
-  },
-  {
-    "id": "c773b2118ac2836a",
-    "title": "Texas Longhorns' final injury report ahead of SEC Championship vs. Georgia Bulldogs",
-    "url": "https://hookemheadlines.com/texas-longhorns-final-injury-report-ahead-of-sec-championship-vs-georgia-bulldogs",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-05T16:00:00.000Z",
-    "snippet": "It's time for the last-ever SEC Championship game, but both the Texas Longhorns and the Georgia Bulldogs may be without a couple of their usual stars.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2967,h_1668,x_0,y_130/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9397vd2xpbxae4m73.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "c773b2118ac2836a"
-  },
-  {
-    "id": "ad7420329f6f9277",
-    "title": "Texas Has Something It Didn’t Have the Last Time It Played Georgia for an SEC Title",
-    "url": "https://www.si.com/college/texas/football/texas-has-something-it-didnt-have-the-last-time-it-played-georgia-for-sec-title",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-05T15:30:00.000Z",
-    "snippet": "Texas lost a close game against Georgia in the 2024 SEC Championship.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4963,h_2791,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m92d9kx22dhvgytc0m.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "ad7420329f6f9277"
+    "clusterId": "8fe846ac4e8674f2"
   },
   {
     "id": "e97f2b3852eefce7",
