@@ -19996,7 +19996,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        316,
         273,
         249,
         228,
@@ -20018,7 +20017,8 @@
         415,
         394,
         368,
-        342
+        342,
+        316
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20050,7 +20050,12 @@
         "Leighton Allen": "Laurel Springs School",
         "Payton Holden": "Austin Tennis Academy",
         "Christian Sigsgaard": "Zealand Business School",
-        "Yuya Ito": "St. Peter's College (Australia)"
+        "Yuya Ito": "St. Peter's College (Australia)",
+        "Colin Markes": "Westwood",
+        "Harrison Scott": "National Sport School",
+        "Johnny Goodwin": "Kansas City Christian School",
+        "Leonardo Telles": "Colégio Dimensão",
+        "Rodrigo Banzer": "Athletic Study Center"
       },
       "indexed": 567
     },
