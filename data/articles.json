@@ -1,5 +1,24 @@
 [
   {
+    "id": "5afe16e60cc15b12",
+    "title": "Kevin Durant Reportedly Wears Slippers to Rockets' Shootaround After Nike Terminated Contract",
+    "url": "https://bleacherreport.com/articles/25548472-kevin-durant-reportedly-wears-slippers-rockets-shootaround-after-nike-terminated-contract",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-23T17:04:29.000Z",
+    "snippet": "Kevin Durant made sure anyone wondering what shoes he'll wear for Wednesday's game between the Houston Rockets and Philadelphia 76ers was still in suspense…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311131949_0_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "f9010932504beb02"
+  },
+  {
     "id": "9e9bd25ca5cf253b",
     "title": "Burnt Orange Nation community year in review: The top commenters of 2026",
     "url": "https://www.burntorangenation.com/general/109397/burnt-orange-nation-top-commenters-2026",
@@ -886,7 +905,7 @@
     "entities": [
       "Kevin Durant"
     ],
-    "clusterId": "7a3db1c362a1f720"
+    "clusterId": "f9010932504beb02"
   },
   {
     "id": "acc4d87eb980972b",
@@ -21331,33 +21350,6 @@
       "Georgia"
     ],
     "clusterId": "ad7420329f6f9277"
-  },
-  {
-    "id": "eea5a3aff9b7177a",
-    "title": "INTEL: Latest Texas Injury Update on Colin Simmons + KEYS to SHOCKING Georgia | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/a2e29561-ba1b-4dc4-ba15-12de522d1354/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=a2e29561-ba1b-4dc4-ba15-12de522d1354&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-05T15:21:23.000Z",
-    "snippet": "Texas Longhorns hunt first SEC title as Arch Manning faces Georgia's elite defense.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/c61e1ffa-fe91-48f7-8f12-6b8d0445bb07/3000x3000/photo_cutout_version_logo_right_2026_12_05t091935587.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Colin Simmons",
-      "Georgia",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Colin Simmons",
-      "Arch Manning"
-    ],
-    "clusterId": "eea5a3aff9b7177a"
   },
   {
     "id": "e97f2b3852eefce7",

@@ -1976,6 +1976,15 @@
     ],
     "summary": null
   },
+  "5afe16e60cc15b12": {
+    "createdAt": "2026-12-23T17:11:27.891Z",
+    "inputHash": "93716223d9941803",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": null
+  },
   "5b3cc2c421a8b46b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "0ccb59cec9bc557e",
@@ -3929,15 +3938,14 @@
     "summary": "The SEC has released the Texas Longhorns' 2027 football schedule, as the team still has the College Football Playoff ahead of it."
   },
   "c1e23c4f3899bc96": {
-    "createdAt": "2026-12-23T00:30:51.378Z",
-    "inputHash": "45aa9ffdcb867869",
+    "createdAt": "2026-12-23T17:11:27.891Z",
+    "inputHash": "804444ff2c3a06b4",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Sports",
-      "Bleacher Report",
       "Yahoo Sports"
     ],
-    "summary": "LeBron James reportedly plans to leave the Futures Basketball League after Nike ended its lifetime deal with Kevin Durant over his investment in a competing youth league. Paolo Banchero also reportedly will end his involvement. Nike parted ways with Durant on Monday, three years into a lifetime contract signed in 2023."
+    "summary": "LeBron James is reportedly set to back away from a youth basketball league after Kevin Durant's Nike drama. Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League. Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023."
   },
   "c251a8e0e7e28f8c": {
     "createdAt": "2026-12-20T17:15:25.458Z",

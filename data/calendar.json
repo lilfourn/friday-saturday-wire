@@ -20961,7 +20961,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        272,
         257,
         220,
         200,
@@ -20982,7 +20981,8 @@
         388,
         369,
         340,
-        314
+        314,
+        272
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21029,7 +21029,9 @@
         "Chelsea Crovetti": "Bishop Gorman",
         "Katie Poluta": "Parklands College",
         "Madison Cleff": "Grapevine",
-        "Petra Granic": "Dopisna Opca Gimnazija"
+        "Petra Granic": "Dopisna Opca Gimnazija",
+        "Dani Wagland": "Pymble Ladies College",
+        "Tyler Duncum": "Vandegrift"
       },
       "indexed": 568
     },
@@ -21037,7 +21039,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        327,
         304,
         292,
         266,
@@ -21060,7 +21061,8 @@
         382,
         375,
         363,
-        347
+        347,
+        327
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21114,7 +21116,12 @@
         "Adhu Malual": "Elsa Morante High School",
         "Morgan O'Brien": "Libertyville HS",
         "Ashley Shook": "Plainfield Central",
-        "Capri Davis": "Lake Ridge"
+        "Capri Davis": "Lake Ridge",
+        "Autumn Rounsaville": "Dripping Springs High School",
+        "Claire Hahn": "Westlake High School",
+        "Micaya White": "Centennial High School",
+        "Orie Agbaji": "Oak Park High School",
+        "Riley Fisbeck": "La Grange High School"
       },
       "indexed": 554
     },
