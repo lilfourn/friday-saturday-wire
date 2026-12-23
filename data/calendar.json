@@ -18821,7 +18821,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        285,
         248,
         241,
         209,
@@ -18886,7 +18885,8 @@
         395,
         364,
         336,
-        317
+        317,
+        285
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19054,7 +19054,20 @@
         "Sam Bertelson": "Midland",
         "Tate Shaw": "Westlake",
         "Thomas Burbank": "Monsignor Kelly Catholic",
-        "Turner Gauntt": "Episcopal"
+        "Turner Gauntt": "Episcopal",
+        "Andy McGuire": "James Madison",
+        "Beau Ridgeway": "College Park",
+        "Bennett Inoff": "Episcopal",
+        "Bryce Verplank": "Marcus",
+        "Chase Shugart": "Bridge City",
+        "Chris Fearon": "Concordia Lutheran",
+        "George Pappas": "Memorial",
+        "Jake McKenzie": "W.T. White",
+        "Josh Sawyer": "San Angelo Central",
+        "Kody Clemens": "Memorial",
+        "Michael Streitmann": "Lamar",
+        "Nolan Kingham": "Desert Oasis",
+        "Parker Joe Robinson": "JSerra Catholic"
       },
       "indexed": 551
     },
