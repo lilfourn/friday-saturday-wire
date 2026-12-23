@@ -18821,7 +18821,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        241,
         209,
         79,
         183,
@@ -18886,7 +18885,8 @@
         336,
         317,
         285,
-        248
+        248,
+        241
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19087,7 +19087,18 @@
         "Travis Jones": "Atascocita",
         "Tyler Rand": "Langham Creek",
         "Tyler Schimpf": "Capital Christian",
-        "Zane Gurwitz": "Churchill"
+        "Zane Gurwitz": "Churchill",
+        "Ben Kennedy": "A&M Consolidated",
+        "Brady Harlan": "Corsicana",
+        "Chance Callihan": "Dripping Springs",
+        "Eric Dunbar": "Tomball",
+        "James Barton": "Hyde Park Baptist",
+        "James Nittoli": "Alamo Heights",
+        "Kaleb Denny": "Barbers Hill",
+        "Matthew Schmidt": "Regis Jesuit",
+        "Travis Duke": "Dawson",
+        "Tres Barrera": "Mission Sharyland",
+        "Ty Culbreth": "Bryan"
       },
       "indexed": 551
     },

@@ -1,5 +1,65 @@
 [
   {
+    "id": "888f1d9d14fc76f1",
+    "title": "ESPN updates BPI rankings for each SEC basketball team after Week 7",
+    "url": "https://on3.com/news/espn-updates-bpi-rankings-for-each-sec-basketball-team-after-week-7/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T18:00:20.000Z",
+    "snippet": "ESPN updated its BPI rankings for each SEC basketball following Week 7 of the college basketball regular season.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/23114818/SEC-basketball-AFI-.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "888f1d9d14fc76f1"
+  },
+  {
+    "id": "22e461652cb5794b",
+    "title": "Will Muschamp remembers his last Rose Bowl with Texas all too well, and won't make the same mistakes",
+    "url": "https://hookemheadlines.com/will-muschamp-remembers-his-last-rose-bowl-with-texas-all-too-well-and-wont-make-same-mistakes",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T18:00:02.000Z",
+    "snippet": "Texas defensive coordinator Will Muschamp hasn't forgotten what happened the last time he went to the Rose Bowl with the Longhorns, and he's ready for…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4369,h_2457,x_915,y_305/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mahp6vnka4n4yve8wr.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Will Muschamp"
+    ],
+    "clusterId": "22e461652cb5794b"
+  },
+  {
+    "id": "32681b731df08a8f",
+    "title": "Jaylon Tyson to miss time with ankle injury",
+    "url": "https://sports.yahoo.com/nba/articles/jaylon-tyson-miss-time-ankle-174300608.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T17:43:00.000Z",
+    "snippet": "The Cavs will be without the scuffling Tyson for at least the next two weeks.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/3f8ba1a0fc0fde654a25b671fe3b8d45.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "athletes": [
+      "Jaylon Tyson"
+    ],
+    "clusterId": "32681b731df08a8f"
+  },
+  {
     "id": "5afe16e60cc15b12",
     "title": "Kevin Durant Reportedly Wears Slippers to Rockets' Shootaround After Nike Terminated Contract",
     "url": "https://bleacherreport.com/articles/25548472-kevin-durant-reportedly-wears-slippers-rockets-shootaround-after-nike-terminated-contract",
@@ -21211,7 +21271,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "8fe846ac4e8674f2"
+    "clusterId": "2bfbf868e72fd9e7"
   },
   {
     "id": "7fe5bc461c06bba0",
@@ -21298,66 +21358,6 @@
       "Georgia"
     ],
     "clusterId": "0ac2359db7b049ef"
-  },
-  {
-    "id": "a35ce922cb9973d3",
-    "title": "Texas-Georgia SEC Championship Pregame Show - 12/5/26",
-    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/78a65a6d-7eb7-449d-9dd4-03f4473ff41b/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=78a65a6d-7eb7-449d-9dd4-03f4473ff41b&feed=geZ_6X0f",
-    "source": "Bucky & BK",
-    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
-    "kind": "podcast",
-    "publishedAt": "2026-12-05T20:50:16.000Z",
-    "snippet": "The last SEC Championship game is upon us!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-bucky-and-bk",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "8fe846ac4e8674f2"
-  },
-  {
-    "id": "eb3a682bcc748023",
-    "title": "Texas vs. Georgia Live Updates: SEC Championship Score, Highlights and Analysis",
-    "url": "https://www.si.com/college/texas/football/texas-vs-georgia-live-updates-sec-championship-score-highlights-and-analysis",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-05T20:30:00.000Z",
-    "snippet": "Follow along as the Texas Longhorns face the Georgia Bulldogs in the SEC title game.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4297,h_2417,x_430,y_504/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m93vg6k5v8h636nqy5.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "8fe846ac4e8674f2"
-  },
-  {
-    "id": "8fe846ac4e8674f2",
-    "title": "Georgia vs. Texas in SEC Championship | What to know for big game",
-    "url": "https://www.kvue.com/article/sports/college/georgia-vs-texas-sec-championship-what-to-know-for-big-game/85-3e092d94-7462-4d2d-9f2d-6262465739d1",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-05T20:24:38.000Z",
-    "snippet": "It all goes down on Saturday in the final edition of the beloved and historic SEC Championship Game.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/WXIA/images/d404f8e3-6861-411f-a81e-654ac5283e55/d404f8e3-6861-411f-a81e-654ac5283e55_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-sports",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "8fe846ac4e8674f2"
   },
   {
     "id": "e97f2b3852eefce7",
