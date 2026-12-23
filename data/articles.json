@@ -174,6 +174,21 @@
     "clusterId": "9b71e1209b3e2382"
   },
   {
+    "id": "6b0933920295a3a3",
+    "title": "\"1000% ducking that KD smoke\", \"He snaked KD out\" - NBA Fans Blitz LeBron James For Sitting Out Highly Anticipated Kevin Durant Clash Amid Nike Drama",
+    "url": "https://www.sportskeeda.com/basketball/news-1000-ducking-kd-smoke-he-snaked-kd-out-nba-fans-blitz-lebron-james-for-sitting-out-highly-anticipated-kevin-durant-clash-amid-nike-drama",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-23T00:55:55.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "6b0933920295a3a3"
+  },
+  {
     "id": "6f1e51ac1eebd001",
     "title": "Video: Will Muschamp media availability (Dec. 22)",
     "url": "https://texaslonghorns.com/news/2026/12/22/football-video-will-muschamp-media-availability-dec-22",
@@ -192,6 +207,21 @@
       "Will Muschamp"
     ],
     "clusterId": "6f1e51ac1eebd001"
+  },
+  {
+    "id": "72e98bdfc2b95019",
+    "title": "\"When y’all gone say F$%k Nike\" - Jaylen Brown Rips Nike After Kevin Durant's Contract Drama Costs Him Millions",
+    "url": "https://www.sportskeeda.com/basketball/news-when-y-all-gone-say-f-k-nike-jaylen-brown-rips-nike-after-kevin-durant-s-contract-drama-costs-him-millions",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-23T00:01:19.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "72e98bdfc2b95019"
   },
   {
     "id": "55b8470b42a0d23f",
@@ -21349,47 +21379,6 @@
     ],
     "feedId": "pod-craig-way",
     "clusterId": "8ce77b2641978d33"
-  },
-  {
-    "id": "b4c3c3a48300b99d",
-    "title": "No. 3 Texas seeks first SEC title, elusive win over No. 1 Georgia",
-    "url": "https://www.kxan.com/sports-general/horns-report/no-3-texas-seeks-first-sec-title-elusive-win-over-no-1-georgia/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T23:25:58.000Z",
-    "snippet": "Riding a six-game winning streak, No. 3 Texas looks to overcome its previous struggles against No. 1 Georgia and capture its first conference title in the 35th…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP25320174946220.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "b4c3c3a48300b99d"
-  },
-  {
-    "id": "e74911789e1be3d9",
-    "title": "Aggies Vanquished & The SEC Championship Game",
-    "url": "https://austinhornsfan.com/aggies-vanquished-the-sec-championship-game/",
-    "source": "Austin Horns Fan",
-    "sourceHomepage": "https://austinhornsfan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T23:20:44.000Z",
-    "snippet": "Photo from the Daily Texan No. 3 Texas Longhorns 16, Texas Agricultural & Mechanical Aggies 6 Beating the Aggies is…",
-    "image": {
-      "url": "https://austinhornsfan.com/wp-content/uploads/2026/12/Terry-Aggie-Hurdle-2026.png",
-      "width": 1380,
-      "height": 958
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "austin-horns-fan",
-    "clusterId": "e74911789e1be3d9"
   },
   {
     "id": "56d20d27a2b77fba",

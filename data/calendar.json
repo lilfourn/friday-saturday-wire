@@ -20134,7 +20134,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        307,
         293,
         290,
         250,
@@ -20155,7 +20154,8 @@
         401,
         377,
         334,
-        325
+        325,
+        307
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20232,7 +20232,8 @@
         "Jaden Hoelker": "Billy Ryan",
         "Janna Roberts": "Pearland",
         "Ki'Audra Hayter": "Garrison",
-        "Malory Schattle": "Salado"
+        "Malory Schattle": "Salado",
+        "Macy Smith": "Lytle"
       },
       "indexed": 557
     },
@@ -20240,7 +20241,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        247,
         210,
         184,
         130,
@@ -20293,7 +20293,8 @@
         356,
         331,
         305,
-        269
+        269,
+        247
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20357,7 +20358,10 @@
         "Chasity Patterson": "North Shore",
         "Jordan Hosey": "Manvel",
         "Khaléann Caron-Goudreau": "IMG Academy",
-        "Rellah Boothe": "IMG Academy"
+        "Rellah Boothe": "IMG Academy",
+        "Brianna Taylor": "Spring Dekaney",
+        "Kelsey Lang": "The Woodlands",
+        "Tasia Foman": "Duncanville"
       },
       "indexed": 550
     },
