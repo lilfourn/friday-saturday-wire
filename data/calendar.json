@@ -20832,7 +20832,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        279,
         254,
         235,
         204,
@@ -20851,7 +20850,8 @@
         390,
         352,
         344,
-        322
+        322,
+        279
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -20949,7 +20949,11 @@
         "Quinn Carrozza": "Home Schooled",
         "Remedy Rule": "Western Albemarle",
         "Sofia Rauzi": "Cedar Ridge",
-        "Victoria Edwards": "Westlake"
+        "Victoria Edwards": "Westlake",
+        "Kaitlin Harty": "Beverly",
+        "Rebecca Millard": "JSerra Catholic",
+        "Sam Sutton": "Anderson",
+        "Sammie Hashbarger": "McKinney"
       },
       "indexed": 559
     },

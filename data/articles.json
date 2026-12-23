@@ -1,5 +1,49 @@
 [
   {
+    "id": "9e9bd25ca5cf253b",
+    "title": "Burnt Orange Nation community year in review: The top commenters of 2026",
+    "url": "https://www.burntorangenation.com/general/109397/burnt-orange-nation-top-commenters-2026",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T16:00:36.000Z",
+    "snippet": "The Texas Longhorns are still alive in the College Football Playoff, but as head coach Steve Sarkisian’s prepares to usher in the new year with a matchup…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310053112.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "9e9bd25ca5cf253b"
+  },
+  {
+    "id": "1405b909d285f78b",
+    "title": "Everything Texas defensive coordinator Will Muschamp said in Rose Bowl press conference",
+    "url": "https://on3.com/teams/texas-longhorns/news/everything-will-muschamp-said-rose-bowl-press-conference-longhorns-wake-forest/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T15:59:52.000Z",
+    "snippet": "Will Muschamp remembers the last time he coached at the Rose Bowl as Texas' defensive coordinator.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/25075134/ut_vs_arkansas-9100_muschamp-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Will Muschamp"
+    ],
+    "clusterId": "1405b909d285f78b"
+  },
+  {
     "id": "51a2c8afeb3282ed",
     "title": "Will Muschamp identifies the two statistics that win in postseason football",
     "url": "https://on3.com/teams/texas-longhorns/news/will-muschamp-identifies-the-two-statistics-that-win-in-postseason-football/",
@@ -21,6 +65,28 @@
       "Will Muschamp"
     ],
     "clusterId": "51a2c8afeb3282ed"
+  },
+  {
+    "id": "294d9b51ca98f17e",
+    "title": "Jordan Spieth recalls hosting Arnold Palmer’s last Champions Dinner at The Masters, ‘it seemed like everyone knew’",
+    "url": "https://sports.yahoo.com/golf/articles/jordan-spieth-recalls-hosting-arnold-153000408.html",
+    "source": "HITC",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T15:30:00.000Z",
+    "snippet": "Jordan Spieth was just 21 years of age when he earned his spot in one of golf’s most exclusive clubs by winning The Masters in 2015.",
+    "image": {
+      "url": "https://media.zenfs.com/en/hitc_articles_832/92a7a8c32affde2b3223f56d83cedbf2.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Jordan Spieth"
+    ],
+    "athletes": [
+      "Jordan Spieth"
+    ],
+    "clusterId": "294d9b51ca98f17e"
   },
   {
     "id": "8f0b858d157b9031",
@@ -92,6 +158,31 @@
       "Boise State"
     ],
     "clusterId": "3a463813f7fceea3"
+  },
+  {
+    "id": "55322f138533f716",
+    "title": "Steve Sarkisian Doesn't Hold Back on Texas Coaching Staff Mainly Responsible for Arch Manning's Struggles",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-doesnt-hold-back-151057913.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T15:10:57.000Z",
+    "snippet": "Texas did not spend the season short of talent.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/9a933624d0a45a404704f2afb7bad864.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "55322f138533f716"
   },
   {
     "id": "0b0f066a347eb9f8",
@@ -20915,7 +21006,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "a1ff9cdb90caeb27"
+    "clusterId": "c773b2118ac2836a"
   },
   {
     "id": "ae5789e55041a78b",
@@ -21030,7 +21121,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "a1ff9cdb90caeb27"
+    "clusterId": "c773b2118ac2836a"
   },
   {
     "id": "7fe5bc461c06bba0",
@@ -21134,7 +21225,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "a1ff9cdb90caeb27"
+    "clusterId": "c773b2118ac2836a"
   },
   {
     "id": "eb3a682bcc748023",
@@ -21155,7 +21246,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "a1ff9cdb90caeb27"
+    "clusterId": "c773b2118ac2836a"
   },
   {
     "id": "8fe846ac4e8674f2",
@@ -21176,7 +21267,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "a1ff9cdb90caeb27"
+    "clusterId": "c773b2118ac2836a"
   },
   {
     "id": "d6e208e533586793",
@@ -21197,7 +21288,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "a1ff9cdb90caeb27"
+    "clusterId": "c773b2118ac2836a"
   },
   {
     "id": "c773b2118ac2836a",
@@ -21218,7 +21309,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "a1ff9cdb90caeb27"
+    "clusterId": "c773b2118ac2836a"
   },
   {
     "id": "ad7420329f6f9277",
@@ -21269,74 +21360,6 @@
     "clusterId": "eea5a3aff9b7177a"
   },
   {
-    "id": "d23150dafc299474",
-    "title": "Indiana, Georgia, Wake Forest join Utah with CFP auto bids. Texas awaits word on bye or home game",
-    "url": "https://www.audacy.com/knss/sports/college-football-cfp-86b4e21dcd4ce4789098598a59b01f34",
-    "source": "Talk 1370",
-    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-05T12:10:07.000Z",
-    "snippet": "Indiana, Georgia and Wake Forest won their conference championship games Saturday to earn College Football Playoff automatic bids, just as Utah did a day…",
-    "image": {
-      "url": "https://www.audacy.com/media-library/big-ten-championship-football.jpg?id=68846544&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "audacy-talk1370-sports",
-    "entities": [
-      "Georgia",
-      "Wake Forest"
-    ],
-    "clusterId": "d23150dafc299474"
-  },
-  {
-    "id": "2d8d86070b1b7a01",
-    "title": "Texas Longhorns final odds and prediction for SEC Championship vs. Georgia Bulldogs",
-    "url": "https://hookemheadlines.com/texas-longhorns-final-odds-and-prediction-for-sec-championship-vs-georgia-bulldogs",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-05T11:00:02.000Z",
-    "snippet": "The final thoughts from Vegas oddsmakers on the SEC Championship game between the Texas Longhorns and the Georgia Bulldogs are officially here.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4227,h_2377,x_456,y_583/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01m914re45q6bhfhf2zx.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "a1ff9cdb90caeb27"
-  },
-  {
-    "id": "a1ff9cdb90caeb27",
-    "title": "Georgia vs Texas Prediction: SEC Championship",
-    "url": "https://collegefootballnews.com/college-football/georgia-vs-texas-prediction-sec-championship-2026",
-    "source": "College Football News",
-    "sourceHomepage": "https://collegefootballnews.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-05T10:06:48.000Z",
-    "snippet": "Georgia looks to lock in its spot as the nation's best team, but Texas wants to prove it's ready to make a run.",
-    "image": {
-      "url": "https://collegefootballnews.com/.image/NjE6MDAwMDAwMDAwMDQ4OTM4/ncaa-football-georgia-at-south-carolina.jpg?profile=rss&x=41&y=31",
-      "width": 1013,
-      "height": 675
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "college-football-news",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "a1ff9cdb90caeb27"
-  },
-  {
     "id": "e97f2b3852eefce7",
     "title": "Central Texas high school football scores: regional finals",
     "url": "https://www.kxan.com/sports/texas-high-school-football-scores-regional-finals/",
@@ -21377,28 +21400,6 @@
       "Dripping Springs"
     ],
     "clusterId": "091a695296c8d609"
-  },
-  {
-    "id": "8ceba241acc312bb",
-    "title": "Texas volleyball sweeps Pepperdine, advances to second round of NCAA Tournament",
-    "url": "https://www.kxan.com/sports-general/horns-report/texas-volleyball-sweeps-pepperdine-advances-to-second-round-of-ncaa-tournament/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-05T03:23:44.000Z",
-    "snippet": "Torrey Stafford and Henley Anderson combined for 27 kills as Texas swept Pepperdine to advance to the second round of the NCAA Tournament for the 23rd…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP25356440174676.jpg?w=900"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "kxan-horns-report",
-    "athletes": [
-      "Torrey Stafford",
-      "Henley Anderson"
-    ],
-    "clusterId": "8ceba241acc312bb"
   },
   {
     "id": "56d20d27a2b77fba",

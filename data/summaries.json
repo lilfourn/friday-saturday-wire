@@ -454,6 +454,15 @@
     ],
     "summary": "Texas receiver Ryan Wingo caught all seven targets for 105 yards and three touchdowns as the Longhorns beat Boise State 44-18 in the College Football Playoff opener Saturday. Arch Manning threw all three scores, and Wingo became the third player with at least three touchdown catches in a College Football Playoff game. Wingo said he wanted to make up for 2025 after feeling he left Manning out to dry."
   },
+  "1405b909d285f78b": {
+    "createdAt": "2026-12-23T16:14:36.400Z",
+    "inputHash": "83a73b78c74c4f10",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Will Muschamp said Texas wants to avoid repeating its loss to Alabama in the 2009-10 national championship game. The No. 5 seeded Longhorns can earn a College Football Playoff semifinal berth by beating No. 4 seed Wake Forest in the Rose Bowl. He praised Gio Lopez and said Carlos Hernandez will be one of the tougher receivers Texas must cover."
+  },
   "14ea12af018b36b0": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "b8b652181a3979be",
@@ -991,6 +1000,15 @@
       "HEAVY"
     ],
     "summary": "Indiana is heading into the offseason needing at least one quarterback after Josh Hoover and Grant Wilson went out of eligibility. Analyst Bud Elliott said Monday that Texas quarterback Arch Manning could play for the Hoosiers next season, though Manning is not known to be transferring and is focused on winning the national championship."
+  },
+  "294d9b51ca98f17e": {
+    "createdAt": "2026-12-23T16:14:36.400Z",
+    "inputHash": "de234e3b7ad9f726",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HITC"
+    ],
+    "summary": "Jordan Spieth said the 2016 Champions Dinner at The Masters was Arnold Palmer’s last before his death. Guests signed their menus and spent much of the dinner sharing stories about Palmer. Spieth also recalled receiving advice from Palmer and Jack Nicklaus at his first Masters in 2014, and noted that Palmer won seven major titles, four at Augusta National."
   },
   "2a2090170af6b6d6": {
     "createdAt": "2026-12-19T20:36:37.498Z",
@@ -1842,6 +1860,15 @@
       "Inside Texas"
     ],
     "summary": "Illinois takes No. 1 overall in the latest 2027 bracketology after Houston's first loss, with Houston, Texas and Vanderbilt also on the projected top line. The tournament field will grow from 68 to 76 teams this season, while the Pac-12's return raises automatic bids from 31 to 32."
+  },
+  "55322f138533f716": {
+    "createdAt": "2026-12-23T16:14:36.400Z",
+    "inputHash": "24cd50c35502cad9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Texas coach Steve Sarkisian admitted that parts of his offense have not worked and said his staff must build its plan around what the team can execute. He spoke December 21 after Texas beat Boise State 44-18 on December 19, when the Longhorns finished with 455 total yards. Sarkisian said Texas would continue that process against Wake Forest."
   },
   "55ade922d50ee8ce": {
     "createdAt": "2026-12-22T03:08:48.776Z",
@@ -3388,6 +3415,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "9e9bd25ca5cf253b": {
+    "createdAt": "2026-12-23T16:14:36.400Z",
+    "inputHash": "fdf095ee1b5bf068",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Burnt Orange Nation named its top 20 commenters for 2026, led by l3randon with 1,858 comments. The list covers the start of the year through November, with SirHornsAlot (1,823) and texaz (1,719) next."
   },
   "9f2cdf50258617a9": {
     "createdAt": "2026-12-18T17:47:21.824Z",
