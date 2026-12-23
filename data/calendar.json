@@ -20118,7 +20118,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        249,
         228,
         201,
         131,
@@ -20140,7 +20139,8 @@
         368,
         342,
         316,
-        273
+        273,
+        249
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20179,7 +20179,10 @@
         "Leonardo Telles": "Colégio Dimensão",
         "Rodrigo Banzer": "Athletic Study Center",
         "Adrian Ortiz": "Preparatoria Abierta del Estado",
-        "John Mee": "Spring Creek Academy"
+        "John Mee": "Spring Creek Academy",
+        "George Goldhoff": "Advantage Tennis Academy",
+        "Julian Zlobinsky": "North Shore High School",
+        "William Jou": "Memorial HS"
       },
       "indexed": 567
     },

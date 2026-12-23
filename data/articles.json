@@ -1,5 +1,109 @@
 [
   {
+    "id": "7d381293f56fcc06",
+    "title": "Ravens film study: Ethan Burke, T.J. Tampa carving out 2027 roles",
+    "url": "https://sports.yahoo.com/nfl/articles/ravens-film-study-ethan-burke-202645135.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T20:26:45.000Z",
+    "snippet": "A pair of the Ravens’ young defenders showed they are ready for bigger roles in Sunday’s tie with the Steelers.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/0affd305bb69d0689a077e5121564b55.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "athletes": [
+      "Ethan Burke"
+    ],
+    "clusterId": "7d381293f56fcc06"
+  },
+  {
+    "id": "5e7ceba37589f66c",
+    "title": "Longhorns Daily News: Texas’ men’s and women’s basketball programs are a combined 28-0",
+    "url": "https://www.burntorangenation.com/texas-longhorns-basketball/109401/texas-longhorns-basketball-mens-womens",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T20:23:00.000Z",
+    "snippet": "While much of the Longhorn fanbase’s attention remains locked in on the College Football Playoff as Texas makes their way to the quarterfinals to face Wake…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY284678501537677750.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "clusterId": "5e7ceba37589f66c"
+  },
+  {
+    "id": "07fa9e0cc7e74afe",
+    "title": "Everything Arch Manning Said Ahead of Texas vs. Wake Forest in CFP Quarterfinals at Rose Bowl",
+    "url": "https://bleacherreport.com/articles/25548523-everything-arch-manning-said-ahead-texas-vs-wake-forest-cfp-quarterfinals-rose-bowl",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-23T20:21:32.000Z",
+    "snippet": "Nobody knows what's in store for Arch Manning after the 2026 season.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310753202_0_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "6b6dd506cf82b454"
+  },
+  {
+    "id": "667982332d14b2ad",
+    "title": "Video: Football's Biles joins College Football Countdown",
+    "url": "https://texaslonghorns.com/news/2026/12/23/video-footballs-biles-joins-college-football-countdown",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/football",
+    "kind": "article",
+    "publishedAt": "2026-12-23T20:20:00.000Z",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/23/Screenshot_2026-12-23_at_2.19.58_PM.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "texaslonghorns-football",
+    "entities": [
+      "Rasheem Biles"
+    ],
+    "clusterId": "667982332d14b2ad"
+  },
+  {
+    "id": "3f8c1bae305685cf",
+    "title": "Boise State smacked by Texas in CFP! Matt Entz leaves Fresno State for Wake Forest! Protect College Sports Act EXPLAINED! Latest on GJ Kinne rumors! 5 MW/PAC-12 Bowl Previews! HP Ep. #184 OUT NOW!",
+    "url": "https://sports.yahoo.com/college-football/articles/boise-state-smacked-texas-cfp-200000687.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "snippet": "This coaching carousel is starting to spin really fast.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/5d77b811b83fd29b7e64c97d7a3f7463.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Boise State",
+      "Wake Forest"
+    ],
+    "clusterId": "3f8c1bae305685cf"
+  },
+  {
     "id": "ff7766bd41f9d4a9",
     "title": "Gianni Spetic Could Make Texas History on College Football's Biggest Stage",
     "url": "https://www.si.com/college/texas/football/gianni-spetic-could-make-texas-history-on-college-football-biggest-stage",
@@ -35,7 +139,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "MJ Morris",
       "Wake Forest"
@@ -17872,9 +17976,9 @@
     "publishedAt": "2026-12-11T20:01:01.000Z",
     "snippet": "C.E. King punched its ticket to the state semifinals for a second straight season with a 50-10 rout of district rival Atascocita in the Region III final, the…",
     "image": {
-      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=2000&height=1500&coordinates=111%2C0%2C111%2C0",
-      "width": 2000,
-      "height": 1500
+      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "westlake"
@@ -20449,7 +20553,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "bd8cd7b2fdb429a6"
+    "clusterId": "027af6b3815ef1b9"
   },
   {
     "id": "9eff484ad2c8edb9",
@@ -20591,7 +20695,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "ae5789e55041a78b"
+    "clusterId": "c4bf1b17fc2b5aa9"
   },
   {
     "id": "45593d4ae04fb885",
@@ -20676,7 +20780,7 @@
       "Wardell Mack",
       "Mack Brown"
     ],
-    "clusterId": "25ef6e7b017c86e0"
+    "clusterId": "027af6b3815ef1b9"
   },
   {
     "id": "2dd271e0d706e67d",
@@ -20796,7 +20900,7 @@
       "texas-football"
     ],
     "feedId": "si-longhorns",
-    "clusterId": "25ef6e7b017c86e0"
+    "clusterId": "027af6b3815ef1b9"
   },
   {
     "id": "f6a7177e53cb77f9",
@@ -20985,7 +21089,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "ae5789e55041a78b"
+    "clusterId": "c4bf1b17fc2b5aa9"
   },
   {
     "id": "1f7f75108ad0cf5c",
@@ -21022,7 +21126,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "ae5789e55041a78b"
+    "clusterId": "c4bf1b17fc2b5aa9"
   },
   {
     "id": "af3cc78616dbd601",
@@ -21042,7 +21146,7 @@
       "texas-football"
     ],
     "feedId": "daily-texan-football",
-    "clusterId": "ae5789e55041a78b"
+    "clusterId": "c4bf1b17fc2b5aa9"
   },
   {
     "id": "3231e7be6166d5dd",
@@ -21183,7 +21287,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "ae5789e55041a78b"
+    "clusterId": "c4bf1b17fc2b5aa9"
   },
   {
     "id": "8e8aa4350c34559c",
@@ -21231,114 +21335,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "ae5789e55041a78b"
-  },
-  {
-    "id": "6834f9038de53ee3",
-    "title": "PAIN: Texas Loses to Georgia AGAIN in SEC Championship After BRUTAL Start | Texas Football Postgame",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/a58c068d-1527-495c-94e8-e0d419107f1f/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=a58c068d-1527-495c-94e8-e0d419107f1f&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-06T02:25:48.000Z",
-    "snippet": "Texas Longhorns stumble again as the Georgia Bulldogs dominate the SEC Championship with a 34-17 victory, raising urgent questions about Texas’s playoff hopes…",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/815a104f-d9cf-4604-a366-96b081436f9c/3000x3000/photo_cutout_version_logo_right_2026_12_05t201844530.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "ae5789e55041a78b"
-  },
-  {
-    "id": "25ef6e7b017c86e0",
-    "title": "Predicting Where Texas Lands in CFP Bracket After SEC Championship",
-    "url": "https://www.si.com/college/texas/football/predicting-where-texas-lands-in-cfp-bracket-after-sec-championship",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T02:20:00.000Z",
-    "snippet": "Where should the College Football Playoff committee rank the Texas Longhorns despite losing the SEC Championship?",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3690,h_2075,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m94gpha32yx3bbj0e8.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "25ef6e7b017c86e0"
-  },
-  {
-    "id": "f6aaee9be29c957e",
-    "title": "Steve Sarkisian, Arch Manning know Texas must play 'better' to compete at Georgia's level",
-    "url": "https://hookemheadlines.com/steve-sarkisian-arch-manning-know-texas-must-play-better-to-compete-at-georgias-level",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T02:00:00.000Z",
-    "snippet": "The Texas Longhorns continue to fall short of their ceiling, and both head coach Steve Sarkisian and quarterback Arch Manning know they must (and can) be…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4475,h_2517,x_0,y_111/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m94f1nrkqg6set51sg.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Steve Sarkisian",
-      "Arch Manning",
-      "Georgia"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "f6aaee9be29c957e"
-  },
-  {
-    "id": "012dcf014ae7160d",
-    "title": "UNSTOPPABLE DAWGS: Georgia Bulldogs Outlast Texas Longhorns in Final SEC Championship Game, 34-17",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/1d9767/lockedon.simplecastaudio.com/efd998ec-d4e2-4bd7-9aca-39d585bf38af/episodes/f30ae82e-b13f-48f8-8f38-c6a01b886e0e/audio/128/default.mp3?aid=rss_feed&awCollectionId=efd998ec-d4e2-4bd7-9aca-39d585bf38af&awEpisodeId=f30ae82e-b13f-48f8-8f38-c6a01b886e0e&feed=GHj4UQQY",
-    "source": "Locked On SEC",
-    "sourceHomepage": "https://lockedonpodcasts.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-06T01:53:44.000Z",
-    "snippet": "The Georgia Bulldogs capture their third straight SEC Championship, outlasting the Texas Longhorns in a high-stakes finale that blended early dominance with…",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/c537b543-f863-4d10-8f6c-29648fedcda8/984c8c0b-6cb9-4bb6-a7c5-0162c0ae84de/3000x3000/photo_insert_version_logo_right_2026_12_05t195050637.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-sec",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "ae5789e55041a78b"
-  },
-  {
-    "id": "ae5789e55041a78b",
-    "title": "Texas vs Georgia: SEC Championship Game Instant Reaction",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/9148368/9148368_2026-12-06-013808.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-06T01:53:37.000Z",
-    "snippet": "Horns247's David Eckert and Jason Suchomel give their instant reaction in the immediate aftermath of Texas and Georgia's clash in Atlanta for the Southeastern…",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "ae5789e55041a78b"
+    "clusterId": "c4bf1b17fc2b5aa9"
   },
   {
     "id": "e97f2b3852eefce7",

@@ -239,6 +239,16 @@
     ],
     "summary": "Texas beat Boise State 44-18 in the opening round of the College Football Playoff, with quarterback Arch Manning throwing for 248 yards and three touchdowns without an interception. Manning completed 22 of 31 passes and improved to 15-1 as a starter in Austin. He has 3,998 yards, 37 touchdowns and eight interceptions across 16 home starts as Texas prepares for a Rose Bowl game against No. 4 Wake Forest."
   },
+  "07fa9e0cc7e74afe": {
+    "createdAt": "2026-12-23T20:39:45.393Z",
+    "inputHash": "4e1d4a5cfc11fff3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report",
+      "Yardbarker"
+    ],
+    "summary": "Arch Manning could play his final college game when Texas faces Wake Forest in the CFP quarterfinals at the Rose Bowl. The Texas quarterback does not know what lies ahead after the 2026 season, but he has enjoyed his time in Austin over the past four years."
+  },
   "084b7977e8df53bc": {
     "createdAt": "2026-12-23T00:30:51.378Z",
     "inputHash": "bf9c2a34713cc097",
@@ -1475,6 +1485,15 @@
     ],
     "summary": "The College Football Playoff quarterfinals begin Dec. 30, with No. 2 Utah facing No. 7 Miami at 7:30 p.m. ET. On Jan. 1, No. 3 Notre Dame plays No. 11 Iowa at noon ET, No. 1 Georgia meets No. 8 BYU at 4 p.m. ET and No. 4 Wake Forest faces No. 5 Texas at 8 p.m. ET."
   },
+  "3f8c1bae305685cf": {
+    "createdAt": "2026-12-23T20:39:45.393Z",
+    "inputHash": "ff59bc9dc15a2099",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Fresno State coach Matt Entz is leaving after two seasons to replace Jake Dickert as Wake Forest's head coach. The move comes as the college football coaching carousel picks up speed."
+  },
   "3faf22e0c34a4fca": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "8194e46db4bdb4c4",
@@ -2104,6 +2123,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "5e7ceba37589f66c": {
+    "createdAt": "2026-12-23T20:39:45.393Z",
+    "inputHash": "b20154c0f11dc16c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "No. 2 Texas men and No. 3 Texas women are both unbeaten. The men improved to 13-0 with a 117-55 win Monday over Prairie View A&M, shooting 65 percent. The women are 15-0 after beating No. 10 UCLA, and Madison Booker scored 59 combined points against Duke and UCLA to earn USBWA National Player of the Week and SEC Player of the Week honors."
   },
   "5e97cda191566074": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2762,6 +2790,15 @@
       "On3"
     ],
     "summary": "Texas coach Steve Sarkisian said Arch Manning transfer rumors make him laugh but also frustrate him during the Longhorns' national championship run. Manning's future is undecided ahead of the Jan. 1 CFP Quarterfinal game against Wake Forest in the Rose Bowl."
+  },
+  "7d381293f56fcc06": {
+    "createdAt": "2026-12-23T20:39:45.393Z",
+    "inputHash": "9f5f0e50b6a0c4ce",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Ethan Burke and T.J. Tampa showed they are ready for bigger roles in Baltimore's overtime tie with Pittsburgh on Sunday. Burke led the Ravens with six pressures and recorded a sack, while Tampa allowed one reception on six targets and made two pass breakups. The tie stopped Baltimore's eight-game losing streak."
   },
   "7d42dad0b96c82ee": {
     "createdAt": "2026-12-20T23:13:13.447Z",
