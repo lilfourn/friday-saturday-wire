@@ -2713,6 +2713,7 @@
         "Aaron Nixon",
         "Aiden Moffett",
         "Aiden Robbins",
+        "Andres Sosa",
         "Blair Henley",
         "Brandon Belt",
         "Bryce Elder",
@@ -13734,16 +13735,6 @@
       "events": [
         {
           "sport": "NBA",
-          "start": "2026-12-23T00:00:00.000Z",
-          "date": "2026-12-22",
-          "title": "Toronto Raptors at Washington Wizards",
-          "athletes": [
-            "Tre Johnson"
-          ],
-          "venue": "Capital One Arena"
-        },
-        {
-          "sport": "NBA",
           "start": "2026-12-24T00:00:00.000Z",
           "date": "2026-12-23",
           "title": "Cleveland Cavaliers at Washington Wizards",
@@ -14561,7 +14552,7 @@
         },
         {
           "sport": "NBA",
-          "start": "2027-01-13T03:00:00.000Z",
+          "start": "2027-01-13T04:00:00.000Z",
           "date": "2027-01-12",
           "title": "Orlando Magic at Portland Trail Blazers",
           "athletes": [
@@ -18077,6 +18068,7 @@
         "Cameron Dicker",
         "Cameron Williams",
         "Carrington Byndom",
+        "Cayleb Jones",
         "Cedric Benson",
         "Cedric Reed",
         "Charles Omenihu",
@@ -18094,6 +18086,7 @@
         "Cullen Loeffler",
         "D'Onta Foreman",
         "D'Shawn Jamison",
+        "Darius James",
         "Davante Davis",
         "David Gbenda",
         "DeMarvion Overshown",
@@ -18157,6 +18150,7 @@
         "Lamarr Houston",
         "Lil'Jordan Humphrey",
         "Lyle Sendlein",
+        "M.J. McFarland",
         "Malcolm Brown",
         "Malcolm Roach",
         "Malcom Brown",
@@ -18171,6 +18165,7 @@
         "Michael Griffin",
         "Michael Huey",
         "Michael Taaffe",
+        "Montrel Meander",
         "Moro Ojomo",
         "Mykkele Thompson",
         "Naashon Hughes",
@@ -19946,7 +19941,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        255,
         238,
         206,
         175,
@@ -19966,7 +19960,8 @@
         353,
         343,
         323,
-        280
+        280,
+        255
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20105,7 +20100,17 @@
         "Joseph Schooling": "The Bolles School (Fla.)",
         "Safa Anya": "Lamar",
         "Sam Stewart": "",
-        "Thomas Colket": "Good Counsel"
+        "Thomas Colket": "Good Counsel",
+        "Clark Smith": "Regis Jesuit",
+        "Cory Loria": "Mansfield",
+        "Hayden Henry": "Coppell",
+        "Imri Ganiel": "Mekif Omer",
+        "Jack Conger": "Our Lady of Good Counsel",
+        "Mark Anderson": "El Toro",
+        "P.J. Dunne": "Gulf Breeze",
+        "Sean O'Brien": "Concord Carlisle",
+        "Will Glass": "McGill-Toolen Catholic",
+        "Will Licon": "Vista Ridge"
       },
       "indexed": 560
     },

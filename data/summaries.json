@@ -1830,6 +1830,15 @@
     ],
     "summary": null
   },
+  "5253a47d7a4d78ac": {
+    "createdAt": "2026-12-23T20:13:56.342Z",
+    "inputHash": "fe5bf0df92909f11",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "TaylorMade released its latest December holiday photo shoot featuring Scottie Scheffler, Charley Hull, Rory McIlroy and Collin Morikawa. Fans shared playful jokes and reactions on Instagram as the golfers took part in the offseason tradition. Separately, Centroid Investment Partners said on December 18 it had agreed to sell TaylorMade in a multibillion-dollar deal to a United States-based group."
+  },
   "52b3d72f6ef76679": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "10e6870de80811b3",
@@ -3185,6 +3194,16 @@
       "VYPE Austin"
     ],
     "summary": "C.E. King and Austin Westlake will meet Friday night at Legacy Stadium in the 6A-DII state semifinal, with both teams 13-1. C.E. King beat Atascocita 50-10 for a second straight semifinal berth, and Westlake defeated Dripping Springs 41-22."
+  },
+  "9357a98e69fd06c1": {
+    "createdAt": "2026-12-23T20:13:56.342Z",
+    "inputHash": "7db33c8c839452bf",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas quarterback MJ Morris is scouting Wake Forest's offense as the Longhorns prepare for next week's Rose Bowl matchup. The three-time transfer is imitating Heisman Trophy finalist Gio Lopez and wearing his No. 3 while running Wake Forest's offense for the No. 5 Texas scout team. Lopez has thrown for 3,123 yards and 25 touchdowns with two interceptions this season."
   },
   "93b09cfb26b05bf4": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -5070,5 +5089,14 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "ff7766bd41f9d4a9": {
+    "createdAt": "2026-12-23T20:13:56.342Z",
+    "inputHash": "41fb9964c08daf68",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Gianni Spetic enters the playoffs as one of the country's most reliable kickers, with two school records within reach."
   }
 }

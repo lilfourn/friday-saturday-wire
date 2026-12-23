@@ -1,5 +1,92 @@
 [
   {
+    "id": "ff7766bd41f9d4a9",
+    "title": "Gianni Spetic Could Make Texas History on College Football's Biggest Stage",
+    "url": "https://www.si.com/college/texas/football/gianni-spetic-could-make-texas-history-on-college-football-biggest-stage",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-23T19:50:59.000Z",
+    "snippet": "After becoming one of the most reliable kickers in the country, Gianni Spetic enters the playoffs with two school records within reach.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3475,h_1954,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mahzmd4s4p59h1hsg3.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Gianni Spetic"
+    ],
+    "clusterId": "ff7766bd41f9d4a9"
+  },
+  {
+    "id": "168127816986ddeb",
+    "title": "How QB MJ Morris is helping Texas prepare for Wake Forest",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109402/mj-morris-gio-lopez-texas-wake-forest",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T19:49:08.000Z",
+    "snippet": "After transferring from the Coastal Carolina Chanticleers this offseason to provide a veteran presence in the quarterback room, Texas Longhorns fifth-year…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310422275.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "MJ Morris",
+      "Wake Forest"
+    ],
+    "clusterId": "168127816986ddeb"
+  },
+  {
+    "id": "9357a98e69fd06c1",
+    "title": "How QB MJ Morris is helping Texas prepare for Wake Forest",
+    "url": "https://sports.yahoo.com/college-football/articles/qb-mj-morris-helping-texas-194908273.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T19:49:08.000Z",
+    "snippet": "The three-time transfer is simulating Heisman Trophy finalist Gio Lopez.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/1c6a3d9ec82af9cef923a04574579148.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "MJ Morris",
+      "Wake Forest"
+    ],
+    "clusterId": "168127816986ddeb"
+  },
+  {
+    "id": "5253a47d7a4d78ac",
+    "title": "Scottie Scheffler, Charley Hull & More Leave Fans in Stitches With Latest TaylorMade Shoot",
+    "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-charley-hull-more-192130944.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T19:21:30.000Z",
+    "snippet": "We are used to watching Scottie Scheffler, Charley Hull, Rory McIlroy, and Collin Morikawa getting extremely animated about their putts at major championships…",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/f88d765435ecc3310a0296db11ee8f92.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "5253a47d7a4d78ac"
+  },
+  {
     "id": "2d67b5b4bf21885f",
     "title": "James Foster III, nation's No. 2 safety, dives into Texas' Rose Bowl and Recruitment",
     "url": "https://on3.com/teams/texas-longhorns/news/james-foster-iii-nations-no-2-safety-dives-into-texas-rose-bowl-and-recruitment/",
@@ -20504,7 +20591,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "207b1d14249c0897"
+    "clusterId": "ae5789e55041a78b"
   },
   {
     "id": "45593d4ae04fb885",
@@ -20898,7 +20985,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "207b1d14249c0897"
+    "clusterId": "ae5789e55041a78b"
   },
   {
     "id": "1f7f75108ad0cf5c",
@@ -20935,7 +21022,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "207b1d14249c0897"
+    "clusterId": "ae5789e55041a78b"
   },
   {
     "id": "af3cc78616dbd601",
@@ -20955,7 +21042,7 @@
       "texas-football"
     ],
     "feedId": "daily-texan-football",
-    "clusterId": "207b1d14249c0897"
+    "clusterId": "ae5789e55041a78b"
   },
   {
     "id": "3231e7be6166d5dd",
@@ -21096,7 +21183,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "207b1d14249c0897"
+    "clusterId": "ae5789e55041a78b"
   },
   {
     "id": "8e8aa4350c34559c",
@@ -21144,7 +21231,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "207b1d14249c0897"
+    "clusterId": "ae5789e55041a78b"
   },
   {
     "id": "6834f9038de53ee3",
@@ -21165,7 +21252,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "207b1d14249c0897"
+    "clusterId": "ae5789e55041a78b"
   },
   {
     "id": "25ef6e7b017c86e0",
@@ -21230,7 +21317,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "207b1d14249c0897"
+    "clusterId": "ae5789e55041a78b"
   },
   {
     "id": "ae5789e55041a78b",
@@ -21251,101 +21338,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "207b1d14249c0897"
-  },
-  {
-    "id": "207b1d14249c0897",
-    "title": "The Good, Bad and Ugly of Texas' SEC Championship Loss to Georgia",
-    "url": "https://www.si.com/college/texas/football/the-good-bad-and-ugly-of-texas-sec-championship-loss-to-georgia",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T01:35:00.000Z",
-    "snippet": "After going down 24-3, Longhorns fans started to prepare for the ugly loss they feared coming into Saturday.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2646,h_1488,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m94bxqra8vpstyg7cr.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "207b1d14249c0897"
-  },
-  {
-    "id": "e5f66171b435ec26",
-    "title": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship",
-    "url": "https://www.kcentv.com/article/sports/ncaa/ncaaf/no-1-georgia-beats-no-5-texas-34-17-to-close-out-sec-title-game-era-with-3rd-straight-championship/500-e358afcc-bd2b-4923-bc18-d00caad3cbb4",
-    "source": "KCEN",
-    "sourceHomepage": "https://www.kcentv.com/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-06T00:57:40.000Z",
-    "snippet": "Top-ranked Georgia harassed and then held off Arch Manning and Texas en route to a 34-17 victory to win final SEC Championship game.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KCEN/images/b5bf97ed-c964-47e9-b247-abec9251452a/20261206T005422/b5bf97ed-c964-47e9-b247-abec9251452a_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kcen-sports",
-    "entities": [
-      "Georgia",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "c72de9ad77453340"
-  },
-  {
-    "id": "c72de9ad77453340",
-    "title": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship",
-    "url": "https://www.audacy.com/knss/sports/sec-championship-texas-georgia-score-cf61c123ad3f21e310a65c1e3bec700b",
-    "source": "Talk 1370",
-    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-06T00:55:13.000Z",
-    "snippet": "ATLANTA (AP) — What became clear during Georgia's three-hour battering of Arch Manning and his Texas teammates is that the Bulldogs have as good a chance as…",
-    "image": {
-      "url": "https://www.audacy.com/media-library/sec-championship-football.jpg?id=68846389&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "audacy-talk1370-sports",
-    "entities": [
-      "Georgia",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "c72de9ad77453340"
-  },
-  {
-    "id": "2bfbf868e72fd9e7",
-    "title": "The SEC Championship Game is ending, but Georgia win over Texas still felt as big as ever",
-    "url": "https://www.nytimes.com/athletic/7839242/2026/12/05/georgia-texas-sec-championship-score-stockton-manning/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T00:54:37.000Z",
-    "snippet": "No. 1 Georgia beat No. 3 Texas 34-17 in the 35th and final SEC title game to lock up the No. 1 seed in the College Football Playoff.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05211740/GettyImages-2308470553-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "2bfbf868e72fd9e7"
+    "clusterId": "ae5789e55041a78b"
   },
   {
     "id": "e97f2b3852eefce7",
@@ -21428,6 +21421,24 @@
     ],
     "feedId": "kxan-high-school",
     "clusterId": "03b96aaa18c9be8a"
+  },
+  {
+    "id": "b985140eda0fb3e5",
+    "title": "Westlake football standouts sign with Texas, Penn",
+    "url": "https://www.kxan.com/sports-general/high-school-sports/westlake-football-standouts-sign-with-texas-penn/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/high-school-sports/",
+    "kind": "article",
+    "publishedAt": "2026-12-02T17:32:04.000Z",
+    "snippet": "Two Westlake football players are headed to college, with one staying in Austin to play for the Longhorns and the other heading to the Ivy League.",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/INV-001_8839.MXF_.21_04_33_02.Still003.jpg?w=900"
+    },
+    "topics": [
+      "westlake"
+    ],
+    "feedId": "kxan-high-school",
+    "clusterId": "b985140eda0fb3e5"
   },
   {
     "id": "6bba2fbb9fdcee58",
