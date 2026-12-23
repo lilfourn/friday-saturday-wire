@@ -1,5 +1,25 @@
 [
   {
+    "id": "2d67b5b4bf21885f",
+    "title": "James Foster III, nation's No. 2 safety, dives into Texas' Rose Bowl and Recruitment",
+    "url": "https://on3.com/teams/texas-longhorns/news/james-foster-iii-nations-no-2-safety-dives-into-texas-rose-bowl-and-recruitment/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T18:23:27.000Z",
+    "snippet": "Lancaster (Texas) four-star James Foster III is always paying attention.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/01/22131811/Untitled-design-2026-01-22T131738.265.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "2d67b5b4bf21885f"
+  },
+  {
     "id": "888f1d9d14fc76f1",
     "title": "ESPN updates BPI rankings for each SEC basketball team after Week 7",
     "url": "https://on3.com/news/espn-updates-bpi-rankings-for-each-sec-basketball-team-after-week-7/",
@@ -42,7 +62,7 @@
   },
   {
     "id": "32681b731df08a8f",
-    "title": "Jaylon Tyson to miss time with ankle injury",
+    "title": "Cavs Jaylon Tyson to miss time with ankle injury",
     "url": "https://sports.yahoo.com/nba/articles/jaylon-tyson-miss-time-ankle-174300608.html",
     "source": "SB Nation",
     "sourceHomepage": "https://sports.yahoo.com/nba/",
@@ -21335,29 +21355,6 @@
       "Georgia"
     ],
     "clusterId": "01d7f180516c96ee"
-  },
-  {
-    "id": "0ac2359db7b049ef",
-    "title": "Longhorn Nation rips into Kyle Flood, Texas's O-Line amid abysmal 1st half of SEC Championship",
-    "url": "https://hookemheadlines.com/longhorn-nation-rips-into-kyle-flood-texas-o-line-amid-abysmal-1st-half-of-sec-championship",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-05T23:05:55.000Z",
-    "snippet": "Steve Sarkisian and the Texas Longhorns' biggest weakness has been the offensive line, and that was more true than ever against the Georgia Bulldogs.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7946,h_4469,x_0,y_83/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9464dfzbzsyqgvpzk.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Kyle Flood",
-      "Steve Sarkisian",
-      "Georgia"
-    ],
-    "clusterId": "0ac2359db7b049ef"
   },
   {
     "id": "e97f2b3852eefce7",

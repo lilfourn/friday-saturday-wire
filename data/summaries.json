@@ -1105,6 +1105,15 @@
     ],
     "summary": "Texas coaches say Colin Simmons is nearing his early-season form ahead of Saturday’s College Football Playoff opener against Boise State. The junior edge rusher missed four games after being hurt against Florida on Oct. 17 and did not play at full strength in two others."
   },
+  "2d67b5b4bf21885f": {
+    "createdAt": "2026-12-23T18:39:30.962Z",
+    "inputHash": "873b2694d0fb59d8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "2dafea7a41a76c4d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "2cc6a5bb4823cf97",
