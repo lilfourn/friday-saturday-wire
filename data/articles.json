@@ -4,7 +4,7 @@
     "title": "Video: Will Muschamp media availability (Dec. 22)",
     "url": "https://texaslonghorns.com/news/2026/12/22/football-video-will-muschamp-media-availability-dec-22",
     "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
+    "sourceHomepage": "https://texaslonghorns.com/sports/football",
     "kind": "article",
     "publishedAt": "2026-12-23T00:16:00.000Z",
     "image": {
@@ -13,7 +13,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "texaslonghorns-all",
+    "feedId": "texaslonghorns-football",
     "entities": [
       "Will Muschamp"
     ],
@@ -21417,24 +21417,6 @@
     ],
     "feedId": "kxan-high-school",
     "clusterId": "03b96aaa18c9be8a"
-  },
-  {
-    "id": "b985140eda0fb3e5",
-    "title": "Westlake football standouts sign with Texas, Penn",
-    "url": "https://www.kxan.com/sports-general/high-school-sports/westlake-football-standouts-sign-with-texas-penn/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/high-school-sports/",
-    "kind": "article",
-    "publishedAt": "2026-12-02T17:32:04.000Z",
-    "snippet": "Two Westlake football players are headed to college, with one staying in Austin to play for the Longhorns and the other heading to the Ivy League.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/INV-001_8839.MXF_.21_04_33_02.Still003.jpg?w=900"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "kxan-high-school",
-    "clusterId": "b985140eda0fb3e5"
   },
   {
     "id": "6bba2fbb9fdcee58",
