@@ -1,5 +1,25 @@
 [
   {
+    "id": "982050df620bdd10",
+    "title": "Texas Longhorns Football Offensive Line Transfer Portal Rankings",
+    "url": "https://www.orangebloods.com/2026/12/23/texas-transfer-portal-rankings/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T06:05:00.000Z",
+    "snippet": "The Transfer Portal is just under 2 weeks away, and the Texas Longhorns Football team is still playing football… what!?",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/01/15131029/Melvin-Siani-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "4e60bc2c275a6ea0"
+  },
+  {
     "id": "6b6dd506cf82b454",
     "title": "Arch Manning reflects on Texas career ahead of Rose Bowl",
     "url": "https://www.yardbarker.com/college_football/articles/arch_manning_reflects_on_texas_career_ahead_of_rose_bowl/s1_127_44745642",
@@ -20965,7 +20985,7 @@
       "Colin Simmons",
       "Arch Manning"
     ],
-    "clusterId": "20a3bebeac4d3abf"
+    "clusterId": "eea5a3aff9b7177a"
   },
   {
     "id": "d23150dafc299474",
@@ -21359,31 +21379,6 @@
       "Blake Gideon"
     ],
     "clusterId": "ad297db2efbd52a7"
-  },
-  {
-    "id": "20a3bebeac4d3abf",
-    "title": "Texas's latest Colin Simmons injury update should strike fear into Georgia's backfield",
-    "url": "https://hookemheadlines.com/texas-latest-colin-simmons-injury-update-should-strike-fear-into-georgias-backfield",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T17:00:02.000Z",
-    "snippet": "Updates coming out of the 40 Acres are making the presence of Colin Simmons in the SEC Championship seem like a more likely possibility for the Texas Longhorns.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3506,h_1972,x_263,y_208/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01m90v0eq3fyc0jb10qk.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Colin Simmons",
-      "Georgia"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "20a3bebeac4d3abf"
   },
   {
     "id": "56d20d27a2b77fba",

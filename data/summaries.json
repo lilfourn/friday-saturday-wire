@@ -3155,6 +3155,16 @@
     ],
     "summary": "Green Bay's Matthew Golden caught four of five targets for 38 yards against the Miami Dolphins in Week 15. He also rushed for six yards on one carry."
   },
+  "982050df620bdd10": {
+    "createdAt": "2026-12-23T06:20:28.376Z",
+    "inputHash": "642a7c3cb1ce61e2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods",
+      "Burnt Orange Nation"
+    ],
+    "summary": null
+  },
   "98bc65ffa92b6824": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "b6f80012e9f81990",

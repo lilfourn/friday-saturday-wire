@@ -631,7 +631,7 @@
       "venue": "Albuquerque, N.M., Albuquerque Convention Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs Eddie Reese Showdown",
       "start": "2027-01-22T16:00:00.000Z",
       "date": "2027-01-22",
@@ -639,7 +639,7 @@
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs Eddie Reese Showdown",
       "start": "2027-01-22T16:00:00.000Z",
       "date": "2027-01-22",
@@ -1025,14 +1025,14 @@
       "venue": "Palm Desert, Calif."
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-15T18:00:00.000Z",
       "date": "2027-02-15",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-15T18:00:00.000Z",
       "date": "2027-02-15",
@@ -1236,17 +1236,17 @@
       "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
-      "sport": "Softball",
-      "title": "Texas vs Oklahoma State",
-      "date": "2027-02-25",
-      "venue": "Austin, Texas, Red & Charline McCombs Field"
-    },
-    {
       "sport": "Women's Swimming and Diving",
       "title": "Texas vs Last Chance Meet",
       "date": "2027-02-25",
       "endDate": "2027-02-28",
       "venue": "TBA"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas vs Oklahoma State",
+      "date": "2027-02-25",
+      "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "sport": "Men's Tennis",
@@ -1270,16 +1270,16 @@
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
-      "sport": "Softball",
-      "title": "Texas vs Louisiana",
-      "date": "2027-02-26",
-      "venue": "Austin, Texas, Red & Charline McCombs Field"
-    },
-    {
       "sport": "Track & Field / Cross Country",
       "title": "Texas vs SEC Indoor Championships",
       "date": "2027-02-26",
       "venue": "Fayetteville, Ark., Randal Tyson Track Center"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas vs Louisiana",
+      "date": "2027-02-26",
+      "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "sport": "Track & Field / Cross Country",
@@ -1294,13 +1294,6 @@
       "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
-      "sport": "Men's Basketball",
-      "title": "Texas vs Tennessee",
-      "date": "2027-02-27",
-      "venue": "Austin, Texas, Moody Center",
-      "tv": "ESPN or ESPN2"
-    },
-    {
       "sport": "Baseball",
       "title": "Texas vs Washington State",
       "date": "2027-02-27",
@@ -1311,6 +1304,13 @@
       "title": "Texas vs Oklahoma State",
       "date": "2027-02-27",
       "venue": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "sport": "Men's Basketball",
+      "title": "Texas vs Tennessee",
+      "date": "2027-02-27",
+      "venue": "Austin, Texas, Moody Center",
+      "tv": "ESPN or ESPN2"
     },
     {
       "sport": "Men's Tennis",
@@ -1566,6 +1566,12 @@
       "venue": "Fayetteville, Ark., Randal Tyson Track Center"
     },
     {
+      "sport": "Softball",
+      "title": "Texas vs Florida",
+      "date": "2027-03-12",
+      "venue": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
       "sport": "Women's Golf",
       "title": "Texas vs Nanea Cup",
       "date": "2027-03-12",
@@ -1576,12 +1582,6 @@
       "title": "Texas vs Murray State",
       "date": "2027-03-12",
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
-    },
-    {
-      "sport": "Softball",
-      "title": "Texas vs Florida",
-      "date": "2027-03-12",
-      "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "sport": "Women's Tennis",
@@ -1597,16 +1597,16 @@
       "venue": "Kailua-Kona, Hawaii"
     },
     {
-      "sport": "Track & Field / Cross Country",
-      "title": "Texas vs NCAA Indoor Championships",
-      "date": "2027-03-13",
-      "venue": "Fayetteville, Ark., Randal Tyson Track Center"
-    },
-    {
       "sport": "Softball",
       "title": "Texas vs Florida",
       "date": "2027-03-13",
       "venue": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "sport": "Track & Field / Cross Country",
+      "title": "Texas vs NCAA Indoor Championships",
+      "date": "2027-03-13",
+      "venue": "Fayetteville, Ark., Randal Tyson Track Center"
     },
     {
       "sport": "Baseball",
@@ -1622,6 +1622,12 @@
       "venue": "Austin, Texas, Texas Tennis Center"
     },
     {
+      "sport": "Softball",
+      "title": "Texas vs Florida",
+      "date": "2027-03-14",
+      "venue": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
       "sport": "Women's Golf",
       "title": "Texas vs Nanea Cup",
       "date": "2027-03-14",
@@ -1632,12 +1638,6 @@
       "title": "Texas vs Murray State",
       "date": "2027-03-14",
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
-    },
-    {
-      "sport": "Softball",
-      "title": "Texas vs Florida",
-      "date": "2027-03-14",
-      "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "sport": "Women's Tennis",
@@ -1707,16 +1707,16 @@
       "venue": "Columbia, S.C., Carolina Tennis Center"
     },
     {
-      "sport": "Softball",
-      "title": "Texas at Tennessee Lady Volunteers",
-      "date": "2027-03-20",
-      "venue": "Knoxville, Tenn., Sherri Parker Lee Stadium"
-    },
-    {
       "sport": "Rowing",
       "title": "Texas vs San Diego Crew Classic",
       "date": "2027-03-20",
       "venue": "San Diego, Calif., Crown Point on Mission Bay"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas at Tennessee Lady Volunteers",
+      "date": "2027-03-20",
+      "venue": "Knoxville, Tenn., Sherri Parker Lee Stadium"
     },
     {
       "sport": "Baseball",
@@ -1745,16 +1745,16 @@
       "venue": "Baton Rouge, La., Alex Box Stadium, Skip Bertman Field"
     },
     {
-      "sport": "Rowing",
-      "title": "Texas vs San Diego Crew Classic",
-      "date": "2027-03-21",
-      "venue": "San Diego, Calif., Crown Point on Mission Bay"
-    },
-    {
       "sport": "Softball",
       "title": "Texas at Tennessee Lady Volunteers",
       "date": "2027-03-21",
       "venue": "Knoxville, Tenn., Sherri Parker Lee Stadium"
+    },
+    {
+      "sport": "Rowing",
+      "title": "Texas vs San Diego Crew Classic",
+      "date": "2027-03-21",
+      "venue": "San Diego, Calif., Crown Point on Mission Bay"
     },
     {
       "sport": "Women's Tennis",
@@ -1828,16 +1828,16 @@
       "venue": "College Station, Texas, Mitchell Tennis Center"
     },
     {
-      "sport": "Baseball",
-      "title": "Texas vs South Carolina",
-      "date": "2027-03-26",
-      "venue": "Austin, Texas, UFCU Disch-Falk Field"
-    },
-    {
       "sport": "Softball",
       "title": "Texas vs Alabama",
       "date": "2027-03-26",
       "venue": "Austin, Texas, Red & Charline McCombs Field"
+    },
+    {
+      "sport": "Baseball",
+      "title": "Texas vs South Carolina",
+      "date": "2027-03-26",
+      "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
       "sport": "Men's Swimming and Diving",
@@ -2112,6 +2112,12 @@
       "venue": "Austin, Texas, Billingsley Tennis Center"
     },
     {
+      "sport": "Baseball",
+      "title": "Texas at Florida",
+      "date": "2027-04-17",
+      "venue": "Gainesville, Fla., Condron Family Ballpark"
+    },
+    {
       "sport": "Softball",
       "title": "Texas at LSU",
       "date": "2027-04-17",
@@ -2124,18 +2130,6 @@
       "venue": "Belleair, Fla."
     },
     {
-      "sport": "Baseball",
-      "title": "Texas at Florida",
-      "date": "2027-04-17",
-      "venue": "Gainesville, Fla., Condron Family Ballpark"
-    },
-    {
-      "sport": "Baseball",
-      "title": "Texas at Florida",
-      "date": "2027-04-18",
-      "venue": "Gainesville, Fla., Condron Family Ballpark"
-    },
-    {
       "sport": "Women's Golf",
       "title": "Texas vs SEC Championship Stroke Play",
       "date": "2027-04-18",
@@ -2146,6 +2140,12 @@
       "title": "Texas at LSU",
       "date": "2027-04-18",
       "venue": "Baton Rouge, La., Tiger Park"
+    },
+    {
+      "sport": "Baseball",
+      "title": "Texas at Florida",
+      "date": "2027-04-18",
+      "venue": "Gainesville, Fla., Condron Family Ballpark"
     },
     {
       "sport": "Men's Tennis",
@@ -2281,22 +2281,16 @@
       "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
+      "sport": "Baseball",
+      "title": "Texas vs Vanderbilt",
+      "date": "2027-04-30",
+      "venue": "Austin, Texas, UFCU Disch-Falk Field"
+    },
+    {
       "sport": "Softball",
       "title": "Texas vs Mississippi State",
       "date": "2027-04-30",
       "venue": "Austin, Texas, Red & Charline McCombs Field"
-    },
-    {
-      "sport": "Baseball",
-      "title": "Texas vs Vanderbilt",
-      "date": "2027-04-30",
-      "venue": "Austin, Texas, UFCU Disch-Falk Field"
-    },
-    {
-      "sport": "Baseball",
-      "title": "Texas vs Vanderbilt",
-      "date": "2027-05-01",
-      "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
       "sport": "Softball",
@@ -2305,16 +2299,22 @@
       "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
-      "sport": "Softball",
-      "title": "Texas vs Mississippi State",
-      "date": "2027-05-02",
-      "venue": "Austin, Texas, Red & Charline McCombs Field"
+      "sport": "Baseball",
+      "title": "Texas vs Vanderbilt",
+      "date": "2027-05-01",
+      "venue": "Austin, Texas, UFCU Disch-Falk Field"
     },
     {
       "sport": "Baseball",
       "title": "Texas vs Vanderbilt",
       "date": "2027-05-02",
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas vs Mississippi State",
+      "date": "2027-05-02",
+      "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "sport": "Baseball",
@@ -20169,7 +20169,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        269,
         247,
         210,
         184,
@@ -20222,7 +20221,8 @@
         380,
         356,
         331,
-        305
+        305,
+        269
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20279,7 +20279,14 @@
         "Destiny Littleton": "The Bishop's School",
         "Jatarie White": "Providence Day",
         "Olamide Aborowa": "Neumann-Goretti [Pa.]",
-        "Sedona Prince": "Liberty Hill"
+        "Sedona Prince": "Liberty Hill",
+        "Ariel Atkins": "Duncanville",
+        "Audrey-Ann Caron-Goudreau": "IMG Academy",
+        "Brooke McCarty": "Clear Springs",
+        "Chasity Patterson": "North Shore",
+        "Jordan Hosey": "Manvel",
+        "Khaléann Caron-Goudreau": "IMG Academy",
+        "Rellah Boothe": "IMG Academy"
       },
       "indexed": 550
     },
@@ -20287,7 +20294,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        311,
         270,
         251,
         231,
@@ -20308,7 +20314,8 @@
         417,
         391,
         354,
-        332
+        332,
+        311
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20335,7 +20342,8 @@
         "Kelly Xac": "Tuloso-Midway",
         "Macy Fox": "Lake Travis",
         "Maren Cipolla": "Nichols",
-        "Emilee Hoffman": "Vista Del Lago"
+        "Emilee Hoffman": "Vista Del Lago",
+        "Maddie Luitwieler": "Cinco Ranch"
       },
       "indexed": 555
     },
