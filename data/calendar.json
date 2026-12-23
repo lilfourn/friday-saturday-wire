@@ -18821,7 +18821,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        248,
         241,
         209,
         79,
@@ -18886,7 +18885,8 @@
         364,
         336,
         317,
-        285
+        285,
+        248
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19067,7 +19067,27 @@
         "Kody Clemens": "Memorial",
         "Michael Streitmann": "Lamar",
         "Nolan Kingham": "Desert Oasis",
-        "Parker Joe Robinson": "JSerra Catholic"
+        "Parker Joe Robinson": "JSerra Catholic",
+        "Andres Sosa": "Reagan",
+        "Austin McNicholas": "Akins",
+        "Beau O'Hara": "Seven Lakes",
+        "Blake Wellmann": "Brenham",
+        "Bret Boswell": "Rockwall-Heath",
+        "Connor Mayes": "Lake Travis",
+        "Joe Baker": "McKinney",
+        "Jon Malmin": "Troy",
+        "Kacy Clemens": "Memorial",
+        "Kevin Roliard": "Klein",
+        "Kyle Johnston": "Flower Mound",
+        "Michael Cantu": "Moody",
+        "Morgan Cooper": "Jarrell",
+        "Nick Kennedy": "Alonso",
+        "Patrick Mathis": "Venus",
+        "Trace Bucey": "Carroll",
+        "Travis Jones": "Atascocita",
+        "Tyler Rand": "Langham Creek",
+        "Tyler Schimpf": "Capital Christian",
+        "Zane Gurwitz": "Churchill"
       },
       "indexed": 551
     },
@@ -20857,7 +20877,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        314,
         272,
         257,
         220,
@@ -20878,7 +20897,8 @@
         413,
         388,
         369,
-        340
+        340,
+        314
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -20920,7 +20940,12 @@
         "Tijana Spasojevic": "Gimnazija Crnjanski",
         "Adri Nagy": "Vorosmarty Mihaly Gimnazium",
         "Bianca Turati": "Liceo Scientifico Leonardo Da Vinci",
-        "Lexi Ryngler": "Calabasas"
+        "Lexi Ryngler": "Calabasas",
+        "Bojana Markovic": "Poljoprivredna Skola",
+        "Chelsea Crovetti": "Bishop Gorman",
+        "Katie Poluta": "Parklands College",
+        "Madison Cleff": "Grapevine",
+        "Petra Granic": "Dopisna Opca Gimnazija"
       },
       "indexed": 568
     },
@@ -20928,7 +20953,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        347,
         327,
         304,
         292,
@@ -20951,7 +20975,8 @@
         404,
         382,
         375,
-        363
+        363,
+        347
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21013,7 +21038,6 @@
       "slug": "track-and-field",
       "current": 561,
       "pending": [
-        312,
         289,
         252,
         230,
@@ -21027,7 +21051,8 @@
         416,
         385,
         360,
-        337
+        337,
+        312
       ],
       "schools": {
         "Abigail Wolfe": "Wolmer's Trust HS for Girls",
@@ -21324,7 +21349,39 @@
         "Samantha Shulhan": "Plano",
         "Sean Prendeville": "Cedar Ridge",
         "Skyler Bollinger": "Great Oak",
-        "Washington Brown": "Cornwall College"
+        "Washington Brown": "Cornwall College",
+        "Abby Brudnick": "Katy",
+        "Alex Rogers": "New Braunfels Canyon",
+        "Andres Bodden": "Veterans Memorial",
+        "Anna McDonald": "Shellrock",
+        "Anne Sofie Kirkegaard": "",
+        "Ashtin Zamzow": "Goliad",
+        "Barrett Poth": "Klein Oak",
+        "Charles Mills": "Kingwood",
+        "Christopher Ntreh": "Plano East",
+        "Eric Kroon": "The Woodlands",
+        "Gabby Crank": "Highland Park",
+        "Jonesy Chauvot": "Dawson",
+        "Jordan Welborn": "Lumberton",
+        "Katelyn Anderson": "Katy Thompkins",
+        "Kirema Macharia": "Round Rock",
+        "Lauren Edwards": "Grapevine",
+        "Mariam Abdul-Rashid": "Eastdale C.V.I.",
+        "Matthew McClellan": "The Woodlands",
+        "Meghan Lloyd": "Keller",
+        "Nicholas Meaders": "Gatesville",
+        "Pedro Nasta": "John Cooper",
+        "Rushelle Burton": "Camperdown",
+        "Shay Petty": "St. Mary's Hall",
+        "Shayna Bains": "Ridge",
+        "Tamea McKelvy": "Oak Park",
+        "Teahna Daniels": "The First Academy",
+        "Trevor Danielson": "Newberg",
+        "Trevor Heinz": "Dripping Springs",
+        "Virginia Preiss": "Richard King",
+        "Wolf Mahler": "Belton",
+        "Zachariah Hamstra": "Flower Mound",
+        "Zola Golden": "Arlington"
       },
       "indexed": 561
     },
