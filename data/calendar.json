@@ -20880,7 +20880,6 @@
       "slug": "track-and-field",
       "current": 561,
       "pending": [
-        337,
         312,
         289,
         252,
@@ -20894,7 +20893,8 @@
         435,
         416,
         385,
-        360
+        360,
+        337
       ],
       "schools": {
         "Abigail Wolfe": "Wolmer's Trust HS for Girls",
@@ -21166,7 +21166,32 @@
         "Terry Brown, Jr.": "Round Rock",
         "Trevor Williams": "McAllen Memorial",
         "Zoe Hunter": "Albuquerque Academy",
-        "Zoe Shanklin": "Obra D. Tompkins"
+        "Zoe Shanklin": "Obra D. Tompkins",
+        "Abby Guidry": "Kingwood",
+        "Alexandria Cruz": "Edinburg",
+        "Connor O'Neill": "Dallas Jesuit",
+        "Dan Golden": "The Woodlands",
+        "Daniel Viegra": "Hendrickson",
+        "Denzel Downing": "Saint Viator",
+        "Destiny Collins": "Great Oak",
+        "Donovan Josey": "Kingwood",
+        "Ethan Dougherty": "James Bowie",
+        "Garek Bielaczyc": "East",
+        "George Patrick": "Brentwood Academy",
+        "Georgia Wahl": "Episcopal",
+        "Isaiah Lucas": "Cypress Falls",
+        "Jake Johnson": "Allen",
+        "Jaylene Vu": "Lake Travis",
+        "John Burt": "Lincoln",
+        "Marissa Flournoy": "Bowie",
+        "Martha Hughes": "Brentwood Christian Academy",
+        "Medric Roberson II": "Mansfield Summit",
+        "Mitchell Etter": "State College Area High School",
+        "Olivia Thompson": "Kingwood",
+        "Samantha Shulhan": "Plano",
+        "Sean Prendeville": "Cedar Ridge",
+        "Skyler Bollinger": "Great Oak",
+        "Washington Brown": "Cornwall College"
       },
       "indexed": 561
     },

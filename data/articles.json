@@ -1,5 +1,69 @@
 [
   {
+    "id": "6f1e51ac1eebd001",
+    "title": "Video: Will Muschamp media availability (Dec. 22)",
+    "url": "https://texaslonghorns.com/news/2026/12/22/football-video-will-muschamp-media-availability-dec-22",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T00:16:00.000Z",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/15/Will_Muschamp_TAMU_DSC08367.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "texaslonghorns-all",
+    "entities": [
+      "Will Muschamp"
+    ],
+    "clusterId": "6f1e51ac1eebd001"
+  },
+  {
+    "id": "6b6dd506cf82b454",
+    "title": "Arch Manning reflects on Texas career ahead of Rose Bowl",
+    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_reflects_on_texas_career_ahead_of_rose_bowl/s1_127_44745642",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-22T23:51:33.000Z",
+    "snippet": "There is a chance that the Rose Bowl between the Texas Longhorns and Wake Forest Demon Deacons is the final game of Arch Manning’s college football career.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "6b6dd506cf82b454"
+  },
+  {
+    "id": "d9fad6d16d7a6418",
+    "title": "Scottie Scheffler Draws Telling Admission From World No. 3",
+    "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-draws-telling-admission-232128343.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T23:21:28.000Z",
+    "snippet": "Even the world's third-ranked golfer admits he may need some help to catch Scottie Scheffler atop the world rankings.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/7e9a127c6df8ed907f4f29f9af8de747.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "d9fad6d16d7a6418"
+  },
+  {
     "id": "4e60bc2c275a6ea0",
     "title": "Predicting the offensive transfer portal needs for Texas",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109378/texas-longhorns-transfer-portal-needs-offense",
@@ -229,6 +293,28 @@
     ],
     "feedId": "pod-horns247",
     "clusterId": "cf99271601d0aa0d"
+  },
+  {
+    "id": "084b7977e8df53bc",
+    "title": "Justice for Kevin Durant?",
+    "url": "https://sports.yahoo.com/nba/articles/justice-kevin-durant-220000530.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-22T22:00:00.000Z",
+    "snippet": "One of the greatest to ever do it just had a really strange Monday.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/1577c5793a767ac975f9343761999a0e.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "084b7977e8df53bc"
   },
   {
     "id": "0d1b29fe4b0815d8",
@@ -1739,28 +1825,6 @@
       "Jaylon Tyson"
     ],
     "clusterId": "1ef42521d5126e70"
-  },
-  {
-    "id": "6b6dd506cf82b454",
-    "title": "Arch Manning reflects on Texas career ahead of Rose Bowl",
-    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_reflects_on_texas_career_ahead_of_rose_bowl/s1_127_44745642",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-22T00:56:18.000Z",
-    "snippet": "There is a chance that the Rose Bowl between the Texas Longhorns and Wake Forest Demon Deacons is the final game of Arch Manning’s college football career.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning",
-      "Wake Forest"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "8e0758bd3581661c"
   },
   {
     "id": "154d846960ecbb4b",
@@ -21313,72 +21377,6 @@
       "Georgia"
     ],
     "clusterId": "a4b3cf2afaf3f2e2"
-  },
-  {
-    "id": "3e587b20e0478382",
-    "title": "Sarkisian focused on SEC championship, not CFP implications",
-    "url": "https://www.kxan.com/sports-general/horns-report/sarkisian-focused-on-sec-championship-not-cfp-implications/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T14:00:00.000Z",
-    "snippet": "Despite the College Football Playoff implications surrounding Saturday's matchup with No. 1 Georgia, Texas head coach Steve Sarkisian says the Longhorns' focus…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP26332166036326.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Georgia",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "3e587b20e0478382"
-  },
-  {
-    "id": "c21ba95cf7d5cafa",
-    "title": "WOW: Former Texas OL Says \"UGLY\" Texas Offense is Good Enough to WIN IT ALL? | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/9ad5b9df-b50b-4faa-baf0-f1338bf36920/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=9ad5b9df-b50b-4faa-baf0-f1338bf36920&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-04T10:00:00.000Z",
-    "snippet": "Texas Longhorns eye SEC glory as lifetime Longhorn Tristan Nickelson joins BK, Brad Kellner to break down whether \"ugly football\" can win championships.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/8d9e07cf-9bdd-4977-8107-e206cc8d4a6a/3000x3000/photo_cutout_version_logo_right_2026_12_03t210140083.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "athletes": [
-      "Tristan Nickelson"
-    ],
-    "clusterId": "c21ba95cf7d5cafa"
-  },
-  {
-    "id": "12ceeeef22d4602a",
-    "title": "Firtel: For Texas, SEC Championship still all about proving this year is different",
-    "url": "https://thedailytexan.com/2026/12/03/firtel-for-texas-sec-championship-still-all-about-proving-this-year-is-different/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T05:05:15.000Z",
-    "snippet": "Ahead of Texas’ game against the Ohio State Buckeyes earlier this season, I wrote how there have been two teams in recent years preventing it from overcoming…",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/12-3-26_SEC_YsaMendoza.jpg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "entities": [
-      "Ohio State"
-    ],
-    "clusterId": "12ceeeef22d4602a"
   },
   {
     "id": "56d20d27a2b77fba",

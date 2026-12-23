@@ -222,6 +222,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 in the opening round of the College Football Playoff, with quarterback Arch Manning throwing for 248 yards and three touchdowns without an interception. Manning completed 22 of 31 passes and improved to 15-1 as a starter in Austin. He has 3,998 yards, 37 touchdowns and eight interceptions across 16 home starts as Texas prepares for a Rose Bowl game against No. 4 Wake Forest."
   },
+  "084b7977e8df53bc": {
+    "createdAt": "2026-12-23T00:30:51.378Z",
+    "inputHash": "bf9c2a34713cc097",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Nike dropped Kevin Durant from its lifetime contract in an announcement Monday. The exit clause was tied to Durant's investment in the Futures Basketball League, which is set to begin play in April 2027 and would compete with Nike's AAU. LeBron James also invested in the league, and Nike and James are in active discussions about dissolving his stake."
+  },
   "088ede0c769b33e6": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4ccbdcebe9ab44f8",
@@ -2054,8 +2063,8 @@
     "summary": "Texas Longhorns coach Steve Sarkisian said Monday that their December break began with a few days off for players."
   },
   "619ad639ab5d7ecb": {
-    "createdAt": "2026-12-22T17:38:31.844Z",
-    "inputHash": "a27ff0cd8a4dbab3",
+    "createdAt": "2026-12-23T00:30:51.378Z",
+    "inputHash": "d1b916d4837fde00",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
@@ -2330,14 +2339,13 @@
     "summary": "Texas finalized its 2027 football schedule Wednesday, with seven games at Darrell K Royal-Texas Memorial Stadium, the Oklahoma matchup in Dallas, four road games and two byes. The Longhorns open Aug. 28 against New Mexico State and host Michigan in Austin Sept. 4. They close the regular season Friday, Nov. 26, against Texas A&M in the Lone Star Showdown."
   },
   "6b6dd506cf82b454": {
-    "createdAt": "2026-12-22T18:16:02.893Z",
-    "inputHash": "e4b836595a3b99ca",
+    "createdAt": "2026-12-23T00:30:51.378Z",
+    "inputHash": "7e16719bc0f94ae6",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Yardbarker",
-      "On Texas Football"
+      "Yardbarker"
     ],
-    "summary": "The Rose Bowl between the Texas Longhorns and Wake Forest Demon Deacons could be the final game of Arch Manning’s college football career."
+    "summary": "Arch Manning is reflecting on his Texas career before the Rose Bowl against Wake Forest. The game could be the final one of his college football career."
   },
   "6cb04dbf1fdcfeed": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3758,14 +3766,15 @@
     "summary": "The SEC has released the Texas Longhorns' 2027 football schedule, as the team still has the College Football Playoff ahead of it."
   },
   "c1e23c4f3899bc96": {
-    "createdAt": "2026-12-22T18:16:02.893Z",
-    "inputHash": "804444ff2c3a06b4",
+    "createdAt": "2026-12-23T00:30:51.378Z",
+    "inputHash": "45aa9ffdcb867869",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Sports",
+      "Bleacher Report",
       "Yahoo Sports"
     ],
-    "summary": "LeBron James is reportedly preparing to step away from the Futures Basketball League after Kevin Durant's fallout with Nike. Paolo Banchero is also expected to end his involvement with the league, which competes with Nike's Elite Youth Basketball League. Nike ended its partnership with Durant on Monday, three years into a lifetime contract signed in 2023."
+    "summary": "LeBron James reportedly plans to leave the Futures Basketball League after Nike ended its lifetime deal with Kevin Durant over his investment in a competing youth league. Paolo Banchero also reportedly will end his involvement. Nike parted ways with Durant on Monday, three years into a lifetime contract signed in 2023."
   },
   "c251a8e0e7e28f8c": {
     "createdAt": "2026-12-20T17:15:25.458Z",
@@ -4158,6 +4167,15 @@
       "Talk 1370"
     ],
     "summary": "Texas will use an open week to recover from its loss to Georgia before its Dec. 19 College Football Playoff opener against Boise State. Analyst Chad Hastings said quarterback Arch Manning's clavicle injury should not cost him playing time unless he misses practice. He also expects Nagurski Award-winning linebacker Colin Simmons to return closer to full strength."
+  },
+  "d9fad6d16d7a6418": {
+    "createdAt": "2026-12-23T00:30:51.378Z",
+    "inputHash": "b6f2a3c2d898b3c8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Cameron Young says he may need Scottie Scheffler to get worse to overtake him at the top of the world rankings. Young, now No. 3, won The Players Championship in March and beat Scheffler by six strokes at the Cadillac Championship in May. Scheffler won three PGA Tour events in 2026 and received his fifth consecutive Jack Nicklaus Award on Dec. 16."
   },
   "dc25b0bfeb76154d": {
     "createdAt": "2026-12-22T03:17:31.878Z",
