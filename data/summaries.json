@@ -2409,6 +2409,15 @@
     ],
     "summary": "No. 5 Texas finished with four penalties for 26 yards against Boise State last Saturday after three flags in the first quarter, one of its least-penalized games this season. The early penalties included a false start and a kick-catch interference call on Kohen Brown. Texas heads into its College Football Playoff contest against No. 4 Wake Forest after averaging 6.21 penalties per game, down from 8.3 last season."
   },
+  "6e5e280dc6c7e62b": {
+    "createdAt": "2026-12-23T12:17:30.531Z",
+    "inputHash": "fc8c67237ff90e0b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "College Sports Network"
+    ],
+    "summary": "On Tuesday, December 22, tennis insider Jon Wertheim joked about a Seattle Times alert calling Kevin Durant a 'former Sonics star' after Nike ended its deal with the Houston Rockets player. Nike cut ties with the 16-time NBA All-Star on his 2023 lifetime deal over a dispute tied to youth basketball investments."
+  },
   "6e7578f1e6052d52": {
     "createdAt": "2026-12-22T21:38:18.763Z",
     "inputHash": "f6c84b57bce83f85",
@@ -3288,6 +3297,15 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "9caefec72b6f6878": {
+    "createdAt": "2026-12-23T12:17:30.531Z",
+    "inputHash": "bbd435fd9e61a550",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Marcus Spears Jr. is not going anywhere anytime soon, his father assured after Prairie View coach Byron Smith praised him. He is with the Texas Longhorns and head coach Sean Miller."
   },
   "9d0c0b818ebd17c2": {
     "createdAt": "2026-12-18T20:12:35.285Z",

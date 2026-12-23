@@ -19095,7 +19095,6 @@
       "slug": "football",
       "current": 548,
       "pending": [
-        155,
         121,
         115,
         114,
@@ -19114,7 +19113,8 @@
         264,
         242,
         215,
-        192
+        192,
+        155
       ],
       "schools": {
         "Aaron Butler": "Calabasas",
@@ -19669,7 +19669,42 @@
         "Quandre Diggs": "Angleton",
         "Steve Edmond": "Daingerfield",
         "Tevin Jackson": "Garland",
-        "William Russ": "Evangel Christian"
+        "William Russ": "Evangel Christian",
+        "Aaron Benson": "Cedar Hill",
+        "Adrian Phillips": "Garland",
+        "Anthony Fera": "St. Pius X",
+        "Bryant Jackson": "Sulphur Springs",
+        "Cade McCrary": "Lake Travis",
+        "Carrington Byndom": "Lufkin",
+        "Case McCoy": "Graham",
+        "Chet Moss": "Cedar Park",
+        "Chevoski Collins": "Livingston",
+        "Chris Whaley": "Madisonville",
+        "Deoundrei Davis": "Cypress Woods",
+        "Donald Hawkins": "Rosa Fort",
+        "Drew Russo": "Cedar Park",
+        "Garrett Greenlea": "Klein Collins",
+        "Garrett Porter": "Permian",
+        "Grant Sirgo": "Midland",
+        "Jackson Jeffcoat": "Plano West",
+        "Jalen Overstreet": "Tatum",
+        "Joe Bergeron": "North Mesquite",
+        "Josh Cochran": "Hallsville",
+        "Kendall Sanders": "Athens",
+        "Kendall Thompson": "Carthage",
+        "Lane Fife": "Canyon",
+        "Leroy Scott": "South Houston",
+        "Logan Vimont": "Stony Brook School [N.Y.]",
+        "Mason Walters": "Frenship",
+        "Michael Wheeler": "North Mesquite",
+        "Michael Zaring": "Keller",
+        "Mike Davis": "Skyline",
+        "Montrel Meander": "Palo Duro",
+        "Rami Hammad": "Irving",
+        "Reggie Wilson": "Haltom",
+        "Shawn Izadi": "Coppell",
+        "Tom Newman": "Brenham",
+        "Trey Hopkins": "North Shore"
       },
       "indexed": 548
     },
@@ -19677,7 +19712,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        31,
         29,
         27,
         26,
@@ -19697,7 +19731,8 @@
         277,
         261,
         216,
-        198
+        198,
+        31
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19787,7 +19822,9 @@
         "Jonathan Holmes": "Antonian College Prep",
         "Jordan Barnett": "Christian Brothers College HS",
         "Myles Turner": "Euless Trinity HS",
-        "Tarale Murry": "Lehman"
+        "Tarale Murry": "Lehman",
+        "Damarcus Croaker": "Jones",
+        "Martez Walker": "Pershing"
       },
       "indexed": 552
     },
@@ -19795,7 +19832,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        278,
         253,
         232,
         194,
@@ -19814,7 +19850,8 @@
         384,
         366,
         341,
-        309
+        309,
+        278
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19851,7 +19888,9 @@
         "Spencer Soosman": "Westlake High School",
         "Blake Pettle": "Highland Park",
         "Parker Sexton": "Memphis University School",
-        "Steven Chervony": "Pinecrest School"
+        "Steven Chervony": "Pinecrest School",
+        "Doug Ghim": "Buffalo Grove",
+        "Scottie Scheffler": "Highland Park"
       },
       "indexed": 558
     },
