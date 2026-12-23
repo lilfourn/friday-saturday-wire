@@ -1,5 +1,30 @@
 [
   {
+    "id": "e249525e2f1f06ea",
+    "title": "Ryan Wingo is Delivering Right on Cue for the Texas Longhorns",
+    "url": "https://www.si.com/college/texas/football/ryan-wingo-is-delivering-right-on-cue-for-the-texas-longhorns",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-23T13:00:00.000Z",
+    "snippet": "Texas Longhorns WR Ryan Wingo erupted for 105 yards and three touchdowns in a 44-18 CFP win over Boise State, powering Texas into a Rose Bowl clash with Wake…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2442,h_1373,x_0,y_91/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mafbbn4kw3rpvbrct6.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Ryan Wingo",
+      "Boise State"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "e249525e2f1f06ea"
+  },
+  {
     "id": "9caefec72b6f6878",
     "title": "Texas fans will love Marcus Spears' response to Prairie View HC Byron Smith's praise of his son",
     "url": "https://hookemheadlines.com/texas-fans-will-love-marcus-spears-response-to-prairie-view-hc-byron-smiths-praise-of-his-son",
@@ -21365,24 +21390,6 @@
     ],
     "feedId": "austin-horns-fan",
     "clusterId": "e74911789e1be3d9"
-  },
-  {
-    "id": "75348846c35ae0fd",
-    "title": "More than just Longhorn Nation tuned in to see Texas football in action this season",
-    "url": "https://hookemheadlines.com/more-than-just-longhorn-nation-tuned-in-to-see-texas-football-in-action-this-season",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-04T23:00:01.000Z",
-    "snippet": "Anyone and everyone who watched college football in the regular season this year apparently tuned in to see the Texas Longhorns in action.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4142,h_2329,x_329,y_35/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m90ykbjrgwk3hdgwwg.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "75348846c35ae0fd"
   },
   {
     "id": "56d20d27a2b77fba",

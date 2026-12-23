@@ -19898,7 +19898,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        280,
         255,
         238,
         206,
@@ -19918,7 +19917,8 @@
         393,
         353,
         343,
-        323
+        323,
+        280
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20047,7 +20047,17 @@
         "Mason Tenney": "Lake Travis",
         "Max Holter": "Fort Collins",
         "Tate Jackson": "Vista Ridge",
-        "Townley Haas": "Benedictine"
+        "Townley Haas": "Benedictine",
+        "Austin Temple": "Cox",
+        "Brett Ringgold": "home schooled",
+        "Casey Melzer": "North Allegheny",
+        "Jack Lanphear": "Mt. Lebanon",
+        "Jared Butler": "Heath",
+        "Jonathan Roberts": "Carroll",
+        "Joseph Schooling": "The Bolles School (Fla.)",
+        "Safa Anya": "Lamar",
+        "Sam Stewart": "",
+        "Thomas Colket": "Good Counsel"
       },
       "indexed": 560
     },
@@ -20055,7 +20065,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        273,
         249,
         228,
         201,
@@ -20077,7 +20086,8 @@
         394,
         368,
         342,
-        316
+        316,
+        273
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20114,7 +20124,9 @@
         "Harrison Scott": "National Sport School",
         "Johnny Goodwin": "Kansas City Christian School",
         "Leonardo Telles": "Colégio Dimensão",
-        "Rodrigo Banzer": "Athletic Study Center"
+        "Rodrigo Banzer": "Athletic Study Center",
+        "Adrian Ortiz": "Preparatoria Abierta del Estado",
+        "John Mee": "Spring Creek Academy"
       },
       "indexed": 567
     },

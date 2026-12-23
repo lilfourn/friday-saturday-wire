@@ -4444,6 +4444,15 @@
     ],
     "summary": "Texas steadied its offensive line against Boise State by moving Brandon Baker back to right tackle and returning Cole Hutson to right guard, part of a 44-18 win. Baker earned a 76.1 run-blocking grade and an 82.0 pass-blocking grade, while Hutson allowed no pressures."
   },
+  "e249525e2f1f06ea": {
+    "createdAt": "2026-12-23T13:12:49.044Z",
+    "inputHash": "6a696d09c00deaeb",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas receiver Ryan Wingo racked up 105 yards and three touchdowns as the Longhorns beat Boise State 44-18 in the College Football Playoff. Texas advances to a Rose Bowl against Wake Forest."
+  },
   "e2e65dd144c3a884": {
     "createdAt": "2026-12-21T19:38:17.290Z",
     "inputHash": "d540683ee47691b8",
