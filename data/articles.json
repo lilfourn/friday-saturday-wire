@@ -1,5 +1,30 @@
 [
   {
+    "id": "f97a02dbd015cf77",
+    "title": "Jelani McDonald and Gio Lopez Bring a Fascinating Matchup to the Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/jelani-mcdonald-and-gio-lopez-bring-a-fascinating-matchup-to-the-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-24T13:30:00.000Z",
+    "snippet": "Texas safety Jelani McDonald has spent the season establishing himself as one of the nation's top defensive playmakers, but Wake Forest quarterback Gio Lopex…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7475,h_4204,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mafg4k18xdtktxvq96.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Jelani McDonald",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Jelani McDonald"
+    ],
+    "clusterId": "f97a02dbd015cf77"
+  },
+  {
     "id": "26caf8c7545c002d",
     "title": "The most impactful hires of the 2026 college football season",
     "url": "https://on3.com/news/the-most-impactful-hires-of-the-2026-college-football-season/",
@@ -21286,27 +21311,6 @@
       "Tennessee"
     ],
     "clusterId": "645c5acaa8b8a2e3"
-  },
-  {
-    "id": "4b313ae47facfd3e",
-    "title": "Longhorns fall to Georgia in SEC Championship",
-    "url": "https://www.kvue.com/article/sports/ncaa/longhorns/texas-longhorns-georgia-bulldogs-football-final-score-recap-arch-manning/269-aaf4df6f-9e28-470e-a765-af96ecc6e69a",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-12-06T23:57:06.000Z",
-    "snippet": "Despite the loss, the Longhorns are still in a strong position to qualify for the College Football Playoff.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KVUE/images/eafae5e6-3c9b-4f6d-bd98-42551e01b4db/20261205T235131/eafae5e6-3c9b-4f6d-bd98-42551e01b4db_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "4b313ae47facfd3e"
   },
   {
     "id": "50ac55feb5f280be",

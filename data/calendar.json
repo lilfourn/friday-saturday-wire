@@ -19846,7 +19846,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        26,
         24,
         23,
         22
@@ -19866,7 +19865,8 @@
         198,
         31,
         29,
-        27
+        27,
+        26
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19969,7 +19969,15 @@
         "J'Covan Brown": "Memorial",
         "Jaylen Bond": "Plymouth-Whitemarsh",
         "Sheldon McClellan": "Bellaire",
-        "Sterling Gibbs": "Seton Hall Prep"
+        "Sterling Gibbs": "Seton Hall Prep",
+        "Cory Joseph": "Findlay Prep [Nev.]",
+        "Dogus Balbay": "Brewster Academy [N.H.]",
+        "Gary Johnson": "Aldine",
+        "Jai Lucas": "Bellaire",
+        "Jordan Hamilton": "Dominguez",
+        "Matt Hill": "Southeast",
+        "Trent Morgan": "Midlothian",
+        "Tristan Thompson": "Findlay Prep [Nev.]"
       },
       "indexed": 552
     },
@@ -19977,7 +19985,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        194,
         169,
         70,
         68,
@@ -19996,7 +20003,8 @@
         309,
         278,
         253,
-        232
+        232,
+        194
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -20040,7 +20048,12 @@
         "Kalena Preus": "Punahou School",
         "Taylor Funk": "Ponte Vedra",
         "Beau Hossler": "Santa Margarita",
-        "Tayler Termeer": "Lake Travis"
+        "Tayler Termeer": "Lake Travis",
+        "Andrew Priest": "Kinkaid",
+        "Brax McCarthy": "Heights",
+        "Kramer Hickok": "Trinity Christian Academy",
+        "Sammy Smith": "Highland Park",
+        "Will Griffin": "Lufkin"
       },
       "indexed": 558
     },
