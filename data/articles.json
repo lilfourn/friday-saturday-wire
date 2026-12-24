@@ -1,5 +1,66 @@
 [
   {
+    "id": "26caf8c7545c002d",
+    "title": "The most impactful hires of the 2026 college football season",
+    "url": "https://on3.com/news/the-most-impactful-hires-of-the-2026-college-football-season/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T12:00:00.000Z",
+    "snippet": "This is premium content.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/23101153/Will-Muschamp-Jim-Knowles-and-Alex-Golesh-afi.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "26caf8c7545c002d"
+  },
+  {
+    "id": "716acdae5944ff70",
+    "title": "How Scottie Scheffler’s win-to-missed-cut ratio compares with Tiger Woods and Jack Nicklaus",
+    "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-win-missed-cut-113000747.html",
+    "source": "HITC",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T11:30:00.000Z",
+    "snippet": "The PGA Tour has made an exciting decision ahead of the 2028 season with the news that Championship Series events will include a cut.",
+    "image": {
+      "url": "https://media.zenfs.com/en/hitc_articles_832/06a644df1b196be44e92d52c0aeebf8d.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "716acdae5944ff70"
+  },
+  {
+    "id": "a477fe8786217f83",
+    "title": "Sporticast: What’s Happening With Nike and Kevin Durant?",
+    "url": "https://sports.yahoo.com/sports-business/articles/sporticast-happening-nike-kevin-durant-105500386.html",
+    "source": "Sportico",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T10:55:00.000Z",
+    "snippet": "On the 615th Sporticast episode, hosts Scott Soshnick and Eben Novy-Williams discuss some of the biggest sports business stories of the week, including the…",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "a477fe8786217f83"
+  },
+  {
     "id": "3f6afeb4447301b5",
     "title": "Texas Gets Reassuring Injury Update on Star WR",
     "url": "https://sports.yahoo.com/college-football/articles/texas-gets-reassuring-injury-star-063237455.html",
@@ -21246,72 +21307,6 @@
       "Georgia"
     ],
     "clusterId": "4b313ae47facfd3e"
-  },
-  {
-    "id": "45593d4ae04fb885",
-    "title": "Texas football, Arch Manning return home for opening round of College Football Playoff",
-    "url": "https://www.kvue.com/article/sports/ncaa/texas-football-arch-manning-return-home-for-opening-round-of-college-football-playoff/287-0e5f9f85-f8f9-46b8-a056-fda15c900024",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-12-06T23:35:04.000Z",
-    "snippet": "The Longhorns narrowly missed a first-round bye, but they'll play one more game in Austin to put themselves in position for a National Championship.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/WFAA/images/e37d860e-74d5-42ba-a054-8aede92446d0/20261206T174946/e37d860e-74d5-42ba-a054-8aede92446d0_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-longhorns",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "45593d4ae04fb885"
-  },
-  {
-    "id": "dca2606039281824",
-    "title": "Everything Steve Sarkisian Said After Texas Earned No. 5 Seed in CFP",
-    "url": "https://www.si.com/college/texas/football/everything-steve-sarkisian-said-after-texas-earned-no-5-seed-in-cfp",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T23:15:36.000Z",
-    "snippet": "Texas Longhorns head coach Steve Sarkisian met with the media after the release of the College Football Playoff bracket.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2167,h_1218,x_656,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m96pz7tx7fnqhx8zka.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "dca2606039281824"
-  },
-  {
-    "id": "a901d5866408bdd1",
-    "title": "Texas fell short of expectations this season, but Cam Coleman was the biggest disappointment",
-    "url": "https://hookemheadlines.com/texas-longhorns-fell-short-of-expectations-this-season-but-cam-coleman-was-biggest-disappointment",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T23:00:00.000Z",
-    "snippet": "The Longhorns spent really big to get Cam Coleman out of the transfer portal, and his production hasn't exactly been worth the price tag for Texas.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4299,h_2418,x_410,y_306/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m967n7va0v31bedecw.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Cam Coleman"
-    ],
-    "clusterId": "a901d5866408bdd1"
   },
   {
     "id": "50ac55feb5f280be",

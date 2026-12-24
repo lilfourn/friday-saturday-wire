@@ -973,6 +973,15 @@
     ],
     "summary": "Texas finished 10-3 and will host No. 12 Boise State on Saturday after the College Football Playoff selection committee placed the Longhorns fifth, giving them no first-round bye. A 34-17 loss to Georgia left Texas with three losses. The Longhorns would play Wake Forest in a potential Rose Bowl quarterfinal."
   },
+  "26caf8c7545c002d": {
+    "createdAt": "2026-12-24T12:18:01.692Z",
+    "inputHash": "4a8caa8e018f96ef",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "27a00d79fe0a36a3": {
     "createdAt": "2026-12-20T04:16:14.669Z",
     "inputHash": "73fde1aaadd86edd",
@@ -2698,6 +2707,15 @@
     ],
     "summary": "Texas put itself one step closer to a national championship with a 44-18 win over Boise State on Saturday in the first round of the College Football Playoff."
   },
+  "716acdae5944ff70": {
+    "createdAt": "2026-12-24T12:18:01.692Z",
+    "inputHash": "17fb2c1676c0bedc",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HITC"
+    ],
+    "summary": "Scottie Scheffler has 22 PGA Tour victories and 20 missed cuts, giving him a 1.10 wins-to-missed-cut ratio. The figures compare with 82 wins and 39 misses for Tiger Woods at 2.10, and 73 wins and 89 misses for Jack Nicklaus at 0.82. Scheffler would need to win his next 21 events to match Woods' ratio."
+  },
   "71994bc829a9a5aa": {
     "createdAt": "2026-12-18T22:36:47.252Z",
     "inputHash": "c27970885ae3a428",
@@ -3779,6 +3797,15 @@
       "The Athletic"
     ],
     "summary": null
+  },
+  "a477fe8786217f83": {
+    "createdAt": "2026-12-24T12:18:01.692Z",
+    "inputHash": "68b1aa689ddb9a64",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sportico"
+    ],
+    "summary": "Nike cut ties with Kevin Durant a few years after signing him to a lifetime deal. Sporticast hosts Scott Soshnick and Eben Novy-Williams discuss the apparent cause, Durant’s investment in a youth basketball league that could compete with Nike’s youth efforts, and possible deeper reasons. LeBron James and Paolo Banchero also are invested in the league."
   },
   "a4fb55460d323e50": {
     "createdAt": "2026-12-21T17:39:56.967Z",
