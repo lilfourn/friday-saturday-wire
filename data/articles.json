@@ -1,5 +1,27 @@
 [
   {
+    "id": "c1e23c4f3899bc96",
+    "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
+    "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T13:42:05.000Z",
+    "snippet": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/22/0d83da6f-75e0-4648-959d-70b6cd4272b9/lebron-getty.png"
+    },
+    "topics": [],
+    "feedId": "cbssports-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "c1e23c4f3899bc96"
+  },
+  {
     "id": "f97a02dbd015cf77",
     "title": "Jelani McDonald and Gio Lopez Bring a Fascinating Matchup to the Rose Bowl",
     "url": "https://www.si.com/college/texas/football/jelani-mcdonald-and-gio-lopez-bring-a-fascinating-matchup-to-the-rose-bowl",
@@ -2372,28 +2394,6 @@
       "Ryan Wingo"
     ],
     "clusterId": "619ad639ab5d7ecb"
-  },
-  {
-    "id": "c1e23c4f3899bc96",
-    "title": "LeBron James to back away from youth basketball league after Kevin Durant Nike drama, per report",
-    "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nba/",
-    "kind": "article",
-    "publishedAt": "2026-12-22T17:01:40.000Z",
-    "snippet": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/22/0d83da6f-75e0-4648-959d-70b6cd4272b9/lebron-getty.png"
-    },
-    "topics": [],
-    "feedId": "cbssports-nba",
-    "entities": [
-      "Kevin Durant"
-    ],
-    "athletes": [
-      "Kevin Durant"
-    ],
-    "clusterId": "7a3db1c362a1f720"
   },
   {
     "id": "653a9a83b3b0f69d",

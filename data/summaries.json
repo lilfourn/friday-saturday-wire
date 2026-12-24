@@ -3012,14 +3012,15 @@
     "summary": null
   },
   "8139236d39d89edd": {
-    "createdAt": "2026-12-22T06:43:55.082Z",
-    "inputHash": "ad15c132c32d5ec4",
+    "createdAt": "2026-12-24T14:14:27.422Z",
+    "inputHash": "bc6d6f99d2a38daf",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Sports",
+      "Bleacher Report",
       "Yahoo Sports"
     ],
-    "summary": "Nike ended its lifetime contract with Kevin Durant on Monday, three years after the deal was signed in 2023. Durant reportedly was dropped after investing in a competing youth basketball league. He signed with Nike in 2007."
+    "summary": "Nike reportedly dropped Kevin Durant over his investment in Futures Basketball League, a competing youth basketball league. The Houston Rockets star parted ways with the brand on Monday, three years into a lifetime contract signed in 2023. Durant signed with Nike in 2007."
   },
   "817583cca9fd6cde": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -4163,15 +4164,13 @@
     "summary": "The SEC has released the Texas Longhorns' 2027 football schedule, as the team still has the College Football Playoff ahead of it."
   },
   "c1e23c4f3899bc96": {
-    "createdAt": "2026-12-23T23:38:24.668Z",
-    "inputHash": "45aa9ffdcb867869",
+    "createdAt": "2026-12-24T14:14:27.422Z",
+    "inputHash": "8925254dafadaac7",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "CBS Sports",
-      "Bleacher Report",
-      "Yahoo Sports"
+      "CBS Sports"
     ],
-    "summary": "LeBron James is reportedly set to back away from youth basketball after Kevin Durant's break with Nike, and Paolo Banchero will also reportedly leave the Futures Basketball League. Nike reportedly ended its partnership with Durant Monday, three years into his lifetime contract signed in 2023, after he invested in the league, a direct competitor to Nike's Elite Youth Basketball League."
+    "summary": "LeBron James is stepping back from the Futures Basketball League after Kevin Durant's dispute with Nike. Paolo Banchero reportedly will also end his involvement with the league, which competes with Nike's Elite Youth Basketball League."
   },
   "c251a8e0e7e28f8c": {
     "createdAt": "2026-12-20T17:15:25.458Z",

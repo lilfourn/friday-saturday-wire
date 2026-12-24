@@ -20061,7 +20061,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        206,
         175,
         71,
         61,
@@ -20081,7 +20080,8 @@
         323,
         280,
         255,
-        238
+        238,
+        206
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20238,7 +20238,20 @@
         "John Murray": "Churchill",
         "Liam Lockwood": "Churchill",
         "Matt Ellis": "Westlake",
-        "Sam Lewis": "Robert E. Lee"
+        "Sam Lewis": "Robert E. Lee",
+        "Alec Willrodt": "Stratford",
+        "Andrew Skowronek": "Reagan",
+        "Chris Scheaffer": "Bellarmine College Prep",
+        "Clay Youngquist": "Lakeview",
+        "Grant Rogers": "Washburn Rural",
+        "Jacob Ritter": "Bellaire",
+        "Keith Murphy": "Cypress Creek",
+        "Kip Darmody": "Providence",
+        "Matt Korman": "Magnolia",
+        "Nicolas Munoz": "College Park",
+        "Radu Prunoiu": "Frisco",
+        "Tripp Cooper": "The Woodlands",
+        "Will Chandler": "Midway"
       },
       "indexed": 560
     },
