@@ -13735,81 +13735,6 @@
       "events": [
         {
           "sport": "NBA",
-          "start": "2026-12-24T00:00:00.000Z",
-          "date": "2026-12-23",
-          "title": "Cleveland Cavaliers at Washington Wizards",
-          "athletes": [
-            "Jarrett Allen",
-            "Jaylon Tyson",
-            "Tre Johnson"
-          ],
-          "venue": "Capital One Arena"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-24T00:30:00.000Z",
-          "date": "2026-12-23",
-          "title": "Portland Trail Blazers at Boston Celtics",
-          "athletes": [
-            "Jayson Kent",
-            "Dillon Mitchell"
-          ],
-          "venue": "TD Garden"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-24T00:30:00.000Z",
-          "date": "2026-12-23",
-          "title": "Chicago Bulls at Miami Heat",
-          "athletes": [
-            "Dailyn Swain"
-          ],
-          "venue": "Kaseya Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-24T00:30:00.000Z",
-          "date": "2026-12-23",
-          "title": "Utah Jazz at New York Knicks",
-          "athletes": [
-            "Jaxson Hayes",
-            "Mo Bamba"
-          ],
-          "venue": "Madison Square Garden"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-24T00:30:00.000Z",
-          "date": "2026-12-23",
-          "title": "Houston Rockets at Philadelphia 76ers",
-          "athletes": [
-            "Kevin Durant"
-          ],
-          "venue": "Xfinity Mobile Arena"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-24T01:00:00.000Z",
-          "date": "2026-12-23",
-          "title": "Minnesota Timberwolves at Milwaukee Bucks",
-          "athletes": [
-            "Jericho Sims",
-            "Myles Turner"
-          ],
-          "venue": "Fiserv Forum"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-24T03:00:00.000Z",
-          "date": "2026-12-23",
-          "title": "Denver Nuggets at Los Angeles Lakers",
-          "athletes": [
-            "Arthur Kaluma"
-          ],
-          "venue": "Crypto.com Arena"
-        },
-        {
-          "sport": "NBA",
           "start": "2026-12-25T19:30:00.000Z",
           "date": "2026-12-25",
           "title": "Miami Heat at Boston Celtics",
@@ -18104,6 +18029,7 @@
         "Emmanuel Acho",
         "Ethan Burke",
         "Fozzy Whittaker",
+        "Garrett Gilbert",
         "Gary Johnson",
         "Gavin Holmes",
         "Geoff Swaim",
@@ -18816,7 +18742,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        183,
         78,
         77,
         73,
@@ -18881,7 +18806,8 @@
         248,
         241,
         209,
-        79
+        79,
+        183
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19117,7 +19043,19 @@
         "Madison Carter": "Reedy HS",
         "Mark Payton": "St. Rita",
         "Nathan Thornhill": "Cedar Park",
-        "Weston Hall": "Leander"
+        "Weston Hall": "Leander",
+        "Cameron Cox": "Stony Point",
+        "Codey McElroy": "Chattanooga",
+        "Cohl Walla": "Lake Travis",
+        "Corey Knebel": "Georgetown",
+        "Erich Weiss": "Brenham",
+        "Holden Helmink": "Willis",
+        "Josh Urban": "Dripping Springs",
+        "Landon Steinhagen": "",
+        "Mark Gottsacker": "Highland Park",
+        "Matt Moynihan": "",
+        "Patrick Marsh": "Klein Collins",
+        "Toller Boardman": "Bellaire"
       },
       "indexed": 551
     },

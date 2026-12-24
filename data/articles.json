@@ -1,5 +1,24 @@
 [
   {
+    "id": "f2afb3339a32e187",
+    "title": "Kevin Durant says his life mission was to 'piss on (Cavaliers) parade'",
+    "url": "https://sports.yahoo.com/nba/articles/kevin-durant-says-life-mission-195738518.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T19:57:38.000Z",
+    "snippet": "Kevin Durant trolls J.R. Smith, Kevin Love in response to discussion revisiting Cavs-Warriors rivalry: 'My life's mission was to piss on their parade'",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "f2afb3339a32e187"
+  },
+  {
     "id": "a906d45d0bfb3076",
     "title": "Twelve days of Texas football: A dozen things that should be on every Longhorn's Christmas wish list",
     "url": "https://on3.com/teams/texas-longhorns/news/twelve-days-texas-football-a-dozen-things-every-longhorns-wish-list-christmas/",
@@ -21309,24 +21328,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "d177a341289dfc51"
-  },
-  {
-    "id": "367cb5f147ef96be",
-    "title": "Longhorn Live to give Texas volleyball a home, Austin a new music venue",
-    "url": "https://www.kvue.com/article/entertainment/ut-austin-live-nation-longhorn-live-arena-music-volleyball/269-339529e2-1419-421a-8baa-560e07b01bbe",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-07T22:41:37.000Z",
-    "snippet": "Longhorn Live will be the new home of Texas volleyball, a five-time NCAA champion, and will host live music.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KVUE/images/a24556ac-5bda-4bd5-93bf-24c114ea3ea8/20261207T183144/a24556ac-5bda-4bd5-93bf-24c114ea3ea8_750x422.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "kvue-sports",
-    "clusterId": "367cb5f147ef96be"
   },
   {
     "id": "50ac55feb5f280be",
