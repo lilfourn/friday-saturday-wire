@@ -18816,7 +18816,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        79,
         183,
         78,
         77,
@@ -18881,7 +18880,8 @@
         285,
         248,
         241,
-        209
+        209,
+        79
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19106,7 +19106,18 @@
         "Kirby Bellow": "Nederland",
         "Parker French": "Dripping Springs",
         "Taylor Stell": "Lake Highlands",
-        "Ty Marlow": "Giddings"
+        "Ty Marlow": "Giddings",
+        "Alex Silver": "Bellaire",
+        "Dillon Peters": "Cathedral",
+        "Jacob Felts": "Orangefield",
+        "Jeremy Montalbano": "Seven Lakes",
+        "John Curtiss": "Southlake Carroll",
+        "Justin Peters": "Deer Park",
+        "Lukas Schiraldi": "St. Michaels",
+        "Madison Carter": "Reedy HS",
+        "Mark Payton": "St. Rita",
+        "Nathan Thornhill": "Cedar Park",
+        "Weston Hall": "Leander"
       },
       "indexed": 551
     },
@@ -21193,7 +21204,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        220,
         200,
         202,
         171,
@@ -21214,7 +21224,8 @@
         340,
         314,
         272,
-        257
+        257,
+        220
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21265,7 +21276,9 @@
         "Dani Wagland": "Pymble Ladies College",
         "Tyler Duncum": "Vandegrift",
         "Daniella Roldan": "Laurel Springs Online",
-        "Neda Koprcina": ""
+        "Neda Koprcina": "",
+        "Breaunna Addison": "home schooled",
+        "Lana Groenvynck": "Sint-Jan Berchmans College Diest"
       },
       "indexed": 568
     },
@@ -21273,7 +21286,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        292,
         266,
         244,
         223,
@@ -21296,7 +21308,8 @@
         363,
         347,
         327,
-        304
+        304,
+        292
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21366,7 +21379,6 @@
       "slug": "track-and-field",
       "current": 561,
       "pending": [
-        230,
         203,
         154
       ],
@@ -21380,7 +21392,8 @@
         337,
         312,
         289,
-        252
+        252,
+        230
       ],
       "schools": {
         "Abigail Wolfe": "Wolmer's Trust HS for Girls",
@@ -21773,7 +21786,42 @@
         "Spencer Dunkerley-Offor": "St. Stephen's Episcopal",
         "Taryn Shanes": "Plano West",
         "Taylor Walker": "Great Oak",
-        "Teesa Mpagi": "The Woodlands"
+        "Teesa Mpagi": "The Woodlands",
+        "Alexa Harmon-Thomas": "Lawrence Free State",
+        "Andrew Bolze": "Hingham",
+        "Anne Harwig": "Tampa Catholic",
+        "Asa Garcia": "Texas City",
+        "Basil Fares": "Mayde Creek",
+        "Blake Scott": "Aledo",
+        "Brady Turnbull": "Frisco Liberty",
+        "Caitland Smith": "Pelham",
+        "Catherine Romanick": "Fredericksburg",
+        "Chris Pietraszkiewicz": "Texas Military Institute",
+        "Connor Ward": "Flower Mound",
+        "Conrad Ramquist": "McKinney North",
+        "Courtney Okolo": "Newman Smith",
+        "Derek Fenton": "San Clemente",
+        "Grayson Barrett": "Propser",
+        "Kaitlin Petrillose": "McNeil",
+        "Kaleigh Ervin": "Coppell",
+        "Katie Burford": "St. Stephen's",
+        "Logan Brittain": "Canyon Randall",
+        "Marissa Pekarek": "Lovejoy",
+        "Max Dordevic": "Jesuit Portland",
+        "Melissa Gonzalez": "Creekview",
+        "Mobolaji Adeokun": "Duvall",
+        "Morolake Akinosun": "Waubonsie Valley",
+        "N'Dia Warren-Jacques": "Oak Ridge",
+        "Reese Thompson": "Argyle",
+        "Reese Watson": "Spring",
+        "Rose Hyak": "",
+        "Ryan Crouser": "Barlow",
+        "Samantha Young": "Southlake Carroll",
+        "Shania Collins": "Huntingtown",
+        "Shelby Poncik": "Needville",
+        "Sierra Patrick": "Lake Travis",
+        "Travis Toliver": "Episcopal",
+        "Zack Bilderback": "Celina"
       },
       "indexed": 561
     },
