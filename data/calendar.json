@@ -20602,7 +20602,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        195,
         170,
         37,
         36,
@@ -20623,7 +20622,8 @@
         311,
         270,
         251,
-        231
+        231,
+        195
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20658,7 +20658,10 @@
         "Haley Mills": "UT Austin Online",
         "Julia Beck": "Lake Travis",
         "Natalie Karcher": "Auguste Piccard",
-        "Tezira Abe": "Angleton"
+        "Tezira Abe": "Angleton",
+        "Bertine Strauss": "Koster",
+        "Delainey Peterson": "Prairie Ridge",
+        "Sara Scarlett": "Woodland"
       },
       "indexed": 555
     },

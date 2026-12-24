@@ -2257,6 +2257,15 @@
     ],
     "summary": "Atlanta rallied to beat Washington 22-21 on Sunday, but Bijan Robinson suffered a knee injury before the final minutes. Atlanta went ahead with Andy Dalton's 29-yard touchdown pass to Zachariah Branch and a 2-point conversion. How Robinson was hurt and the injury's severity were unclear."
   },
+  "5f9ef24356487b38": {
+    "createdAt": "2026-12-24T16:14:41.759Z",
+    "inputHash": "63bc9be093dfb902",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "6026c925e2816ddf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "74f0a7bfe21d792a",
@@ -4060,6 +4069,15 @@
       "CBS Sports"
     ],
     "summary": "Miami moved to No. 5 in the reseeded College Football Playoff bracket, bumping Texas out of that spot entering the quarterfinals. Georgia holds the No. 1 seed, while four teams with first-round byes look to reverse a 1-7 quarterfinal record."
+  },
+  "bbe71974c68da6fd": {
+    "createdAt": "2026-12-24T16:14:41.759Z",
+    "inputHash": "43b6b54fb109418a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas appears well positioned for 2027 as new eligibility rules could reduce the transfer market. The Protect College Sports Act is pending the president’s signature on January 1 and would limit transfers to one free pass as an undergraduate and one as a graduate student."
   },
   "bc3ab08a7e70b1ba": {
     "createdAt": "2026-12-22T03:08:48.776Z",

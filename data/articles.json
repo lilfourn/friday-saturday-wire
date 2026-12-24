@@ -1,5 +1,47 @@
 [
   {
+    "id": "5f9ef24356487b38",
+    "title": "Steve Sarkisian Will Face a Familiar Play Caller When Texas Meets Wake Forest",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-will-face-familiar-play-caller-when-texas-meets-wake-forest",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-24T16:00:01.000Z",
+    "snippet": "When the Texas Longhorns face off against the Wake Forest Demon Deacons in the Rose Bowl, Steve Sarkisian will be going against a past coworker",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2670,h_1501,x_0,y_427/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mafrcqmkvm7vsyx993.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "clusterId": "5f9ef24356487b38"
+  },
+  {
+    "id": "bbe71974c68da6fd",
+    "title": "Why the Longhorns Are Well Positioned for What's Next in College Football",
+    "url": "https://on3.com/teams/texas-longhorns/news/why-the-longhorns-are-well-positioned-for-whats-next-in-college-football/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T15:59:38.000Z",
+    "snippet": "Texas appears well positioned for the changing transfer landscape heading into 2027.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2024/09/15100946/58.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "bbe71974c68da6fd"
+  },
+  {
     "id": "4ce7c63cc75e7a99",
     "title": "The hidden weakness Will Muschamp must overcome for Texas to win a championship",
     "url": "https://on3.com/teams/texas-longhorns/news/the-hidden-weakness-will-muschamp-must-overcome-for-texas-to-win-a-championship/",
@@ -21277,48 +21319,6 @@
       "Georgia"
     ],
     "clusterId": "bd8cd7b2fdb429a6"
-  },
-  {
-    "id": "9eff484ad2c8edb9",
-    "title": "Everything Texas Fans Need to Know About Boise State Before College Football Playoff",
-    "url": "https://www.si.com/college/texas/football/everything-texas-fans-need-to-know-about-boise-state-before-college-football-playoff",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-07T14:30:00.000Z",
-    "snippet": "Texas prepares for its second appearance in the 12-team College Football Playoff against the 12 seed Boise State Broncos.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4842,h_2723,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m96ar7dzhwps9nf4v2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "9eff484ad2c8edb9"
-  },
-  {
-    "id": "129173557863939e",
-    "title": "Texas Longhorns Finally Get a Much-Needed Break at the Perfect Time",
-    "url": "https://www.si.com/college/texas/football/texas-longhorns-finally-get-much-needed-break-at-perfect-time",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-07T13:00:02.000Z",
-    "snippet": "After playing nine straight weeks without a bye, the Texas Longhorns get two full weeks to heal up before hosting Boise State in the CFP first round.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1460,h_821,x_0,y_67/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m973qt86e78ah0mz8s.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "129173557863939e"
   },
   {
     "id": "50ac55feb5f280be",
