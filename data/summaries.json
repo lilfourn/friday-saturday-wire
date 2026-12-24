@@ -2474,6 +2474,15 @@
     ],
     "summary": "Golf commentator Greg Allen says Scottie Scheffler's dominance means Rory McIlroy will never return to world No. 1. Allen cites Scheffler's 175 weeks at No. 1, compared with McIlroy's roughly 120, but says McIlroy should focus on winning majors and making a difference at Ryder Cups."
   },
+  "67739d2001e228cf": {
+    "createdAt": "2026-12-24T02:38:00.918Z",
+    "inputHash": "83c2158e0877ada5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "LeBron James said his relationship with Nike will remain unchanged after the company ended its lifetime contract with Kevin Durant. James, who invested in Durant's competing Futures Basketball League, wrote on social media Wednesday that he told his team he needed to sell his equity. It was unclear whether he had sold it, and Durant still wore Nikes during Houston's game against Philadelphia."
+  },
   "6808f417a1ec02d3": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "8b7526d2fcb8f9ac",

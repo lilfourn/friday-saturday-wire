@@ -1,5 +1,24 @@
 [
   {
+    "id": "67739d2001e228cf",
+    "title": "LeBron James after Kevin Durant fallout: 'Nothing is changing with Nike and me'",
+    "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-after-kevin-durant-fallout-nothing-is-changing-with-nike-and-me-022306971.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T02:23:06.000Z",
+    "snippet": "Two days after Nike announced that it was terminating what had been billed as a lifetime contract with Kevin Durant, James wrote on social media that his…",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "67739d2001e228cf"
+  },
+  {
     "id": "f408c24defa4e871",
     "title": "Which young Texas defensive players have impressed Will Muschamp",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109408/texas-longhorns-defense-development-will-muschamp",
@@ -21294,27 +21313,6 @@
       "Georgia"
     ],
     "clusterId": "dae4e9e05dfda77b"
-  },
-  {
-    "id": "3ae49cb6ec8efe62",
-    "title": "Texas and Texas Tech secure spots in 12-team College Football Playoff bracket",
-    "url": "https://www.fox4news.com/sports/texas-texas-tech-secure-spots-12-team-college-football-playoff-bracket",
-    "source": "FOX 4 Dallas-Fort Worth",
-    "sourceHomepage": "https://www.fox4news.com/tag/college-sports",
-    "kind": "article",
-    "publishedAt": "2026-12-06T17:46:19.000Z",
-    "snippet": "Texas earned the No. 5 seed to host Boise State in Austin while No. 10 Texas Tech travels to face Miami in the first round of Sunday's 12-team College Football…",
-    "image": {
-      "url": "https://static.fox4news.com/www.fox4news.com/content/uploads/2026/12/gettyimages-2256757614.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox4-college-sports",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "3ae49cb6ec8efe62"
   },
   {
     "id": "50ac55feb5f280be",
