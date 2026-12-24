@@ -457,7 +457,7 @@
       "start": "2027-01-02T23:00:00.000Z",
       "date": "2027-01-02",
       "venue": "Austin, Texas, Moody Center",
-      "tv": "ESPN or ESPN2"
+      "tv": "ESPN"
     },
     {
       "sport": "Women's Basketball",
@@ -21069,7 +21069,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        257,
         220,
         200,
         202,
@@ -21090,7 +21089,8 @@
         369,
         340,
         314,
-        272
+        272,
+        257
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21139,7 +21139,9 @@
         "Madison Cleff": "Grapevine",
         "Petra Granic": "Dopisna Opca Gimnazija",
         "Dani Wagland": "Pymble Ladies College",
-        "Tyler Duncum": "Vandegrift"
+        "Tyler Duncum": "Vandegrift",
+        "Daniella Roldan": "Laurel Springs Online",
+        "Neda Koprcina": ""
       },
       "indexed": 568
     },

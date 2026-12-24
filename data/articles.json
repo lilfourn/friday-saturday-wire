@@ -1,5 +1,67 @@
 [
   {
+    "id": "5ba40564ebc1b10e",
+    "title": "Scottie Scheffler's 2026 should tell you something about his 2027",
+    "url": "https://sports.yahoo.com/golf/articles/scottie-schefflers-2026-tell-something-235043944.html",
+    "source": "Golf.com",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T23:50:43.000Z",
+    "snippet": "Scottie Scheffler's 2026 season was better than I realized.",
+    "image": {
+      "url": "https://media.zenfs.com/en/golf_articles_613/93af044c74cae70da61ffca9533ceb16"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "5ba40564ebc1b10e"
+  },
+  {
+    "id": "04dd54980ed50da7",
+    "title": "Rose Bowl Lookahead, NFL Playoff Picture, Texas Basketball on the Rise",
+    "url": "https://www.spreaker.com/episode/rose-bowl-lookahead-nfl-playoff-picture-texas-basketball-on-the-rise--77223423",
+    "source": "The Craig Way Show",
+    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T23:38:04.000Z",
+    "snippet": "Jake Herman hosts the final edition of the show before Christmas, bringing Texas sports talk and soundbites from Will Muschamp.",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
+    },
+    "topics": [
+      "texas-football",
+      "texas-athletics"
+    ],
+    "feedId": "pod-craig-way",
+    "entities": [
+      "Will Muschamp"
+    ],
+    "clusterId": "04dd54980ed50da7"
+  },
+  {
+    "id": "76c98d9b95a462db",
+    "title": "Texas MBB Non-Con Takeaways and Potential PCSA Impact with Eric Henry",
+    "url": "https://www.spreaker.com/episode/texas-mbb-non-con-takeaways-and-potential-pcsa-impact-with-eric-henry--77223014",
+    "source": "The Craig Way Show",
+    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T23:22:34.000Z",
+    "snippet": "Texas beat reporter Eric Henry from Horns247 joins Jake Herman to talk Texas Basketball, whose undefeated non-conference play has vaulted into the number 2…",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "pod-craig-way",
+    "clusterId": "76c98d9b95a462db"
+  },
+  {
     "id": "e2aa013b288b61f3",
     "title": "Kevin Durant Wears Nike Shoes vs. 76ers in Photos After Lifetime Contract Terminated",
     "url": "https://bleacherreport.com/articles/25548551-kevin-durant-wears-nike-shoes-vs-76ers-photos-after-lifetime-contract-terminated",
@@ -20904,7 +20966,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "38a02fb00c8a0e0f"
+    "clusterId": "4b313ae47facfd3e"
   },
   {
     "id": "45593d4ae04fb885",
@@ -21278,64 +21340,6 @@
       "Arch Manning"
     ],
     "clusterId": "e09dba8a06e1d9e4"
-  },
-  {
-    "id": "b3a3c399d17efe20",
-    "title": "Horns Up, Horns Down For Texas' SEC Championship Loss to Georgia",
-    "url": "https://www.si.com/college/texas/football/horns-up-horns-down-for-texas-sec-championship-loss-to-georgia",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T13:00:02.000Z",
-    "snippet": "The Texas Longhorns fell short in the SEC Championship Game.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4554,h_2561,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m94c9fn4fatgyvh8k2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "38a02fb00c8a0e0f"
-  },
-  {
-    "id": "1f7f75108ad0cf5c",
-    "title": "Texas Longhorns news roundup: Shortcomings in SEC title game, volleyball to Sweet 16, more",
-    "url": "https://hookemheadlines.com/texas-longhorns-news-roundup-shortcomings-in-sec-title-game-volleyball-to-sweet-16-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T11:00:02.000Z",
-    "snippet": "From football in the SEC Championship to volleyball in the NCAA Tournament and more, the Texas Longhorns are having yet another busy weekend.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3302,h_1857,x_1049,y_95/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m94m3qgy77wg9aj4a7.jpg"
-    },
-    "topics": [
-      "texas-football",
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "1f7f75108ad0cf5c"
-  },
-  {
-    "id": "38a02fb00c8a0e0f",
-    "title": "TEXAS-Georgia Postgame LIVE",
-    "url": "https://bleav.com/shows/texas-at-the-voice-of-college-football/episodes/texas-georgia-postgame-live-4/",
-    "source": "Texas at The Voice of College Football",
-    "sourceHomepage": "https://bleav.com/shows/texas-at-the-voice-of-college-football/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-06T10:31:00.000Z",
-    "snippet": "Texas vs. Georgia SEC Championship Postgame LIVE (TexasVOCFB) Hosts: Matthew Miller & Thomas (Tommy) Bresee Final: Georgia 34, Texas 17 (Georgia’s third…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-voice-of-cfb-texas",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "38a02fb00c8a0e0f"
   },
   {
     "id": "e97f2b3852eefce7",

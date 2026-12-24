@@ -1247,13 +1247,13 @@
     "summary": null
   },
   "32681b731df08a8f": {
-    "createdAt": "2026-12-23T18:14:38.260Z",
-    "inputHash": "03e983433c34b8c9",
+    "createdAt": "2026-12-24T00:31:07.298Z",
+    "inputHash": "7620dd95d16557f2",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "SB Nation"
     ],
-    "summary": "The Cleveland Cavaliers will be without Jaylon Tyson for at least two weeks while he rehab an ankle injury. Tyson, who has been removed from the rotation, is averaging 6.6 points in 17 games with a 33% shooting average, including 27% from three-point range. Rookie Maleek Thomas is expected to get more bench minutes."
+    "summary": "Cleveland Cavaliers forward Jaylon Tyson will miss at least two weeks with an ankle injury. The team removed him from the rotation as he rehabbed the injury and will re-evaluate him after that period. In 17 games, Tyson is averaging 6.6 points per game, shooting 33% overall and 27% from three-point range."
   },
   "32ca6ab901bd8fc6": {
     "createdAt": "2026-12-20T11:37:29.077Z",
@@ -2070,6 +2070,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "5ba40564ebc1b10e": {
+    "createdAt": "2026-12-24T00:31:07.298Z",
+    "inputHash": "3e6338dfc6d309d9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Golf.com"
+    ],
+    "summary": "Scottie Scheffler finished five tournaments runner-up in 2026 but won three of his last four events. He opened the American Express with a bogey-free nine-under 63 and won by four shots, then beat Cameron Young by two at the Hero World Challenge. Scheffler missed only one cut, posted top 25s in every other start and finished his majors 2-T14-T4-T4."
   },
   "5babd089aa00f10a": {
     "createdAt": "2026-12-22T00:31:10.463Z",
