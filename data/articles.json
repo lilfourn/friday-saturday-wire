@@ -1,5 +1,29 @@
 [
   {
+    "id": "3f6afeb4447301b5",
+    "title": "Texas Gets Reassuring Injury Update on Star WR",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-gets-reassuring-injury-star-063237455.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T06:32:37.000Z",
+    "snippet": "The Texas Longhorns received some good news on wide receiver Ryan Wingo nine days before their College Football Playoff quarterfinal matchup with Wake…",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/f4ffc5d098a131619625b028df1f5169.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Ryan Wingo"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "3f6afeb4447301b5"
+  },
+  {
     "id": "cb0f01571d0625f8",
     "title": "\"Losing That 20M/Year For Life Had Him Down Bad\" - NBA Fans React to Kevin Durant Staying Committed to Nike Despite Contract Termination",
     "url": "https://www.sportskeeda.com/basketball/news-losing-that-20m-year-for-life-had-him-down-bad-nba-fans-react-kevin-durant-staying-committed-nike-despite-contract-termination",
@@ -21079,7 +21103,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "d6c7ed4cb4e60ee3"
+    "clusterId": "bd8cd7b2fdb429a6"
   },
   {
     "id": "9eff484ad2c8edb9",
@@ -21288,25 +21312,6 @@
       "Cam Coleman"
     ],
     "clusterId": "a901d5866408bdd1"
-  },
-  {
-    "id": "d6c7ed4cb4e60ee3",
-    "title": "Reacting to the CFP Bracket, the SEC Championship Game & Texas’ Path to a National Title",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL3411394071.mp3",
-    "source": "The Stampede",
-    "sourceHomepage": "https://cbsaustin.com/sports",
-    "kind": "podcast",
-    "publishedAt": "2026-12-06T22:21:00.000Z",
-    "snippet": "Mack Brown and Bob Ballou go LIVE to react to the College Football Playoff bracket, the Texas Longhorns' path to the national championship and Saturday's 34-17…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-the-stampede",
-    "entities": [
-      "Wardell Mack",
-      "Mack Brown"
-    ],
-    "clusterId": "d6c7ed4cb4e60ee3"
   },
   {
     "id": "50ac55feb5f280be",

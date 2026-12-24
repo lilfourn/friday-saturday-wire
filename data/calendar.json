@@ -20373,7 +20373,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        184,
         130,
         95,
         92,
@@ -20426,7 +20425,8 @@
         305,
         269,
         247,
-        210
+        210,
+        184
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20499,7 +20499,13 @@
         "Diani Akigbogun": "Regis Jesuit HS",
         "Empress Davenport": "Duncanville HS",
         "Imani Boyette": "Windward School",
-        "Sara Hattis": "Cleveland HS"
+        "Sara Hattis": "Cleveland HS",
+        "Emily Johnson": "Georgetown HS",
+        "Imani McGee-Stafford": "Windward School",
+        "Krystle Henderson": "Dallas Skyline HS",
+        "Lilley Vander Zee": "Granbury HS",
+        "Nekia Jones": "Ozen HS",
+        "Nneka Enemkpali": "Pflugerville HS"
       },
       "indexed": 550
     },
