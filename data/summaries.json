@@ -3985,6 +3985,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 in the first round of the College Football Playoff and advanced to the Rose Bowl. The No. 5 seeded Longhorns improved to 11-3, and Arch Manning threw three touchdown passes to Ryan Wingo. Texas will face No. 4 Wake Forest in Pasadena on January 1."
   },
+  "abdde0d37e8a879d": {
+    "createdAt": "2026-12-24T20:38:43.478Z",
+    "inputHash": "2178a2311861ed7a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "ac68d5771aeb7b4f": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "e3b5af39e745a316",

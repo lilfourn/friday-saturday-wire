@@ -1,5 +1,24 @@
 [
   {
+    "id": "abdde0d37e8a879d",
+    "title": "How Vince Young Made the Rose Bowl His Own Long Before Beating USC",
+    "url": "https://www.si.com/college/texas/football/how-vince-young-made-the-rose-bowl-his-own-long-before-beating-usc",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-24T20:30:00.000Z",
+    "snippet": "How Vince Young dominated the 2005 Rose Bowl against the Michigan Wolverines",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2464,h_1386,x_0,y_221/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mak36trmfzgd7k2v1m.jpg"
+    },
+    "topics": [],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Vince Young"
+    ],
+    "clusterId": "abdde0d37e8a879d"
+  },
+  {
     "id": "f2afb3339a32e187",
     "title": "Kevin Durant says his life mission was to 'piss on (Cavaliers) parade'",
     "url": "https://sports.yahoo.com/nba/articles/kevin-durant-says-life-mission-195738518.html",
@@ -21307,27 +21326,6 @@
       "Arch Manning"
     ],
     "clusterId": "04db2bbbf2aac063"
-  },
-  {
-    "id": "d177a341289dfc51",
-    "title": "Steve Sarkisian Enters Uncharted Waters in His Third Playoff Appearance at Texas",
-    "url": "https://www.si.com/college/texas/football/steve-sarkisian-enters-uncharted-waters-in-his-third-playoff-appearance-at-texas",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-07T23:00:11.000Z",
-    "snippet": "Unlike his previous two playoff teams, Steve Sarkisian's Longhorns enter the College Football Playoff with three losses and plenty of questions still left to…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6622,h_3724,x_0,y_2/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9997dewy21y37tatv.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "d177a341289dfc51"
   },
   {
     "id": "50ac55feb5f280be",

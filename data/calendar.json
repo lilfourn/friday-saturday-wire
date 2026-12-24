@@ -19063,7 +19063,6 @@
       "slug": "football",
       "current": 548,
       "pending": [
-        113,
         103
       ],
       "completed": [
@@ -19082,7 +19081,8 @@
         155,
         121,
         115,
-        114
+        114,
+        113
       ],
       "schools": {
         "Aaron Butler": "Calabasas",
@@ -19776,7 +19776,40 @@
         "Sam Acho": "St. Mark's",
         "Steve Moore": "Jersey Village",
         "Tevin Mims": "Stony Point",
-        "Tre' Newton": "Carroll"
+        "Tre' Newton": "Carroll",
+        "Adam Ulatoski": "Carroll",
+        "Andrew Carroll": "Montgomery",
+        "Antwan Cobb": "Pflugerville",
+        "Ben Alexander": "T.L. Hanna",
+        "Ben Wells": "Ozen",
+        "C.A. Vergari*": "Bronxville",
+        "Charlie Tanner": "Anderson",
+        "Chris Hall": "Irving",
+        "Clark Ford": "B.F. Terry",
+        "Colt McCoy": "Jim Ned",
+        "Deon Beasley": "West Orange Stark",
+        "Derek Johnson": "Hoxie",
+        "Drew Oldis*": "Boerne",
+        "Earl Thomas": "West Orange Stark",
+        "Hunter Lawrence": "Boerne",
+        "Ian Harris": "Churchill",
+        "Jordan Shipley": "Burnet",
+        "Jorge Martinez": "St. Joseph Academy",
+        "Lamarr Houston": "Doherty",
+        "Mac McWhorter": "Westwood",
+        "Milton Sampson": "Ball",
+        "Roddrick Muckelroy": "Hallsville",
+        "Russell Carter": "Westbury",
+        "Ryan Bailey": "Anderson",
+        "Sergio Corral": "Fort Stockton",
+        "Sergio Kindle": "Woodrow Wilson",
+        "Sherrod Harris": "Bowie",
+        "Travis Smith": "Reagan",
+        "Trevor Gerland": "Cinco Ranch",
+        "Trevor Walker*": "Mount Pleasant",
+        "Tyrell Higgins*": "Clemens",
+        "Vondrell McGee": "Longview",
+        "William Harvey*": "Memorial"
       },
       "indexed": 548
     },
