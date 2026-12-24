@@ -1,5 +1,20 @@
 [
   {
+    "id": "cb0f01571d0625f8",
+    "title": "\"Losing That 20M/Year For Life Had Him Down Bad\" - NBA Fans React to Kevin Durant Staying Committed to Nike Despite Contract Termination",
+    "url": "https://www.sportskeeda.com/basketball/news-losing-that-20m-year-for-life-had-him-down-bad-nba-fans-react-kevin-durant-staying-committed-nike-despite-contract-termination",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-24T06:21:41.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "cb0f01571d0625f8"
+  },
+  {
     "id": "0eebff299ae2e5cc",
     "title": "2027 NFL mock draft 3.0: 3 QBs land in top 5, including Arch Manning with the Saints",
     "url": "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-30-3-qbs-land-in-top-5-including-arch-manning-with-the-saints-053632866.html",
@@ -21292,27 +21307,6 @@
       "Mack Brown"
     ],
     "clusterId": "d6c7ed4cb4e60ee3"
-  },
-  {
-    "id": "2dd271e0d706e67d",
-    "title": "No. 5 Texas Opens as Heavy Favorite vs. No. 12 Boise State in CFP First Round",
-    "url": "https://www.si.com/college/texas/football/no-5-texas-opens-as-heavy-favorite-vs-no-12-boise-state-in-cfp-first-round",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T21:08:07.000Z",
-    "snippet": "The Texas Longhorns will host Boise State in the first round of the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3434,h_1931,x_0,y_8/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9685ewr0whdmtd2mb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "2dd271e0d706e67d"
   },
   {
     "id": "50ac55feb5f280be",

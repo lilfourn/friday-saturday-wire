@@ -20261,7 +20261,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        290,
         250,
         237,
         205,
@@ -20282,7 +20281,8 @@
         334,
         325,
         307,
-        293
+        293,
+        290
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
