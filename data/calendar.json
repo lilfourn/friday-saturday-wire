@@ -19801,7 +19801,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        27,
         26,
         24,
         23,
@@ -19821,7 +19820,8 @@
         216,
         198,
         31,
-        29
+        29,
+        27
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19918,7 +19918,13 @@
         "Dean Melchionni": "Germantown Academy",
         "Ioannis Papapetrou": "Florida Air Academy [Fla.]",
         "Julien Lewis": "La Marque",
-        "Myck Kabongo": "St. Benedict's Prep [N.J.]"
+        "Myck Kabongo": "St. Benedict's Prep [N.J.]",
+        "Alexis Wangmene": "Blair Academy [N.J.]",
+        "Clint Chapman": "Canby",
+        "J'Covan Brown": "Memorial",
+        "Jaylen Bond": "Plymouth-Whitemarsh",
+        "Sheldon McClellan": "Bellaire",
+        "Sterling Gibbs": "Seton Hall Prep"
       },
       "indexed": 552
     },

@@ -1,5 +1,43 @@
 [
   {
+    "id": "6cf2fee4cd15964f",
+    "title": "Everything Kevin Durant Said About Wearing Nike Shoes vs. 76ers After Lifetime Contract Terminated",
+    "url": "https://bleacherreport.com/articles/25548652-everything-kevin-durant-said-about-wearing-nike-shoes-vs-76ers-after-lifetime-contract-terminated",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-24T03:57:47.000Z",
+    "snippet": "Houston Rockets star Kevin Durant discussed Nike terminating his lifetime contract with the company following the team's 124-97 win over the Philadelphia 76ers…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310685298_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "5afe16e60cc15b12"
+  },
+  {
+    "id": "d8fc7e53d15c4bd1",
+    "title": "Kevin Durant Gives Fan Game-Worn Nike Shoes After Brand Terminated Rockets' Star's Lifetime Contract",
+    "url": "https://bleacherreport.com/articles/25548650-kevin-durant-gives-fan-game-worn-nike-shoes-after-brand-terminated-rockets-stars-lifetime-contract",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-24T03:39:12.000Z",
+    "snippet": "Houston Rockets forward Kevin Durant played his first NBA game as a non-Nike athlete on Wednesday, when his team beat the host Philadelphia 76ers 124-97.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310682306_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "5afe16e60cc15b12"
+  },
+  {
     "id": "c481363e79fc4930",
     "title": "LeBron says 'nothing is changing with Nike and me' after Kevin Durant splits with brand",
     "url": "https://sports.yahoo.com/sports-business/articles/lebron-says-nothing-changing-nike-024803627.html",
@@ -21276,45 +21314,6 @@
       "Boise State"
     ],
     "clusterId": "3109cf343f2dd4f7"
-  },
-  {
-    "id": "5761c257f124bd87",
-    "title": "Was Texas hosed by the CFP committee?",
-    "url": "https://saturdayblitz.com/was-texas-hosed-by-the-cfp-committee",
-    "source": "Saturday Blitz",
-    "sourceHomepage": "https://saturdayblitz.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T19:17:55.000Z",
-    "snippet": "The Texas Longhorns fell to fifth in the bracket following Selection Sunday.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5127,h_2883,x_0,y_168/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/194/01m96bn7a65h3yvhcmz8.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-blitz",
-    "clusterId": "5761c257f124bd87"
-  },
-  {
-    "id": "b297607ca4cf295e",
-    "title": "REACTION: Texas FALLS to #5 in Final CFP Rankings - Could This Be a GOOD Thing? | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/ecb62339-176b-4db7-b3fe-a83fba5ff6f0/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=ecb62339-176b-4db7-b3fe-a83fba5ff6f0&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-06T18:33:29.000Z",
-    "snippet": "Texas Longhorns drop to #5 in the final College Football Playoff rankings, losing their first-round bye after an SEC Championship defeat to Georgia.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/e14c3498-b49f-4d98-8dae-c272c895f603/3000x3000/photo_cutout_version_logo_right_2026_12_06t122905614.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "b297607ca4cf295e"
   },
   {
     "id": "50ac55feb5f280be",
