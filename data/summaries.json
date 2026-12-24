@@ -3206,6 +3206,15 @@
     ],
     "summary": "Arch Manning said a drive with his father after Texas' 27-24 loss to Florida changed his perspective on the season. The Longhorns were 4-2 and Manning had fumbled late, but Steve Sarkisian stayed with him and Texas won its next six. Texas now waits for No. 4 Wake Forest on New Year's Day, with two wins separating the No. 5 seed from the national championship game."
   },
+  "8ba0afa45320c1ec": {
+    "createdAt": "2026-12-24T18:19:09.247Z",
+    "inputHash": "99b072b9dfa4618c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Kevin Durant responded on video after former Cleveland Cavaliers players JR Smith, Kevin Love and Richard Jefferson largely mocked his 2016 decision to sign with the Golden State Warriors during a recent podcast."
+  },
   "8c8bf9ff9085b9ce": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "c318370c16fa58dc",
@@ -4041,6 +4050,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines"
+    ],
+    "summary": null
+  },
+  "b1c6dccf01c40455": {
+    "createdAt": "2026-12-24T18:19:09.247Z",
+    "inputHash": "19c39fdae2f7f4b2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
     ],
     "summary": null
   },

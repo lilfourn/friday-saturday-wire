@@ -1,5 +1,44 @@
 [
   {
+    "id": "b1c6dccf01c40455",
+    "title": "The Texas Football Breakouts Making Every Longhorn Fan Merry This Christmas",
+    "url": "https://on3.com/teams/texas-longhorns/news/the-texas-football-breakouts-making-every-longhorn-fan-merry-this-christmas/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T18:03:41.000Z",
+    "snippet": "Texas has been as battle tested and injured as any team you'll find in the CFP, and they wouldn't be where they are without massive contributions from these…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/04064139/ut_vs_texas_am_9931_sark_cryer.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "b1c6dccf01c40455"
+  },
+  {
+    "id": "8ba0afa45320c1ec",
+    "title": "Kevin Durant Claps Back at JR Smith, Kevin Love, Cavs Champs Dissing His Warriors Decision in Video",
+    "url": "https://bleacherreport.com/articles/25548726-kevin-durant-claps-back-jr-smith-kevin-love-cavs-champs-dissing-his-warriors-decision-video",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-24T18:00:24.000Z",
+    "snippet": "Former Cleveland Cavaliers players JR Smith, Kevin Love and Richard Jefferson gave their take on Kevin Durant's decision to sign with the Golden State Warriors…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/970185346_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "8ba0afa45320c1ec"
+  },
+  {
     "id": "024abfd0fe43638d",
     "title": "Ranking the 5 Best Individual Performances in Texas' CFP History",
     "url": "https://www.si.com/college/texas/football/ranking-the-5-best-individual-performances-in-texas-cfp-history",
@@ -21286,48 +21325,6 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "clusterId": "166bafd0b7ccf9ae"
-  },
-  {
-    "id": "1c46ad97ad249095",
-    "title": "Texas has a chance to prove that G6 autobids should be a thing of the past in 24-team CFP era",
-    "url": "https://hookemheadlines.com/texas-has-chance-to-prove-that-g6-autobids-should-be-thing-of-past-in-24-team-cfp-era",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-07T18:00:01.000Z",
-    "snippet": "As the Longhorns host the Boise State Broncos, Texas has the chance to provide further proof that Group of Six teams don't belong in the College Football…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3600,h_2025,x_0,y_316/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m98mm38pvstk8bx2md.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "1c46ad97ad249095"
-  },
-  {
-    "id": "26c188e43e752733",
-    "title": "Texas' SEC Championship Loss Raises An Uncomfortable Question About Its Ceiling",
-    "url": "https://www.si.com/college/texas/football/texas-sec-championship-loss-raises-an-uncomfortable-question-about-its-ceiling",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-07T17:30:00.000Z",
-    "snippet": "How far can Texas go after Saturday's performance against Georgia?",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4740,h_2666,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m96150b7v2sjj33vwd.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "26c188e43e752733"
   },
   {
     "id": "50ac55feb5f280be",

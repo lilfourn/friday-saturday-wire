@@ -21325,7 +21325,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        200,
         202,
         171,
         62,
@@ -21346,7 +21345,8 @@
         314,
         272,
         257,
-        220
+        220,
+        200
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21399,7 +21399,10 @@
         "Daniella Roldan": "Laurel Springs Online",
         "Neda Koprcina": "",
         "Breaunna Addison": "home schooled",
-        "Lana Groenvynck": "Sint-Jan Berchmans College Diest"
+        "Lana Groenvynck": "Sint-Jan Berchmans College Diest",
+        "Lina Padegimaite": "VDU Rasos",
+        "Pippa Horn": "",
+        "Ratnika Batra": "Bal Bharti Public School"
       },
       "indexed": 568
     },
