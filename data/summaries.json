@@ -240,14 +240,15 @@
     "summary": "Texas beat Boise State 44-18 in the opening round of the College Football Playoff, with quarterback Arch Manning throwing for 248 yards and three touchdowns without an interception. Manning completed 22 of 31 passes and improved to 15-1 as a starter in Austin. He has 3,998 yards, 37 touchdowns and eight interceptions across 16 home starts as Texas prepares for a Rose Bowl game against No. 4 Wake Forest."
   },
   "07fa9e0cc7e74afe": {
-    "createdAt": "2026-12-23T20:39:45.393Z",
-    "inputHash": "4e1d4a5cfc11fff3",
+    "createdAt": "2026-12-24T14:38:22.357Z",
+    "inputHash": "86760ff00a6804c9",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Bleacher Report",
+      "On Texas Football",
       "Yardbarker"
     ],
-    "summary": "Arch Manning could play his final college game when Texas faces Wake Forest in the CFP quarterfinals at the Rose Bowl. The Texas quarterback does not know what lies ahead after the 2026 season, but he has enjoyed his time in Austin over the past four years."
+    "summary": "Texas quarterback Arch Manning could play his final college game when Texas faces Wake Forest in the CFP quarterfinal at the Rose Bowl. He has spent the past four years in Austin, but his future after the 2026 season is unknown."
   },
   "084b7977e8df53bc": {
     "createdAt": "2026-12-23T00:30:51.378Z",

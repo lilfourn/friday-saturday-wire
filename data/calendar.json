@@ -20259,7 +20259,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        201,
         131,
         53,
         52,
@@ -20281,7 +20280,8 @@
         316,
         273,
         249,
-        228
+        228,
+        201
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20324,7 +20324,13 @@
         "George Goldhoff": "Advantage Tennis Academy",
         "Julian Zlobinsky": "North Shore High School",
         "William Jou": "Memorial HS",
-        "Michael Riechmann": "Memorial HS"
+        "Michael Riechmann": "Memorial HS",
+        "Adrien Berkowicz": "Bac 2000",
+        "Clement Homs": "CNED",
+        "Jacoby Lewis": "home schooled",
+        "Lloyd Glasspool": "Woodrush HS",
+        "Nick Naumann": "College Park HS",
+        "Søren Hess-Olesen": "Marselisborg Gymnasium"
       },
       "indexed": 567
     },

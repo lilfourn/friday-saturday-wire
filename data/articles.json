@@ -226,6 +226,27 @@
     "clusterId": "5afe16e60cc15b12"
   },
   {
+    "id": "cc2782a311524b82",
+    "title": "OTF Clubhouse: Latest Texas Football News | Rose Bowl Preview | Arch Manning",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/b207e8c0-cda5-4c7c-b224-648dc561278d/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=b207e8c0-cda5-4c7c-b224-648dc561278d&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "6b6dd506cf82b454"
+  },
+  {
     "id": "c481363e79fc4930",
     "title": "LeBron says 'nothing is changing with Nike and me' after Kevin Durant splits with brand",
     "url": "https://sports.yahoo.com/sports-business/articles/lebron-says-nothing-changing-nike-024803627.html",
@@ -471,6 +492,24 @@
       "Ryan Wingo"
     ],
     "clusterId": "11bcd3b6c47cf17f"
+  },
+  {
+    "id": "7ddf097cf9aff591",
+    "title": "Is the Rose Bowl a Legacy Game for Steve Sarkisian?",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/04d2f077-5456-45d2-a51b-98ee36477333/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=04d2f077-5456-45d2-a51b-98ee36477333&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T22:00:00.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "7ddf097cf9aff591"
   },
   {
     "id": "f469554ed8f8c7f6",
@@ -914,6 +953,30 @@
       "Boise State"
     ],
     "clusterId": "5ffb9d3237ab06e8"
+  },
+  {
+    "id": "cc70402b0a7641e1",
+    "title": "Why Texas Isn’t Announcing Who’s Returning in 2027",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/939023de-81f4-4fe4-8f25-3bfdc40da14b/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=939023de-81f4-4fe4-8f25-3bfdc40da14b&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-23T18:00:00.000Z",
+    "snippet": "Jeff Howe, Gerry Hamilton and Jordan Scruggs break down Texas’ transfer portal departures, including Ty’Anthony Smith, Smith Orogbo and Wardell Mack, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Smith Orogbo",
+      "Wardell Mack"
+    ],
+    "athletes": [
+      "Ty'Anthony Smith",
+      "Smith Orogbo",
+      "Wardell Mack"
+    ],
+    "clusterId": "cc70402b0a7641e1"
   },
   {
     "id": "32681b731df08a8f",
@@ -21253,64 +21316,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "b5c8711835753403"
-  },
-  {
-    "id": "2f6715f32fd057c3",
-    "title": "Reacting To Texas's Spot In The College Football Playoff LIVE",
-    "url": "https://bleav.com/shows/texas-at-the-voice-of-college-football/episodes/reacting-to-texass-spot-in-the-college-football-playoff-live/",
-    "source": "Texas at The Voice of College Football",
-    "sourceHomepage": "https://bleav.com/shows/texas-at-the-voice-of-college-football/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-07T07:48:00.000Z",
-    "snippet": "Episode Notes: Reacting To Texas's Spot In The College Football Playoff LIVE w/ Matthew Miller & Thomas Bresee (TexasVOCFB) Hosts: Matthew Miller & Thomas…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-voice-of-cfb-texas",
-    "clusterId": "2f6715f32fd057c3"
-  },
-  {
-    "id": "7c6717e18fdf6186",
-    "title": "No. 5 Women’s Basketball defeats No. 15 TCU, 72-57",
-    "url": "https://texaslonghorns.com/news/2026/12/6/womens-basketball-no-5-womens-basketball-defeats-no-15-tcu-72-57",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-07T02:35:00.000Z",
-    "snippet": "Bryanna Preston makes a career-high four 3-pointers in the victory.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/6/KPB06297.jpeg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wbball",
-    "athletes": [
-      "Bryanna Preston"
-    ],
-    "clusterId": "7c6717e18fdf6186"
-  },
-  {
-    "id": "645c5acaa8b8a2e3",
-    "title": "Did the College Football Playoff Committee Get It Right With Texas?",
-    "url": "https://www.si.com/college/texas/football/did-college-football-playoff-committee-get-it-right-with-texas",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-07T01:00:00.000Z",
-    "snippet": "Despite finishing with three losses, Texas earned the No. 5 seed in the final College Football Playoff, but comparisons with Wake Forest and Tennessee raise…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3750,h_2109,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m96bx1ef0z1d0q3zpn.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Wake Forest",
-      "Tennessee"
-    ],
-    "clusterId": "645c5acaa8b8a2e3"
   },
   {
     "id": "50ac55feb5f280be",
