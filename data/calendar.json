@@ -20513,7 +20513,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        231,
         195,
         170,
         37,
@@ -20534,7 +20533,8 @@
         332,
         311,
         270,
-        251
+        251,
+        231
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20567,7 +20567,9 @@
         "Sophia Schubert": "Christian Academy of Knoxville",
         "Anne Hakula": "Etela-Tapiola",
         "Haley Mills": "UT Austin Online",
-        "Julia Beck": "Lake Travis"
+        "Julia Beck": "Lake Travis",
+        "Natalie Karcher": "Auguste Piccard",
+        "Tezira Abe": "Angleton"
       },
       "indexed": 555
     },
@@ -20575,7 +20577,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        239,
         199,
         177,
         178,
@@ -20601,7 +20602,8 @@
         345,
         319,
         281,
-        260
+        260,
+        239
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -20871,7 +20873,34 @@
         "Rylee Gladych": "Corona del Mar",
         "Sara O'Halloran": "St. Ignatius College Prep",
         "Sara Wong": "Clements",
-        "Szilvia Haide": "Anderson"
+        "Szilvia Haide": "Anderson",
+        "Alana Hughes": "Austin",
+        "Alyssa Schmidt": "Devine",
+        "April Brown": "Rockwall-Heath",
+        "Brittany Logan": "San Pasqual (Calif.)",
+        "Brittney Calhoun": "Coronado",
+        "Carolyn Martin": "St. John's School",
+        "Devon Erickson": "Marist",
+        "Eleanor Buescher": "home schooled",
+        "Jessica Smith": "Welland Centennial",
+        "Jordan Oefinger": "Hondo",
+        "Katie Betsill": "Glen Rose",
+        "Kimberly Osborne": "Antonian College Prep",
+        "Kiri Chung": "McKinney",
+        "Lauren Borland": "Cibolo Steele",
+        "Lauren Edwards": "Katy",
+        "Madeline Goulet": "Liberal Arts and Science Academy",
+        "Natalie Guzikowski": "Franklin & Marshall Univ.",
+        "Rachel Smith": "Rockwall Heath",
+        "Sabrina Marki": "",
+        "Sarah Nielsen": "Anderson",
+        "Slavena Dontcheva": "Spring",
+        "Sofia Arend": "Bethesda-Chevy Chase",
+        "Teresa Nguyen": "Fossil Ridge",
+        "Valerie Vines": "Anderson",
+        "Victoria Bartell": "Univ. of Tennessee",
+        "Victoria Bujala": "Northview",
+        "Victoria Hauser": "Covenant Christian Academy"
       },
       "indexed": 564
     },
@@ -20879,7 +20908,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        219,
         196,
         129,
         72,
@@ -20898,7 +20926,8 @@
         335,
         308,
         271,
-        245
+        245,
+        219
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -21001,7 +21030,20 @@
         "Jasmine Hart": "Keller Fossil Ridge",
         "Julia Dyche": "Southlake Carroll",
         "Monique Iannella": "Woodville",
-        "Paige Brown": "Jackson"
+        "Paige Brown": "Jackson",
+        "Aaron Strawser": "West Brook",
+        "Abby Smith": "Plano West",
+        "Ali Schmalz": "Schaumburg",
+        "Brinkley Field": "Lake Highlands",
+        "Chantale Campbell": "Mother Teresa",
+        "Chelbi Orrick": "Cypress Christian",
+        "Emilie Campbell": "Mother Teresa",
+        "Haleigh Guerra": "Jackson",
+        "Jalynn Barron": "Plano West",
+        "Kelsey Shimmick": "Grapevine",
+        "Lindsey Meyer": "Coppell",
+        "Phoenetia Browne": "Rutgers Prep",
+        "Sydney Shutter": "Bowie"
       },
       "indexed": 553
     },
@@ -21009,7 +21051,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        235,
         204,
         174,
         85,
@@ -21028,7 +21069,8 @@
         344,
         322,
         279,
-        254
+        254,
+        235
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -21138,7 +21180,12 @@
         "MaKayla Markey": "Valley Center",
         "Rebecca Baxley": "Analy",
         "Smacker Miles": "Bolles Academy (Fla.)",
-        "Tasija Karosas": "St. Andrew's (Fla.)"
+        "Tasija Karosas": "St. Andrew's (Fla.)",
+        "Bethany Leap": "Booker",
+        "Brooke Pospichal": "",
+        "Erin Yeager": "Logos Prep",
+        "Kristina Hoffmann": "Lake Travis",
+        "Meghan Houston": "St. Andrew's"
       },
       "indexed": 559
     },
