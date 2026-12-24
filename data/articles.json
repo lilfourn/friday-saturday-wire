@@ -1,5 +1,27 @@
 [
   {
+    "id": "8aae4bcc903bdc7c",
+    "title": "Kevin Durant says he wants to continue relationship with Nike after termination of lifetime contract",
+    "url": "https://sports.yahoo.com/nba/breaking-news/article/kevin-durant-says-he-wants-to-continue-relationship-with-nike-after-termination-of-lifetime-contract-051753413.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T05:17:53.000Z",
+    "snippet": "The Rockets star sure sounds like he plans to continue wearing Nikes.",
+    "image": {
+      "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/69f2274e-f423-4444-bb9f-69a65627a707"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "8aae4bcc903bdc7c"
+  },
+  {
     "id": "6cf2fee4cd15964f",
     "title": "Everything Kevin Durant Said About Wearing Nike Shoes vs. 76ers After Lifetime Contract Terminated",
     "url": "https://bleacherreport.com/articles/25548652-everything-kevin-durant-said-about-wearing-nike-shoes-vs-76ers-after-lifetime-contract-terminated",
@@ -21271,7 +21293,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3109cf343f2dd4f7"
+    "clusterId": "cd9431fe19b5a129"
   },
   {
     "id": "cd9431fe19b5a129",
@@ -21292,28 +21314,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3109cf343f2dd4f7"
-  },
-  {
-    "id": "3109cf343f2dd4f7",
-    "title": "Kickoff Time, TV Details Released for Texas vs. Boise State CFP First Round",
-    "url": "https://www.si.com/college/texas/football/kickoff-time-tv-details-released-for-texas-vs-boise-state-cfp-first-round",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T19:46:06.000Z",
-    "snippet": "The Texas Longhorns will host the Boise State Broncos in the first round of the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3669,h_2063,x_719,y_39/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m96d0qs44vtabrgn7y.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "3109cf343f2dd4f7"
+    "clusterId": "cd9431fe19b5a129"
   },
   {
     "id": "50ac55feb5f280be",

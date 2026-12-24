@@ -19932,7 +19932,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        232,
         194,
         169,
         70,
@@ -19951,7 +19950,8 @@
         341,
         309,
         278,
-        253
+        253,
+        232
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -19993,7 +19993,9 @@
         "Scottie Scheffler": "Highland Park",
         "Gavin Hall": "Pittsford Mendon",
         "Kalena Preus": "Punahou School",
-        "Taylor Funk": "Ponte Vedra"
+        "Taylor Funk": "Ponte Vedra",
+        "Beau Hossler": "Santa Margarita",
+        "Tayler Termeer": "Lake Travis"
       },
       "indexed": 558
     },
@@ -20001,7 +20003,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        238,
         206,
         175,
         71,
@@ -20021,7 +20022,8 @@
         343,
         323,
         280,
-        255
+        255,
+        238
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20170,7 +20172,15 @@
         "P.J. Dunne": "Gulf Breeze",
         "Sean O'Brien": "Concord Carlisle",
         "Will Glass": "McGill-Toolen Catholic",
-        "Will Licon": "Vista Ridge"
+        "Will Licon": "Vista Ridge",
+        "Aaron Gustafson": "King Phillip Regional",
+        "Cory Bowersox": "Robinson",
+        "Ian LeMaistre": "Alamo Heights",
+        "John Martens": "Grandview",
+        "John Murray": "Churchill",
+        "Liam Lockwood": "Churchill",
+        "Matt Ellis": "Westlake",
+        "Sam Lewis": "Robert E. Lee"
       },
       "indexed": 560
     },

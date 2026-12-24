@@ -2074,13 +2074,13 @@
     "summary": null
   },
   "5afe16e60cc15b12": {
-    "createdAt": "2026-12-23T23:38:24.668Z",
-    "inputHash": "115e05668f30a744",
+    "createdAt": "2026-12-24T05:38:38.540Z",
+    "inputHash": "057b014573f8f2ee",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Bleacher Report"
     ],
-    "summary": null
+    "summary": "Kevin Durant's first NBA game as a non-Nike athlete came Wednesday, when Houston beat Philadelphia 124-97. The Rockets star wore Nike shoes against the 76ers after the company terminated his lifetime contract, and reportedly wore slippers to the morning shootaround. He also gave game-worn Nike shoes to a fan."
   },
   "5b3cc2c421a8b46b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3112,6 +3112,15 @@
       "Sporting News"
     ],
     "summary": null
+  },
+  "8aae4bcc903bdc7c": {
+    "createdAt": "2026-12-24T05:38:38.540Z",
+    "inputHash": "1663666310f505df",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Kevin Durant said he hopes to continue his relationship with Nike after the company terminated his lifetime contract. He said the split was due to his investment in the Futures Basketball League, a youth organization set to compete with Nike's Elite Youth Basketball League starting next spring. Durant wore Nike shoes in Houston's 124-97 win over the Philadelphia 76ers."
   },
   "8b27f8e916255599": {
     "createdAt": "2026-12-22T18:37:45.888Z",
