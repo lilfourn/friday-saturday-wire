@@ -1,5 +1,65 @@
 [
   {
+    "id": "c481363e79fc4930",
+    "title": "LeBron says 'nothing is changing with Nike and me' after Kevin Durant splits with brand",
+    "url": "https://sports.yahoo.com/sports-business/articles/lebron-says-nothing-changing-nike-024803627.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T02:48:03.000Z",
+    "snippet": "LeBron James says that \"nothing is changing with Nike and me\" and that he told his team he needs to sell his equity in a rival league.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "34c3b35d652b27f1"
+  },
+  {
+    "id": "3c31498c35c7bfd5",
+    "title": "LeBron James clears air on status with Nike after Kevin Durant’s shock divorce",
+    "url": "https://sports.yahoo.com/nba/articles/lebron-james-clears-air-status-024545237.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T02:45:45.000Z",
+    "snippet": "The four-time MVP winner cleared the air on his status with Nike.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/ebd738743ddf85d629fc968c9f373804.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "34c3b35d652b27f1"
+  },
+  {
+    "id": "146dc81a612c951c",
+    "title": "LeBron James says 'nothing is changing with Nike and me' after Kevin Durant fallout",
+    "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-says-nothing-is-changing-with-nike-and-me-after-kevin-durant-fallout-025320211.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T02:23:06.000Z",
+    "snippet": "Two days after Nike announced that it was terminating what had been billed as a lifetime contract with Kevin Durant, James wrote on social media that his…",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "34c3b35d652b27f1"
+  },
+  {
     "id": "67739d2001e228cf",
     "title": "LeBron James after Kevin Durant fallout: 'Nothing is changing with Nike and me'",
     "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-after-kevin-durant-fallout-nothing-is-changing-with-nike-and-me-022306971.html",
@@ -16,7 +76,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "67739d2001e228cf"
+    "clusterId": "34c3b35d652b27f1"
   },
   {
     "id": "f408c24defa4e871",
@@ -56,7 +116,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "5afe16e60cc15b12"
+    "clusterId": "34c3b35d652b27f1"
   },
   {
     "id": "45d4c45814ad85eb",
@@ -20925,7 +20985,7 @@
     "entities": [
       "Georgia"
     ],
-    "clusterId": "027af6b3815ef1b9"
+    "clusterId": "d6c7ed4cb4e60ee3"
   },
   {
     "id": "9eff484ad2c8edb9",
@@ -20946,7 +21006,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dae4e9e05dfda77b"
+    "clusterId": "9eff484ad2c8edb9"
   },
   {
     "id": "129173557863939e",
@@ -21152,7 +21212,7 @@
       "Wardell Mack",
       "Mack Brown"
     ],
-    "clusterId": "027af6b3815ef1b9"
+    "clusterId": "d6c7ed4cb4e60ee3"
   },
   {
     "id": "2dd271e0d706e67d",
@@ -21173,7 +21233,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dae4e9e05dfda77b"
+    "clusterId": "3109cf343f2dd4f7"
   },
   {
     "id": "cd9431fe19b5a129",
@@ -21194,7 +21254,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dae4e9e05dfda77b"
+    "clusterId": "3109cf343f2dd4f7"
   },
   {
     "id": "3109cf343f2dd4f7",
@@ -21215,7 +21275,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dae4e9e05dfda77b"
+    "clusterId": "3109cf343f2dd4f7"
   },
   {
     "id": "5761c257f124bd87",
@@ -21255,64 +21315,6 @@
       "Georgia"
     ],
     "clusterId": "b297607ca4cf295e"
-  },
-  {
-    "id": "027af6b3815ef1b9",
-    "title": "Breaking Down Texas' Path to the National Championship After CFP Bracket Reveal",
-    "url": "https://www.si.com/college/texas/football/breaking-down-texas-path-to-national-championship-after-cfp-bracket-reveal",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T18:29:53.000Z",
-    "snippet": "How the Texas Longhorns can reach the National Championship after falling to No. 5 in the College Football Playoff rankings",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1922,h_1081,x_925,y_168/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9654vtn6pnvdxhszb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "027af6b3815ef1b9"
-  },
-  {
-    "id": "f6a7177e53cb77f9",
-    "title": "The Biggest Recruiting Needs Texas Must Address After Early Signing Day",
-    "url": "https://www.si.com/college/texas/football/the-biggest-recruiting-needs-texas-must-address-after-early-signing-day",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T18:00:00.000Z",
-    "snippet": "The Texas Longhorns had 23 signees during the Early Signing Day window for the 2027 cycle, but which holes on the roster could use an extra name or two?",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1461,h_821,x_1141,y_94/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m8ym6k0zqf7yp1qa7p.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "f6a7177e53cb77f9"
-  },
-  {
-    "id": "dae4e9e05dfda77b",
-    "title": "Texas to host Boise State in first round of College Football Playoff on Dec. 19",
-    "url": "https://www.kxan.com/sports-general/horns-report/texas-will-host-boise-state-in-first-round-of-college-football-playoff-game/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T17:46:31.000Z",
-    "snippet": "The Longhorns dropped to No. 5 in the final CFP rankings following their SEC championship game loss to Georgia, missing out on a first-round bye.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/09/AP26248831087454.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Boise State",
-      "Georgia"
-    ],
-    "clusterId": "dae4e9e05dfda77b"
   },
   {
     "id": "50ac55feb5f280be",

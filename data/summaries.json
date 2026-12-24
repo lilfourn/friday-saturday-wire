@@ -1336,6 +1336,17 @@
     ],
     "summary": null
   },
+  "34c3b35d652b27f1": {
+    "createdAt": "2026-12-24T03:14:58.514Z",
+    "inputHash": "81c26bd31c425396",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports",
+      "Yahoo Sports",
+      "NY Post Sports"
+    ],
+    "summary": "Nike ended its partnership with Kevin Durant on Dec. 21, and he was no longer a Nike athlete. Even so, the Rockets star wore Nike shoes in the game against the 76ers. In his first game after the split, Wednesday, Dec. 23, he wore his signature KD19 shoe in the Christmas colorway."
+  },
   "34f996e0bddc1261": {
     "createdAt": "2026-12-22T18:16:02.893Z",
     "inputHash": "8ab4cc636f8b7948",
