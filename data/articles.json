@@ -1,5 +1,23 @@
 [
   {
+    "id": "3de642b10d1ade06",
+    "title": "Predicting the defensive transfer portal needs for Texas",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109411/texas-longhorns-defense-transfer-portal-needs",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T16:13:56.000Z",
+    "snippet": "After riding the defense to the College Football Playoffs, the Texas Longhorns will likely need to reload the unit in 2027.",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310422432.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "clusterId": "3de642b10d1ade06"
+  },
+  {
     "id": "5f9ef24356487b38",
     "title": "Steve Sarkisian Will Face a Familiar Play Caller When Texas Meets Wake Forest",
     "url": "https://www.si.com/college/texas/football/steve-sarkisian-will-face-familiar-play-caller-when-texas-meets-wake-forest",
@@ -21298,27 +21316,6 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "9aecca07481be144"
-  },
-  {
-    "id": "bd8cd7b2fdb429a6",
-    "title": "CFP Bracket Set: Texas Falls to No. 5 After SEC Championship Loss",
-    "url": "https://www.spreaker.com/episode/cfp-bracket-set-texas-falls-to-no-5-after-sec-championship-loss--76898792",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-07T15:32:28.000Z",
-    "snippet": "Texas' bid for an SEC Championship came up short in a 34-17 loss to Georgia, but the Longhorns' College Football Playoff journey is far from over.",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "bd8cd7b2fdb429a6"
   },
   {
     "id": "50ac55feb5f280be",

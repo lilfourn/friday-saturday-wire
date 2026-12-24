@@ -20669,7 +20669,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        199,
         177,
         178,
         179,
@@ -20695,7 +20694,8 @@
         319,
         281,
         260,
-        239
+        239,
+        199
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -20992,7 +20992,27 @@
         "Valerie Vines": "Anderson",
         "Victoria Bartell": "Univ. of Tennessee",
         "Victoria Bujala": "Northview",
-        "Victoria Hauser": "Covenant Christian Academy"
+        "Victoria Hauser": "Covenant Christian Academy",
+        "Allison Pryor": "Wakeland",
+        "Angela Bumstead": "Lake Travis",
+        "Brooke Dowd": "Alpharetta",
+        "Carmen Hargis-Villanueva": "The Lawrenceville School (N.J.)",
+        "Casey Redman": "Chaparral",
+        "Celeste Huang": "Plano Senior",
+        "Hannah Hinton": "Duncanville",
+        "Jessica Glennie": "MacLeans College",
+        "Katie Trovato": "Quaker Valley",
+        "Kenna Harris": "Cypress Creek",
+        "Kim Gorcyca": "Kennett",
+        "Kimmie Winder": "Terra Linda",
+        "Lauren Deschner": "Thomas C. Clark",
+        "Lilly Kim": "Temple",
+        "Melanie Eckert": "New Trier",
+        "Nadja Hyson": "Marlborough Girls' College",
+        "Rebecca Adams": "Klein Collins",
+        "Sara Walton": "Kingwood",
+        "Schyler Gilmour": "Balboa Academy",
+        "Victoria Martinez": "Academy of the Holy Names"
       },
       "indexed": 564
     },
