@@ -20338,7 +20338,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        250,
         237,
         205,
         176,
@@ -20359,7 +20358,8 @@
         325,
         307,
         293,
-        290
+        290,
+        250
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20442,7 +20442,15 @@
         "Erica Wright": "Huntington",
         "Kristen Clark": "Foster",
         "Paige von Sprecken": "Yorba Linda",
-        "Randel Leahy": "Santiago"
+        "Randel Leahy": "Santiago",
+        "Celina Felix": "Montclair",
+        "Devon Tunning": "Montgomery",
+        "Jade Gortarez": "Hillcrest",
+        "Kelli Hanzel": "Klein",
+        "Mickenzi Krpec": "Foster",
+        "Stephanie Wong": "Westlake",
+        "Taylor McAllister": "McKinney North",
+        "Tiarra Davis": "Henderson"
       },
       "indexed": 557
     },
@@ -20450,7 +20458,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        130,
         95,
         92,
         90,
@@ -20503,7 +20510,8 @@
         269,
         247,
         210,
-        184
+        184,
+        130
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20582,7 +20590,11 @@
         "Krystle Henderson": "Dallas Skyline HS",
         "Lilley Vander Zee": "Granbury HS",
         "Nekia Jones": "Ozen HS",
-        "Nneka Enemkpali": "Pflugerville HS"
+        "Nneka Enemkpali": "Pflugerville HS",
+        "Ashley Roberts": "Duncanville HS",
+        "Chassidy Fussell": "Obion County Central HS",
+        "GiGi Mazionyte": "Palangos Sport School",
+        "Helen Tau": "Brazoswood HS"
       },
       "indexed": 550
     },

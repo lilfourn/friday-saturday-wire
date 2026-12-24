@@ -1,5 +1,29 @@
 [
   {
+    "id": "4ce7c63cc75e7a99",
+    "title": "The hidden weakness Will Muschamp must overcome for Texas to win a championship",
+    "url": "https://on3.com/teams/texas-longhorns/news/the-hidden-weakness-will-muschamp-must-overcome-for-texas-to-win-a-championship/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T15:21:23.000Z",
+    "snippet": "Some of the results against Boise State pointed at an often hidden weakness in the Texas defense, the lack of a lockdown cornerback on the outside.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/18105038/musch.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Will Muschamp",
+      "Boise State"
+    ],
+    "clusterId": "4ce7c63cc75e7a99"
+  },
+  {
     "id": "c1e23c4f3899bc96",
     "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
     "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/",
@@ -21295,27 +21319,6 @@
       "Boise State"
     ],
     "clusterId": "129173557863939e"
-  },
-  {
-    "id": "b5c8711835753403",
-    "title": "GIFT: Texas Draws EXTREMELY Favorable Playoff Path - Can They Take Advantage? | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/14eae898-84bc-4d33-b35d-0ad3521f215c/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=14eae898-84bc-4d33-b35d-0ad3521f215c&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-07T10:00:00.000Z",
-    "snippet": "Texas Longhorns land a favorable playoff path after dropping to the 5 seed—can Steve Sarkisian’s squad seize the opportunity?",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/c419a910-3c3a-4dda-9a62-7ee08b01f210/3000x3000/photo_cutout_version_logo_right_2026_12_06t212115842.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "b5c8711835753403"
   },
   {
     "id": "50ac55feb5f280be",

@@ -1815,6 +1815,15 @@
     ],
     "summary": "Texas beat Boise State 44-18, and coach Steve Sarkisian praised Ryan Wingo after the receiver had seven catches for 105 yards and three touchdowns. Sarkisian cited Wingo’s blocking, leadership and football IQ, saying he could be counted on in critical places. Texas will face Wake Forest on Jan. 1 in Pasadena in the Rose Bowl."
   },
+  "4ce7c63cc75e7a99": {
+    "createdAt": "2026-12-24T15:38:27.171Z",
+    "inputHash": "ecdb466ebf8263ad",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Some results against Boise State point to an often hidden weakness in Will Muschamp's Texas defense, the lack of a lockdown cornerback on the outside."
+  },
   "4e05ef39d17c01ab": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "a10c242e68fc5821",
