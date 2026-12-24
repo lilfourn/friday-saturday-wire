@@ -1086,6 +1086,15 @@
     ],
     "summary": "No. 5 Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday at Darrell K. Royal-Texas Memorial Stadium. Kickoff is set for 2:40 pm (CT) on December 19th, 2026, on TNT and HBO Max. The teams have never met."
   },
+  "2a23e92132e5ccfc": {
+    "createdAt": "2026-12-24T19:11:27.206Z",
+    "inputHash": "27405cc1c3b61dc9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ProFootball Talk on NBC Sports"
+    ],
+    "summary": "Running back Bijan Robinson missed practice for a second straight day Thursday, but Falcons coach Kevin Stefanski said he has not been ruled out. Stefanski said Robinson avoided a serious knee injury in last Sunday's win over the Commanders. The Falcons will issue injury designations for Sunday's game against the Buccaneers on Friday, and wide receiver Drake London has been limited at both practices after suffering a concussion against Washington."
+  },
   "2a91d3edd7504325": {
     "createdAt": "2026-12-20T05:12:24.031Z",
     "inputHash": "45da2aaba63a872c",
@@ -4449,6 +4458,15 @@
     ],
     "summary": "No. 3 Texas beat No. 16 Duke 84-80 Saturday at the Players Era Women’s Basketball Showcase. Madison Booker led the Longhorns with a game-high 37 points and took over the third quarter, scoring 16 points on 6-of-8 shooting while outscoring Duke’s entire lineup. She went 4-for-4 at the free-throw line in the final 26 seconds as Texas held on after Duke cut the lead to one."
   },
+  "cd4a5406410ee011": {
+    "createdAt": "2026-12-24T19:11:27.206Z",
+    "inputHash": "b743655ef7c01f9a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas had a strong offensive line performance against Boise State, but one game does not solve its line problems. Steve Sarkisian has reason to believe he has found the best available personnel combination."
+  },
   "cdc28f494a329977": {
     "createdAt": "2026-12-24T01:13:27.238Z",
     "inputHash": "3aacf563b33370f1",
@@ -4664,6 +4682,15 @@
       "HEAVY"
     ],
     "summary": "Cameron Young says he may need Scottie Scheffler to get worse to overtake him at the top of the world rankings. Young, now No. 3, won The Players Championship in March and beat Scheffler by six strokes at the Cadillac Championship in May. Scheffler won three PGA Tour events in 2026 and received his fifth consecutive Jack Nicklaus Award on Dec. 16."
+  },
+  "da3c0da72354de1a": {
+    "createdAt": "2026-12-24T19:11:27.206Z",
+    "inputHash": "b946f9ca26665439",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Kevin Durant responded to a podcast discussion of the Golden State Warriors-Cleveland Cavaliers rivalry Thursday with social media posts taunting former Cavaliers J.R. Smith, Kevin Love, Iman Shumpert and Richard Jefferson. He mocked Smith for appearing to forget the score in Game 1 of the 2018 Finals, writing, \"That was my championship.\""
   },
   "dc25b0bfeb76154d": {
     "createdAt": "2026-12-22T03:17:31.878Z",

@@ -21410,7 +21410,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        266,
         244,
         223,
         191,
@@ -21433,7 +21432,8 @@
         347,
         327,
         304,
-        292
+        292,
+        266
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21495,7 +21495,14 @@
         "Riley Fisbeck": "La Grange High School",
         "Blair Westerlund": "Brentwood Christian School",
         "Morgan Johnson": "DeSoto",
-        "Yaasmeen Bedart-Ghani": "Redondo Union"
+        "Yaasmeen Bedart-Ghani": "Redondo Union",
+        "Cat McCoy": "Southlake Carroll",
+        "Chiaka Ogbogu": "Coppell",
+        "Ebony Nwanebu": "Lovejoy",
+        "Lexi Sun": "Santa Fe Christian School",
+        "Mirta Baselovic": "Marko Marulic",
+        "Natalie Gilbert": "Coppell",
+        "Olivia Zelon": "Palisades Charter High School"
       },
       "indexed": 554
     },
