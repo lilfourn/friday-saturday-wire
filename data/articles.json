@@ -1,5 +1,28 @@
 [
   {
+    "id": "033f25bc3465d1ce",
+    "title": "TCU 's Jason Eck Set To Bring Eight New Mexico Coaches To Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/tcu-jason-eck-set-bring-230006855.html",
+    "source": "Roundtable Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T23:00:06.000Z",
+    "snippet": "Jason Eck is reportedly bringing eight New Mexico assistants to TCU, including defensive coordinator Spence Nowinsky, following the Lobos’ Frisco Bowl win.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/dd20ebf24e46920d32c87a799105b3a56f9c194bcad19514161f763cc6ad7b60/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_tcu_480%2Fe36b0cfdf9ef4844e9217a0603e7096e.jpg_up.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Brad Spence"
+    ],
+    "clusterId": "033f25bc3465d1ce"
+  },
+  {
     "id": "2effea7a536ef0a9",
     "title": "3 Texas Rose Bowl Records Arch Manning Could Break Against Wake Forest",
     "url": "https://www.si.com/college/texas/football/3-texas-rose-bowl-records-arch-manning-could-break-against-wake-forest",
@@ -21293,28 +21316,6 @@
       "Georgia"
     ],
     "clusterId": "4a4cdee723b4d037"
-  },
-  {
-    "id": "ea5d91403bb3e56a",
-    "title": "December 8, 2026 - Texas falls flat against Georgia...again",
-    "url": "https://podcasters.spotify.com/pod/show/longhorn-republic/episodes/December-8--2026---Texas-falls-flat-against-Georgia---again-e3tpi1d",
-    "source": "The Longhorn Republic",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "snippet": "The Texas Longhorns have had no end of trouble against the Georgia Bulldogs, and once again, Kirby Smart had Steve Sarkisian's number.",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37075304/37075304-1680013550381-1424c5e9e3236.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-republic",
-    "entities": [
-      "Georgia",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "ea5d91403bb3e56a"
   },
   {
     "id": "50ac55feb5f280be",

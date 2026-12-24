@@ -20457,7 +20457,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        95,
         92,
         90,
         88,
@@ -20510,7 +20509,8 @@
         247,
         210,
         184,
-        130
+        130,
+        95
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20593,7 +20593,13 @@
         "Ashley Roberts": "Duncanville HS",
         "Chassidy Fussell": "Obion County Central HS",
         "GiGi Mazionyte": "Palangos Sport School",
-        "Helen Tau": "Brazoswood HS"
+        "Helen Tau": "Brazoswood HS",
+        "Anne Marie Hartung": "Bowling Green HS",
+        "Chelsea Bass": "St. Agnes Academy",
+        "Cokie Reed": "Midway HS",
+        "Kayla Brewer": "Robert E. Lee HS",
+        "Nadia Taylor": "Atascocita HS",
+        "Ronisha Major": "Huntsville"
       },
       "indexed": 550
     },
