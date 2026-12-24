@@ -19962,7 +19962,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        169,
         70,
         68,
         67,
@@ -19981,7 +19980,8 @@
         278,
         253,
         232,
-        194
+        194,
+        169
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -20030,7 +20030,9 @@
         "Brax McCarthy": "Heights",
         "Kramer Hickok": "Trinity Christian Academy",
         "Sammy Smith": "Highland Park",
-        "Will Griffin": "Lufkin"
+        "Will Griffin": "Lufkin",
+        "Johnathan Schnitzer": "Kinkaid",
+        "Toni Hakula": "Etela-Tapiolan"
       },
       "indexed": 558
     },
@@ -20038,7 +20040,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        175,
         71,
         61,
         50,
@@ -20058,7 +20059,8 @@
         280,
         255,
         238,
-        206
+        206,
+        175
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20228,7 +20230,19 @@
         "Nicolas Munoz": "College Park",
         "Radu Prunoiu": "Frisco",
         "Tripp Cooper": "The Woodlands",
-        "Will Chandler": "Midway"
+        "Will Chandler": "Midway",
+        "Austin Vacek": "home schooled",
+        "Bobby Button": "Timberview",
+        "Caleb Weir": "Providence Christian",
+        "Charles Moore": "Jersey Village",
+        "Grant Koudelka": "Gilmer",
+        "Ian Carbone": "Mt. Desert Island",
+        "Matt Belecanech": "St. Joseph's Prep",
+        "Michael Hixon": "Amherst Regional",
+        "Patrick LaBrode": "Clear Brook",
+        "Patrick Murphy": "Thetford Academy",
+        "Reid Walker": "Garfield",
+        "Will McCraney": "Lee"
       },
       "indexed": 560
     },
