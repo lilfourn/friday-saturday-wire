@@ -1,5 +1,24 @@
 [
   {
+    "id": "0eebff299ae2e5cc",
+    "title": "2027 NFL mock draft 3.0: 3 QBs land in top 5, including Arch Manning with the Saints",
+    "url": "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-30-3-qbs-land-in-top-5-including-arch-manning-with-the-saints-053632866.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T05:36:32.000Z",
+    "snippet": "A Manning back in New Orleans?",
+    "image": {
+      "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/ed-122226-nflmockdraft-30-mod_2108.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Arch Manning"
+    ],
+    "clusterId": "0eebff299ae2e5cc"
+  },
+  {
     "id": "8aae4bcc903bdc7c",
     "title": "Kevin Durant says he wants to continue relationship with Nike after termination of lifetime contract",
     "url": "https://sports.yahoo.com/nba/breaking-news/article/kevin-durant-says-he-wants-to-continue-relationship-with-nike-after-termination-of-lifetime-contract-051753413.html",
@@ -21293,28 +21312,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "cd9431fe19b5a129"
-  },
-  {
-    "id": "cd9431fe19b5a129",
-    "title": "Early odds have Texas blowing Boise State out of the water in CFP first-round game",
-    "url": "https://hookemheadlines.com/early-odds-have-texas-blowing-boise-state-out-of-water-in-cfp-first-round-game",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T20:00:00.000Z",
-    "snippet": "The SEC's Texas Longhorns are heavily favored in their College Football Playoff first-round home game against the Pac-12's Boise State Broncos.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3382,h_1902,x_0,y_131/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m969j14z1f3xs5cwe3.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "cd9431fe19b5a129"
+    "clusterId": "2dd271e0d706e67d"
   },
   {
     "id": "50ac55feb5f280be",

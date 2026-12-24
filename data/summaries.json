@@ -378,6 +378,15 @@
     ],
     "summary": "Will Muschamp is urging the Texas defense to prepare for a physical battle against Boise State in Saturday's first round of the College Football Playoff. Muschamp described the Broncos as a physical team with a well-balanced offense led by quarterback Maddux Madsen and Dylan Riley. Boise State ranks No. 7 nationally in SP+ and averages 214 rushing yards and 256 passing yards per game."
   },
+  "0eebff299ae2e5cc": {
+    "createdAt": "2026-12-24T06:22:18.064Z",
+    "inputHash": "d13cd43166bac841",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Nate Tice's third mock draft has Arch Manning going to the New Orleans Saints at pick five. Miami would take Drew Mestemaker first, and Austin Simmons would go to the New York Jets at pick four."
+  },
   "0f0d8272db73f81b": {
     "createdAt": "2026-12-22T18:37:45.888Z",
     "inputHash": "e8fa41a95a03a56c",

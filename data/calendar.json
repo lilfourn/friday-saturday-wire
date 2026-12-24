@@ -20188,7 +20188,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        228,
         201,
         131,
         53,
@@ -20210,7 +20209,8 @@
         342,
         316,
         273,
-        249
+        249,
+        228
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20252,7 +20252,8 @@
         "John Mee": "Spring Creek Academy",
         "George Goldhoff": "Advantage Tennis Academy",
         "Julian Zlobinsky": "North Shore High School",
-        "William Jou": "Memorial HS"
+        "William Jou": "Memorial HS",
+        "Michael Riechmann": "Memorial HS"
       },
       "indexed": 567
     },
