@@ -1535,13 +1535,14 @@
     "summary": null
   },
   "3de642b10d1ade06": {
-    "createdAt": "2026-12-24T16:38:02.452Z",
-    "inputHash": "381562ad8b38fdec",
+    "createdAt": "2026-12-24T22:39:58.675Z",
+    "inputHash": "115647db81ad0c81",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation"
+      "Burnt Orange Nation",
+      "Locked On Longhorns"
     ],
-    "summary": "Texas will likely need to reload its defense in 2027 after its run to the College Football Playoffs, with most key contributors potentially headed to the NFL. The projected transfer-portal needs are at linebacker, defensive line and safety. Possible targets named are Xavier Atkins, Kendall Guervill and Jamel Johnson."
+    "summary": "After helping Texas reach the College Football Playoffs, the defense is likely to need reloading in 2027, with most key contributors heading to the NFL. The forecast covers linebacker, defensive line and safety needs, naming Xavier Atkins and Kendall Guervill as possible additions."
   },
   "3f01f584818ff6bd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
