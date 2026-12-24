@@ -33,6 +33,15 @@
     ],
     "summary": "Texas defensive end Colin Simmons and linebacker Rasheem Biles were named 2026 Unanimous All-Americans after all five major selectors put them on the First Team. They are the 26th and 27th players in Texas history to earn the honor. Simmons has 10.5 sacks in nine games, and Biles leads Texas with 100 total tackles."
   },
+  "024abfd0fe43638d": {
+    "createdAt": "2026-12-24T17:38:07.468Z",
+    "inputHash": "a098bc8cc92c51a6",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "02e6413c808f55b1": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "fb910d7fdabb6b90",
@@ -2616,13 +2625,14 @@
     "summary": "Texas finalized its 2027 football schedule Wednesday, with seven games at Darrell K Royal-Texas Memorial Stadium, the Oklahoma matchup in Dallas, four road games and two byes. The Longhorns open Aug. 28 against New Mexico State and host Michigan in Austin Sept. 4. They close the regular season Friday, Nov. 26, against Texas A&M in the Lone Star Showdown."
   },
   "6b6dd506cf82b454": {
-    "createdAt": "2026-12-23T00:30:51.378Z",
-    "inputHash": "7e16719bc0f94ae6",
+    "createdAt": "2026-12-24T17:38:07.468Z",
+    "inputHash": "1159627db3b8f704",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Yardbarker"
+      "Yardbarker",
+      "On Texas Football"
     ],
-    "summary": "Arch Manning is reflecting on his Texas career before the Rose Bowl against Wake Forest. The game could be the final one of his college football career."
+    "summary": "Arch Manning could play in the final game of his college football career when Texas faces Wake Forest in the Rose Bowl."
   },
   "6cb04dbf1fdcfeed": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -5251,6 +5261,15 @@
       "Sporting News"
     ],
     "summary": "Texas easily advanced to the College Football Playoff quarterfinals with a 44-18 win over Boise State on Saturday. The Longhorns will face No. 4 Wake Forest in the Rose Bowl in Pasadena on Jan. 1 at 8 p.m. ET."
+  },
+  "f81fc66861fb2063": {
+    "createdAt": "2026-12-24T17:38:07.468Z",
+    "inputHash": "e37125f4fe941b91",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports - Golfweek"
+    ],
+    "summary": "Wyndham Clark's comeback season, including three victories and a second U.S. Open title, made the case for him as 2026 Male Player of the Year over Scottie Scheffler. Scheffler won three times and his second FedEx Cup, but did not capture a major for the first time since 2023."
   },
   "f83ecca3387b742e": {
     "createdAt": "2026-12-21T22:38:27.706Z",

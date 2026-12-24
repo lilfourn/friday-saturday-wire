@@ -1,5 +1,47 @@
 [
   {
+    "id": "024abfd0fe43638d",
+    "title": "Ranking the 5 Best Individual Performances in Texas' CFP History",
+    "url": "https://www.si.com/college/texas/football/ranking-the-5-best-individual-performances-in-texas-cfp-history",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-24T17:30:00.000Z",
+    "snippet": "What are the best College Football Playoff performances in Texas Longhorns history?",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4176,h_2349,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maj92515eyxbwm2rkt.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "clusterId": "024abfd0fe43638d"
+  },
+  {
+    "id": "f81fc66861fb2063",
+    "title": "Why Wyndham Clark, not Scottie Scheffler, is my 2026 Golfweek Male Player of the Year",
+    "url": "https://sports.yahoo.com/golf/articles/why-wyndham-clark-not-scottie-171011657.html",
+    "source": "USA TODAY Sports - Golfweek",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T17:10:11.000Z",
+    "snippet": "Scheffler was statistically brilliant, but Clark overcame a disastrous 2025 to win 3 times and author one of golf's great redemption stories.",
+    "image": {
+      "url": "https://media.zenfs.com/en/usa_today_sports_golfweek_articles_635/9944cf1e8ad004cb2b770649a26fce19.jpg",
+      "width": 4916,
+      "height": 3277
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "f81fc66861fb2063"
+  },
+  {
     "id": "3de642b10d1ade06",
     "title": "Predicting the defensive transfer portal needs for Texas",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109411/texas-longhorns-defense-transfer-portal-needs",
@@ -102,6 +144,33 @@
     "clusterId": "4ce7c63cc75e7a99"
   },
   {
+    "id": "20dabb1db8173358",
+    "title": "Arch Manning Reflects on Texas Career Ahead of Rose Bowl vs. Wake Forest",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-reflects-texas-career-142000695.html",
+    "source": "Athlon Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T14:20:00.000Z",
+    "snippet": "Longhorns quarterback Arch Manning opened up about his college time in Texas ahead of the Rose Bowl on New Year's Day.",
+    "image": {
+      "url": "https://media.zenfs.com/en/athlon_sports_articles_610/09dfe26978fa23a61ef233758572a2a4.jpg",
+      "width": 3840,
+      "height": 2560
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "07fa9e0cc7e74afe"
+  },
+  {
     "id": "c1e23c4f3899bc96",
     "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
     "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/",
@@ -147,7 +216,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "9489a42f2b94fa41"
+    "clusterId": "07fa9e0cc7e74afe"
   },
   {
     "id": "f97a02dbd015cf77",
@@ -851,7 +920,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "6b6dd506cf82b454"
+    "clusterId": "07fa9e0cc7e74afe"
   },
   {
     "id": "667982332d14b2ad",
@@ -21259,64 +21328,6 @@
       "Georgia"
     ],
     "clusterId": "26c188e43e752733"
-  },
-  {
-    "id": "1118e2f8884f0d21",
-    "title": "Bucky & BK - 12/7/26 - Hour 2 - More Takeaways from Texas-Georgia, Is Kalen DeBoer Leaving Bama for Michigan, Cowboys-Seahawks Preview",
-    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/9bfe6546-dc69-48e2-8d11-fe1d7e4c869d/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=9bfe6546-dc69-48e2-8d11-fe1d7e4c869d&feed=geZ_6X0f",
-    "source": "Bucky & BK",
-    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
-    "kind": "podcast",
-    "publishedAt": "2026-12-07T16:50:36.000Z",
-    "snippet": "Plenty more Texas Football conversation in the second hour of a Monday program.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-bucky-and-bk",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "1118e2f8884f0d21"
-  },
-  {
-    "id": "954c2d7bc2835e0b",
-    "title": "Bucky & BK - 12/7/26 - Hour 1 - Texas Falls to Georgia... AGAIN, Longhorns Drop to #5 Seed, CFP Bracket Breakdown",
-    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/78b202c7-06ef-43c1-9fc5-d3b1642a76e3/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=78b202c7-06ef-43c1-9fc5-d3b1642a76e3&feed=geZ_6X0f",
-    "source": "Bucky & BK",
-    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
-    "kind": "podcast",
-    "publishedAt": "2026-12-07T16:39:58.000Z",
-    "snippet": "Will there ever be a Victory Monday show after playing Georgia?",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-bucky-and-bk",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "954c2d7bc2835e0b"
-  },
-  {
-    "id": "6bc041b8b731509d",
-    "title": "Scottie Scheffler once again wins in Bahamas, Tiger Woods' return and LIV alumni dominate DP World Tour",
-    "url": "https://www.cbssports.com/golf/news/scottie-scheffler-tiger-woods-hero-world-challenge-2026-liv-golf-dp-world-tour/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/golf/",
-    "kind": "article",
-    "publishedAt": "2026-12-07T16:34:01.000Z",
-    "snippet": "The Monday Tee Sheet goes around the world after a spread-out weekend in golf",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/07/925dfddf-ad58-4724-a375-cc696db4c09a/tiger-woods-scottie-scheffler.jpg"
-    },
-    "topics": [],
-    "feedId": "cbssports-golf",
-    "entities": [
-      "Scottie Scheffler"
-    ],
-    "athletes": [
-      "Scottie Scheffler"
-    ],
-    "clusterId": "6bc041b8b731509d"
   },
   {
     "id": "50ac55feb5f280be",

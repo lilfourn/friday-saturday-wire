@@ -21173,7 +21173,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        204,
         174,
         85,
         84,
@@ -21192,7 +21191,8 @@
         322,
         279,
         254,
-        235
+        235,
+        204
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -21307,7 +21307,17 @@
         "Brooke Pospichal": "",
         "Erin Yeager": "Logos Prep",
         "Kristina Hoffmann": "Lake Travis",
-        "Meghan Houston": "St. Andrew's"
+        "Meghan Houston": "St. Andrew's",
+        "Cheyenne Low": "University",
+        "Emily Rose Williams": "Dos Pueblos",
+        "Emma Ivory-Ganja": "The Woodlands",
+        "Gretchen Jaques": "Glendora",
+        "Kaitlin Pawlowicz": "Oakton",
+        "Kelsey LeNeave": "Conroe",
+        "Sarah Denninghoff": "Sabino",
+        "Shelby Webber": "Fountain Valley",
+        "Skylar Smith": "Foster",
+        "Sydney Couch": "home schooled"
       },
       "indexed": 559
     },
