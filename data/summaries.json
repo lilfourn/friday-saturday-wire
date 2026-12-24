@@ -3948,6 +3948,15 @@
     ],
     "summary": null
   },
+  "a906d45d0bfb3076": {
+    "createdAt": "2026-12-24T19:38:06.911Z",
+    "inputHash": "5bffc938e21a245c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "ab14e7e94b4f0eb1": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "a5ae74d6242e81c5",

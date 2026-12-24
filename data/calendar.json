@@ -21510,7 +21510,6 @@
       "slug": "track-and-field",
       "current": 561,
       "pending": [
-        203,
         154
       ],
       "completed": [
@@ -21524,7 +21523,8 @@
         312,
         289,
         252,
-        230
+        230,
+        203
       ],
       "schools": {
         "Abigail Wolfe": "Wolmer's Trust HS for Girls",
@@ -21952,7 +21952,39 @@
         "Shelby Poncik": "Needville",
         "Sierra Patrick": "Lake Travis",
         "Travis Toliver": "Episcopal",
-        "Zack Bilderback": "Celina"
+        "Zack Bilderback": "Celina",
+        "Abigail Moss": "Lake Travis",
+        "Alaina Perez": "Bartram Trail",
+        "Alyssa Gullo": "Cypress Woods",
+        "Alyssa Moody": "Round Rock",
+        "Ashley Spencer": "Lawrence North",
+        "Blake Jakobsson": "Burleson",
+        "Blake Williams": "North Durham",
+        "Casey Wicker": "Jesuit",
+        "Chamique Francis": "Cardozo",
+        "Chyna Ries": "East",
+        "Clint Harris": "Burleson",
+        "Craig Lutz": "Flower Mound Marcus",
+        "David Anamosa": "Cinco Ranch",
+        "Eduardo Rodriguez": "Adamson",
+        "Johannes Hock": "Hanns Seidel Gymnasium",
+        "Kara Zuspan": "The Woodlands",
+        "Kendall Baisden": "Detroit Country Day",
+        "Kendra Melendez": "Coronado",
+        "Mark Pinales": "Stony Point",
+        "Mark Thomas": "Lorena",
+        "Megan Siebert": "Richardson Pearce",
+        "Morgan Snow": "Southwest DeKalb",
+        "Natalie Avellar": "Justin-Siena",
+        "Nekia Jones": "Ozen",
+        "Peri Howser": "Newport Harbor",
+        "Rachael Reddy": "Mountain Brook",
+        "Ryan Dohner": "Klein Oak",
+        "Samantha Anderson": "Whitehouse",
+        "Stephen Villalpando": "Hayes",
+        "Tim Cousins": "The John Cooper School",
+        "Will Nation": "Klein Oak",
+        "Will Spence": "Richardson"
       },
       "indexed": 561
     },
