@@ -4923,6 +4923,15 @@
     ],
     "summary": "Texas receiver Ryan Wingo racked up 105 yards and three touchdowns as the Longhorns beat Boise State 44-18 in the College Football Playoff. Texas advances to a Rose Bowl against Wake Forest."
   },
+  "e2bcbca5ae439c8b": {
+    "createdAt": "2026-12-24T21:11:10.044Z",
+    "inputHash": "62134a0467797df5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NY Post Sports"
+    ],
+    "summary": "Kevin Durant traded barbs with Richard Jefferson on X after former Cleveland Cavaliers players criticized him for signing with the Warriors. Durant said he disliked Kevin Love, J.R. Smith, Iman Shumpert and Jefferson, and said his mission was to ruin their 2016 title celebrations. Jefferson responded, and Durant replied to him."
+  },
   "e2e65dd144c3a884": {
     "createdAt": "2026-12-21T19:38:17.290Z",
     "inputHash": "d540683ee47691b8",
@@ -4997,6 +5006,15 @@
       "Bleacher Report"
     ],
     "summary": "Michigan is reportedly hiring Wake Forest's defensive coordinator ahead of the Demon Deacons' CFP game against Texas. Jake Dickert is reuniting with both of his coordinators from Wake Forest."
+  },
+  "e603e682d4a08b2c": {
+    "createdAt": "2026-12-24T21:11:10.044Z",
+    "inputHash": "589b30048b5cf67d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Richard Jefferson continued his online feud with Kevin Durant, joining other former Cleveland Cavaliers teammates in criticizing Durant's 2016 move to the Golden State Warriors. Jefferson also trolled Durant with statistics from the NBA Finals."
   },
   "e67eb266783ec964": {
     "createdAt": "2026-12-22T03:08:48.776Z",

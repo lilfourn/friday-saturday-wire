@@ -1,5 +1,24 @@
 [
   {
+    "id": "e603e682d4a08b2c",
+    "title": "Richard Jefferson Trolls Kevin Durant's Diss with Stats from NBA Finals After Ripping Warriors Move",
+    "url": "https://bleacherreport.com/articles/25548767-richard-jefferson-trolls-kevin-durants-diss-stats-nba-finals-after-ripping-warriors-move",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-24T21:04:09.000Z",
+    "snippet": "Richard Jefferson and Kevin Durant are continuing their online feud after Jefferson and other former Cleveland Cavaliers teammates criticized Durant's decision…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/695673460_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "e603e682d4a08b2c"
+  },
+  {
     "id": "abdde0d37e8a879d",
     "title": "How Vince Young Made the Rose Bowl His Own Long Before Beating USC",
     "url": "https://www.si.com/college/texas/football/how-vince-young-made-the-rose-bowl-his-own-long-before-beating-usc",
@@ -19,8 +38,30 @@
     "clusterId": "abdde0d37e8a879d"
   },
   {
+    "id": "e2bcbca5ae439c8b",
+    "title": "Kevin Durant, ex-NBA All-Star trade barbs in viral Twitter war after Nike controversy",
+    "url": "https://sports.yahoo.com/nba/articles/kevin-durant-ex-nba-star-202256125.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T20:22:56.000Z",
+    "snippet": "Kevin Durant criticizes the 2016 Cleveland Cavaliers.Kevin Durant has had an eventful week where he’s made his fair share of enemies.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/c2c0010983874b11574aafa6e9898f53.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "e2bcbca5ae439c8b"
+  },
+  {
     "id": "f2afb3339a32e187",
-    "title": "Kevin Durant says his life mission was to 'piss on (Cavaliers) parade'",
+    "title": "Kevin Durant says his life mission was to 'piss on (Cavs) parade'",
     "url": "https://sports.yahoo.com/nba/articles/kevin-durant-says-life-mission-195738518.html",
     "source": "USA TODAY Sports",
     "sourceHomepage": "https://sports.yahoo.com/nba/",
@@ -35,7 +76,7 @@
     "athletes": [
       "Kevin Durant"
     ],
-    "clusterId": "f2afb3339a32e187"
+    "clusterId": "da3c0da72354de1a"
   },
   {
     "id": "a906d45d0bfb3076",
@@ -21282,50 +21323,6 @@
       "Boise State"
     ],
     "clusterId": "550116e852d5bddd"
-  },
-  {
-    "id": "9041d76bfd4ecc4f",
-    "title": "Mack Brown talks CFP, Steve Sarkisian’s Kirby Smart problem | Hear Me Out",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/SFO3433009730.mp3",
-    "source": "Hear Me Out",
-    "sourceHomepage": "https://www.houstonchronicle.com/sports/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-07T23:34:00.000Z",
-    "snippet": "Coaching legend Mack Brown joins the Hear Me Out vodcast this week to discuss the upcoming College Football Playoffs and what Texas coach Steve Sarkisian must…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-hear-me-out",
-    "entities": [
-      "Wardell Mack",
-      "Steve Sarkisian",
-      "Mack Brown"
-    ],
-    "clusterId": "9041d76bfd4ecc4f"
-  },
-  {
-    "id": "04db2bbbf2aac063",
-    "title": "Arch Manning's spot in Danny Kanell's CFP quarterback rankings is a harsh reality check",
-    "url": "https://hookemheadlines.com/arch-mannings-spot-in-danny-kanells-cfp-quarterback-rankings-is-harsh-reality-check",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-07T23:15:00.000Z",
-    "snippet": "The Texas Longhorns haven't done much to help their quarterback, but he's the team's offensive leader and has undeniably fallen well short of expectations.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3600,h_2025,x_0,y_273/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m98r8n19zj71paze76.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "04db2bbbf2aac063"
   },
   {
     "id": "50ac55feb5f280be",

@@ -19817,7 +19817,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        24,
         23,
         22
       ],
@@ -19837,7 +19836,8 @@
         31,
         29,
         27,
-        26
+        26,
+        24
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19948,7 +19948,13 @@
         "Jordan Hamilton": "Dominguez",
         "Matt Hill": "Southeast",
         "Trent Morgan": "Midlothian",
-        "Tristan Thompson": "Findlay Prep [Nev.]"
+        "Tristan Thompson": "Findlay Prep [Nev.]",
+        "Avery Bradley": "Findlay Prep [Nev.]",
+        "Damion James": "Nacogdoches",
+        "Dexter Pittman": "Terry",
+        "Justin Mason": "Palo Duro",
+        "Shawn Williams": "Duncanville",
+        "Varez Ward": "The Patterson School [N.C.]"
       },
       "indexed": 552
     },
