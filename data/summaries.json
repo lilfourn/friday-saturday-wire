@@ -1257,13 +1257,13 @@
     "summary": "Scottie Scheffler has been named PGA Tour Player of the Year, also known as the Jack Nicklaus Award, for a fifth consecutive season. His five straight honors tie Tiger Woods for the longest streak in the award's history."
   },
   "31947649c2faef44": {
-    "createdAt": "2026-12-21T18:15:22.243Z",
-    "inputHash": "b1069348b4192e28",
+    "createdAt": "2026-12-24T18:37:35.094Z",
+    "inputHash": "a69092c324bdb175",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yahoo Sports"
     ],
-    "summary": "Quarterback Trevor Lawrence entered the NFL's concussion protocol and was ruled out against the Houston Texans. Backup Quinn Ewers completed 47.8% of pass attempts for 80 yards and an interception in his Week 15 start. Bijan Robinson exited Week 15's win over the Washington Commanders with a knee injury and was questionable to return, with follow-up imaging reportedly set for Monday."
+    "summary": "NFL teams are managing Week 16 injuries as fantasy football managers seek wins for championship week. Bijan Robinson exited Week 15's win over the Washington Commanders late with a knee injury and is day-to-day after tests showed no structural damage. Bucky Irving was inactive for Week 15 after cryptic posts alluding to a possible retirement, and his status is tentative."
   },
   "3260f4d5933239dd": {
     "createdAt": "2026-12-22T03:17:31.878Z",
@@ -3068,6 +3068,15 @@
       "Inside Texas"
     ],
     "summary": "Will Muschamp is excited about 10 Texas defensive freshmen and sophomores, some of whom play more than others. All hope to become starters when Texas returns to the CFP and aims at a national championship."
+  },
+  "81f2a7fb8040929a": {
+    "createdAt": "2026-12-24T18:37:35.094Z",
+    "inputHash": "45d56cb28bbef70f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Bijan Robinson missed the final part of the Atlanta Falcons' 22-21 win over the Washington Commanders in Week 15. His status is in question for Sunday's game against the Tampa Bay Buccaneers."
   },
   "821e7d04da1be4ff": {
     "createdAt": "2026-12-18T17:47:21.824Z",

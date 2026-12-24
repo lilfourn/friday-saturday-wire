@@ -1,5 +1,24 @@
 [
   {
+    "id": "81f2a7fb8040929a",
+    "title": "Bijan Robinson Injured, Latest Updates on Falcons Star's Status vs. Buccaneers",
+    "url": "https://bleacherreport.com/articles/25547522-bijan-robinson-injured-latest-updates-falcons-stars-status-vs-buccaneers",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-24T18:06:00.000Z",
+    "snippet": "Atlanta Falcons star running back Bijan Robinson was absent from the end of the 22-21 win over the Washington Commanders in Week 15, and his status is in…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-12/212408d4a574429ca89fbefcbbeddf94/Falcons_Commanders_Football_4_743_6857x3858_(0,358).jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "81f2a7fb8040929a"
+  },
+  {
     "id": "b1c6dccf01c40455",
     "title": "The Texas Football Breakouts Making Every Longhorn Fan Merry This Christmas",
     "url": "https://on3.com/teams/texas-longhorns/news/the-texas-football-breakouts-making-every-longhorn-fan-merry-this-christmas/",
@@ -4799,6 +4818,25 @@
     "kind": "article",
     "publishedAt": "2026-12-21T17:59:38.000Z",
     "snippet": "We break down the Week 16 NFL injury report, providing player updates with fantasy football analysis.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "31947649c2faef44"
+  },
+  {
+    "id": "7fbe743cd0cacbad",
+    "title": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Trevor Lawrence (concussion) set to return, Bijan Robinson (knee) misses second straight practice",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-16-latest-news-fantasy-football-implications-as-trevor-lawrence-concussion-set-to-return-bijan-robinson-knee-misses-second-straight-practice-183040808.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T17:59:38.000Z",
+    "snippet": "Everything you need to know injury-wise for Week 16 of the NFL season.",
     "topics": [],
     "feedId": "yahoo-nfl",
     "entities": [
@@ -21290,41 +21328,6 @@
       "Mack Brown"
     ],
     "clusterId": "03abd06cef5c5274"
-  },
-  {
-    "id": "c74399be3df66e32",
-    "title": "Video: Longhorn Live Groundbreaking Ceremony (Dec. 7)",
-    "url": "https://texaslonghorns.com/news/2026/12/7/volleyball-video-longhorn-live-groundbreaking-ceremony-dec-7",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
-    "kind": "article",
-    "publishedAt": "2026-12-07T18:34:00.000Z",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/8/LL_Groundbreaking.png"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wvball",
-    "clusterId": "c74399be3df66e32"
-  },
-  {
-    "id": "166bafd0b7ccf9ae",
-    "title": "A new stage for Austin: Introducing Longhorn Live",
-    "url": "https://texaslonghorns.com/news/2026/12/7/texas-athletics-a-new-stage-for-austin-introducing-longhorn-live",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
-    "kind": "article",
-    "publishedAt": "2026-12-07T18:15:00.000Z",
-    "snippet": "The 6,000-capacity venue will be developed by C3 Presents and Live Nation and will create a new home for Texas Volleyball.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/7/Longhorn_Live_-_Exterior_2.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wvball",
-    "clusterId": "166bafd0b7ccf9ae"
   },
   {
     "id": "50ac55feb5f280be",
