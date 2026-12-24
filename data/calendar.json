@@ -21020,7 +21020,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        196,
         129,
         72,
         66,
@@ -21039,7 +21038,8 @@
         308,
         271,
         245,
-        219
+        219,
+        196
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -21155,7 +21155,17 @@
         "Kelsey Shimmick": "Grapevine",
         "Lindsey Meyer": "Coppell",
         "Phoenetia Browne": "Rutgers Prep",
-        "Sydney Shutter": "Bowie"
+        "Sydney Shutter": "Bowie",
+        "Ava Vogel": "Roosevelt",
+        "Brooke Gilbert": "Glacier Peak",
+        "Cierra Grubbs": "Union Grove",
+        "Erin Geiger": "St. Mary's",
+        "Julie Arnold": "Round Rock",
+        "Katie Gernsbacher": "McCallum",
+        "Keagan McCoy": "West",
+        "Quinn Zulkowski": "Vandegrift",
+        "Sharis Lachappelle": "Johnson",
+        "Whitney Jaynes": "Plano West"
       },
       "indexed": 553
     },
