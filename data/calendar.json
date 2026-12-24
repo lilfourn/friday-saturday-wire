@@ -21149,7 +21149,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        304,
         292,
         266,
         244,
@@ -21172,7 +21171,8 @@
         375,
         363,
         347,
-        327
+        327,
+        304
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21231,7 +21231,10 @@
         "Claire Hahn": "Westlake High School",
         "Micaya White": "Centennial High School",
         "Orie Agbaji": "Oak Park High School",
-        "Riley Fisbeck": "La Grange High School"
+        "Riley Fisbeck": "La Grange High School",
+        "Blair Westerlund": "Brentwood Christian School",
+        "Morgan Johnson": "DeSoto",
+        "Yaasmeen Bedart-Ghani": "Redondo Union"
       },
       "indexed": 554
     },

@@ -219,6 +219,26 @@
     "clusterId": "b78247299a6e0fac"
   },
   {
+    "id": "cdc28f494a329977",
+    "title": "Texas Named 'Worst' Team Remaining In The College Football Playoff",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-named-worst-team-remaining-214004400.html",
+    "source": "The Spun",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T21:40:04.000Z",
+    "snippet": "According to one ex-player the Texas Longhorns are the \"worst\" team left in the 12-team College Football Playoff.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_spun_articles_751/12da42766cc899313726ceb6e1b0cf47.jpg",
+      "width": 3840,
+      "height": 2560
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "cdc28f494a329977"
+  },
+  {
     "id": "66f22cdb5bb3ddec",
     "title": "Texas' Derrek Cooper could make College Football Playoff history again in Rose Bowl",
     "url": "https://www.yardbarker.com/college_football/articles/texas_derrek_cooper_could_make_college_football_playoff_history_again_in_rose_bowl/s1_13132_44753703",
@@ -21297,24 +21317,6 @@
       "Georgia"
     ],
     "clusterId": "a1f05a59b2d16393"
-  },
-  {
-    "id": "8c65de941a0ff602",
-    "title": "Texas Longhorns Earn No. 5 Seed in Final College Football Playoff Bracket",
-    "url": "https://www.si.com/college/texas/football/texas-longhorns-earn-no-5-seed-in-final-college-football-playoff-bracket",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-06T17:32:37.000Z",
-    "snippet": "The Texas Longhorns are officially heading back to the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1641,h_923,x_0,y_73/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9656sxbjkr7jm8xrs.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "8c65de941a0ff602"
   },
   {
     "id": "50ac55feb5f280be",
