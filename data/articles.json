@@ -1,5 +1,45 @@
 [
   {
+    "id": "f408c24defa4e871",
+    "title": "Which young Texas defensive players have impressed Will Muschamp",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109408/texas-longhorns-defense-development-will-muschamp",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T02:09:01.000Z",
+    "snippet": "Beyond the deep and talented defensive line, the rotations for Texas Longhorns defensive coordinator Will Muschamp in 2026 haven’t employed many of the young…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308124576.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Will Muschamp"
+    ],
+    "clusterId": "f408c24defa4e871"
+  },
+  {
+    "id": "34c3b35d652b27f1",
+    "title": "Kevin Durant wears his Nike shoes despite split with brand",
+    "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-wears-nike-shoes-014005682.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T01:40:05.000Z",
+    "snippet": "Kevin Durant is no longer a Nike athlete, but he kept sporting his Nike shoes for the Rockets' game against the 76ers.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "5afe16e60cc15b12"
+  },
+  {
     "id": "45d4c45814ad85eb",
     "title": "NFL Week 16 injuries: Rams' Davante Adams ruled out, Bijan Robinson misses practice for Falcons",
     "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/",
@@ -21275,48 +21315,6 @@
       "Boise State"
     ],
     "clusterId": "3ae49cb6ec8efe62"
-  },
-  {
-    "id": "7253984d5208d963",
-    "title": "Texas and Texas Tech secure spots in 12-team College Football Playoff bracket",
-    "url": "https://www.fox7austin.com/sports/texas-texas-tech-secure-spots-12-team-college-football-playoff-bracket",
-    "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-06T17:46:19.000Z",
-    "snippet": "Texas earned the No. 5 seed to host Boise State in Austin while No. 10 Texas Tech travels to face Miami in the first round of Sunday's 12-team College Football…",
-    "image": {
-      "url": "https://static.fox4news.com/www.fox4news.com/content/uploads/2026/12/gettyimages-2256757614.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox7-sports",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "3ae49cb6ec8efe62"
-  },
-  {
-    "id": "a1f05a59b2d16393",
-    "title": "Texas should honestly be grateful for where it fell in CFP rankings after loss to Georgia",
-    "url": "https://hookemheadlines.com/texas-longhorns-should-honestly-be-grateful-for-where-fell-in-cfp-rankings-after-loss-to-georgia",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T17:37:00.000Z",
-    "snippet": "The Longhorns fell well short of glory in the SEC Championship, but maybe Texas should be happy about where it landed in the College Football Playoff picture.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4523,h_2544,x_0,y_372/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m962zdj83f2rkvc4ht.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "a1f05a59b2d16393"
   },
   {
     "id": "50ac55feb5f280be",

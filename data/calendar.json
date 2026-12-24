@@ -18816,7 +18816,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        209,
         79,
         183,
         78,
@@ -18881,7 +18880,8 @@
         317,
         285,
         248,
-        241
+        241,
+        209
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19093,7 +19093,20 @@
         "Matthew Schmidt": "Regis Jesuit",
         "Travis Duke": "Dawson",
         "Tres Barrera": "Mission Sharyland",
-        "Ty Culbreth": "Bryan"
+        "Ty Culbreth": "Bryan",
+        "Ben Johnson": "Westwood",
+        "Blake Goins": "Pearland",
+        "Brooks Marlow": "Giddings",
+        "C.J Hinojosa": "Klein Collins",
+        "Chad Hollingsworth": "Robinson",
+        "Collin Shaw": "Westlake",
+        "Connor Macalla": "Langham Creek",
+        "Grant Martin": "Burnet",
+        "James Swan": "Little Cypress-Mauriceville",
+        "Kirby Bellow": "Nederland",
+        "Parker French": "Dripping Springs",
+        "Taylor Stell": "Lake Highlands",
+        "Ty Marlow": "Giddings"
       },
       "indexed": 551
     },
@@ -21242,7 +21255,6 @@
       "slug": "track-and-field",
       "current": 561,
       "pending": [
-        252,
         230,
         203,
         154
@@ -21256,7 +21268,8 @@
         360,
         337,
         312,
-        289
+        289,
+        252
       ],
       "schools": {
         "Abigail Wolfe": "Wolmer's Trust HS for Girls",
@@ -21619,7 +21632,37 @@
         "Spencer McCloud": "Argyle",
         "Steele Wasik": "St. Edward",
         "Sydne Fowler": "Westlake",
-        "Wesley Ward": "Flower Mound"
+        "Wesley Ward": "Flower Mound",
+        "Aldrich Bailey, Jr.": "Mansfield Timberview",
+        "Allen Sumrall": "Albuquerque Academy",
+        "Andrew Powell": "Brentwood Academy",
+        "Andrew Price": "Strake Jesuit Prep",
+        "Byron Robinson": "Western Branch",
+        "Carlton Anumnu": "Stafford",
+        "Charles Anumnu": "Stafford",
+        "Chris Irvin": "Westlake",
+        "Chrisann Gordon": "",
+        "Darren Medrano": "Georgetown",
+        "Derrell Manhertz": "Kingsway",
+        "Devin Lofland": "Rider",
+        "Emily Golla": "Kingwood",
+        "Georgia Burner": "College Park",
+        "Jacob Gray": "Central",
+        "Mawardi Berkhadley": "McKinney North",
+        "Nate Moore": "Lockhart",
+        "Nick Phynn": "Jamaica College",
+        "Nina Flores": "Birdville",
+        "Pamela Uchebo": "Lubbock",
+        "Parks McNeil": "Kerrville Tivy",
+        "Raquel Tjernagel": "New Westminster Secondary School",
+        "Robert Uhr": "Lockhart",
+        "Sandie Raines": "Kingwood",
+        "Senoj-Jay Givans": "Munro College",
+        "Spencer Dodds": "Great Oak",
+        "Spencer Dunkerley-Offor": "St. Stephen's Episcopal",
+        "Taryn Shanes": "Plano West",
+        "Taylor Walker": "Great Oak",
+        "Teesa Mpagi": "The Woodlands"
       },
       "indexed": 561
     },
