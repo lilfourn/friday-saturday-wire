@@ -1579,6 +1579,15 @@
     ],
     "summary": "Texas jumped to No. 2 in the AP poll after an overtime win over Miami. The Longhorns remain undefeated in their second season under Sean Miller."
   },
+  "45d4c45814ad85eb": {
+    "createdAt": "2026-12-24T00:48:10.133Z",
+    "inputHash": "6736c2842325f37e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": "Several NFL stars are dealing with injuries ahead of the Christmas slate. In Week 16, the Rams' Davante Adams is ruled out, and the Falcons' Bijan Robinson misses practice."
+  },
   "46231507538fce1a": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "b56d6644ef91c8d5",

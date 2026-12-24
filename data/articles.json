@@ -1,5 +1,27 @@
 [
   {
+    "id": "45d4c45814ad85eb",
+    "title": "NFL Week 16 injuries: Rams' Davante Adams ruled out, Bijan Robinson misses practice for Falcons",
+    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-23T23:52:28.000Z",
+    "snippet": "Several stars are dealing with injuries ahead of the NFL's Christmas slate, with key absences confirmed and playoff contenders monitoring important players",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/23/1e2e0b1b-37a7-4148-a03f-5ac0b499dfa0/da.jpg"
+    },
+    "topics": [],
+    "feedId": "cbssports-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "45d4c45814ad85eb"
+  },
+  {
     "id": "5ba40564ebc1b10e",
     "title": "Scottie Scheffler's 2026 should tell you something about his 2027",
     "url": "https://sports.yahoo.com/golf/articles/scottie-schefflers-2026-tell-something-235043944.html",
@@ -21317,31 +21339,6 @@
     "clusterId": "50ac55feb5f280be"
   },
   {
-    "id": "e09dba8a06e1d9e4",
-    "title": "Arch Manning hit hard by Georgia in SEC title game loss. 'He battled,' Sarkisian says",
-    "url": "https://www.kxan.com/sports-general/horns-report/arch-manning-hit-hard-by-georgia-in-sec-title-game-loss-he-battled-sarkisian-says/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-06T13:07:30.000Z",
-    "snippet": "As woeful as Manning’s first-half stats were in the fifth-ranked Longhorns' 34-17 loss, the performance of his offensive line was worse.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP26339834301630-1-e1796527684721.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Arch Manning",
-      "Georgia"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "e09dba8a06e1d9e4"
-  },
-  {
     "id": "e97f2b3852eefce7",
     "title": "Central Texas high school football scores: regional finals",
     "url": "https://www.kxan.com/sports/texas-high-school-football-scores-regional-finals/",
@@ -21422,24 +21419,6 @@
     ],
     "feedId": "kxan-high-school",
     "clusterId": "03b96aaa18c9be8a"
-  },
-  {
-    "id": "b985140eda0fb3e5",
-    "title": "Westlake football standouts sign with Texas, Penn",
-    "url": "https://www.kxan.com/sports-general/high-school-sports/westlake-football-standouts-sign-with-texas-penn/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/high-school-sports/",
-    "kind": "article",
-    "publishedAt": "2026-12-02T17:32:04.000Z",
-    "snippet": "Two Westlake football players are headed to college, with one staying in Austin to play for the Longhorns and the other heading to the Ivy League.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/INV-001_8839.MXF_.21_04_33_02.Still003.jpg?w=900"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "kxan-high-school",
-    "clusterId": "b985140eda0fb3e5"
   },
   {
     "id": "6bba2fbb9fdcee58",
