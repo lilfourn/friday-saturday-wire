@@ -20331,7 +20331,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        237,
         205,
         176,
         99,
@@ -20352,7 +20351,8 @@
         307,
         293,
         290,
-        250
+        250,
+        237
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20443,7 +20443,13 @@
         "Mickenzi Krpec": "Foster",
         "Stephanie Wong": "Westlake",
         "Taylor McAllister": "McKinney North",
-        "Tiarra Davis": "Henderson"
+        "Tiarra Davis": "Henderson",
+        "Christina Bardwell": "Hargrave",
+        "Erin Shireman": "Lutheran South Academy",
+        "Holly Kern": "Plano East",
+        "Lindsey Stephens": "Hamshire-Fannett",
+        "Rachel Scott": "Plano East",
+        "Stephanie Ceo": "Bear River"
       },
       "indexed": 557
     },

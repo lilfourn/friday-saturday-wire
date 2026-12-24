@@ -1,5 +1,32 @@
 [
   {
+    "id": "2effea7a536ef0a9",
+    "title": "3 Texas Rose Bowl Records Arch Manning Could Break Against Wake Forest",
+    "url": "https://www.si.com/college/texas/football/3-texas-rose-bowl-records-arch-manning-could-break-against-wake-forest",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-24T23:00:00.000Z",
+    "snippet": "Vince Young delivered two legendary perfomances in Pasadena, but Wake Forest's defensive tendencies could help Arch Manning eclipse several of his passing…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4578,h_2575,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01majssj9yrhjac3gspf.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "clusterId": "2effea7a536ef0a9"
+  },
+  {
     "id": "73dda9c5f5eec2b2",
     "title": "Patrick Beverley Calls Out Kevin Durant Dissing JR Smith After Cavs Champs Trolled KD in Viral Video",
     "url": "https://bleacherreport.com/articles/25548789-patrick-beverley-calls-out-kevin-durant-dissing-jr-smith-after-cavs-champs-trolled-kd-viral-video",
@@ -21288,30 +21315,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "ea5d91403bb3e56a"
-  },
-  {
-    "id": "e8d57ed9f4f7f375",
-    "title": "Texas' Colin Simmons Wins National Defensive Player of the Year Award",
-    "url": "https://www.si.com/college/texas/football/texas-colin-simmons-wins-national-defensive-player-of-the-year-award",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-08T04:03:26.000Z",
-    "snippet": "Texas Longhorns star defensive end Colin Simmons is officially the best defensive player in college football.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1439,h_809,x_0,y_182/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m99wgrx9bzpyhfcvkq.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "e8d57ed9f4f7f375"
   },
   {
     "id": "50ac55feb5f280be",

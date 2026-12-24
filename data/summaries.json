@@ -1207,6 +1207,15 @@
     ],
     "summary": null
   },
+  "2effea7a536ef0a9": {
+    "createdAt": "2026-12-24T23:12:21.769Z",
+    "inputHash": "caed9dda9b00e62c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "2f04f7ef2b914dfe": {
     "createdAt": "2026-12-21T01:18:15.024Z",
     "inputHash": "b0253ff7624fb81f",
@@ -3443,13 +3452,14 @@
     "summary": "Nike ended its lifetime partnership with Houston Rockets star Kevin Durant on Monday, making the split effective immediately. Attorney Alex Spiro accused Nike of improperly terminating the 19-year relationship, alleging it was using anti-competitive power against a youth league not affiliated with the company. Durant said he was shocked and saddened to learn the termination followed his investment in a youth basketball league."
   },
   "9489a42f2b94fa41": {
-    "createdAt": "2026-12-24T17:11:32.317Z",
-    "inputHash": "5221f2ae971e8e14",
+    "createdAt": "2026-12-24T23:12:21.769Z",
+    "inputHash": "f47cb20e60164b9d",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Athlon Sports"
+      "Athlon Sports",
+      "Bleacher Report"
     ],
-    "summary": "Arch Manning said he spoke with his father, Cooper, while driving and recalled that Cooper would have thought it crazy to predict Texas would reach the Rose Bowl after the Florida loss. The Longhorns won their final six regular-season games, lost to Georgia in the SEC Championship and then beat Boise State in the playoff's first round. Texas faces Wake Forest on Jan. 1."
+    "summary": "Arch Manning reflected on Texas' playoff run before the Rose Bowl, where the Longhorns will face Wake Forest on Jan. 1. He said a drive with his father, Cooper Manning, turned into a discussion about the team's turnaround after losses to Oklahoma and Florida. Texas won its final six regular-season games and beat Boise State in the playoff's first round before losing to Georgia in the SEC Championship Game."
   },
   "94cf26494c0343f3": {
     "createdAt": "2026-12-18T17:47:21.824Z",
