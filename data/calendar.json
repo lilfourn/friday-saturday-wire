@@ -18704,6 +18704,18 @@
         },
         {
           "sport": "Tennis",
+          "date": "2027-01-04",
+          "endDate": "2027-01-10",
+          "title": "ASB Classic",
+          "venue": "Auckland, NZL",
+          "fieldId": "1049/2027",
+          "fieldUrl": "https://www.wtatennis.com/tournaments/1049/auckland/2027/player-list",
+          "athletes": [
+            "Allura Zamarripa"
+          ]
+        },
+        {
+          "sport": "Tennis",
           "date": "2027-01-11",
           "endDate": "2027-01-16",
           "title": "Hobart International",
@@ -19877,9 +19889,7 @@
     "Men's Basketball": {
       "slug": "mens-basketball",
       "current": 552,
-      "pending": [
-        22
-      ],
+      "pending": [],
       "completed": [
         489,
         431,
@@ -19898,7 +19908,8 @@
         27,
         26,
         24,
-        23
+        23,
+        22
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -20018,7 +20029,10 @@
         "Varez Ward": "The Patterson School [N.C.]",
         "A.J. Abrams": "McNeil",
         "Connor Atchley": "Clear Lake",
-        "Harrison Smith": "Jones"
+        "Harrison Smith": "Jones",
+        "D.J. Augustin": "Brother Martin",
+        "Ian Mooney": "",
+        "J.D. Lewis": "Midland [TX] College"
       },
       "indexed": 552
     },
@@ -20026,7 +20040,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        68,
         67,
         65,
         64
@@ -20045,7 +20058,8 @@
         232,
         194,
         169,
-        70
+        70,
+        68
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -20099,7 +20113,13 @@
         "Toni Hakula": "Etela-Tapiolan",
         "Brandon Stone": "Cornwall Hill",
         "Cody Gribble": "Highland Park",
-        "Julio Vegas": "Cecilio Acosta"
+        "Julio Vegas": "Cecilio Acosta",
+        "Adam Wennerstrom": "Lake Travis",
+        "Alex Moon": "Plano West",
+        "Brett Spencer": "Plano West",
+        "Dylan Frittelli": "St. Alban's College",
+        "Jordan Spieth": "Dallas Jesuit",
+        "Steffan Schmieding": "Westlake"
       },
       "indexed": 558
     },

@@ -2112,6 +2112,16 @@
     ],
     "summary": null
   },
+  "560141862f98903b": {
+    "createdAt": "2026-12-25T14:13:48.663Z",
+    "inputHash": "2556ae024ad99d7c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Bleacher Report"
+    ],
+    "summary": "Atlanta Falcons running back Bijan Robinson did not practice Thursday with a knee injury ahead of Sunday's game against the Tampa Bay Buccaneers. He was hurt during Week 15's 22-21 win over the Washington Commanders. Wide receiver Drake London practiced limitedly with a concussion, and the Falcons have been eliminated from playoff contention."
+  },
   "561d69ba305e4152": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "cd663944518b0095",
@@ -4796,6 +4806,15 @@
       "TexasLonghorns.com"
     ],
     "summary": "Sean Miller joined Jon Rothstein on \"Inside College Basketball Now\" on Dec. 15 to discuss the Longhorns' 11-0 start. He also spoke with John Fanta on NBC Sports' \"Fanta in 60\" about the same unbeaten start."
+  },
+  "dc2861467ca90234": {
+    "createdAt": "2026-12-25T14:13:48.663Z",
+    "inputHash": "7e5f881dd60a6234",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
   },
   "dc7576876b9450f2": {
     "createdAt": "2026-12-23T22:12:31.239Z",

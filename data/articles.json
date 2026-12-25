@@ -1,5 +1,48 @@
 [
   {
+    "id": "dc2861467ca90234",
+    "title": "Georgia or BYU: Who Would Texas Rather Face in the CFP Semifinals?",
+    "url": "https://www.si.com/college/texas/football/georgia-or-byu-who-would-texas-rather-face-in-cfp-semifinals",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-25T14:00:00.000Z",
+    "snippet": "The College Football Playoff is shaping up.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6312,h_3550,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mahxwf3w693m19mdwv.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "dc2861467ca90234"
+  },
+  {
+    "id": "560141862f98903b",
+    "title": "Bijan Robinson, Drake London injury updates: Falcons vs. Buccaneers injury report",
+    "url": "https://sports.yahoo.com/nfl/articles/bijan-robinson-drake-london-injury-135433426.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T13:54:33.000Z",
+    "snippet": "Here’s the latest on Drake London and Bijan Robinson’s injury situations from the Falcons’ Thursday injury report.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/0c6e319512b93d6631b9412b4cbfd6ee.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "81f2a7fb8040929a"
+  },
+  {
     "id": "e607deb9e80f3456",
     "title": "The history behind why the Texas Longhorns are so excited to return to the Rose Bowl",
     "url": "https://hookemheadlines.com/history-behind-why-texas-longhorns-excited-return-rose-bowl",
@@ -21262,51 +21305,6 @@
     ],
     "feedId": "texaslonghorns-mbball",
     "clusterId": "2d43287243f3401c"
-  },
-  {
-    "id": "2666ad98fd5995c6",
-    "title": "Sean Miller Shares Positive Injury Update on Isaiah Johnson Before Texas-Miami",
-    "url": "https://www.si.com/college/texas/basketball/sean-miller-shares-positive-injury-update-isaiah-johnson-before-texas-miami",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-09T04:13:44.000Z",
-    "snippet": "Texas Longhorns guard Isaiah Johnson suffered an injury in the win over Jackson State.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3564,h_2004,x_0,y_182/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9cadndm1qynzhk7e5.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Sean Miller"
-    ],
-    "athletes": [
-      "Isaiah Johnson"
-    ],
-    "clusterId": "2666ad98fd5995c6"
-  },
-  {
-    "id": "09a39984d6cc0f84",
-    "title": "What Boise State’s Two Losses Can Teach Texas Ahead of the CFP",
-    "url": "https://www.si.com/college/texas/football/what-boise-state-two-losses-can-teach-texas-ahead-of-the-cfp",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-08T22:35:00.000Z",
-    "snippet": "Boise State has two losses coming into the College Football Playoff, Texas has a lot to learn going into round one.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5472,h_3078,x_0,y_552/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9bn9c1jbdag071m8j.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "09a39984d6cc0f84"
   },
   {
     "id": "50ac55feb5f280be",
