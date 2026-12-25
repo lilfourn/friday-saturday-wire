@@ -1,5 +1,47 @@
 [
   {
+    "id": "e607deb9e80f3456",
+    "title": "The history behind why the Texas Longhorns are so excited to return to the Rose Bowl",
+    "url": "https://hookemheadlines.com/history-behind-why-texas-longhorns-excited-return-rose-bowl",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T13:00:01.000Z",
+    "snippet": "The Rose Bowl has been good to the Longhorns, so it shouldn't be surprising that Texas is excited to return to Pasadena for the College Football Playoff.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1693,h_952,x_0,y_703/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01macybjkn7zhrayb056.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "clusterId": "e607deb9e80f3456"
+  },
+  {
+    "id": "24bbbc59c00a2258",
+    "title": "Arch Manning Is Ready for the Brightest Stage in College Football",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-ready-brightest-stage-130000655.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T13:00:00.000Z",
+    "snippet": "Arch Manning is getting the opportunity every young quarterback dreams about.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/b8704003318ef445019ff832b42282d6.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "24bbbc59c00a2258"
+  },
+  {
     "id": "44437fb7e558f192",
     "title": "Texas QB Arch Manning Gives Blunt Response Amid Transfer Portal Speculation",
     "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-gives-063130613.html",
@@ -21265,45 +21307,6 @@
       "Boise State"
     ],
     "clusterId": "09a39984d6cc0f84"
-  },
-  {
-    "id": "625c3f5258f72da1",
-    "title": "Steve Sarkisian gains even more recruiting material with a Texas-sized MNF Longhorn reunion",
-    "url": "https://hookemheadlines.com/steve-sarkisian-gains-even-more-recruiting-material-with-texas-sized-mnf-longhorn-reunion",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-08T22:30:00.000Z",
-    "snippet": "When a couple of Longhorn Legends reunited after Monday Night Football, Texas head coach Steve Sarkisian only gained more material to use on the recruiting…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3000,h_1687,x_0,y_171/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9beaj02hj5nqtbrgy.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "625c3f5258f72da1"
-  },
-  {
-    "id": "c4bda155b5ee2ecb",
-    "title": "No. 3 Women’s Basketball’s Booker named National, SEC Player of the Week",
-    "url": "https://texaslonghorns.com/news/2026/12/8/womens-basketball-no-3-womens-basketballs-booker-named-national-sec-player-of-the-week",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-08T21:13:00.000Z",
-    "snippet": "Booker averaged 26.5 points per game and led Texas to a pair of ranked wins.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/8/Madison_Booker_Women_s_Basketball_vs_TCU_KPB0906.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wbball",
-    "clusterId": "c4bda155b5ee2ecb"
   },
   {
     "id": "50ac55feb5f280be",

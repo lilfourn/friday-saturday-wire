@@ -964,6 +964,15 @@
     ],
     "summary": null
   },
+  "24bbbc59c00a2258": {
+    "createdAt": "2026-12-25T13:16:15.461Z",
+    "inputHash": "a26eb240878f33ae",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Arch Manning has a chance to lead Texas to a national championship during the College Football Playoff. Texas beat Boise State 44-18 in the first round, and head coach Steve Sarkisian believes the Longhorns have the talent to compete with anyone in the country."
+  },
   "24c31b323c092ae9": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "2e616da432da7330",
@@ -5084,6 +5093,15 @@
       "Bleacher Report"
     ],
     "summary": "Richard Jefferson continued his online feud with Kevin Durant, joining other former Cleveland Cavaliers teammates in criticizing Durant's 2016 move to the Golden State Warriors. Jefferson also trolled Durant with statistics from the NBA Finals."
+  },
+  "e607deb9e80f3456": {
+    "createdAt": "2026-12-25T13:16:15.461Z",
+    "inputHash": "c9eb8b8f5d295abb",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
   },
   "e67eb266783ec964": {
     "createdAt": "2026-12-22T03:08:48.776Z",

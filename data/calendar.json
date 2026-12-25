@@ -18742,7 +18742,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        77,
         73,
         51,
         46,
@@ -18807,7 +18806,8 @@
         209,
         79,
         183,
-        78
+        78,
+        77
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19067,7 +19067,21 @@
         "Sam Shaw": "Stephen F. Austin HS",
         "Sam Stafford": "Klein Collins",
         "Tim Maitland": "Heritage",
-        "Trevor Tekyl": "Kempner"
+        "Trevor Tekyl": "Kempner",
+        "Andrew McKirahan": "Georgetown",
+        "Ben Kaplan": "Windward School",
+        "Brandon Loy": "Rowlett",
+        "Clayton Crum": "Klein",
+        "Cole Green": "Coppell",
+        "Dex Kjerstad": "Canyon Randall",
+        "Keifer Nuncio": "Katy",
+        "Kendal Carrillo": "Sweetwater",
+        "Lucas Kephart": "Sacramento City College",
+        "Paul Montalbano": "Ball",
+        "Ryan Ford": "Plano West",
+        "Stayton Thomas": "Corsicana",
+        "Tant Shepherd": "Flower Mound",
+        "Taylor Jungmann": "Georgetown"
       },
       "indexed": 551
     },
