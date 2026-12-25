@@ -20012,7 +20012,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        70,
         68,
         67,
         65,
@@ -20031,7 +20030,8 @@
         253,
         232,
         194,
-        169
+        169,
+        70
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -20082,7 +20082,10 @@
         "Sammy Smith": "Highland Park",
         "Will Griffin": "Lufkin",
         "Johnathan Schnitzer": "Kinkaid",
-        "Toni Hakula": "Etela-Tapiolan"
+        "Toni Hakula": "Etela-Tapiolan",
+        "Brandon Stone": "Cornwall Hill",
+        "Cody Gribble": "Highland Park",
+        "Julio Vegas": "Cecilio Acosta"
       },
       "indexed": 558
     },
@@ -20090,7 +20093,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        71,
         61,
         50,
         44,
@@ -20110,7 +20112,8 @@
         255,
         238,
         206,
-        175
+        175,
+        71
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20292,7 +20295,20 @@
         "Patrick LaBrode": "Clear Brook",
         "Patrick Murphy": "Thetford Academy",
         "Reid Walker": "Garfield",
-        "Will McCraney": "Lee"
+        "Will McCraney": "Lee",
+        "Austin Surhoff": "St. Paul's",
+        "Ben Anderson": "Austin",
+        "Caden Darling": "The Woodlands",
+        "Cole Cragin": "Friendswood",
+        "Conor Swanson": "Sickles",
+        "Dax Hill": "Round Rock",
+        "Keegan Severns": "Lathrop",
+        "Kerrington Hill": "Round Rock",
+        "Madison Wenzler": "Father Ryan",
+        "Michael McBroom": "",
+        "Myles Herzog": "Tomball",
+        "Ryan Anthony": "College Park",
+        "Wyatt Collins": "Mamaroneck"
       },
       "indexed": 560
     },

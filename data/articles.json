@@ -1,5 +1,48 @@
 [
   {
+    "id": "44437fb7e558f192",
+    "title": "Texas QB Arch Manning Gives Blunt Response Amid Transfer Portal Speculation",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-gives-063130613.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T06:31:30.000Z",
+    "snippet": "Texas Longhorns QB Arch Manning was blunt about the transfer portal speculation about his future ahead of the Rose Bowl game.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/14e74427b429998a45f770bd9b49da2c.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "44437fb7e558f192"
+  },
+  {
+    "id": "17a8d213df3b4398",
+    "title": "UNLV’s Kayden McGee Does Something No College Football Player Has Since Bijan Robinson",
+    "url": "https://sports.yahoo.com/college-football/articles/unlv-kayden-mcgee-does-something-063040736.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T06:30:40.000Z",
+    "snippet": "The UNLV Rebels gave college football fans something entertaining to watch on Christmas Eve as they took on the San Diego State Aztecs in the Hawai’i Bowl.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/2c70d541ff257974d02e00b537b3be87.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "0059cb2934fd5693"
+  },
+  {
     "id": "0059cb2934fd5693",
     "title": "UNLV football’s Kayden McGee joins Bijan Robinson in bowl game history",
     "url": "https://sports.yahoo.com/college-football/articles/unlv-football-kayden-mcgee-joins-054312850.html",
@@ -21161,7 +21204,7 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-mbball",
-    "clusterId": "6d42fb42041c8def"
+    "clusterId": "2d43287243f3401c"
   },
   {
     "id": "2666ad98fd5995c6",
@@ -21268,46 +21311,6 @@
       "Vince Young"
     ],
     "clusterId": "56f348a0b277f9ce"
-  },
-  {
-    "id": "05d0a820bdd9e706",
-    "title": "The College Football Playoff Gives Steve Sarkisian a Chance to Fix What Ails Texas",
-    "url": "https://www.si.com/college/texas/the-college-football-playoff-gives-steve-sarkisian-a-chance-to-fix-what-ails-texas",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-08T19:19:11.000Z",
-    "snippet": "Texas does not need to scrap its offensive identity before the playoffs, but Sarkisian has an opportunity to address some of the issues that Georgia and the…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4184,h_2353,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9bf6cawdxy5pjppg1.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Steve Sarkisian",
-      "Georgia"
-    ],
-    "clusterId": "05d0a820bdd9e706"
-  },
-  {
-    "id": "6d42fb42041c8def",
-    "title": "Texas Longhorns men's basketball vs. Jackson State: How to watch, odds, prediction, more",
-    "url": "https://hookemheadlines.com/texas-longhorns-mens-basketball-vs-jackson-state-how-to-watch-odds-prediction-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-08T19:00:00.000Z",
-    "snippet": "The Texas men's basketball team is back home in the Moody Center, and the Longhorns are heavily favored over the Jackson State Tigers.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3535,h_1988,x_956,y_357/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9b8gwr2mzch45ef3k.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "6d42fb42041c8def"
   },
   {
     "id": "50ac55feb5f280be",
