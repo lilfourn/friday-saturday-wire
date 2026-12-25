@@ -90,6 +90,21 @@
     "clusterId": "234532816fd36668"
   },
   {
+    "id": "21a2031a82ace2b0",
+    "title": "\"Not gonna act like LeBron James didn't start this whole create your own team\": Tom Brady's ex-teammate slams Cavs' crew over Kevin Durant comments",
+    "url": "https://www.sportskeeda.com/nfl/news-not-gonna-act-like-lebron-james-start-whole-create-team-tom-brady-s-ex-teammate-slams-cavs-crew-kevin-durant-comments",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-25T15:13:43.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "21a2031a82ace2b0"
+  },
+  {
     "id": "a6d89ed37d7523d9",
     "title": "Georgia or BYU: Who Would Texas Rather Face in the CFP Semifinals?",
     "url": "https://sports.yahoo.com/college-football/articles/georgia-byu-texas-rather-face-140005673.html",
@@ -21274,31 +21289,6 @@
       "Colin Simmons"
     ],
     "clusterId": "450f6b573036db02"
-  },
-  {
-    "id": "2e58bec6ec677dd4",
-    "title": "Texas Longhorns Legend Wants Neutral-Site Rematch With Georgia in CFP",
-    "url": "https://www.si.com/college/texas/football/texas-longhorns-legend-wants-neutral-site-rematch-with-georgia-in-cfp",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-09T14:30:00.000Z",
-    "snippet": "Former Texas running back Jamaal Charles explained why he wants the Longhorns to get a neutral-site College Football Playoff rematch with Georgia.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4806,h_2703,x_0,y_103/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9cn1f1ms8cxnpvfza.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Georgia",
-      "Myron Charles"
-    ],
-    "athletes": [
-      "Jamaal Charles"
-    ],
-    "clusterId": "2e58bec6ec677dd4"
   },
   {
     "id": "ac555928034066aa",
