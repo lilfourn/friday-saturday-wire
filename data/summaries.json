@@ -9,6 +9,15 @@
     ],
     "summary": "UNLV beat the San Diego Aztecs 47-25 in the Sheraton Hawaiʻi Bowl on Thursday, earning its first bowl win under Dan Mullen. McGee had 140 receiving yards and two receiving touchdowns on four catches, plus a rushing touchdown. He became the first FBS player with two receiving touchdowns and a rushing touchdown in a bowl game since Bijan Robinson in the 2020 Alamo Bowl."
   },
+  "0134ef41a6b84ba2": {
+    "createdAt": "2026-12-25T19:41:43.052Z",
+    "inputHash": "ce61a23cf2709647",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Steve Sarkisian said Texas still expects a tough Rose Bowl fight against Wake Forest after Jake Dickert's move to Michigan. Sarkisian said not one Wake Forest player opted out of the game after almost all of its coaches moved to Michigan. He blamed the overlap of coaching moves, the transfer portal and the playoff calendar rather than Dickert, with Texas set to play Wake Forest on New Year's Day."
+  },
   "01dc400555d28bcd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "6439ce95490b8772",
@@ -446,6 +455,15 @@
       "HEAVY"
     ],
     "summary": "Texas Longhorns EDGE Smith Orogbo is entering the transfer portal. The 6'4, 230-pound defender was a Top 40 recruit and the No. 5 EDGE in the 2025 Rivals300. He recorded 1.5 sacks with Texas and has three years of eligibility left."
+  },
+  "0f54b9a8e0661abe": {
+    "createdAt": "2026-12-25T19:41:43.052Z",
+    "inputHash": "c2563a536ec19180",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ProFootball Talk on NBC Sports"
+    ],
+    "summary": "The Packers tied the Bears 7-7 on Christmas Day in Chicago, recovering a fumble and scoring a touchdown. Micah Parsons stripped Caleb Williams with Chicago leading 7-0 in the second quarter, and two plays later Jordan Love threw a 22-yard touchdown pass to Matthew Golden."
   },
   "0f593c31b30dbd56": {
     "createdAt": "2026-12-22T05:38:32.236Z",
@@ -4210,6 +4228,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas added former Kansas setter Cristin Cline from the NCAA transfer portal after the conclusion of the 2026 season. The 5’11 setter has one season of eligibility remaining. She sought more playing time after appearing in only 12 matches and playing just 26 sets at Kansas."
+  },
+  "b3717902676af00a": {
+    "createdAt": "2026-12-25T19:41:43.052Z",
+    "inputHash": "94dba4556a6be487",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": null
   },
   "b46e6d11bd221df2": {
     "createdAt": "2026-12-20T19:38:11.247Z",

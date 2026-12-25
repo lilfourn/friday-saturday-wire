@@ -1,5 +1,65 @@
 [
   {
+    "id": "b3717902676af00a",
+    "title": "Bijan Robinson, Amon-Ra St. Brown, NFL Injury Statuses and Fantasy Impact for Week 16",
+    "url": "https://bleacherreport.com/articles/25548892-bijan-robinson-amon-ra-st-brown-nfl-injury-statuses-and-fantasy-impact-week-16",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-25T19:29:12.000Z",
+    "snippet": "Bijan Robinson and Amon-Ra St. Brown are among the most notable players facing injury issues ahead of their Week 16 games.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-12/212408d4a574429ca89fbefcbbeddf94/Falcons_Commanders_Football_4_743_6857x3858_(0,235).jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "b3717902676af00a"
+  },
+  {
+    "id": "0f54b9a8e0661abe",
+    "title": "Micah Parsons forces Caleb Williams fumble, Jordan Love to Matthew Golden TD ties game 7-7",
+    "url": "https://sports.yahoo.com/nfl/articles/micah-parsons-forces-caleb-williams-191407178.html",
+    "source": "ProFootball Talk on NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T19:14:07.000Z",
+    "snippet": "The Packers have tied it up in Chicago.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Matthew Golden"
+    ],
+    "athletes": [
+      "Matthew Golden"
+    ],
+    "clusterId": "0f54b9a8e0661abe"
+  },
+  {
+    "id": "0134ef41a6b84ba2",
+    "title": "Texas HC Steve Sarkisian Doesn’t Hold Back on Wake Forest Losing Jake Dickert",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-hc-steve-sarkisian-doesn-190621416.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T19:06:21.000Z",
+    "snippet": "Texas Longhorns head coacg Steve Sarkisian gets real on Wake Forest losing Jake Dickert to Michigan before Rose Bowl.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/e190b6949c5443208540e9389dcba302.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "clusterId": "0134ef41a6b84ba2"
+  },
+  {
     "id": "fb4b3e3781318ea8",
     "title": "Inside Texas’ Christmas Check-In: Practice Plans, Offensive Changes and Injury Updates",
     "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-christmas-check-in-practice-plans-offensive-changes-and-injury-updates/",
@@ -21226,66 +21286,6 @@
     ],
     "feedId": "pod-inside-texas-football",
     "clusterId": "42c72129da4f2bde"
-  },
-  {
-    "id": "53a46399777d9493",
-    "title": "Texas's lone Signing Day holdout, 4-star Ismael Camara, isn't backing away from the Horns",
-    "url": "https://hookemheadlines.com/texas-lone-signing-day-holdout-4-star-ismael-camara-isnt-backing-away-from-longhorns",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-09T16:30:00.000Z",
-    "snippet": "Texas didn't see four-star interior offensive lineman Ismael Camara put pen to paper on National Signing Day, but he seems to still be all in on the Longhorns.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2389,h_1343,x_0,y_208/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9dnc3adtr7bkz6jwx.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "53a46399777d9493"
-  },
-  {
-    "id": "ed709d5e404c5374",
-    "title": "Why Hosting a CFP Game Means More to the Texas Longhorns Than Fans Realize",
-    "url": "https://www.si.com/college/texas/football/why-hosting-cfp-game-means-more-to-texas-longhorns-than-fans-realize",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-09T16:00:00.000Z",
-    "snippet": "Hosting No. 12 Boise State in the College Football Playoff first round gives the Texas Longhorns major recruiting, financial, and competitive perks.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1641,h_923,x_0,y_84/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9dcwf0wk72f8efdf9.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "ed709d5e404c5374"
-  },
-  {
-    "id": "025a5eb57e70cb0a",
-    "title": "Texas Turns the Page to Boise State, CFP Matchups Take Shape & NFL Storylines Heat Up",
-    "url": "https://www.spreaker.com/episode/texas-turns-the-page-to-boise-state-cfp-matchups-take-shape-nfl-storylines-heat-up--76950774",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-09T15:27:47.000Z",
-    "snippet": "The College Football Playoff is officially set, and the focus shifts to Texas' first-round showdown with Boise State.",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "025a5eb57e70cb0a"
   },
   {
     "id": "ac555928034066aa",

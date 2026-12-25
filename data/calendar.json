@@ -21651,7 +21651,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        191,
         156,
         109,
         108,
@@ -21674,7 +21673,8 @@
         292,
         266,
         244,
-        223
+        223,
+        191
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21751,7 +21751,12 @@
         "Lauren Beard": "Arlington",
         "Molly McCage": "Klein Collins",
         "Nicole Dalton": "Chaparral",
-        "Paulina Prieto Cerame": "Palmer Trinity School [Miami, Fla.]"
+        "Paulina Prieto Cerame": "Palmer Trinity School [Miami, Fla.]",
+        "Haley Eckerman": "East",
+        "Khat Bell": "North Mesquite",
+        "Pilar Victoria": "",
+        "Sara Hattis": "Cleveland HS",
+        "Tiffany Baker": ""
       },
       "indexed": 554
     },
