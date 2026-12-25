@@ -1,5 +1,28 @@
 [
   {
+    "id": "fb4b3e3781318ea8",
+    "title": "Inside Texas’ Christmas Check-In: Practice Plans, Offensive Changes and Injury Updates",
+    "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-christmas-check-in-practice-plans-offensive-changes-and-injury-updates/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T18:44:12.000Z",
+    "snippet": "Texas resumes preparation for Wake Forest tomorrow with an emphasis on defensive corrections and continued offensive adjustments.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/23135657/2026-12-19T232148Z_1618213293_MT1USATODAY30629714_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "fb4b3e3781318ea8"
+  },
+  {
     "id": "0ce676750a755da0",
     "title": "Merry Christmas, Texas Longhorns Football! Santa Ketch is here!",
     "url": "https://www.orangebloods.com/2026/12/25/merry-christmas-texas-longhorns-football-santa-ketch-is-here/",
@@ -21263,32 +21286,6 @@
       "Boise State"
     ],
     "clusterId": "025a5eb57e70cb0a"
-  },
-  {
-    "id": "450f6b573036db02",
-    "title": "Danny Davis: Georgia Sets the Standard; Boise State Faces Long Odds & Colin Simmons' Special Rise",
-    "url": "https://www.spreaker.com/episode/danny-davis-georgia-sets-the-standard-boise-state-faces-long-odds-colin-simmons-special-rise--76950773",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-09T15:24:29.000Z",
-    "snippet": "Danny Davis joins The Morning Kickoff to recap the SEC Championship and discuss why Georgia remains the standard that every program, including Texas, is…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Georgia",
-      "Boise State",
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "450f6b573036db02"
   },
   {
     "id": "ac555928034066aa",

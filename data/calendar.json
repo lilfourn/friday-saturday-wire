@@ -21561,7 +21561,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        62,
         60,
         59,
         58,
@@ -21582,7 +21581,8 @@
         220,
         200,
         202,
-        171
+        171,
+        62
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21641,7 +21641,9 @@
         "Ratnika Batra": "Bal Bharti Public School",
         "Annat Rabinovich": "Katy Taylor",
         "Elizabeth Begley": "Hilton Head Island Prep (S.C.)",
-        "Juliana Gajic": "Bridgeway Academy"
+        "Juliana Gajic": "Bridgeway Academy",
+        "Aeriel Ellis": "Hayward",
+        "Noel Scott": "Laurel Springs"
       },
       "indexed": 568
     },
