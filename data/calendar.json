@@ -18742,7 +18742,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        78,
         77,
         73,
         51,
@@ -18807,7 +18806,8 @@
         241,
         209,
         79,
-        183
+        183,
+        78
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19055,7 +19055,19 @@
         "Mark Gottsacker": "Highland Park",
         "Matt Moynihan": "",
         "Patrick Marsh": "Klein Collins",
-        "Toller Boardman": "Bellaire"
+        "Toller Boardman": "Bellaire",
+        "Austin Dicharry": "Klein Collins",
+        "Christian Summers": "San Angelo",
+        "Hoby Milner": "Paschal",
+        "Hunter Redman": "Midland Christian",
+        "Hunter Wilcox": "Austin",
+        "Jonathan Walsh": "Coppell",
+        "Jordan Etier": "Westlake",
+        "Kevin Lusson": "McCallum",
+        "Sam Shaw": "Stephen F. Austin HS",
+        "Sam Stafford": "Klein Collins",
+        "Tim Maitland": "Heritage",
+        "Trevor Tekyl": "Kempner"
       },
       "indexed": 551
     },
@@ -21526,9 +21538,7 @@
     "Track & Field / Cross Country": {
       "slug": "track-and-field",
       "current": 561,
-      "pending": [
-        154
-      ],
+      "pending": [],
       "completed": [
         480,
         460,
@@ -21541,7 +21551,8 @@
         289,
         252,
         230,
-        203
+        203,
+        154
       ],
       "schools": {
         "Abigail Wolfe": "Wolmer's Trust HS for Girls",

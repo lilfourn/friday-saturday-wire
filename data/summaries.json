@@ -1226,11 +1226,12 @@
     "summary": null
   },
   "2effea7a536ef0a9": {
-    "createdAt": "2026-12-24T23:12:21.769Z",
-    "inputHash": "caed9dda9b00e62c",
+    "createdAt": "2026-12-25T05:13:15.265Z",
+    "inputHash": "7b8d7f52459da54f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "Texas Longhorns On SI videos"
     ],
     "summary": null
   },

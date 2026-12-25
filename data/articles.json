@@ -1,5 +1,20 @@
 [
   {
+    "id": "7a45c15845ee6859",
+    "title": "Committed & Still Unsigned: Latest on Ismael Camara",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/cc2bcba0-35f2-4ac5-81bd-3b8cef639995/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=cc2bcba0-35f2-4ac5-81bd-3b8cef639995&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-25T01:00:00.000Z",
+    "snippet": "Committed & Still Unsigned: Latest on Ismael Camara Hosted by Simplecast, an AdsWizz company.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "7a45c15845ee6859"
+  },
+  {
     "id": "7961f4efb0fb8e86",
     "title": "Ex-NFL DT Fires Off 2-Word Response After Kevin Durant Turns Online Banter With LeBron James' Former Teammate Into Roasting Session",
     "url": "https://www.sportskeeda.com/basketball/news-ex-nfl-dt-fires-off-2-word-response-after-kevin-durant-turns-online-banter-with-lebron-james-former-teammate-into-roasting-session",
@@ -437,6 +452,24 @@
       "Kevin Durant"
     ],
     "clusterId": "8ba0afa45320c1ec"
+  },
+  {
+    "id": "2c74f891259d71ec",
+    "title": "Second Watch: Just Do Simple Better | Texas Football",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/415e5074-6d88-4c7e-a89e-e112265b657e/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=415e5074-6d88-4c7e-a89e-e112265b657e&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-24T18:00:00.000Z",
+    "snippet": "On this episode of Second Watch, Rod Babers and Jeff Howe go beyond the scoreboard to break down Texas’ 44–18 College Football Playoff victory over Boise State.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "2c74f891259d71ec"
   },
   {
     "id": "442287aba82663a5",
@@ -21280,51 +21313,6 @@
       "Colin Simmons"
     ],
     "clusterId": "c93936376c1f5cb5"
-  },
-  {
-    "id": "d9c64055b08f9a3a",
-    "title": "The Longhorns’ Recurring Nightmare",
-    "url": "https://redcuptexas.substack.com/p/the-longhorns-recurring-nightmare",
-    "source": "RedCup Texas",
-    "sourceHomepage": "https://redcuptexas.substack.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-08T16:31:00.000Z",
-    "snippet": "How Texas fell victim to the same old problems in their loss to Georgia, and how they can turn the tide in the CFP.",
-    "image": {
-      "url": "https://substackcdn.com/image/fetch/$s_!KIw1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b4bc955-9ef0-4d5d-b2a6-acd808fb6e1a_932x524.webp",
-      "width": 932,
-      "height": 524
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "redcup-texas",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "d9c64055b08f9a3a"
-  },
-  {
-    "id": "a2bff2456bad6fd1",
-    "title": "Horns247 Podcast: Breaking down the Texas Longhorns' path through the CFP",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/9163512/9163512_2026-12-08-162412.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-08T16:18:24.000Z",
-    "snippet": "Chip Brown, Jason Suchomel and David Eckert of Horns247 break down all things Texas Longhorns as Steve Sarkisian's team prepares for Boise State.",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "entities": [
-      "Steve Sarkisian",
-      "Boise State"
-    ],
-    "clusterId": "a2bff2456bad6fd1"
   },
   {
     "id": "50ac55feb5f280be",
