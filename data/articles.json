@@ -91,6 +91,33 @@
     "clusterId": "033f25bc3465d1ce"
   },
   {
+    "id": "adbdfb562d0df67b",
+    "title": "3 Texas Rose Bowl Records Arch Manning Could Break Against Wake Forest",
+    "url": "https://sports.yahoo.com/college-football/articles/3-texas-rose-bowl-records-230003978.html",
+    "source": "Texas Longhorns On SI videos",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T23:00:03.000Z",
+    "snippet": "Vince Young delivered two legendary perfomances in Pasadena, but Wake Forest's defensive tendencies could help Arch Manning eclipse several of his passing…",
+    "image": {
+      "url": "https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/e8ad16eb2f25279025e7bb47c8b52682.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "clusterId": "2effea7a536ef0a9"
+  },
+  {
     "id": "2effea7a536ef0a9",
     "title": "3 Texas Rose Bowl Records Arch Manning Could Break Against Wake Forest",
     "url": "https://www.si.com/college/texas/football/3-texas-rose-bowl-records-arch-manning-could-break-against-wake-forest",
@@ -21298,24 +21325,6 @@
       "Boise State"
     ],
     "clusterId": "a2bff2456bad6fd1"
-  },
-  {
-    "id": "3d53da0c4865106e",
-    "title": "No. 15 Volleyball lands five on AVCA All-Southwest Region teams",
-    "url": "https://texaslonghorns.com/news/2026/12/8/no-15-volleyball-places-five-on-avca-all-southwest-region-teams",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
-    "kind": "article",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "snippet": "Gary, Spears and Stafford earn All-Region honors; Anderson and Bunton named honorable mention.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/8/Volleyball.png"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wvball",
-    "clusterId": "3d53da0c4865106e"
   },
   {
     "id": "50ac55feb5f280be",
