@@ -20608,7 +20608,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        88,
         86,
         81,
         167,
@@ -20661,7 +20660,8 @@
         130,
         95,
         92,
-        90
+        90,
+        88
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20759,7 +20759,11 @@
         "Yvonne Anderson": "Hickman",
         "Kathleen Nash": "Plano West",
         "Kristen Nash": "Plano West",
-        "Sarah Lancaster": "Alamo Heights"
+        "Sarah Lancaster": "Alamo Heights",
+        "Brittainey Raven": "North Crowley",
+        "Earnesia Williams": "Sapulpa",
+        "Erika Arriaran": "Norco HS",
+        "Lauren Flores": "North Shore"
       },
       "indexed": 550
     },
@@ -20767,7 +20771,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        34,
         33,
         30,
         28,
@@ -20788,7 +20791,8 @@
         195,
         170,
         37,
-        36
+        36,
+        34
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20833,7 +20837,10 @@
         "Katelyn Sepmoree": "Robert E. Lee",
         "Madison Pressel": "Spanish River",
         "Megan Rosenfeld": "Plano West",
-        "Nicole Vandermade": "Assumption College"
+        "Nicole Vandermade": "Assumption College",
+        "Larissa Eruera": "",
+        "Rebecca Lee-Bentham": "Northview Heights Secondary",
+        "Samantha Postillion": "Notre Dame Preparatory"
       },
       "indexed": 555
     },
@@ -20841,7 +20848,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        128,
         120,
         119,
         127,
@@ -20867,7 +20873,8 @@
         260,
         239,
         199,
-        179
+        179,
+        128
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21221,7 +21228,26 @@
         "Summer Walton": "New Braunfels",
         "Tayla Daniel": "School of the Holy Child",
         "Taylor Martin": "Lufkin",
-        "Tea Vrtlar": "III Gymnasium"
+        "Tea Vrtlar": "III Gymnasium",
+        "Ashlynd Epstein": "Lamar",
+        "Brittany Norris": "James Earl Rudder",
+        "Casey Timmerman": "Westlake Academy",
+        "Corey Timmerman": "Westlake Academy",
+        "Courtney Long": "Bishop Sullivan Catholic",
+        "Danette Higginbotham": "Port Neches-Groves",
+        "Elizabeth Coyne": "Klein Oak",
+        "Elizabeth Hill": "Mirabeau B. Lamar",
+        "Katherine Kazen": "Boerne",
+        "Kathryn McElhinney": "McNeil",
+        "Kathryn Walker": "Argyle",
+        "Laken Carleton": "Incarnate World Academy",
+        "Lisa Sage": "Townview Magnet Center-SEM",
+        "Lucy Ellis": "Westlake",
+        "Marissa Garza": "Vista Ridge",
+        "Taylor Wilson": "Friendswood",
+        "Teresa Thuydiem Nguyen": "Fossil Ridge",
+        "Vanessa Vandenworm": "Second Baptist High School",
+        "Victoria Centeno": "Loretto Academy"
       },
       "indexed": 564
     },
