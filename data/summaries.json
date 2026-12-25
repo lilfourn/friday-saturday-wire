@@ -2158,14 +2158,14 @@
     "summary": null
   },
   "560141862f98903b": {
-    "createdAt": "2026-12-25T14:13:48.663Z",
-    "inputHash": "2556ae024ad99d7c",
+    "createdAt": "2026-12-25T20:38:33.602Z",
+    "inputHash": "4e6a2cd71f72e52d",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "SB Nation",
       "Bleacher Report"
     ],
-    "summary": "Atlanta Falcons running back Bijan Robinson did not practice Thursday with a knee injury ahead of Sunday's game against the Tampa Bay Buccaneers. He was hurt during Week 15's 22-21 win over the Washington Commanders. Wide receiver Drake London practiced limitedly with a concussion, and the Falcons have been eliminated from playoff contention."
+    "summary": "Atlanta Falcons running back Bijan Robinson did not practice Thursday because of a knee injury, while Drake London practiced limitedly with a concussion. Both could be unavailable when Atlanta faces Tampa Bay on Sunday, as the Falcons are already eliminated from playoff contention. Robinson was sidelined late in Atlanta's 22-21 Week 15 win over the Washington Commanders."
   },
   "561d69ba305e4152": {
     "createdAt": "2026-12-22T03:17:31.878Z",

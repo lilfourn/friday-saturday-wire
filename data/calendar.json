@@ -20042,7 +20042,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        67,
         65,
         64
       ],
@@ -20061,7 +20060,8 @@
         194,
         169,
         70,
-        68
+        68,
+        67
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -20121,7 +20121,9 @@
         "Brett Spencer": "Plano West",
         "Dylan Frittelli": "St. Alban's College",
         "Jordan Spieth": "Dallas Jesuit",
-        "Steffan Schmieding": "Westlake"
+        "Steffan Schmieding": "Westlake",
+        "Bobby Hudson": "Memphis University School",
+        "Chris Causey": "The Woodlands"
       },
       "indexed": 558
     },

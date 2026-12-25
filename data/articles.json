@@ -1,5 +1,24 @@
 [
   {
+    "id": "81f2a7fb8040929a",
+    "title": "Bijan Robinson Injured, Latest Updates on Falcons Star's Status vs. Buccaneers",
+    "url": "https://bleacherreport.com/articles/25547522-bijan-robinson-injured-latest-updates-falcons-stars-status-vs-buccaneers",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-25T20:33:00.000Z",
+    "snippet": "Atlanta Falcons star running back Bijan Robinson was absent from the end of the 22-21 win over the Washington Commanders in Week 15, and he's now slated to…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-12/212408d4a574429ca89fbefcbbeddf94/Falcons_Commanders_Football_4_743_6857x3858_(0,358).jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "560141862f98903b"
+  },
+  {
     "id": "d53f7a6b931ce5fb",
     "title": "Richard Jefferson Nods to Kevin Durant's 'Pancakes' Troll During Knicks vs. Spurs Broadcast",
     "url": "https://bleacherreport.com/articles/25548931-richard-jefferson-nods-kevin-durants-pancakes-troll-during-knicks-vs-spurs-broadcast",
@@ -105,6 +124,39 @@
     "clusterId": "0134ef41a6b84ba2"
   },
   {
+    "id": "5e0dd83ade2504e3",
+    "title": "IT Roundtable: Texas Is Built for the New Era of College Football",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/2553848a-45eb-4917-a748-1703064e6cb5/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=2553848a-45eb-4917-a748-1703064e6cb5&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-25T19:00:00.000Z",
+    "snippet": "Texas is in the right spot to make the most of the new ways of CFB.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/bb249055-6c66-4d6d-a038-de7dcdf895e5/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "clusterId": "5e0dd83ade2504e3"
+  },
+  {
+    "id": "82c1720693726993",
+    "title": "Texas Defense Media Availability | Rose Bowl | Longhorns Football",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/685eb7cd-7171-4906-b2a7-ca73d76f1663/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=685eb7cd-7171-4906-b2a7-ca73d76f1663&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-25T18:55:08.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "dba3ebb8ab1b087a"
+  },
+  {
     "id": "fb4b3e3781318ea8",
     "title": "Inside Texas’ Christmas Check-In: Practice Plans, Offensive Changes and Injury Updates",
     "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-christmas-check-in-practice-plans-offensive-changes-and-injury-updates/",
@@ -126,6 +178,36 @@
       "Wake Forest"
     ],
     "clusterId": "fb4b3e3781318ea8"
+  },
+  {
+    "id": "dba3ebb8ab1b087a",
+    "title": "Texas Offense Media Availability | Rose Bowl | Longhorns Football",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/71a57b1d-fcea-4b4a-86c2-4df803657217/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=71a57b1d-fcea-4b4a-86c2-4df803657217&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-25T18:44:05.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "dba3ebb8ab1b087a"
+  },
+  {
+    "id": "596c034de56acb08",
+    "title": "Coffee & Football: Christmas Special! | Texas Longhorns",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/bc3044ce-f2bd-40f1-97d9-1479f5bf28da/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=bc3044ce-f2bd-40f1-97d9-1479f5bf28da&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-25T18:40:35.000Z",
+    "snippet": "Coffee & Football: Christmas Special! | Texas Longhorns Hosted by Simplecast, an AdsWizz company.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "596c034de56acb08"
   },
   {
     "id": "0ce676750a755da0",
@@ -294,7 +376,7 @@
     "athletes": [
       "Bijan Robinson"
     ],
-    "clusterId": "81f2a7fb8040929a"
+    "clusterId": "560141862f98903b"
   },
   {
     "id": "e607deb9e80f3456",
@@ -838,25 +920,6 @@
       "Bijan Robinson"
     ],
     "clusterId": "2a23e92132e5ccfc"
-  },
-  {
-    "id": "81f2a7fb8040929a",
-    "title": "Bijan Robinson Injured, Latest Updates on Falcons Star's Status vs. Buccaneers",
-    "url": "https://bleacherreport.com/articles/25547522-bijan-robinson-injured-latest-updates-falcons-stars-status-vs-buccaneers",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-24T18:06:00.000Z",
-    "snippet": "Atlanta Falcons star running back Bijan Robinson was absent from the end of the 22-21 win over the Washington Commanders in Week 15, and his status is in…",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-12/212408d4a574429ca89fbefcbbeddf94/Falcons_Commanders_Football_4_743_6857x3858_(0,358).jpg"
-    },
-    "topics": [],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Bijan Robinson"
-    ],
-    "clusterId": "81f2a7fb8040929a"
   },
   {
     "id": "b1c6dccf01c40455",
@@ -21207,96 +21270,6 @@
     "clusterId": "290efc4dad9c2c4b"
   },
   {
-    "id": "bd62a57b2e6bb846",
-    "title": "Tracking potential Texas transfer portal targets: Iowa State C Braden Smith to enter portal",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-braden-smith",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-09T19:30:45.000Z",
-    "snippet": "The postseason is just getting started for the No. 3 Texas Longhorns with Saturday’s SEC Championship game matchup against the No. 1 Georgia Bulldogs in…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306046834.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "bd62a57b2e6bb846"
-  },
-  {
-    "id": "fd9a98a462621e4e",
-    "title": "One of Matas Vokietaitis's best qualities doesn't show up on most stat sheets",
-    "url": "https://hookemheadlines.com/one-of-matas-vokietaitis-best-qualities-doesnt-show-up-on-most-stat-sheets",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-09T19:00:00.000Z",
-    "snippet": "The Texas Longhorns' big man, Matas Vokietaitis, has a lot of great abilities, but head coach Sean Miller wants to make sure one is highlighted over others.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6780,h_3813,x_0,y_105/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9dt4122bc0e2nwwvy.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Sean Miller"
-    ],
-    "athletes": [
-      "Matas Vokietaitis"
-    ],
-    "clusterId": "fd9a98a462621e4e"
-  },
-  {
-    "id": "16acf43d6b0e891c",
-    "title": "Colin Simmons Is One Award Away From Making Texas Football History",
-    "url": "https://www.si.com/college/texas/football/colin-simmons-is-one-award-away-from-making-texas-football-history",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-09T18:42:43.000Z",
-    "snippet": "After becoming the third Longhorn to win the Bronko Nagurski Trophy, Simmons has a chance to add another national honor to a season that already belongs among…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4228,h_2378,x_0,y_148/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9dy0ax2khe94wapgq.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "16acf43d6b0e891c"
-  },
-  {
-    "id": "6854aad57a5a4fe8",
-    "title": "Texas’ Defense Had Bright Spots and Breakdowns Against Georgia",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/eec32bbb-a557-411c-8e85-e3c994111566/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=eec32bbb-a557-411c-8e85-e3c994111566&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-09T18:00:00.000Z",
-    "snippet": "Here's the good and bad from Texas' SEC Championship performance.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/be0ec61d-dfc3-47e9-906c-ca7f7c086f31/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "6854aad57a5a4fe8"
-  },
-  {
     "id": "ac555928034066aa",
     "title": "High school football playoffs: Westlake in SF",
     "url": "https://www.fox7austin.com/video/fmc-9f4ouv27o7njnzqz",
@@ -21648,23 +21621,5 @@
       "Lake Travis"
     ],
     "clusterId": "7d81f7a71a6801c7"
-  },
-  {
-    "id": "80ac2b83d87fb1e7",
-    "title": "Jack of All Trades with Braden Riddell",
-    "url": "https://ice42.securenetsystems.net/media/WLATX/ondemand/Jack-of-All-Trades-with-Braden-Riddell.mp3",
-    "source": "The Westlake Nation Podcast",
-    "sourceHomepage": "https://westlakechaps.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-10-26T20:24:41.000Z",
-    "snippet": "Braden Riddell does it all for Westlake Football.",
-    "image": {
-      "url": "https://cdnrf.securenetsystems.net/file_radio/stations_large/WLATX/podcasts/3255432/coverArt.jpg"
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "pod-westlake-nation",
-    "clusterId": "80ac2b83d87fb1e7"
   }
 ]
