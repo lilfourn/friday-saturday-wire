@@ -20131,7 +20131,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        50,
         44,
         41,
         38
@@ -20151,7 +20150,8 @@
         206,
         175,
         71,
-        61
+        61,
+        50
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20360,7 +20360,16 @@
         "Matt Hoyland": "St. Thomas",
         "Neil Caskey": "Cypress Falls",
         "Nicholas Allen": "Westwood",
-        "Nick D'Innocenzo": "Andover"
+        "Nick D'Innocenzo": "Andover",
+        "Andrew Tran": "Liberty",
+        "Brian Bolton": "Brentwood",
+        "Brian Wilson": "Seton Hall Prep",
+        "Bryan Collins": "South Carroll",
+        "Donald Sutton": "Cardinal Gibbons",
+        "Jim Robertson": "Burnet",
+        "Miles Joye": "Stanhope Elmore",
+        "Scott Jostes": "Chaminade Prep",
+        "Scott Spann": "Westlake"
       },
       "indexed": 560
     },
@@ -20368,7 +20377,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        48,
         47,
         43,
         211,
@@ -20390,7 +20398,8 @@
         201,
         131,
         53,
-        52
+        52,
+        48
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20447,7 +20456,12 @@
         "Ben Chen": "Klein Collins HS",
         "Chris Camillone": "St. Stephen's HS",
         "Daniel Whitehead": "home schooled",
-        "Joey Swaysland": "The King's School"
+        "Joey Swaysland": "The King's School",
+        "Ed Corrie": "Haileybury",
+        "Jean Andersen": "",
+        "Kellen Damico": "Ponderosa/Laurel Springs",
+        "Thomas Wilson": "Reagan",
+        "Vasko Mladenov": "Vasil Levski"
       },
       "indexed": 567
     },
@@ -20455,7 +20469,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        99,
         98,
         96,
         94,
@@ -20476,7 +20489,8 @@
         250,
         237,
         205,
-        176
+        176,
+        99
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20582,7 +20596,11 @@
         "Brejae Washington": "Cajon",
         "Karina Scott": "Torrance",
         "Mandy Ogle": "Canyon",
-        "Taylor Thom": "Vista Ridge"
+        "Taylor Thom": "Vista Ridge",
+        "Blaire Luna": "Bowie",
+        "Kim Bruins": "Redlands",
+        "Taylor Hoagland": "Flower Mound",
+        "Torie Schmidt": "Valencia"
       },
       "indexed": 557
     },

@@ -1,5 +1,26 @@
 [
   {
+    "id": "af1b512d59d73b59",
+    "title": "Former Texas RB Bijan Robinson ruled out for Sunday vs. Bucs",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/former-texas-rb-bijan-robinson-ruled-out-for-sunday-vs-bucs/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T21:36:06.000Z",
+    "snippet": "The former Texas running back will not play against the Tampa Bay Buccaneers.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "af1b512d59d73b59"
+  },
+  {
     "id": "81f2a7fb8040929a",
     "title": "Bijan Robinson Injured, Latest Updates on Falcons Star's Status vs. Buccaneers",
     "url": "https://bleacherreport.com/articles/25547522-bijan-robinson-injured-latest-updates-falcons-stars-status-vs-buccaneers",
@@ -21247,27 +21268,6 @@
       "Colin Simmons"
     ],
     "clusterId": "e767abda7552decf"
-  },
-  {
-    "id": "290efc4dad9c2c4b",
-    "title": "Texas' All-SEC Selections Tell a Troubling Story About Steve Sarkisian's Offense",
-    "url": "https://www.si.com/college/texas/football/texas-all-sec-selections-tell-troubling-story-about-steve-sarkisian-offense",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-09T20:00:27.000Z",
-    "snippet": "The Texas Longhorns were well-represented on the All-SEC teams, but not on offense.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4020,h_2261,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9dt4vj3fw5pma4yca.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "290efc4dad9c2c4b"
   },
   {
     "id": "ac555928034066aa",

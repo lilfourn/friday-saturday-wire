@@ -4164,6 +4164,15 @@
     ],
     "summary": null
   },
+  "af1b512d59d73b59": {
+    "createdAt": "2026-12-25T22:12:03.356Z",
+    "inputHash": "4d0a05b12e76fb27",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Atlanta Falcons running back Bijan Robinson will miss Sunday's game against the Tampa Bay Buccaneers after suffering a knee injury last week against the Commanders. Atlanta has been eliminated from the playoffs, and the Falcons see no reason to risk Robinson's health. Khalil Herbert is expected to get the majority of Atlanta's carries."
+  },
   "af458f5aea324b42": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "bb9be8408a0d4b94",
