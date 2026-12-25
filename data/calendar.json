@@ -20819,7 +20819,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        179,
         128,
         120,
         119,
@@ -20845,7 +20844,8 @@
         281,
         260,
         239,
-        199
+        199,
+        179
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21162,7 +21162,44 @@
         "Rebecca Adams": "Klein Collins",
         "Sara Walton": "Kingwood",
         "Schyler Gilmour": "Balboa Academy",
-        "Victoria Martinez": "Academy of the Holy Names"
+        "Victoria Martinez": "Academy of the Holy Names",
+        "Abbey Wilkowski": "Cypress Springs",
+        "Adriana Ovalle": "Hidalgo",
+        "Adyson Mitchell": "Lake Country Christian",
+        "Allie Baker": "Smithson Valley",
+        "Amanda Bitar": "McKinney North",
+        "Arie Guerra": "McAllen",
+        "Bronwyn Baker": "Mansfield",
+        "Brooke Bode": "Parish Episcopal",
+        "Caroline Ullrich": "Foster",
+        "Christine Young": "Greater Atlanta Christian School",
+        "Devon Clark": "St. Mary",
+        "Emily Carter": "Memorial",
+        "Emily Jones": "Klein",
+        "Erin Martin": "Grapevine",
+        "Hanna Bernbaum": "Riverside Poly",
+        "Hollis Scheffler": "Thomas C. Clark",
+        "Johanna Neuber": "Lubbock",
+        "Kathryn Hemmert": "Franklin",
+        "Katie Sepcich": "Academy of the Sacred Heart",
+        "Kelley Jimenez": "Hanna",
+        "Lauren Britt": "Bowie",
+        "Lauren Studey": "R.L. Paschal",
+        "Layne More": "Newport Harbor",
+        "Libby Hill": "Lamar",
+        "Lindsey Ward": "Liberty",
+        "Mikayla Rosts": "Bishop Ridley College",
+        "Morgan Starr": "Klein Oak",
+        "Morgan Yarbrough": "McNeil",
+        "Naili Woelper": "Franklin",
+        "Olivia Nail": "Denis Morris Catholic",
+        "Paige Jones": "Arbor View",
+        "Rachel Trent": "McCallum",
+        "Sarah Gutberlet": "Evergreen",
+        "Summer Walton": "New Braunfels",
+        "Tayla Daniel": "School of the Holy Child",
+        "Taylor Martin": "Lufkin",
+        "Tea Vrtlar": "III Gymnasium"
       },
       "indexed": 564
     },
@@ -21170,7 +21207,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        66,
         63,
         56,
         45
@@ -21189,7 +21225,8 @@
         219,
         196,
         129,
-        72
+        72,
+        66
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -21325,7 +21362,19 @@
         "Hannah Higgins": "Flower Mound",
         "Kara Hoffman": "Clear Lake",
         "Kristin Cummins": "Lewisville",
-        "Taylor Johnson": "Bowie"
+        "Taylor Johnson": "Bowie",
+        "Alexa Gaul": "Neuqua Valley",
+        "Amanda Lisberger": "Brentwood School",
+        "Clarissa Wedemeyer": "Grapevine",
+        "Kylie Doniak": "Ruben S. Ayala",
+        "Leah Payne": "Carondelet",
+        "Lexi Harris": "Plano West",
+        "Lucy Keith": "The Parish Episcopal School",
+        "Mary Reddy": "Stony Point",
+        "Nina Frausing Pedersen": "Silkeborg Gymnasium",
+        "Stacey-Ann Smith": "Atlantic",
+        "Taylor Knaack": "",
+        "Vanessa Ibewuike": ""
       },
       "indexed": 553
     },
@@ -21333,7 +21382,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        84,
         83,
         80,
         76
@@ -21352,7 +21400,8 @@
         235,
         204,
         174,
-        85
+        85,
+        84
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -21492,7 +21541,19 @@
         "Laura Sogar": "The Prout School",
         "Marylyn Toledo": "Parish Episcopal",
         "Samantha Holland": "Reagan",
-        "Shelby Cullinan": "Chaparral"
+        "Shelby Cullinan": "Chaparral",
+        "Ashley Brewer": "Chaparral",
+        "Becca Tomlin": "Coronado",
+        "Catherine Wagner": "Memorial",
+        "Karlee Bispo": "Downey",
+        "Katie Riefenstahl": "Germantown Academy",
+        "Kierstin Thornhill": "Marcus",
+        "Lauren Ross": "Mount Saint Mary",
+        "Leah Gingrich": "East Pennsboro",
+        "Leah Reinhardt": "Manual",
+        "Melanie McClure": "Mansfield",
+        "Sarah Gandy": "North Lamar",
+        "Spindrift Beck": "The Hockaday School"
       },
       "indexed": 559
     },

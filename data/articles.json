@@ -90,6 +90,27 @@
     "clusterId": "234532816fd36668"
   },
   {
+    "id": "a6d89ed37d7523d9",
+    "title": "Georgia or BYU: Who Would Texas Rather Face in the CFP Semifinals?",
+    "url": "https://sports.yahoo.com/college-football/articles/georgia-byu-texas-rather-face-140005673.html",
+    "source": "Texas Longhorns On SI videos",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T14:00:05.000Z",
+    "snippet": "The College Football Playoff is shaping up.",
+    "image": {
+      "url": "https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/7ad1237b0a4828f91b3ca250de26e4f9.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "dc2861467ca90234"
+  },
+  {
     "id": "dc2861467ca90234",
     "title": "Georgia or BYU: Who Would Texas Rather Face in the CFP Semifinals?",
     "url": "https://www.si.com/college/texas/football/georgia-or-byu-who-would-texas-rather-face-in-cfp-semifinals",
@@ -21299,24 +21320,6 @@
       "Tony Salazar"
     ],
     "clusterId": "ac555928034066aa"
-  },
-  {
-    "id": "1bbac4072b695a7e",
-    "title": "Texas' College Football Playoff Hopes Could Hinge on One Overlooked Factor",
-    "url": "https://www.si.com/college/texas/football/texas-college-football-playoff-hopes-could-hinge-on-one-overlooked-factor",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-09T13:00:02.000Z",
-    "snippet": "Two of the Longhorns' most indispensable defenders are on pace for a historic workload, raising questions about whether Texas can sustain its reliance on them…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6132,h_3449,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9bz5vnsa1xfv7h5mn.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "1bbac4072b695a7e"
   },
   {
     "id": "50ac55feb5f280be",
