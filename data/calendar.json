@@ -20316,7 +20316,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        53,
         52,
         48,
         47,
@@ -20338,7 +20337,8 @@
         249,
         228,
         201,
-        131
+        131,
+        53
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20389,7 +20389,13 @@
         "Nick Naumann": "College Park HS",
         "Søren Hess-Olesen": "Marselisborg Gymnasium",
         "David Holiner": "Univ. of Nebraska HS",
-        "Sudanwa Sitaram": "National Institute of Open Schooling"
+        "Sudanwa Sitaram": "National Institute of Open Schooling",
+        "Alex Hilliard": "King HS",
+        "Andrew Korinek": "Mansfield HS",
+        "Ben Chen": "Klein Collins HS",
+        "Chris Camillone": "St. Stephen's HS",
+        "Daniel Whitehead": "home schooled",
+        "Joey Swaysland": "The King's School"
       },
       "indexed": 567
     },
@@ -20397,7 +20403,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        205,
         176,
         99,
         98,
@@ -20418,7 +20423,8 @@
         293,
         290,
         250,
-        237
+        237,
+        205
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20515,7 +20521,12 @@
         "Holly Kern": "Plano East",
         "Lindsey Stephens": "Hamshire-Fannett",
         "Rachel Scott": "Plano East",
-        "Stephanie Ceo": "Bear River"
+        "Stephanie Ceo": "Bear River",
+        "Alyssa Angel": "La Grange",
+        "Gabby Smith": "Bellaire",
+        "Lauren Slatten": "Oak Hills",
+        "Marlee Gabaldon": "Permian",
+        "Taylor King": "Oak Hall"
       },
       "indexed": 557
     },
@@ -20523,7 +20534,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        92,
         90,
         88,
         86,
@@ -20576,7 +20586,8 @@
         210,
         184,
         130,
-        95
+        95,
+        92
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20665,7 +20676,13 @@
         "Cokie Reed": "Midway HS",
         "Kayla Brewer": "Robert E. Lee HS",
         "Nadia Taylor": "Atascocita HS",
-        "Ronisha Major": "Huntsville"
+        "Ronisha Major": "Huntsville",
+        "Ashleigh Fontenette": "Connally",
+        "Ashley Gayle": "Bishop Gorman",
+        "Cassie Peoples": "Cy-Fair",
+        "Shanice McKoy": "Pope John Paul II",
+        "Tiffany Moore": "Frisco",
+        "Yvonne Anderson": "Hickman"
       },
       "indexed": 550
     },
@@ -20673,7 +20690,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        37,
         36,
         34,
         33,
@@ -20694,7 +20710,8 @@
         251,
         231,
         195,
-        170
+        170,
+        37
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20733,7 +20750,11 @@
         "Bertine Strauss": "Koster",
         "Delainey Peterson": "Prairie Ridge",
         "Sara Scarlett": "Woodland",
-        "Alyssa Morgan": "Cedar Park"
+        "Alyssa Morgan": "Cedar Park",
+        "Desiree Dubreuil": "Mater Dei",
+        "Haley Stephens": "Riverside",
+        "Katelyn Sepmoree": "Robert E. Lee",
+        "Madison Pressel": "Spanish River"
       },
       "indexed": 555
     },
@@ -20741,7 +20762,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        178,
         179,
         128,
         120,
@@ -20753,7 +20773,8 @@
         117,
         116,
         122,
-        177
+        177,
+        178
       ],
       "completed": [
         496,

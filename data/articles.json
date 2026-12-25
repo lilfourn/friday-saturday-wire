@@ -62,6 +62,21 @@
     "clusterId": "0059cb2934fd5693"
   },
   {
+    "id": "9eb0877ccd8ad0f4",
+    "title": "“So pretty!!!” - Yordan Alvarez’s wife, MLB wives gush over Julia Grosso’s white bridal gown look",
+    "url": "https://www.sportskeeda.com/baseball/news-so-pretty-yordan-alvarez-s-wife-mlb-wives-gush-julia-grosso-s-white-bridal-gown-look",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-25T04:07:52.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Julia Grosso"
+    ],
+    "clusterId": "9eb0877ccd8ad0f4"
+  },
+  {
     "id": "7a45c15845ee6859",
     "title": "Committed & Still Unsigned: Latest on Ismael Camara",
     "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/cc2bcba0-35f2-4ac5-81bd-3b8cef639995/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=cc2bcba0-35f2-4ac5-81bd-3b8cef639995&feed=oflDcJp_",
@@ -21289,28 +21304,6 @@
     ],
     "feedId": "texaslonghorns-wbball",
     "clusterId": "c4bda155b5ee2ecb"
-  },
-  {
-    "id": "56f348a0b277f9ce",
-    "title": "Are the Texas Longhorns Ready for a Title Run?",
-    "url": "https://go.thestampedeut.com/eOC55HeTEw?fc=",
-    "source": "The Stampede",
-    "sourceHomepage": "https://cbsaustin.com/sports",
-    "kind": "podcast",
-    "publishedAt": "2026-12-08T19:38:00.000Z",
-    "snippet": "Vince Young and Bob Ballou react to Texas' SEC Championship Game loss to Georgia and break down the Longhorns' College Football Playoff path.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-the-stampede",
-    "entities": [
-      "Georgia",
-      "Vince Young"
-    ],
-    "athletes": [
-      "Vince Young"
-    ],
-    "clusterId": "56f348a0b277f9ce"
   },
   {
     "id": "50ac55feb5f280be",
