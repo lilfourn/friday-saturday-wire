@@ -4741,13 +4741,14 @@
     "summary": "Cameron Young says he may need Scottie Scheffler to get worse to overtake him at the top of the world rankings. Young, now No. 3, won The Players Championship in March and beat Scheffler by six strokes at the Cadillac Championship in May. Scheffler won three PGA Tour events in 2026 and received his fifth consecutive Jack Nicklaus Award on Dec. 16."
   },
   "da3c0da72354de1a": {
-    "createdAt": "2026-12-24T19:11:27.206Z",
-    "inputHash": "b946f9ca26665439",
+    "createdAt": "2026-12-25T01:13:27.477Z",
+    "inputHash": "e63c621608753cc2",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Yahoo Sports"
+      "Yahoo Sports",
+      "USA TODAY Sports"
     ],
-    "summary": "Kevin Durant responded to a podcast discussion of the Golden State Warriors-Cleveland Cavaliers rivalry Thursday with social media posts taunting former Cavaliers J.R. Smith, Kevin Love, Iman Shumpert and Richard Jefferson. He mocked Smith for appearing to forget the score in Game 1 of the 2018 Finals, writing, \"That was my championship.\""
+    "summary": "Kevin Durant took aim at former Cavaliers J.R. Smith, Kevin Love, Iman Shumpert and Richard Jefferson in an X post Thursday, saying his 'life's mission' was to 'piss on their parade.' He also teased Smith over his on-court blunder in Game 1 of the 2018 NBA Finals, writing, 'That was my championship.'"
   },
   "dc25b0bfeb76154d": {
     "createdAt": "2026-12-22T03:17:31.878Z",
