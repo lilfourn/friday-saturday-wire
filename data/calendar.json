@@ -20607,7 +20607,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        170,
         37,
         36,
         34,
@@ -20628,7 +20627,8 @@
         270,
         251,
         231,
-        195
+        195,
+        170
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20666,7 +20666,8 @@
         "Tezira Abe": "Angleton",
         "Bertine Strauss": "Koster",
         "Delainey Peterson": "Prairie Ridge",
-        "Sara Scarlett": "Woodland"
+        "Sara Scarlett": "Woodland",
+        "Alyssa Morgan": "Cedar Park"
       },
       "indexed": 555
     },

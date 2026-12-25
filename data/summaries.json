@@ -1293,13 +1293,13 @@
     "summary": "Scottie Scheffler has been named PGA Tour Player of the Year, also known as the Jack Nicklaus Award, for a fifth consecutive season. His five straight honors tie Tiger Woods for the longest streak in the award's history."
   },
   "31947649c2faef44": {
-    "createdAt": "2026-12-24T18:37:35.094Z",
-    "inputHash": "a69092c324bdb175",
+    "createdAt": "2026-12-25T00:51:02.816Z",
+    "inputHash": "7be9bef489e9fbdb",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yahoo Sports"
     ],
-    "summary": "NFL teams are managing Week 16 injuries as fantasy football managers seek wins for championship week. Bijan Robinson exited Week 15's win over the Washington Commanders late with a knee injury and is day-to-day after tests showed no structural damage. Bucky Irving was inactive for Week 15 after cryptic posts alluding to a possible retirement, and his status is tentative."
+    "summary": "The Week 16 NFL injury report includes updates relevant to fantasy football. Trevor Lawrence missed the full practice week after concussion symptoms and was ruled out against Houston. Bijan Robinson was day-to-day with a knee injury after tests showed no structural damage, while Kedon Slovis's abdomen injury was expected to give rookie Carson Beck a start against the Saints on Sunday."
   },
   "3260f4d5933239dd": {
     "createdAt": "2026-12-22T03:17:31.878Z",
@@ -4430,6 +4430,16 @@
       "Yardbarker"
     ],
     "summary": "Texas quarterback Arch Manning returned to play in the College Football Playoff after Georgia sacked him three times in the SEC Championship Game. Coach Steve Sarkisian said Texas shut Manning down for one week and he completed every practice rep before a 44-18 win over Boise State. Manning threw for 248 yards and three touchdowns as Texas advanced to face Wake Forest in the Rose Bowl on January 1."
+  },
+  "c9035261b220cbf7": {
+    "createdAt": "2026-12-25T00:51:02.816Z",
+    "inputHash": "9773843e2b08b6e8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Texas Longhorns On SI videos",
+      "Longhorns On SI"
+    ],
+    "summary": "Texas beat Michigan 37-35 in the 2005 Rose Bowl after Vince Young fueled a late comeback. Dusty Mangum’s 37-yard field goal with time expiring gave Texas the win, the first in Rose Bowl history decided by a kick as time expired. Young finished with four rushing touchdowns and five total touchdowns, tying Rose Bowl records, ran for 192 yards and earned the game’s Offensive Player of the Game award."
   },
   "c9081943633218ff": {
     "createdAt": "2026-12-21T08:23:17.403Z",

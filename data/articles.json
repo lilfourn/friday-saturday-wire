@@ -173,6 +173,25 @@
     "clusterId": "abdde0d37e8a879d"
   },
   {
+    "id": "c9035261b220cbf7",
+    "title": "How Vince Young Made the Rose Bowl His Own Long Before Beating USC",
+    "url": "https://sports.yahoo.com/college-football/articles/vince-young-made-rose-bowl-203000797.html",
+    "source": "Texas Longhorns On SI videos",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T20:30:00.000Z",
+    "snippet": "How Vince Young dominated the 2005 Rose Bowl against the Michigan Wolverines",
+    "image": {
+      "url": "https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/718de81bf89bb9f87b48c63cf2d7ab36.jpg_up.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Vince Young"
+    ],
+    "clusterId": "abdde0d37e8a879d"
+  },
+  {
     "id": "e2bcbca5ae439c8b",
     "title": "Kevin Durant, ex-NBA All-Star trade barbs in viral Twitter war after Nike controversy",
     "url": "https://sports.yahoo.com/nba/articles/kevin-durant-ex-nba-star-202256125.html",
@@ -21304,24 +21323,6 @@
       "Arch Manning"
     ],
     "clusterId": "5d788c90b9dd2d79"
-  },
-  {
-    "id": "a9ab74c3ed2978b0",
-    "title": "Texas Can’t Afford Another Special Teams Failure in the College Football Playoff",
-    "url": "https://www.si.com/college/texas/football/texas-cant-afford-another-special-teams-failure-in-the-college-football-playoff",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-08T14:34:22.000Z",
-    "snippet": "Special teams have been boom or bust for the Texas Longhorns and in the College Football Playoff, it needs to find consistency.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2814,h_1582,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m96rjjyqayc8yhjcjv.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "a9ab74c3ed2978b0"
   },
   {
     "id": "50ac55feb5f280be",
