@@ -19074,9 +19074,7 @@
     "Football": {
       "slug": "football",
       "current": 548,
-      "pending": [
-        103
-      ],
+      "pending": [],
       "completed": [
         475,
         428,
@@ -19094,7 +19092,8 @@
         121,
         115,
         114,
-        113
+        113,
+        103
       ],
       "schools": {
         "Aaron Butler": "Calabasas",
@@ -19821,7 +19820,43 @@
         "Trevor Walker*": "Mount Pleasant",
         "Tyrell Higgins*": "Clemens",
         "Vondrell McGee": "Longview",
-        "William Harvey*": "Memorial"
+        "William Harvey*": "Memorial",
+        "Aaron Lewis": "La Cueva",
+        "Alex Spears*": "Katy Taylor",
+        "Aundre McGaskey": "La Marque",
+        "Brandon Collins": "Brenham",
+        "Brian Orakpo": "Lamar",
+        "Cedric Dockery": "Lakeview Centennial",
+        "Chad Kugler*": "Berkner",
+        "Chris Krychev*": "Monte Vista",
+        "Chris Ogbonnaya": "Strake Jesuit",
+        "Chris Wieland*": "Cedar Park",
+        "Cory Michner": "Ladue",
+        "Dan Buckner": "Allen",
+        "Daniel Orr*": "Corsicana",
+        "Drew Marcantonio*": "Flour Bluff",
+        "Ford Lakin": "Klein Forest",
+        "Foster Vimont*": "Stony Brook [N.Y.]",
+        "Henry Melton": "Grapevine",
+        "Ishie Oduegwu": "Ryan",
+        "Jarrod Ochoa*": "Cooper",
+        "Jarvis Humphrey": "Cedar Hill",
+        "John Stell": "Strake Jesuit",
+        "Joseph Davis": "Somerset",
+        "Josh Marshall": "Martin",
+        "Levi Gage*": "Caldwell",
+        "Luke Tiemann*": "Pflugerville",
+        "Martin Egwuagu*": "LBJ",
+        "Michael Wilcoxon": "Aledo",
+        "Montre Webber": "Hearne",
+        "Nic Redwine": "Lee",
+        "Peter Ullman": "Round Rock",
+        "Quan Cosby": "Mart",
+        "Rashad Bobino": "La Marque",
+        "Rene Hinojosa*": "Weslaco East",
+        "Roy Miller": "Shoemaker",
+        "Ryan Palmer": "Bowie",
+        "William Ruefle*": "North Mesquite"
       },
       "indexed": 548
     },
@@ -19829,7 +19864,6 @@
       "slug": "mens-basketball",
       "current": 552,
       "pending": [
-        23,
         22
       ],
       "completed": [
@@ -19849,7 +19883,8 @@
         29,
         27,
         26,
-        24
+        24,
+        23
       ],
       "schools": {
         "Anthon McDermott": "Hallsville HS",
@@ -19966,7 +20001,10 @@
         "Dexter Pittman": "Terry",
         "Justin Mason": "Palo Duro",
         "Shawn Williams": "Duncanville",
-        "Varez Ward": "The Patterson School [N.C.]"
+        "Varez Ward": "The Patterson School [N.C.]",
+        "A.J. Abrams": "McNeil",
+        "Connor Atchley": "Clear Lake",
+        "Harrison Smith": "Jones"
       },
       "indexed": 552
     },

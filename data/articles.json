@@ -1,5 +1,24 @@
 [
   {
+    "id": "0059cb2934fd5693",
+    "title": "UNLV football’s Kayden McGee joins Bijan Robinson in bowl game history",
+    "url": "https://sports.yahoo.com/college-football/articles/unlv-football-kayden-mcgee-joins-054312850.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T05:43:12.000Z",
+    "snippet": "The UNLV Rebels won its very first bowl game under head coach Dan Mullen on Thursday, thanks in large part to the huge performance by sophomore wide receiver…",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/553dfd40a7f936eccb6d2c0fc590f07d.jpg_up.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "0059cb2934fd5693"
+  },
+  {
     "id": "7a45c15845ee6859",
     "title": "Committed & Still Unsigned: Latest on Ismael Camara",
     "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/cc2bcba0-35f2-4ac5-81bd-3b8cef639995/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=cc2bcba0-35f2-4ac5-81bd-3b8cef639995&feed=oflDcJp_",
@@ -21289,30 +21308,6 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "6d42fb42041c8def"
-  },
-  {
-    "id": "c93936376c1f5cb5",
-    "title": "Colin Simmons' title as best defensive player in the nation cemented by Nagurski Trophy",
-    "url": "https://hookemheadlines.com/colin-simmons-title-as-best-defensive-player-in-nation-cemented-by-nagurski-trophy",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-08T16:45:00.000Z",
-    "snippet": "The Texas Longhorns knew they had a star in Colin Simmons, and now the rest of the country knows it as a fact, too, after the Bronko Nagurski Trophy was…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5000,h_2812,x_0,y_322/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9b2rcbxrg9d1shta6.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "c93936376c1f5cb5"
   },
   {
     "id": "50ac55feb5f280be",
