@@ -15,6 +15,32 @@
     "clusterId": "7961f4efb0fb8e86"
   },
   {
+    "id": "5dfb6289d73321fd",
+    "title": "Arch Manning Predicted to Leave Texas for Indiana Amid Transfer Rumors",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-predicted-leave-texas-000000887.html",
+    "source": "Athlon Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T00:00:00.000Z",
+    "snippet": "Arch Manning Predicted to Leave Texas for Indiana Amid Transfer Rumors",
+    "image": {
+      "url": "https://media.zenfs.com/en/athlon_sports_articles_610/87c808df5e75c087abbb3593c372bb99.png",
+      "width": 3840,
+      "height": 2395
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "5dfb6289d73321fd"
+  },
+  {
     "id": "11d9962b0a14c315",
     "title": "Arch Manning catching fire the key to a deep Texas playoff run",
     "url": "https://on3.com/news/arch-manning-catching-fire-the-key-to-deep-texas-playoff-run/",
@@ -21290,30 +21316,6 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "clusterId": "3d53da0c4865106e"
-  },
-  {
-    "id": "20e42b313686a552",
-    "title": "Texas fans have no need to panic over recent picture of Arch Manning in a sling",
-    "url": "https://hookemheadlines.com/texas-fans-have-no-need-to-panic-over-recent-picture-of-arch-manning-in-sling",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-08T15:00:01.000Z",
-    "snippet": "After a picture of Arch Manning wearing a sling popped up on social media, fear struck Longhorn Nation, but there was no need for Texas fans to panic.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3600,h_2025,x_0,y_28/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9b1d33rkyc4af5gfa.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "20e42b313686a552"
   },
   {
     "id": "50ac55feb5f280be",

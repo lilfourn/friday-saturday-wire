@@ -21182,7 +21182,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        174,
         85,
         84,
         83,
@@ -21201,7 +21200,8 @@
         279,
         254,
         235,
-        204
+        204,
+        174
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -21326,7 +21326,14 @@
         "Sarah Denninghoff": "Sabino",
         "Shelby Webber": "Fountain Valley",
         "Skylar Smith": "Foster",
-        "Sydney Couch": "home schooled"
+        "Sydney Couch": "home schooled",
+        "Alex Hooper": "Thomas Telford",
+        "Ellen Lobb": "Clear Lake",
+        "Kimmy Phillips": "Argyle",
+        "Lily Moldenhauer": "Churchill",
+        "Maren Taylor": "Yorktown",
+        "Samantha Tucker": "Westlake",
+        "Victoria Cassidy": "Princeton"
       },
       "indexed": 559
     },
@@ -21334,7 +21341,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        202,
         171,
         62,
         60,
@@ -21355,7 +21361,8 @@
         272,
         257,
         220,
-        200
+        200,
+        202
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21411,7 +21418,8 @@
         "Lana Groenvynck": "Sint-Jan Berchmans College Diest",
         "Lina Padegimaite": "VDU Rasos",
         "Pippa Horn": "",
-        "Ratnika Batra": "Bal Bharti Public School"
+        "Ratnika Batra": "Bal Bharti Public School",
+        "Annat Rabinovich": "Katy Taylor"
       },
       "indexed": 568
     },

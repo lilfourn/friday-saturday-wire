@@ -2255,6 +2255,15 @@
     ],
     "summary": "Texas stayed undefeated with an overtime win over Miami on Saturday. Louisville lost to Kentucky."
   },
+  "5dfb6289d73321fd": {
+    "createdAt": "2026-12-25T03:14:39.529Z",
+    "inputHash": "4a4713af67498bee",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Athlon Sports"
+    ],
+    "summary": "Arch Manning has a decision to make after the 2026 season as speculation continues about a possible move from Texas to Indiana. He has one year of eligibility left and could return to Texas, transfer or declare for the 2027 NFL Draft."
+  },
   "5e1b8896a479505a": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "00cf6f133297ae5d",
