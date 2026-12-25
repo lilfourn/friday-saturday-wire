@@ -1,5 +1,50 @@
 [
   {
+    "id": "d53f7a6b931ce5fb",
+    "title": "Richard Jefferson Nods to Kevin Durant's 'Pancakes' Troll During Knicks vs. Spurs Broadcast",
+    "url": "https://bleacherreport.com/articles/25548931-richard-jefferson-nods-kevin-durants-pancakes-troll-during-knicks-vs-spurs-broadcast",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-25T20:00:04.000Z",
+    "snippet": "ESPN broadcaster Richard Jefferson made a reference to his recent social media exchange with Kevin Durant during the San Antonio Spurs' 93-91 win over the New…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2286671926_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "d53f7a6b931ce5fb"
+  },
+  {
+    "id": "b22df3a2d9c3d438",
+    "title": "Why Arch Manning Could Complete 70% of His Passes & Still Struggle in the Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/why-arch-manning-could-complete-70-of-his-passes-still-struggle-in-the-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-25T20:00:00.000Z",
+    "snippet": "Wake Forest’s willingness to concede completions underneath presents a unique challenge for Steve Sarkisian’s passing attack.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6000,h_3375,x_0,y_152/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01majqqj928r62n6vn9e.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "b22df3a2d9c3d438"
+  },
+  {
     "id": "b3717902676af00a",
     "title": "Bijan Robinson, Amon-Ra St. Brown, NFL Injury Statuses and Fantasy Impact for Week 16",
     "url": "https://bleacherreport.com/articles/25548892-bijan-robinson-amon-ra-st-brown-nfl-injury-statuses-and-fantasy-impact-week-16",
@@ -20359,7 +20404,7 @@
     "athletes": [
       "Madison Booker"
     ],
-    "clusterId": "fdce71fec2ee091d"
+    "clusterId": "24d164c0621f5324"
   },
   {
     "id": "362c6c3f57ba012e",
@@ -20822,7 +20867,7 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
-    "clusterId": "ea7834be1ec1281d"
+    "clusterId": "24d164c0621f5324"
   },
   {
     "id": "f3017c1702901215",
@@ -21250,42 +21295,6 @@
       "Georgia"
     ],
     "clusterId": "6854aad57a5a4fe8"
-  },
-  {
-    "id": "ea7834be1ec1281d",
-    "title": "No. 3 Women’s Basketball preview: Arkansas State",
-    "url": "https://texaslonghorns.com/news/2026/12/9/womens-basketball-no-3-womens-basketball-preview-arkansas-state",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-09T17:52:00.000Z",
-    "snippet": "The Longhorns have their next three games at home.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/8/Jayda_Clark_Women_s_Basketball_vs_TCU_KPB0833.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wbball",
-    "clusterId": "ea7834be1ec1281d"
-  },
-  {
-    "id": "42c72129da4f2bde",
-    "title": "Why Texas Has a Serious Offensive Line Problem | IT Live",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/68910642-5ddc-42c5-97ab-c9d8ce734f38/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=68910642-5ddc-42c5-97ab-c9d8ce734f38&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-09T17:16:33.000Z",
-    "snippet": "Let's talk about the Texas offense.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/ffa82140-5d47-41d3-8fc3-71d9e37f1cb3/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "clusterId": "42c72129da4f2bde"
   },
   {
     "id": "ac555928034066aa",

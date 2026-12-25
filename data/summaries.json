@@ -4220,6 +4220,15 @@
     ],
     "summary": null
   },
+  "b22df3a2d9c3d438": {
+    "createdAt": "2026-12-25T20:13:57.529Z",
+    "inputHash": "874ca2316b3fe85d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Wake Forest is willing to concede short completions, presenting a challenge for Steve Sarkisian's passing attack and Arch Manning in the Rose Bowl."
+  },
   "b3004bee74431731": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9c67dd77af492989",
@@ -4755,6 +4764,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 Saturday in the College Football Playoff First Round, with Ryan Wingo setting a program postseason record with three touchdown receptions. His 22-yard and 26-yard touchdown catches helped Texas build a 24-0 halftime lead. Wingo caught seven passes for 105 yards, and Texas (11-3) faces Wake Forest at 7pm Central on Jan. 1 in the Rose Bowl on ESPN."
   },
+  "d53f7a6b931ce5fb": {
+    "createdAt": "2026-12-25T20:13:57.529Z",
+    "inputHash": "b0032adb61964e0a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Richard Jefferson referenced a recent social media exchange with Kevin Durant during ESPN's coverage of the San Antonio Spurs' 93-91 win over the New York Knicks on Christmas Day. The exchange involved Durant's \"Pancakes\" troll."
+  },
   "d56232097ef73fc9": {
     "createdAt": "2026-12-21T13:13:19.139Z",
     "inputHash": "1a9c44999b7b2b43",
@@ -4880,11 +4898,12 @@
     "summary": "Sean Miller joined Jon Rothstein on \"Inside College Basketball Now\" on Dec. 15 to discuss the Longhorns' 11-0 start. He also spoke with John Fanta on NBC Sports' \"Fanta in 60\" about the same unbeaten start."
   },
   "dc2861467ca90234": {
-    "createdAt": "2026-12-25T14:13:48.663Z",
-    "inputHash": "7e5f881dd60a6234",
+    "createdAt": "2026-12-25T20:13:57.529Z",
+    "inputHash": "9129a714f46a4009",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "Texas Longhorns On SI videos"
     ],
     "summary": null
   },

@@ -18135,17 +18135,6 @@
       "events": [
         {
           "sport": "NFL",
-          "title": "Houston Texans at Philadelphia Eagles",
-          "athletes": [
-            "Andrew Mukuba",
-            "Jake Majors",
-            "Moro Ojomo"
-          ],
-          "start": "2026-12-25T01:15:00.000Z",
-          "date": "2026-12-24"
-        },
-        {
-          "sport": "NFL",
           "title": "Green Bay Packers at Chicago Bears",
           "athletes": [
             "Barryn Sorrell",
@@ -18325,6 +18314,31 @@
         },
         {
           "sport": "NFL",
+          "title": "Washington Commanders at Jacksonville Jaguars",
+          "athletes": [
+            "Charles Omenihu",
+            "Sam Cosmi",
+            "Tyler Owens",
+            "Quinn Ewers"
+          ],
+          "start": "2027-01-02T21:30:00.000Z",
+          "date": "2027-01-02"
+        },
+        {
+          "sport": "NFL",
+          "title": "Kansas City Chiefs at Los Angeles Chargers",
+          "athletes": [
+            "Jared Wiley",
+            "Justin Tucker",
+            "Xavier Worthy",
+            "Brenen Thompson",
+            "Cameron Dicker"
+          ],
+          "start": "2027-01-03T01:00:00.000Z",
+          "date": "2027-01-02"
+        },
+        {
+          "sport": "NFL",
           "title": "New Orleans Saints at Atlanta Falcons",
           "athletes": [
             "Jaydon Blue",
@@ -18372,50 +18386,11 @@
         },
         {
           "sport": "NFL",
-          "title": "Washington Commanders at Jacksonville Jaguars",
-          "athletes": [
-            "Charles Omenihu",
-            "Sam Cosmi",
-            "Tyler Owens",
-            "Quinn Ewers"
-          ],
-          "start": "2027-01-03T18:00:00.000Z",
-          "date": "2027-01-03"
-        },
-        {
-          "sport": "NFL",
-          "title": "Kansas City Chiefs at Los Angeles Chargers",
-          "athletes": [
-            "Jared Wiley",
-            "Justin Tucker",
-            "Xavier Worthy",
-            "Brenen Thompson",
-            "Cameron Dicker"
-          ],
-          "start": "2027-01-03T18:00:00.000Z",
-          "date": "2027-01-03"
-        },
-        {
-          "sport": "NFL",
           "title": "Buffalo Bills at Miami Dolphins",
           "athletes": [
             "DJ Campbell",
             "Michael Taaffe",
             "Trey Moore"
-          ],
-          "start": "2027-01-03T18:00:00.000Z",
-          "date": "2027-01-03"
-        },
-        {
-          "sport": "NFL",
-          "title": "Denver Broncos at New England Patriots",
-          "athletes": [
-            "Brandon Jones",
-            "Jahdae Barron",
-            "Lil'Jordan Humphrey",
-            "Malcolm Roach",
-            "Sam Ehlinger",
-            "Brenden Schooler"
           ],
           "start": "2027-01-03T18:00:00.000Z",
           "date": "2027-01-03"
@@ -18484,6 +18459,20 @@
             "Jake Majors",
             "Moro Ojomo",
             "Alfred Collins"
+          ],
+          "start": "2027-01-03T21:25:00.000Z",
+          "date": "2027-01-03"
+        },
+        {
+          "sport": "NFL",
+          "title": "Denver Broncos at New England Patriots",
+          "athletes": [
+            "Brandon Jones",
+            "Jahdae Barron",
+            "Lil'Jordan Humphrey",
+            "Malcolm Roach",
+            "Sam Ehlinger",
+            "Brenden Schooler"
           ],
           "start": "2027-01-04T01:20:00.000Z",
           "date": "2027-01-03"
@@ -18754,7 +18743,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        73,
         51,
         46,
         498,
@@ -18819,7 +18807,8 @@
         79,
         183,
         78,
-        77
+        77,
+        73
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19093,7 +19082,20 @@
         "Ryan Ford": "Plano West",
         "Stayton Thomas": "Corsicana",
         "Tant Shepherd": "Flower Mound",
-        "Taylor Jungmann": "Georgetown"
+        "Taylor Jungmann": "Georgetown",
+        "Brandon Workman": "Bowie",
+        "Cameron Rupp": "Prestonwood Christian Academy",
+        "Chance Ruffin": "Lake Travis",
+        "Chris Ryan": "Arlington Heights",
+        "Connor Rowe": "Georgetown",
+        "David Shipman": "Arlington Heights",
+        "John Biggs": "Arlington Heights",
+        "Jordan Weymouth": "Chaparral",
+        "Kevin Keyes": "Connally",
+        "Kyle Lusson": "McCallum",
+        "Nick DeSantiago": "Hays",
+        "Riley Boening": "Yoakum",
+        "Russell Moldenhauer": "Boerne"
       },
       "indexed": 551
     },
