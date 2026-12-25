@@ -21026,7 +21026,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        129,
         72,
         66,
         63,
@@ -21045,7 +21044,8 @@
         271,
         245,
         219,
-        196
+        196,
+        129
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -21171,7 +21171,10 @@
         "Keagan McCoy": "West",
         "Quinn Zulkowski": "Vandegrift",
         "Sharis Lachappelle": "Johnson",
-        "Whitney Jaynes": "Plano West"
+        "Whitney Jaynes": "Plano West",
+        "Brenda Saucedo": "Klein Collins",
+        "Gabby Zarnegar": "Tesoro",
+        "Marchelle Davis": "Byron Nelson"
       },
       "indexed": 553
     },
