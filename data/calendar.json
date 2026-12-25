@@ -20745,7 +20745,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        36,
         34,
         33,
         30,
@@ -20766,7 +20765,8 @@
         231,
         195,
         170,
-        37
+        37,
+        36
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20809,7 +20809,9 @@
         "Desiree Dubreuil": "Mater Dei",
         "Haley Stephens": "Riverside",
         "Katelyn Sepmoree": "Robert E. Lee",
-        "Madison Pressel": "Spanish River"
+        "Madison Pressel": "Spanish River",
+        "Megan Rosenfeld": "Plano West",
+        "Nicole Vandermade": "Assumption College"
       },
       "indexed": 555
     },

@@ -389,6 +389,15 @@
     ],
     "summary": "Texas players will get a two-day break at the end of the week before resuming focus on Wake Forest and the Rose Bowl on January 1. Derrek Cooper is viewed as the feature back moving forward, with Raleek Brown and Michael Terry still important, and a return from Hollywood Smothers worth watching."
   },
+  "0ce676750a755da0": {
+    "createdAt": "2026-12-25T16:38:35.553Z",
+    "inputHash": "88b3ab5366e2fe93",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": null
+  },
   "0cf159377d686256": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "b50dd4bde47ab7a2",

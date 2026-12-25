@@ -1,5 +1,25 @@
 [
   {
+    "id": "0ce676750a755da0",
+    "title": "Merry Christmas, Texas Longhorns Football! Santa Ketch is here!",
+    "url": "https://www.orangebloods.com/2026/12/25/merry-christmas-texas-longhorns-football-santa-ketch-is-here/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T16:35:56.000Z",
+    "snippet": "To say that this year's Christmas is a little different from any Christmas I've ever lived is an understatement.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/11/15074252/sark-celebrates-scaled.jpeg",
+      "width": 2560,
+      "height": 1707
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "0ce676750a755da0"
+  },
+  {
     "id": "30ab72d699679db7",
     "title": "Urban Meyer reveals how Florida had to sneak Tim Tebow away from fans after practice",
     "url": "https://sports.yahoo.com/college-football/articles/urban-meyer-reveals-florida-had-154907853.html",
@@ -21297,30 +21317,6 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "1bbac4072b695a7e"
-  },
-  {
-    "id": "338ba83c625074c4",
-    "title": "College football All-America team: Jeremiah Smith, Colin Simmons and more",
-    "url": "https://www.nytimes.com/athletic/7848007/2026/12/09/college-football-all-america-team-smith-ohio-state-simmons-texas/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-09T11:00:00.000Z",
-    "snippet": "Fifteen of the 22 first-teamers on offense and defense will be playing in the College Football Playoff.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08162217/2026-11-21T190513Z_678513236_MT1USATODAY30413787_RTRMADP_3_OHIO-STATE-BUCKEYES-WIDE-RECEIVER-JEREMIAH-SMITH-4-RUNS-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "338ba83c625074c4"
   },
   {
     "id": "50ac55feb5f280be",
