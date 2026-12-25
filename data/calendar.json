@@ -21113,7 +21113,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        72,
         66,
         63,
         56,
@@ -21132,7 +21131,8 @@
         245,
         219,
         196,
-        129
+        129,
+        72
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -21261,7 +21261,14 @@
         "Whitney Jaynes": "Plano West",
         "Brenda Saucedo": "Klein Collins",
         "Gabby Zarnegar": "Tesoro",
-        "Marchelle Davis": "Byron Nelson"
+        "Marchelle Davis": "Byron Nelson",
+        "Alejandra Eljuri": "Cedar Park",
+        "Allie Russo": "Memorial",
+        "Allison Smith": "Bowie",
+        "Hannah Higgins": "Flower Mound",
+        "Kara Hoffman": "Clear Lake",
+        "Kristin Cummins": "Lewisville",
+        "Taylor Johnson": "Bowie"
       },
       "indexed": 553
     },
@@ -21269,7 +21276,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        85,
         84,
         83,
         80,
@@ -21288,7 +21294,8 @@
         254,
         235,
         204,
-        174
+        174,
+        85
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -21420,7 +21427,15 @@
         "Lily Moldenhauer": "Churchill",
         "Maren Taylor": "Yorktown",
         "Samantha Tucker": "Westlake",
-        "Victoria Cassidy": "Princeton"
+        "Victoria Cassidy": "Princeton",
+        "Bethany Adams": "Thomas Johnson",
+        "Diana Wilcox": "Bellevue",
+        "Jessica Guro": "Liberty",
+        "Kelsey Amundsen": "The Woodlands",
+        "Laura Sogar": "The Prout School",
+        "Marylyn Toledo": "Parish Episcopal",
+        "Samantha Holland": "Reagan",
+        "Shelby Cullinan": "Chaparral"
       },
       "indexed": 559
     },
@@ -21428,7 +21443,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        171,
         62,
         60,
         59,
@@ -21449,7 +21463,8 @@
         257,
         220,
         200,
-        202
+        202,
+        171
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21506,7 +21521,9 @@
         "Lina Padegimaite": "VDU Rasos",
         "Pippa Horn": "",
         "Ratnika Batra": "Bal Bharti Public School",
-        "Annat Rabinovich": "Katy Taylor"
+        "Annat Rabinovich": "Katy Taylor",
+        "Elizabeth Begley": "Hilton Head Island Prep (S.C.)",
+        "Juliana Gajic": "Bridgeway Academy"
       },
       "indexed": 568
     },
@@ -21514,7 +21531,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        223,
         191,
         156,
         109,
@@ -21537,7 +21553,8 @@
         304,
         292,
         266,
-        244
+        244,
+        223
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21606,7 +21623,15 @@
         "Lexi Sun": "Santa Fe Christian School",
         "Mirta Baselovic": "Marko Marulic",
         "Natalie Gilbert": "Coppell",
-        "Olivia Zelon": "Palisades Charter High School"
+        "Olivia Zelon": "Palisades Charter High School",
+        "Amy Neal": "Lake Travis",
+        "Chloe Collins": "Cypress Woods",
+        "Kat Brooks": "Punahou",
+        "Kate Palladino": "Pflugerville",
+        "Lauren Beard": "Arlington",
+        "Molly McCage": "Klein Collins",
+        "Nicole Dalton": "Chaparral",
+        "Paulina Prieto Cerame": "Palmer Trinity School [Miami, Fla.]"
       },
       "indexed": 554
     },
