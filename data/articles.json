@@ -1,5 +1,32 @@
 [
   {
+    "id": "11d9962b0a14c315",
+    "title": "Arch Manning catching fire the key to a deep Texas playoff run",
+    "url": "https://on3.com/news/arch-manning-catching-fire-the-key-to-deep-texas-playoff-run/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-24T23:32:32.000Z",
+    "snippet": "As Texas continues forward in the College Football Playoff following a beatdown of Boise State, the Longhorns are hoping this is the year everything really…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/07180129/arch-9.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "11d9962b0a14c315"
+  },
+  {
     "id": "033f25bc3465d1ce",
     "title": "TCU 's Jason Eck Set To Bring Eight New Mexico Coaches To Texas",
     "url": "https://sports.yahoo.com/college-football/articles/tcu-jason-eck-set-bring-230006855.html",
@@ -21295,27 +21322,6 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "a9ab74c3ed2978b0"
-  },
-  {
-    "id": "4a4cdee723b4d037",
-    "title": "UNACCEPTABLE: Texas' Offensive Line is KILLING Texas - How Did This Happen? | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/24f69eb7-67c5-4514-a9af-cea18c58cdc0/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=24f69eb7-67c5-4514-a9af-cea18c58cdc0&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-08T10:00:00.000Z",
-    "snippet": "Texas Longhorns face a harsh reality after another loss to the Georgia Bulldogs—can their struggling offensive line be fixed in time for a College Football…",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/f342d1a4-c611-4f31-b533-2891f5cd2db2/3000x3000/photo_cutout_version_logo_right_2026_12_07t173605089.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "4a4cdee723b4d037"
   },
   {
     "id": "50ac55feb5f280be",

@@ -486,6 +486,15 @@
     ],
     "summary": "Texas wide receiver Ryan Wingo is reportedly fine despite missing a midweek practice and being spotted in a walking boot before the game against Wake Forest."
   },
+  "11d9962b0a14c315": {
+    "createdAt": "2026-12-25T00:33:41.998Z",
+    "inputHash": "8bfb96f893eca3aa",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas is advancing in the College Football Playoff after a beatdown of Boise State, with its season hinging on quarterback Arch Manning. The Longhorns look unstoppable when Manning plays well, including against Mississippi State and Missouri, though he has had ups and downs this season. Texas prepares for a quarterfinal against Wake Forest."
+  },
   "12a23223d66d5308": {
     "createdAt": "2026-12-20T05:12:24.031Z",
     "inputHash": "23d9e489100b3218",
@@ -3244,13 +3253,13 @@
     "summary": "Arch Manning said a drive with his father after Texas' 27-24 loss to Florida changed his perspective on the season. The Longhorns were 4-2 and Manning had fumbled late, but Steve Sarkisian stayed with him and Texas won its next six. Texas now waits for No. 4 Wake Forest on New Year's Day, with two wins separating the No. 5 seed from the national championship game."
   },
   "8ba0afa45320c1ec": {
-    "createdAt": "2026-12-24T18:19:09.247Z",
-    "inputHash": "99b072b9dfa4618c",
+    "createdAt": "2026-12-25T00:33:41.998Z",
+    "inputHash": "576eb8b0dbbe4c73",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Bleacher Report"
     ],
-    "summary": "Kevin Durant responded on video after former Cleveland Cavaliers players JR Smith, Kevin Love and Richard Jefferson largely mocked his 2016 decision to sign with the Golden State Warriors during a recent podcast."
+    "summary": "Kevin Durant responded in a video to former Cavaliers players JR Smith, Kevin Love and Richard Jefferson, who mocked his 2016 decision to sign with the Golden State Warriors on a recent podcast. Patrick Beverley weighed in on Durant's social media comments about Smith's costly mistake in the 2018 NBA Finals."
   },
   "8c8bf9ff9085b9ce": {
     "createdAt": "2026-12-18T17:47:21.824Z",
