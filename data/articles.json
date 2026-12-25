@@ -1,5 +1,75 @@
 [
   {
+    "id": "30ab72d699679db7",
+    "title": "Urban Meyer reveals how Florida had to sneak Tim Tebow away from fans after practice",
+    "url": "https://sports.yahoo.com/college-football/articles/urban-meyer-reveals-florida-had-154907853.html",
+    "source": "Gridiron Heroics",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T15:49:07.000Z",
+    "snippet": "Arch Manning lost his student ID in his first week with the Texas Longhorns, and it went viral.",
+    "image": {
+      "url": "https://media.zenfs.com/en/gridiron_heroics_307/1c17f1aaeef2c45b31a126d9bde61390.jpg",
+      "width": 1539,
+      "height": 1026
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Florida",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "30ab72d699679db7"
+  },
+  {
+    "id": "c95e5a16ea9c2a93",
+    "title": "Texas HC Steve Sarkisian faces a Rose Bowl problem that even his defenders can’t ignore",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-hc-steve-sarkisian-faces-154851266.html",
+    "source": "Gridiron Heroics",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T15:48:51.000Z",
+    "snippet": "Ari Wasserman has been one of Steve Sarkisian’s defenders in the media.",
+    "image": {
+      "url": "https://media.zenfs.com/en/gridiron_heroics_307/baaa94efcbcd294692a054aaa3dc38fe.jpg",
+      "width": 1674,
+      "height": 1116
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "c95e5a16ea9c2a93"
+  },
+  {
+    "id": "234532816fd36668",
+    "title": "Twelve days of Texas football: The dozen most valuable (best?) Longhorns of 2026",
+    "url": "https://on3.com/teams/texas-longhorns/news/twelve-days-texas-football-dozen-most-valuable-best-longhorns-2026/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T15:41:16.000Z",
+    "snippet": "This list of 12 Texas Longhorns aims to identify the intersection of valuable and best.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/15140737/jackson.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "234532816fd36668"
+  },
+  {
     "id": "dc2861467ca90234",
     "title": "Georgia or BYU: Who Would Texas Rather Face in the CFP Semifinals?",
     "url": "https://www.si.com/college/texas/football/georgia-or-byu-who-would-texas-rather-face-in-cfp-semifinals",
@@ -83,6 +153,34 @@
       "Arch Manning"
     ],
     "clusterId": "24bbbc59c00a2258"
+  },
+  {
+    "id": "c12c2fe345a5d646",
+    "title": "Arch Manning Plans to Turn to Texas Legend Vince Young Before Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-plans-turn-texas-125803878.html",
+    "source": "Athlon Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T12:58:03.000Z",
+    "snippet": "Arch Manning Plans to Turn to Texas Legend Vince Young Before Rose Bowl",
+    "image": {
+      "url": "https://media.zenfs.com/en/athlon_sports_articles_610/fa82d5ef1af2542711488850cee0011a.jpg",
+      "width": 3840,
+      "height": 2560
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "clusterId": "c12c2fe345a5d646"
   },
   {
     "id": "44437fb7e558f192",
@@ -21223,88 +21321,6 @@
       "Colin Simmons"
     ],
     "clusterId": "338ba83c625074c4"
-  },
-  {
-    "id": "79f409a42991d661",
-    "title": "Texas's Jelani McDonald finally gets the All-SEC First-Team recognition he deserves",
-    "url": "https://hookemheadlines.com/texas-longhorns-jelani-mcdonald-finally-gets-all-sec-first-team-recognition-he-deserves",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-09T11:00:00.000Z",
-    "snippet": "Seven Texas Longhorns earned All-SEC Honors after they played in the conference championship game and punched their ticket to the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3010,h_1693,x_1021,y_254/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9bm9fkw3cs5nqpv8f.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Jelani McDonald"
-    ],
-    "clusterId": "79f409a42991d661"
-  },
-  {
-    "id": "5a8368beccc88110",
-    "title": "Texas and Texas Tech's Playoff Path + Craven Shadows Jeff Traylor at Baylor",
-    "url": "https://traffic.megaphone.fm/TSITC7872693308.mp3",
-    "source": "Dave Campbell's College Football Podcast",
-    "sourceHomepage": "https://www.davecampbells.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-09T10:00:00.000Z",
-    "snippet": "Host Carter Yates and senior writer Mike Craven break down Texas and Texas Tech's respective playoff paths, grade UTEP's hiring of Bobby Petrino, recap Craven…",
-    "image": {
-      "url": "https://megaphone-images.spotifycdn.com/podcasts/7cb2fd76-f36b-11f1-bec5-df93fa142536/image/ebae429e5c5c58720cce674085547282.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-dctf-college",
-    "clusterId": "5a8368beccc88110"
-  },
-  {
-    "id": "f4c391035e5596c0",
-    "title": "FRUSTRATING: Steve Sarkisian, Texas are WASTING Jermaine Bishop Jr's 5⭐ Talent | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/594cfd33-41af-43eb-8409-1da7bedc7dd9/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=594cfd33-41af-43eb-8409-1da7bedc7dd9&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-09T10:00:00.000Z",
-    "snippet": "Texas Longhorns’ playoff hopes hinge on key lineup choices—will Jermaine Bishop Jr. finally see increased snaps?",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/6ee7ec06-1ea3-4a28-b905-2a536eca65d0/3000x3000/photo_cutout_version_logo_right_2026_12_08t172701558.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Steve Sarkisian",
-      "Jermaine Bishop Jr."
-    ],
-    "clusterId": "f4c391035e5596c0"
-  },
-  {
-    "id": "2d43287243f3401c",
-    "title": "No. 3/3 Men's Basketball tops Jackson State, 83-41",
-    "url": "https://texaslonghorns.com/news/2026/12/8/no-3-3-mens-basketball-tops-jackson-state-83-41",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-09T05:20:00.000Z",
-    "snippet": "Vokietaitis records his sixth double-double of the year with 17 points and 12 rebounds on Tuesday.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/8/KPB07028.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "clusterId": "2d43287243f3401c"
   },
   {
     "id": "50ac55feb5f280be",

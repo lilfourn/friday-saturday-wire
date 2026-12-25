@@ -20127,7 +20127,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        61,
         50,
         44,
         41,
@@ -20147,7 +20146,8 @@
         238,
         206,
         175,
-        71
+        71,
+        61
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20342,7 +20342,21 @@
         "Michael McBroom": "",
         "Myles Herzog": "Tomball",
         "Ryan Anthony": "College Park",
-        "Wyatt Collins": "Mamaroneck"
+        "Wyatt Collins": "Mamaroneck",
+        "Brittain Dalby": "Loyola",
+        "Charles Graham": "Cypress Ridge",
+        "Drew Livingston": "The Woodlands",
+        "Eric Friedland": "Walter Johnson",
+        "Hayes Johnson": "Father Ryan",
+        "Jackson Wilcox": "Ensworth",
+        "Jimmy Feigen": "Churchill",
+        "Kyle McNeilis": "Scioto",
+        "Madison Gibson": "Odessa",
+        "Matt Cooper": "Walt Whitman",
+        "Matt Hoyland": "St. Thomas",
+        "Neil Caskey": "Cypress Falls",
+        "Nicholas Allen": "Westwood",
+        "Nick D'Innocenzo": "Andover"
       },
       "indexed": 560
     },
@@ -20350,7 +20364,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        52,
         48,
         47,
         43,
@@ -20372,7 +20385,8 @@
         228,
         201,
         131,
-        53
+        53,
+        52
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20437,7 +20451,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        176,
         99,
         98,
         96,
@@ -20458,7 +20471,8 @@
         290,
         250,
         237,
-        205
+        205,
+        176
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20560,7 +20574,11 @@
         "Gabby Smith": "Bellaire",
         "Lauren Slatten": "Oak Hills",
         "Marlee Gabaldon": "Permian",
-        "Taylor King": "Oak Hall"
+        "Taylor King": "Oak Hall",
+        "Brejae Washington": "Cajon",
+        "Karina Scott": "Torrance",
+        "Mandy Ogle": "Canyon",
+        "Taylor Thom": "Vista Ridge"
       },
       "indexed": 557
     },
@@ -20568,7 +20586,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        90,
         88,
         86,
         81,
@@ -20621,7 +20638,8 @@
         184,
         130,
         95,
-        92
+        92,
+        90
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20716,7 +20734,10 @@
         "Cassie Peoples": "Cy-Fair",
         "Shanice McKoy": "Pope John Paul II",
         "Tiffany Moore": "Frisco",
-        "Yvonne Anderson": "Hickman"
+        "Yvonne Anderson": "Hickman",
+        "Kathleen Nash": "Plano West",
+        "Kristen Nash": "Plano West",
+        "Sarah Lancaster": "Alamo Heights"
       },
       "indexed": 550
     },
