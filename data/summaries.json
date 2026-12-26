@@ -2632,6 +2632,16 @@
     ],
     "summary": "Scottie Scheffler earned $31,937,525 across 21 events in 2026, averaging $1,520,835 per tournament. He recorded 5,559 strokes and earned $5,745 for every shot, finishing the season with wins at the FedEx St. Jude Championship and Tour Championship."
   },
+  "65db3197528cad52": {
+    "createdAt": "2026-12-26T19:10:16.182Z",
+    "inputHash": "92dd020feeac52d1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "On3"
+    ],
+    "summary": "Texas quarterback Arch Manning faces Wake Forest in Friday's College Football Playoff quarterfinal, with the winner advancing to the Orange Bowl semifinal. Vince Young praised Manning's handling of scrutiny, saying he works with coaches and stays composed after mistakes. Texas beat Boise State 44-18 in the first round, with Manning passing for 248 yards and three touchdowns and no interceptions."
+  },
   "66939b640a164ec6": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4ea1cd7192d019b7",
@@ -3036,6 +3046,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas finished the regular season 10-2 but could not consistently move the ball in its SEC Championship game against Georgia. The Longhorns dropped to No. 5 in the CFP rankings, missing a bye and setting up a game against Boise State in Austin and a potential Rose Bowl matchup with Wake Forest."
+  },
+  "7a1c10147441ca0c": {
+    "createdAt": "2026-12-26T19:10:16.182Z",
+    "inputHash": "45f461dcad018085",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Arch Manning said ahead of the Rose Bowl against Wake Forest that he has thoroughly enjoyed his time at Texas. He praised the city, fans, teammates and coaches as speculation continued about his future. Steve Sarkisian said the constant questions about where Manning would play were frustrating during the Longhorns' national championship run."
   },
   "7ad7bec9038ff777": {
     "createdAt": "2026-12-22T03:17:31.878Z",

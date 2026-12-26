@@ -20889,7 +20889,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        28,
         25
       ],
       "completed": [
@@ -20910,7 +20909,8 @@
         36,
         34,
         33,
-        30
+        30,
+        28
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20966,7 +20966,12 @@
         "Caney Hines": "Reagan",
         "Kelley Louth": "Memorial",
         "Kristin Walla": "Aspen",
-        "Meredith McMahan": "Reagan"
+        "Meredith McMahan": "Reagan",
+        "Arliss Hoy": "Converse Judson",
+        "Ashley Rollins": "Westwood",
+        "Erica Doody": "Lamar",
+        "Julia Best": "Smithson Valley",
+        "Raelyn Smith": "Permian"
       },
       "indexed": 555
     },
@@ -20974,7 +20979,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        127,
         118,
         124,
         123,
@@ -21000,7 +21004,8 @@
         179,
         128,
         120,
-        119
+        119,
+        127
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21400,7 +21405,35 @@
         "Natasia Giles": "North Shore",
         "Sarah Pedersen": "Clear Lake",
         "Shelly Beck": "The Gunnery",
-        "Sydney Boyes": "Governor Simcoe Secondary School"
+        "Sydney Boyes": "Governor Simcoe Secondary School",
+        "Alex Buck": "The Oakridge School",
+        "Alline Kane": "Houston",
+        "Amy Gross": "Dripping Springs",
+        "Angela Harris": "St. Pius X",
+        "Anna Vaught": "Westlake",
+        "Brenda Morlan-Villafuerte": "Liberty",
+        "Caitlin Mantooth": "Conroe",
+        "Caroline Beltran": "Knippa",
+        "Edima Essien": "Northland Christian",
+        "Erin Dooley": "Clements",
+        "Erissa Hinshaw": "Austin",
+        "Hannah Ritchie": "Colleyville Heritage",
+        "Jazmin Smith": "Stevens",
+        "Jenna Shorter": "Henderson",
+        "Jessica Williams": "Hayes",
+        "Julia Colman": "Southlake Carroll Senior",
+        "Katie Ogg": "New Braunfels",
+        "Lauren Barlow": "Lampasas",
+        "Leah Carter": "Western Hills",
+        "Lucia Mueller": "Foster",
+        "Madeline Stalheber": "Lamar",
+        "Meryl Hayes": "Newton South",
+        "Nicole Kruijs": "The Woodlands College Park",
+        "Sam Jackson": "Midlothian",
+        "Sarah Ott": "Houston Christian",
+        "Stephanie Bickford": "Hamilton",
+        "Taylar Williams": "Katy",
+        "Whitney Glick": "Phillips Academy Andover"
       },
       "indexed": 564
     },

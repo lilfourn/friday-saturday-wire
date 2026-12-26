@@ -1,5 +1,86 @@
 [
   {
+    "id": "3d4f90c149ac2647",
+    "title": "Vince Young addresses how Arch Manning has dealt with scrutiny at Texas ahead of CFP Quarterfinal",
+    "url": "https://sports.yahoo.com/college-football/articles/vince-young-addresses-arch-manning-184129928.html",
+    "source": "On3",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T18:41:29.000Z",
+    "snippet": "For the first time in his career, Arch Manning will play in a College Football Playoff Quarterfinal game on Friday.",
+    "image": {
+      "url": "https://media.zenfs.com/en/on3_football_473/7e2f0623af5d137ceb6a3f60dd1e4bf6.jpg_up.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "clusterId": "3d4f90c149ac2647"
+  },
+  {
+    "id": "65db3197528cad52",
+    "title": "Vince Young addresses how Arch Manning has dealt with scrutiny at Texas ahead of CFP Quarterfinal",
+    "url": "https://on3.com/news/vince-young-addresses-how-arch-manning-has-dealt-with-scrutiny-at-texas-ahead-of-cfp-quarterfinal/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T18:41:29.000Z",
+    "snippet": "For the first time in his career, Arch Manning will play in a College Football Playoff Quarterfinal game on Friday.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/26123101/Arch-Manning-Vince-Young.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Arch Manning",
+      "Vince Young"
+    ],
+    "clusterId": "3d4f90c149ac2647"
+  },
+  {
+    "id": "7a1c10147441ca0c",
+    "title": "Arch Manning Breaks Silence on Texas Career After Steve Sarkisian Expresses Frustration Over Transfer Rumors",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-breaks-silence-texas-183538408.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T18:35:38.000Z",
+    "snippet": "Every week, someone has a new theory about where Arch Manning will play next.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/7fbb43e1101f08d756b94337f5887599.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "7a1c10147441ca0c"
+  },
+  {
     "id": "fa2b312afc93eff1",
     "title": "Texas football bringing larger-than-life tradition to Rose Bowl for CFP quarterfinal",
     "url": "https://sports.yahoo.com/college-football/articles/texas-football-bringing-larger-life-174731894.html",
@@ -6147,6 +6228,25 @@
     "kind": "article",
     "publishedAt": "2026-12-21T17:59:38.000Z",
     "snippet": "We break down the Week 16 NFL injury report, providing player updates with fantasy football analysis.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "2afa879556dd0b6e"
+  },
+  {
+    "id": "56f0f218214a5197",
+    "title": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Bijan Robinson, Drake London, Bucky Irving ruled out; Amon-Ra St. Brown's availability uncertain for Monday night",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-16-latest-news-fantasy-football-implications-as-bijan-robinson-drake-london-bucky-irving-ruled-out-amon-ra-st-browns-availability-uncertain-for-monday-night-185824597.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T17:59:38.000Z",
+    "snippet": "Everything you need to know injury-wise for Week 16 of the NFL season.",
     "topics": [],
     "feedId": "yahoo-nfl",
     "entities": [
@@ -21175,95 +21275,6 @@
     ],
     "feedId": "pod-morning-kickoff",
     "clusterId": "1a78c3293cf3b78a"
-  },
-  {
-    "id": "63d83a6c0d621ab7",
-    "title": "Eric Henry: Why Colin Simmons Is Different & Why Texas Should Handle Boise State",
-    "url": "https://www.spreaker.com/episode/eric-henry-why-colin-simmons-is-different-why-texas-should-handle-boise-state--76967614",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-10T15:17:00.000Z",
-    "snippet": "Eric Henry of Horns247 joined The Morning Kickoff to discuss why Colin Simmons has already established himself as one of the most complete edge defenders in…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Colin Simmons",
-      "Boise State"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "63d83a6c0d621ab7"
-  },
-  {
-    "id": "a967b7fdabf0294c",
-    "title": "Boise State's Biggest Defensive Weakness Could Be a Gift for Arch Manning",
-    "url": "https://www.si.com/college/texas/football/boise-state-biggest-defensive-weakness-could-be-gift-for-arch-manning",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-10T15:00:00.000Z",
-    "snippet": "The Texas Longhorns have made a living generating yards after the catch this season, an area in which Boise State has struggled mightily.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6381,h_3589,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9enqbsjk9kn6m5mdk.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "a967b7fdabf0294c"
-  },
-  {
-    "id": "032d57f449868aa2",
-    "title": "Less-than-impressive TE play this year should have Texas eyeing Caden Jensen in the portal",
-    "url": "https://hookemheadlines.com/less-than-impressive-te-play-this-year-should-have-texas-eyeing-caden-jensen-in-portal",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-10T14:00:04.000Z",
-    "snippet": "The Texas Longhorns' tight ends didn't have a great year, but Caden Jensen just entered the transfer portal and could be the answer for Steve Sarkisian.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2702,h_1519,x_210,y_53/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9e8fzsf09tr2z6grq.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "032d57f449868aa2"
-  },
-  {
-    "id": "ee8c01f75147ef71",
-    "title": "No. 15 Volleyball preview: at No. 1 Nebraska (NCAA Regional Semifinal)",
-    "url": "https://texaslonghorns.com/news/2026/12/10/no-15-volleyball-preview-no-1-nebraska-ncaa-regional-semifinal",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
-    "kind": "article",
-    "publishedAt": "2026-12-10T14:00:00.000Z",
-    "snippet": "Longhorns meet undefeated Huskers in NCAA Regional Semifinal Friday in Lincoln.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/9/Texas_VB.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wvball",
-    "clusterId": "ee8c01f75147ef71"
   },
   {
     "id": "ac555928034066aa",
