@@ -20722,7 +20722,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        166,
         165,
         164,
         163,
@@ -20775,7 +20774,8 @@
         88,
         86,
         81,
-        167
+        167,
+        166
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20888,7 +20888,12 @@
         "Gabriell Mattox": "Kountze HS",
         "Katrina Robinson": "South Grand Prairie HS",
         "Mariana Mergerson": "Duncanville HS",
-        "Tiffany Jackson": "Duncanville HS"
+        "Tiffany Jackson": "Duncanville HS",
+        "Coco Reed": "Jersey Village HS",
+        "Daria Mieloszynska": "Charles de Gaulle HS",
+        "Kalee Carey": "Canyon HS",
+        "Nina Norman": "Jersey Village HS",
+        "Tamra Cobbins": "F.L. Schlagle HS"
       },
       "indexed": 550
     },

@@ -1356,6 +1356,15 @@
     ],
     "summary": null
   },
+  "2feb9d6a6fc65ca4": {
+    "createdAt": "2026-12-26T22:11:36.039Z",
+    "inputHash": "33e3d42997ffb099",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "2ff284bce59d52ff": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "758bb213d49cbf4d",
@@ -2984,6 +2993,15 @@
     ],
     "summary": "Texas is 12-0 and ranked first in the Top 25 & 1, with Matas Vokietaitis leading the way. The Longhorns have a nation-best four Quad 1 victories and are set for a New Year's weekend showdown with Florida."
   },
+  "779d0b942535e98d": {
+    "createdAt": "2026-12-26T22:11:36.039Z",
+    "inputHash": "2b786ea9d730f867",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "The next AP Poll is scheduled for Monday after Week 8 of the college basketball season. Utah State is projected to fall from 17th to 25th after losing to George Washington, while Texas Tech drops from 16th to 19th after a neutral-site loss to Duke."
+  },
   "77a365354db2365d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "405303cc1faa1a2f",
@@ -4263,6 +4281,15 @@
       "Inside Texas"
     ],
     "summary": "On3's experts picked Indiana, Tennessee and Texas to win their College Football Playoff first-round games. The panel leaned toward Indiana in a 5-4 split, picked Tennessee 7-2 over Iowa and Texas 9-0 over Boise State. No. 9 Indiana opens the playoff Friday night at No. 8 BYU, and the winner will face No. 1 Georgia in the Peach Bowl."
+  },
+  "af99aace6cec3d82": {
+    "createdAt": "2026-12-26T22:11:36.039Z",
+    "inputHash": "f936a218494d1226",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Miami Dolphins activate rookie linebacker Trey Moore from injured reserve for Sunday’s game against the Los Angeles Chargers. Moore, a fourth-round pick this year, suffered an ankle injury in the preseason and could make his NFL debut in Week 16. Miami also signed defensive tackle Junior Tafuna and elevated safety Major Burns and wide receiver AJ Henning."
   },
   "afb0ddee602927cb": {
     "createdAt": "2026-12-20T04:38:47.212Z",
@@ -5750,14 +5777,13 @@
     "summary": "Texas defeated TCU in four sets last Saturday to reach its 21st consecutive NCAA Tournament Sweet 16, the longest streak in NCAA women’s volleyball history. Top-ranked, undefeated Nebraska (33-0) faces Texas (17-9) for an Elite Eight spot, with first serve scheduled for approximately 8pm Central on Friday, Dec. 11, at the Bob Devaney Sports Center in Lincoln, Nebraska, on ESPN2."
   },
   "fb4b3e3781318ea8": {
-    "createdAt": "2026-12-26T15:37:46.741Z",
-    "inputHash": "880b0a6e7d744b2a",
+    "createdAt": "2026-12-26T22:11:36.039Z",
+    "inputHash": "87e156e2e138edc8",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas",
-      "Inside Texas Football"
+      "Inside Texas"
     ],
-    "summary": "Texas resumes preparation for Wake Forest tomorrow, focusing on defensive corrections and continued offensive adjustments."
+    "summary": null
   },
   "fbcb8d79d6b49210": {
     "createdAt": "2026-12-22T00:31:10.463Z",
