@@ -20434,7 +20434,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        43,
         211,
         212,
         213
@@ -20456,7 +20455,8 @@
         53,
         52,
         48,
-        47
+        47,
+        43
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20522,7 +20522,10 @@
         "Dimitar Kutrovsky": "General Vladimir Stoithev",
         "Jon Wiegand": "St. Mary's Hall",
         "Josh Zavala": "Tascosa",
-        "Rook Schellenberg": "Highland Park"
+        "Rook Schellenberg": "Highland Park",
+        "Jonah Kane-West": "",
+        "Miguel Reyes Varela": "Centro Educativo Coloyoc",
+        "Olivier Sajous": ""
       },
       "indexed": 567
     },
@@ -20530,7 +20533,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        96,
         94,
         87
       ],
@@ -20551,7 +20553,8 @@
         205,
         176,
         99,
-        98
+        98,
+        96
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20666,7 +20669,10 @@
         "Krissie Fountain": "",
         "Lexy Bennett": "Second Baptist",
         "Nadia Taylor": "Atascocita",
-        "Rachel Fox": "Fort Bend Baptist"
+        "Rachel Fox": "Fort Bend Baptist",
+        "Amy Hooks": "North Mesquite",
+        "Raygan Feight": "",
+        "Shelby Savony": "Kilgore"
       },
       "indexed": 557
     },
@@ -20674,7 +20680,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        81,
         167,
         166,
         165,
@@ -20727,7 +20732,8 @@
         92,
         90,
         88,
-        86
+        86,
+        81
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20832,7 +20838,11 @@
         "Lauren Flores": "North Shore",
         "Ashley Lindsey": "Pflugerville Connally",
         "Aubry Cook": "Cy-Fair HS",
-        "Carla Cortijo": "Bellaire, Texas"
+        "Carla Cortijo": "Bellaire, Texas",
+        "Crystal Boyd": "Parkview HS",
+        "Erneisha Bailey": "Pembroke Hill HS",
+        "Niqky Hughes": "Waxahachie",
+        "Rachel Rentschler": "Fort Worth Christian"
       },
       "indexed": 550
     },
@@ -20840,7 +20850,6 @@
       "slug": "womens-golf",
       "current": 555,
       "pending": [
-        30,
         28,
         25
       ],
@@ -20861,7 +20870,8 @@
         37,
         36,
         34,
-        33
+        33,
+        30
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20913,7 +20923,11 @@
         "Alex Richards": "Lake Travis",
         "Brittany Tomerlin": "Central",
         "Paloma Nunez": "Granbury",
-        "Shannon Fish": "Klein Oak"
+        "Shannon Fish": "Klein Oak",
+        "Caney Hines": "Reagan",
+        "Kelley Louth": "Memorial",
+        "Kristin Walla": "Aspen",
+        "Meredith McMahan": "Reagan"
       },
       "indexed": 555
     },

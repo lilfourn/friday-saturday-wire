@@ -1,5 +1,29 @@
 [
   {
+    "id": "cda3a71f3a0bfd43",
+    "title": "Texas’ Arch Manning Gets Intriguing Fits Amid Transfer Portal Speculation",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-arch-manning-gets-intriguing-123912727.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T12:39:12.000Z",
+    "snippet": "Texas Longhorns QB Arch Manning received intriguing fits to continue his college career amid transfer portal speculation.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/dfa4ef9e759461b2bb4c115db6d7b3c5.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "cda3a71f3a0bfd43"
+  },
+  {
     "id": "b5f05bf2046ac003",
     "title": "Transfer Portal: Controversial Texas Athlete, Penn State Star, Multiple Big 12 WRs & More Leaving",
     "url": "https://sports.yahoo.com/college-football/articles/transfer-portal-controversial-texas-athlete-101200259.html",
@@ -21242,24 +21266,6 @@
       "Georgia"
     ],
     "clusterId": "e3b6315a08bedd83"
-  },
-  {
-    "id": "5b264d05db4a356e",
-    "title": "SEC Championship Recap: How Georgia Made Texas Football PAY | What Went Wrong and How Texas Fixes It",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20250551-sec-championship-recap-how-georgia-made-texas-football-pay-what-went-wrong-and-how-texas-fixes-it.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-12-09T23:00:00.000Z",
-    "snippet": "Georgia jumped on Texas early, and the full 3rd & Longhorn crew breaks down why.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "5b264d05db4a356e"
   },
   {
     "id": "ac555928034066aa",
