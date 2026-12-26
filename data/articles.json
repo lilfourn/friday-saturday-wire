@@ -1,5 +1,31 @@
 [
   {
+    "id": "eab222f841b428aa",
+    "title": "Arch Manning Makes Heartfelt Admission After Graduating From Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-makes-heartfelt-admission-000000385.html",
+    "source": "Athlon Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T00:00:00.000Z",
+    "snippet": "Arch Manning Makes Heartfelt Admission After Graduating From Texas",
+    "image": {
+      "url": "https://media.zenfs.com/en/athlon_sports_articles_610/e8b4af0091d1acc779f3580d4c530142.jpg",
+      "width": 3840,
+      "height": 2554
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "eab222f841b428aa"
+  },
+  {
     "id": "2ddfa4a58406c67b",
     "title": "\"KD stray on national broadcast\", \"Dissing himself\" - Fans Crack Up As NBA Announcer Brings Back Kevin Durant’s Brutal Roast To Hype Victor Wembanyama",
     "url": "https://www.sportskeeda.com/basketball/news-kd-stray-national-broadcast-dissing-himself-fans-crack-up-as-nba-announcer-brings-back-kevin-durant-s-brutal-roast-to-hype-victor-wembanyama",
@@ -21237,24 +21263,6 @@
       "Boise State"
     ],
     "clusterId": "a3d83486f50c150e"
-  },
-  {
-    "id": "91c01a64b3c9d699",
-    "title": "Texas Has an Overlooked Advantage That Could Prove Invaluable in the Playoff",
-    "url": "https://www.si.com/college/texas/football/texas-has-an-overlooked-advantage-that-could-prove-invaluable-in-the-playoff",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-09T22:30:00.000Z",
-    "snippet": "The Texas Longhorns should be confident at one important position heading into the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2752,h_1548,x_415,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9e4fkde1j5y12sp8f.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "91c01a64b3c9d699"
   },
   {
     "id": "ac555928034066aa",

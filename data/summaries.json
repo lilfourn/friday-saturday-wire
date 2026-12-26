@@ -5338,6 +5338,15 @@
     ],
     "summary": "The Southeastern Conference released Texas' 2027 conference schedule Wednesday, completing the Longhorns' full slate. The schedule includes home games against Michigan, Georgia and Texas A&M."
   },
+  "eab222f841b428aa": {
+    "createdAt": "2026-12-26T03:38:32.769Z",
+    "inputHash": "ba668aaff2517b7e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Athlon Sports"
+    ],
+    "summary": "Arch Manning said graduating from Texas is a big deal and thanked academic advisor Jeff Nelson for his help. The Longhorns quarterback was pictured in a cap and gown before Texas' playoff game against Wake Forest. He has one year of eligibility left and could return to college or declare for the 2027 NFL Draft."
+  },
   "eab30967057f786c": {
     "createdAt": "2026-12-22T13:38:53.225Z",
     "inputHash": "a70af3fbdfa3ac30",

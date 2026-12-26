@@ -18743,7 +18743,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        51,
         46,
         498,
         499,
@@ -18808,7 +18807,8 @@
         183,
         78,
         77,
-        73
+        73,
+        51
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19095,7 +19095,18 @@
         "Kyle Lusson": "McCallum",
         "Nick DeSantiago": "Hays",
         "Riley Boening": "Yoakum",
-        "Russell Moldenhauer": "Boerne"
+        "Russell Moldenhauer": "Boerne",
+        "Austin Wood": "Kingwood",
+        "Brandon Belt": "Hudson",
+        "David Hernandez": "Monte Vista",
+        "Erik Woody": "Hightower",
+        "Hunter Harris": "Gladewater",
+        "J.T. Files": "Poteet",
+        "Keith Shinaberry": "Austin",
+        "Michael Torres": "Mater Dei",
+        "Morgan Mickan": "Georgetown",
+        "Preston Clark": "Rockwall",
+        "Robert Fondren": "The Kinkaid School"
       },
       "indexed": 551
     },
@@ -20042,7 +20053,6 @@
       "slug": "mens-golf",
       "current": 558,
       "pending": [
-        65,
         64
       ],
       "completed": [
@@ -20061,7 +20071,8 @@
         169,
         70,
         68,
-        67
+        67,
+        65
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -20123,7 +20134,9 @@
         "Jordan Spieth": "Dallas Jesuit",
         "Steffan Schmieding": "Westlake",
         "Bobby Hudson": "Memphis University School",
-        "Chris Causey": "The Woodlands"
+        "Chris Causey": "The Woodlands",
+        "Charlie Holland": "Highland Park",
+        "Lance Lopez": "Fort Bend Elkins"
       },
       "indexed": 558
     },
