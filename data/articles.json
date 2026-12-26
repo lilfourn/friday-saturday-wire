@@ -89,6 +89,32 @@
     "clusterId": "d53f7a6b931ce5fb"
   },
   {
+    "id": "014f47c3e1ee2263",
+    "title": "Why Arch Manning Could Complete 70% of His Passes & Still Struggle in the Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/why-arch-manning-could-complete-200002088.html",
+    "source": "Texas Longhorns On SI videos",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T20:00:02.000Z",
+    "snippet": "Wake Forest's willingness to concede completions underneath presents a unique challenge for Steve Sarkisian's passing attack.",
+    "image": {
+      "url": "https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/722cac43230a6fafa075870031331014.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "b22df3a2d9c3d438"
+  },
+  {
     "id": "b22df3a2d9c3d438",
     "title": "Why Arch Manning Could Complete 70% of His Passes & Still Struggle in the Rose Bowl",
     "url": "https://www.si.com/college/texas/football/why-arch-manning-could-complete-70-of-his-passes-still-struggle-in-the-rose-bowl",
@@ -21229,24 +21255,6 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "91c01a64b3c9d699"
-  },
-  {
-    "id": "accd206f0868ba97",
-    "title": "PORTAL: 5 IMPACT OL and TE Transfer Portal Targets Texas MUST Pursue | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/3a0c5c5c-8b71-481d-830e-f15b57d92ce9/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=3a0c5c5c-8b71-481d-830e-f15b57d92ce9&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-09T22:08:49.000Z",
-    "snippet": "Texas Longhorns eye a major roster overhaul with top transfer portal targets at center and tight end set to reshape the offense.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/6b84842d-7dfe-4d29-a4bb-0f161343dfe4/3000x3000/photo_cutout_version_logo_right_2026_12_09t155649296.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "clusterId": "accd206f0868ba97"
   },
   {
     "id": "ac555928034066aa",

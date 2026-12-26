@@ -21255,7 +21255,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        63,
         56,
         45
       ],
@@ -21274,7 +21273,8 @@
         196,
         129,
         72,
-        66
+        66,
+        63
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -21422,7 +21422,14 @@
         "Nina Frausing Pedersen": "Silkeborg Gymnasium",
         "Stacey-Ann Smith": "Atlantic",
         "Taylor Knaack": "",
-        "Vanessa Ibewuike": ""
+        "Vanessa Ibewuike": "",
+        "Alisha Ortiz": "Marcus",
+        "Erica Campanelli": "Plano Senior",
+        "Kate Incerto": "Clear Lake",
+        "Kate Nicholson": "Atholton",
+        "Kirsten Birkhold": "Paradise Valley",
+        "Leah Fortune": "Wheaton Academy",
+        "Sophie Campise": "Ursuline Academy"
       },
       "indexed": 553
     },
