@@ -20459,7 +20459,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        212,
         213
       ],
       "completed": [
@@ -20481,7 +20480,8 @@
         48,
         47,
         43,
-        211
+        211,
+        212
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20554,7 +20554,9 @@
         "Bernhard Deussner": "ORG Giesshuebl",
         "Hubert Chodkiewicz": "St. Stephen's",
         "Luis Diaz Barriga": "Sagemont Virtual School",
-        "Milan Mihailovic": "Gimnazija Svetozar Markovic"
+        "Milan Mihailovic": "Gimnazija Svetozar Markovic",
+        "Evan Bridges": "Tomball",
+        "Milan Mihalovic": "Gimnazija Svetozar Markovic"
       },
       "indexed": 567
     },

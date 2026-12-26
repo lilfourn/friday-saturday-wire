@@ -1,5 +1,52 @@
 [
   {
+    "id": "59134ace691fdd24",
+    "title": "Inside the Program: Offensive Changes, Practice Plans and Injury Updates",
+    "url": "https://on3.com/teams/texas-longhorns/news/inside-the-program-offensive-changes-practice-plans-and-injury-updates/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T20:53:37.000Z",
+    "snippet": "Texas emphasizes defensive coverage, offensive line progress and a developing run-and-screen identity ahead of Wake Forest.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/09/22134646/ut_vs_sam_houston_state-0274_sark_milwee-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "57d3d6be26caaccf"
+  },
+  {
+    "id": "0e5a37496c727ae5",
+    "title": "Greg McElroy breaks down all the CFP quarterfinals and why Arch Manning is ‘such a hard study’",
+    "url": "https://sports.yahoo.com/college-football/articles/greg-mcelroy-breaks-down-cfp-202827186.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T20:28:27.000Z",
+    "snippet": "Former Jets QB Greg McElroy dishes on all the CFP quarterfinals, Arch Manning's NFL future, and more in Steve Serby's Sunday Q&A.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/577544fa71d6920ab721d6afd6bc7ff5.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "0e5a37496c727ae5"
+  },
+  {
     "id": "e77fe3b9c7b8f443",
     "title": "Texas' Fine Line Between Success and Failure",
     "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/a150dbcf-d95e-4e32-accc-36bbd9d1c9a7/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=a150dbcf-d95e-4e32-accc-36bbd9d1c9a7&feed=RDJ7SGEI",
@@ -286,7 +333,7 @@
       "texas-football"
     ],
     "feedId": "pod-inside-texas-football",
-    "clusterId": "fb4b3e3781318ea8"
+    "clusterId": "57d3d6be26caaccf"
   },
   {
     "id": "0f79c3ce89699e45",
@@ -21233,48 +21280,6 @@
       "Sean Miller"
     ],
     "clusterId": "f6fd5341c90a9281"
-  },
-  {
-    "id": "d432753346202b3e",
-    "title": "Bucky & BK - 12/10/26 - Hour 1 - Colin Simmons Keeps Winning, The Texas OL Keeps Losing, The Most Disappointing Teams in CFB in 2026",
-    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/996d5820-6183-41ab-8909-afe51abc5ac7/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=996d5820-6183-41ab-8909-afe51abc5ac7&feed=geZ_6X0f",
-    "source": "Bucky & BK",
-    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
-    "kind": "podcast",
-    "publishedAt": "2026-12-10T16:33:02.000Z",
-    "snippet": "It's a Buck Off Thursday edition of the progrum!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-bucky-and-bk",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "d432753346202b3e"
-  },
-  {
-    "id": "a64caa6ac7d82feb",
-    "title": "Rasheem Biles Just Accomplished Something No Texas Football Player Ever Has",
-    "url": "https://www.si.com/college/texas/rasheem-biles-just-accomplished-something-no-texas-football-player-ever-has",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-10T16:24:28.000Z",
-    "snippet": "Texas' top linebacker achieved a first in program history.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3297,h_1854,x_284,y_736/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9g99zvb6y0r6rh7dp.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Rasheem Biles"
-    ],
-    "clusterId": "a64caa6ac7d82feb"
   },
   {
     "id": "ac555928034066aa",

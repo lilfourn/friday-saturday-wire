@@ -425,6 +425,15 @@
     ],
     "summary": "Will Muschamp is urging the Texas defense to prepare for a physical battle against Boise State in Saturday's first round of the College Football Playoff. Muschamp described the Broncos as a physical team with a well-balanced offense led by quarterback Maddux Madsen and Dylan Riley. Boise State ranks No. 7 nationally in SP+ and averages 214 rushing yards and 256 passing yards per game."
   },
+  "0e5a37496c727ae5": {
+    "createdAt": "2026-12-26T21:10:37.550Z",
+    "inputHash": "85f5a6cd8c0fcf3a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NY Post Sports"
+    ],
+    "summary": "Greg McElroy broke down the College Football Playoff quarterfinals, leaning toward Utah over Miami in the Fiesta Bowl on Wednesday. He cited Utah's dynamic offense and Miami's inconsistent defense, and called Iowa-Notre Dame in Friday's Cotton Bowl a physical matchup."
+  },
   "0eebff299ae2e5cc": {
     "createdAt": "2026-12-24T06:22:18.064Z",
     "inputHash": "d13cd43166bac841",
