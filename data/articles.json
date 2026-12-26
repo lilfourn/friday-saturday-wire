@@ -1,5 +1,43 @@
 [
   {
+    "id": "fa2b312afc93eff1",
+    "title": "Texas football bringing larger-than-life tradition to Rose Bowl for CFP quarterfinal",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-football-bringing-larger-life-174731894.html",
+    "source": "The Big Lead",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T17:47:31.000Z",
+    "snippet": "Texas football is bringing its live mascot to the Rose Bowl.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_big_lead_articles_114/50a44f09f86f2f11f38baa87014b26ab.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "fa2b312afc93eff1"
+  },
+  {
+    "id": "ba19dff1736baf21",
+    "title": "Saturday Humidor: Texas Recruiting Buzz in Longhorns CFB Playoff run",
+    "url": "https://on3.com/teams/texas-longhorns/news/saturday-humidor-texas-recruiting-buzz-in-longhorns-cfb-playoff-run/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T17:38:11.000Z",
+    "snippet": "The Class of 2028 is paying full attention to the 2026 College Football Playoffs, notably the Texas Longhorns, who are in prime pouncing position for a number…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/27170907/Jayshawn_Mitchell.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "ba19dff1736baf21"
+  },
+  {
     "id": "c9e1607daf006f5a",
     "title": "Wake Forest First Look: Is this the best offense Texas has seen all year?",
     "url": "https://on3.com/teams/texas-longhorns/news/wake-forest-first-look-is-this-the-best-offense-texas-has-seen-all-year/",
@@ -20798,7 +20836,7 @@
     "athletes": [
       "Madison Booker"
     ],
-    "clusterId": "24d164c0621f5324"
+    "clusterId": "fdce71fec2ee091d"
   },
   {
     "id": "362c6c3f57ba012e",
@@ -21226,42 +21264,6 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "clusterId": "ee8c01f75147ef71"
-  },
-  {
-    "id": "6cb10cf7801a9538",
-    "title": "3 Transfer Portal Additions Texas Got Absolutely Right and 2 It Got Dead Wrong",
-    "url": "https://www.si.com/college/texas/football/3-transfer-portal-additions-texas-got-absolutely-right-and-2-it-got-dead-wrong",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-10T13:00:01.000Z",
-    "snippet": "Not every transfer works out, but which ones did the Texas Longhorns get a home run with and which ones didn't pan out?",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1711,h_962,x_0,y_327/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9fn0gyta7e8y5b3f7.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "6cb10cf7801a9538"
-  },
-  {
-    "id": "24d164c0621f5324",
-    "title": "Texas Longhorns women's basketball vs. Arkansas State: How to watch, prediction, and more",
-    "url": "https://hookemheadlines.com/texas-longhorns-womens-basketball-vs-arkansas-state-how-to-watch-prediction-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-10T11:00:01.000Z",
-    "snippet": "It is another game day on the 40 Acres for the women's basketball team, and this time around, the Texas Longhorns are hosting the Arkansas State Red Wolves.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5053,h_2842,x_688,y_62/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9dy1zkpqn70m92a6a.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "24d164c0621f5324"
   },
   {
     "id": "ac555928034066aa",

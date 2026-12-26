@@ -4338,6 +4338,15 @@
     ],
     "summary": "Miami moved to No. 5 in the reseeded College Football Playoff bracket, bumping Texas out of that spot entering the quarterfinals. Georgia holds the No. 1 seed, while four teams with first-round byes look to reverse a 1-7 quarterfinal record."
   },
+  "ba19dff1736baf21": {
+    "createdAt": "2026-12-26T18:13:53.169Z",
+    "inputHash": "42075e7b1e63eae8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "bbe71974c68da6fd": {
     "createdAt": "2026-12-24T16:14:41.759Z",
     "inputHash": "43b6b54fb109418a",
@@ -5675,6 +5684,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "fa2b312afc93eff1": {
+    "createdAt": "2026-12-26T18:13:53.169Z",
+    "inputHash": "95fd51e39fa0c5de",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Big Lead"
+    ],
+    "summary": "Texas will bring Bevo, its 12-year-old live mascot, to Friday's College Football Playoff quarterfinal against Wake Forest. The Rose Bowl takes place Jan. 1 at 8 p.m. ET on ABC in Pasadena, California. Texas and Wake Forest are playing for a spot in the semifinals, with the winner facing the BYU-Georgia winner in the Orange Bowl on Jan. 14."
   },
   "fa5f427a79e973d1": {
     "createdAt": "2026-12-18T17:47:21.824Z",

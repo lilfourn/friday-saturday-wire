@@ -20563,7 +20563,6 @@
       "slug": "softball",
       "current": 557,
       "pending": [
-        94,
         87
       ],
       "completed": [
@@ -20584,7 +20583,8 @@
         176,
         99,
         98,
-        96
+        96,
+        94
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20702,7 +20702,12 @@
         "Rachel Fox": "Fort Bend Baptist",
         "Amy Hooks": "North Mesquite",
         "Raygan Feight": "",
-        "Shelby Savony": "Kilgore"
+        "Shelby Savony": "Kilgore",
+        "Brittany Chalk": "Coppell",
+        "Erin Tresselt": "Elkins",
+        "Kori Cook": "Klein Forest",
+        "Loryn Johnson": "Alvin",
+        "Tallie Thrasher": "Carroll"
       },
       "indexed": 557
     },
@@ -20710,7 +20715,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        167,
         166,
         165,
         164,
@@ -20763,7 +20767,8 @@
         90,
         88,
         86,
-        81
+        81,
+        167
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20872,7 +20877,11 @@
         "Crystal Boyd": "Parkview HS",
         "Erneisha Bailey": "Pembroke Hill HS",
         "Niqky Hughes": "Waxahachie",
-        "Rachel Rentschler": "Fort Worth Christian"
+        "Rachel Rentschler": "Fort Worth Christian",
+        "Gabriell Mattox": "Kountze HS",
+        "Katrina Robinson": "South Grand Prairie HS",
+        "Mariana Mergerson": "Duncanville HS",
+        "Tiffany Jackson": "Duncanville HS"
       },
       "indexed": 550
     },
