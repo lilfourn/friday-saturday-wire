@@ -4098,6 +4098,15 @@
     ],
     "summary": "No. 5 Texas defeated No. 12 Boise State 44-18 on Saturday in the College Football Playoff first round to advance. Arch Manning threw three touchdown passes to Ryan Wingo, while Boise State lost starting quarterback Maddux Madsen to injury. The Broncos trailed 24-0 at halftime and had earned the final Group of Six playoff berth over schools including USC and Alabama."
   },
+  "a706816d44c739e2": {
+    "createdAt": "2026-12-26T20:12:56.083Z",
+    "inputHash": "129aa9c30fc357d7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Ryan Wingo caught seven passes for 127 yards and three touchdowns in a 2026 College Football Playoff game against Boise State. His three receiving scores left him with Justin Jefferson and DeVonta Smith as the only college receivers since 2014 to record at least three in one CFP game. Wingo also gained 55 yards after the catch."
+  },
   "a7c8161970c95268": {
     "createdAt": "2026-12-22T04:17:20.489Z",
     "inputHash": "0511647a131fc1f0",

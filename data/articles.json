@@ -1,5 +1,49 @@
 [
   {
+    "id": "e77fe3b9c7b8f443",
+    "title": "Texas' Fine Line Between Success and Failure",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/a150dbcf-d95e-4e32-accc-36bbd9d1c9a7/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=a150dbcf-d95e-4e32-accc-36bbd9d1c9a7&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-26T20:00:00.000Z",
+    "snippet": "How far does Texas have to go for the season to be a success?",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/1cc80c80-4c5a-4331-8f90-ee69d408e3cc/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "clusterId": "e77fe3b9c7b8f443"
+  },
+  {
+    "id": "a706816d44c739e2",
+    "title": "Putting Texas WR Ryan Wingo's historic round one CFP performance in perspective",
+    "url": "https://on3.com/teams/texas-longhorns/news/putting-texas-wr-ryan-wingos-historic-round-one-cfp-performance-in-perspective/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T19:53:44.000Z",
+    "snippet": "Ryan Wingo delivered a standout performance in the 2026 College Football Playoff, totaling 127 yards and three touchdowns.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20130306/ut_vs_boise_state-7829_wingo.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Ryan Wingo"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "a706816d44c739e2"
+  },
+  {
     "id": "3d4f90c149ac2647",
     "title": "Vince Young addresses how Arch Manning has dealt with scrutiny at Texas ahead of CFP Quarterfinal",
     "url": "https://sports.yahoo.com/college-football/articles/vince-young-addresses-arch-manning-184129928.html",
@@ -21236,45 +21280,6 @@
       "Colin Simmons"
     ],
     "clusterId": "528a70d53eb67e7a"
-  },
-  {
-    "id": "758762ba86cba727",
-    "title": "Longhorns Daily News: Rasheem Biles becomes first Texas player to win Lott IMPACT Trophy",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108786/rasheem-biles-lott-impact-trophy-texas-longhorns",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-10T15:37:21.000Z",
-    "snippet": "Texas senior linebacker Rasheem Biles made program history Wednesday evening as he became the first Longhorn to win the Lott IMPACT Trophy since the award’s…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/11/gettyimages-2307191106.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Rasheem Biles"
-    ],
-    "clusterId": "758762ba86cba727"
-  },
-  {
-    "id": "1a78c3293cf3b78a",
-    "title": "Texas Awards Season Rolls On, CFP Matchup Takes Shape & Coaching Carousel Heats Up",
-    "url": "https://www.spreaker.com/episode/texas-awards-season-rolls-on-cfp-matchup-takes-shape-coaching-carousel-heats-up--76967613",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-10T15:19:35.000Z",
-    "snippet": "The Longhorns continued to rack up awards and national recognition as several Texas stars earned All-America honors and SEC acclaim.",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "clusterId": "1a78c3293cf3b78a"
   },
   {
     "id": "ac555928034066aa",
