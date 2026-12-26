@@ -20900,9 +20900,7 @@
     "Women's Golf": {
       "slug": "womens-golf",
       "current": 555,
-      "pending": [
-        25
-      ],
+      "pending": [],
       "completed": [
         481,
         456,
@@ -20922,7 +20920,8 @@
         34,
         33,
         30,
-        28
+        28,
+        25
       ],
       "schools": {
         "Alisa Inprasit": "",
@@ -20983,7 +20982,8 @@
         "Ashley Rollins": "Westwood",
         "Erica Doody": "Lamar",
         "Julia Best": "Smithson Valley",
-        "Raelyn Smith": "Permian"
+        "Raelyn Smith": "Permian",
+        "Angela Akins": "Marble Falls"
       },
       "indexed": 555
     },

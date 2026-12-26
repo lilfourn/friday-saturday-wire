@@ -1196,13 +1196,13 @@
     "summary": "Texas beat Boise State 44-18 to reach the College Football Playoff's second round. Arch Manning threw three touchdown passes, and Derek Cooper added a 49-yard touchdown run for the No. 5 Longhorns. Texas will face No. 4 Wake Forest at the Rose Bowl Jan. 1."
   },
   "2afa879556dd0b6e": {
-    "createdAt": "2026-12-26T16:13:20.673Z",
-    "inputHash": "d51ffbda2ba9bd85",
+    "createdAt": "2026-12-26T22:39:13.982Z",
+    "inputHash": "50e0edff496a872d",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yahoo Sports"
     ],
-    "summary": "NFL teams are monitoring Week 16 injuries as fantasy managers play semifinals. Trevor Lawrence cleared concussion protocol and will start for the Jaguars Sunday night against the Cowboys. Bijan Robinson, Drake London and Bucky Irving are ruled out, while Chase Brown is questionable with an ankle injury."
+    "summary": "Week 16's NFL injury report rules out Bijan Robinson (knee), Drake London (concussion) and Bucky Irving (ankle), while Chase Brown's ankle leaves his status questionable. Trevor Lawrence cleared concussion protocol and will start Sunday night against the Cowboys after missing the previous week. The updates come as most fantasy football managers square off in playoff semifinals."
   },
   "2b212a9d4b52eb02": {
     "createdAt": "2026-12-26T16:38:09.202Z",
@@ -5810,6 +5810,15 @@
     "sources": [
       "Longhorns On SI",
       "Orangebloods"
+    ],
+    "summary": null
+  },
+  "fe275f2c8e71eff6": {
+    "createdAt": "2026-12-26T22:39:13.982Z",
+    "inputHash": "aa8194048f1b340a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
     ],
     "summary": null
   },

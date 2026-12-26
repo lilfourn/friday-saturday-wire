@@ -1,5 +1,27 @@
 [
   {
+    "id": "fe275f2c8e71eff6",
+    "title": "Will Muschamp Should Make Wake Forest Earn Every Yard in Pasadena",
+    "url": "https://www.si.com/college/texas/football/will-muschamp-should-make-wake-forest-earn-every-yard-in-pasadena",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-26T22:30:00.000Z",
+    "snippet": "Texas' best defensive strategy could turn heads at the Rose Bowl, but a deep dive shows why it would actually work.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4734,h_2662,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maswg7d8s7hgwqxeq8.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Will Muschamp",
+      "Wake Forest"
+    ],
+    "clusterId": "fe275f2c8e71eff6"
+  },
+  {
     "id": "779d0b942535e98d",
     "title": "College Basketball Rankings: Predicting the AP Poll Top 25 after Week 8 results",
     "url": "https://on3.com/news/college-basketball-rankings-predicting-the-ap-poll-top-25-after-week-8-results/",
@@ -86,6 +108,27 @@
       "Arch Manning"
     ],
     "clusterId": "8362574369e46998"
+  },
+  {
+    "id": "9393b13b8331c53f",
+    "title": "“Arch Manning’s personal team have reached out to several programs”: CFB analyst serves major bad news to Steve Sarkisian’s Longhorns",
+    "url": "https://www.sportskeeda.com/college-football/news-arch-manning-s-personal-team-reached-several-programs-cfb-analyst-serves-major-bad-news-steve-sarkisian-s-longhorns",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-26T21:23:17.000Z",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Arch Manning",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "9393b13b8331c53f"
   },
   {
     "id": "59134ace691fdd24",
@@ -21092,7 +21135,7 @@
       "texas-athletics"
     ],
     "feedId": "orangebloods",
-    "clusterId": "4d0beb06dd408faf"
+    "clusterId": "92bce3608da3de2a"
   },
   {
     "id": "3d118c519b167513",
@@ -21227,48 +21270,6 @@
     ],
     "feedId": "pod-inside-texas-football",
     "clusterId": "c0ae4deb2b2103e2"
-  },
-  {
-    "id": "4d0beb06dd408faf",
-    "title": "No. 3/3 Men's Basketball preview: vs. No. 16/15 Miami (Texas Children's Hoopfest)",
-    "url": "https://texaslonghorns.com/news/2026/12/10/no-3-3-mens-basketball-preview-vs-no-16-15-miami-texas-childrens-hoopfest",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-10T19:17:00.000Z",
-    "snippet": "The Longhorns face the Hurricanes in Houston's Toyota Center on Saturday (4:30 p.m. CT/ESPN).",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/7/16/Toyota_Center_overhead_of_court__courtesy_Kenneth_Richmond_-_Getty_Images_.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "clusterId": "4d0beb06dd408faf"
-  },
-  {
-    "id": "b302e25ec0b19336",
-    "title": "Dismissed Texas LB Ty’Anthony Smith to enter the NCAA transfer portal",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108799/tyanthony-smith-ncaa-transfer-portal-texas-longhorns",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-10T19:11:31.000Z",
-    "snippet": "Former Texas Longhorns linebacker Ty’Anthony Smith will enter the NCAA transfer portal when it opens in January, according to Thursday reports.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/08/gettyimages-2241471546.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Alex January"
-    ],
-    "athletes": [
-      "Ty'Anthony Smith"
-    ],
-    "clusterId": "b302e25ec0b19336"
   },
   {
     "id": "096d61dc423181bc",
