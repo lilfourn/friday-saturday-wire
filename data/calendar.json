@@ -20935,7 +20935,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        119,
         127,
         118,
         124,
@@ -20961,7 +20960,8 @@
         199,
         179,
         128,
-        120
+        120,
+        119
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21349,16 +21349,26 @@
         "Rachel Donnelly": "Alamo Heights",
         "Shari Singh": "Burges",
         "Taylor Dorsey": "Willis",
-        "Taylor Parker": "Austin"
+        "Taylor Parker": "Austin",
+        "Anna Thomson": "Wellington Girls College",
+        "Courtney Nicklas": "Staples",
+        "Felicia Izaguirre-Werner": "Sir Winston Churchill Secondary",
+        "Jacqueline Gorcyca": "Kennett",
+        "Karli Sheahan": "Denis Morris",
+        "Kat Tong": "Bellaire",
+        "Lauren Lehman": "Mira Costa",
+        "Megan Kelly": "Tampa Preparatory",
+        "Natasia Giles": "North Shore",
+        "Sarah Pedersen": "Clear Lake",
+        "Shelly Beck": "The Gunnery",
+        "Sydney Boyes": "Governor Simcoe Secondary School"
       },
       "indexed": 564
     },
     "Soccer": {
       "slug": "womens-soccer",
       "current": 553,
-      "pending": [
-        45
-      ],
+      "pending": [],
       "completed": [
         478,
         459,
@@ -21376,7 +21386,8 @@
         72,
         66,
         63,
-        56
+        56,
+        45
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -21540,16 +21551,24 @@
         "Melanie Foncham": "Plano West",
         "Niki Arlitt": "Clear Lake",
         "Shaine Millheiser": "San Clemente",
-        "Stephanie Gibson": "Holy Trinity"
+        "Stephanie Gibson": "Holy Trinity",
+        "Courtney Gaines": "Clements",
+        "Courtney Goodson": "Cathedral Catholic",
+        "Dianna Pfenninger": "Clements",
+        "Jill Gilbeau": "Patrick Henry",
+        "Kasey Moore": "Capistrano Vallery",
+        "Kendall Campise": "Ursuline Academy",
+        "Kendall Frizzell": "Robert E. Lee",
+        "Michelle Whitley": "New Braunfels",
+        "Samantha Toner": "Stratford",
+        "Stephanie Logterman": "Westwood"
       },
       "indexed": 553
     },
     "Women's Swimming and Diving": {
       "slug": "womens-swimming-and-diving",
       "current": 559,
-      "pending": [
-        76
-      ],
+      "pending": [],
       "completed": [
         494,
         466,
@@ -21567,7 +21586,8 @@
         85,
         84,
         83,
-        80
+        80,
+        76
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -21730,7 +21750,17 @@
         "Caroline McElhany": "Friendswood",
         "Kathleen Hersey": "Marist",
         "Susana Escobar": "Instituto Orrente Arboledas",
-        "Traci Van Matre": "Klein Oak"
+        "Traci Van Matre": "Klein Oak",
+        "Abbie Mahoney": "Wichita-Trinity Academy",
+        "Alex Basso": "Cypress Creek",
+        "Alison Soelter": "Trinity Academy",
+        "Ashleigh McCleery": "St. Hilda's",
+        "Hee-Jin Chang": "Phillips Academy",
+        "Jacqueline Martin-Lacey": "Harpeth Hall",
+        "Jessica Livingston": "The Woodlands",
+        "Kathryn Kelly": "Lake Brantley",
+        "Marisa Rodriguez": "Lafayette",
+        "Rebecca Orr": "Westwood"
       },
       "indexed": 559
     },
@@ -21738,7 +21768,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        58,
         57,
         55
       ],
@@ -21759,7 +21788,8 @@
         171,
         62,
         60,
-        59
+        59,
+        58
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21828,7 +21858,10 @@
         "Maya Zein-El-Abdin": "Hightower",
         "Amanda Craddock": "U. of Missouri HS",
         "Caroline Larsson": "De La Gardie Gymnasiel",
-        "Maggie Mello": "Mission Viejo"
+        "Maggie Mello": "Mission Viejo",
+        "Abby Liu": "Cypress Falls",
+        "Sarah Lancaster": "Alamo Heights",
+        "Vanja Corovic": "Gimnazija Svetisava"
       },
       "indexed": 568
     },
@@ -21836,7 +21869,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        108,
         107,
         106,
         105,
@@ -21859,7 +21891,8 @@
         223,
         191,
         156,
-        109
+        109,
+        108
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21947,7 +21980,14 @@
         "Megan Futch": "West Ranch",
         "Sarah Palmer": "Hawaii Baptist Academy",
         "Madelyn Hutson": "Ravenwood",
-        "Sha'Dare McNeal": "Fallbrook"
+        "Sha'Dare McNeal": "Fallbrook",
+        "Amber Roberson": "Wagner",
+        "Ashley Bannister": "Travis",
+        "Brissa Ochoa": "El Dorado",
+        "Haley Cameron": "La Jolla",
+        "Michelle Kocher": "St. Francis",
+        "Rachael Adams": "Mount Notre Dame",
+        "Sydney Yogi": "Punahou"
       },
       "indexed": 554
     },
