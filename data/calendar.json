@@ -18732,7 +18732,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        499,
         501,
         502,
         503,
@@ -18797,7 +18796,8 @@
         73,
         51,
         46,
-        498
+        498,
+        499
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19132,7 +19132,17 @@
         "Nick Peoples": "Round Rock HS",
         "Randy Boone": "Yoakum",
         "Travis Tucker": "Ellison",
-        "Tyler Newton": "Rockwall"
+        "Tyler Newton": "Rockwall",
+        "Bryan Herrera": "",
+        "Carson Kainer": "",
+        "Drew Stubbs": "",
+        "Joey Parigi": "",
+        "Jordon Street": "",
+        "Kyle McCulloch": "",
+        "Michael Chambless": "",
+        "Miles Claus": "",
+        "Preston Pehrson": "",
+        "Zach Gallenkamp": ""
       },
       "indexed": 551
     },

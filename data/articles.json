@@ -6340,6 +6340,25 @@
     "clusterId": "2afa879556dd0b6e"
   },
   {
+    "id": "a8b85173f0407fea",
+    "title": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Chase Brown, Bijan Robinson, Drake London, Bucky Irving ruled out; Amon-Ra St. Brown's availability uncertain for Monday night",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-16-latest-news-fantasy-football-implications-as-chase-brown-bijan-robinson-drake-london-bucky-irving-ruled-out-amon-ra-st-browns-availability-uncertain-for-monday-night-202229442.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T17:59:38.000Z",
+    "snippet": "Everything you need to know injury-wise for Week 16 of the NFL season.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "2afa879556dd0b6e"
+  },
+  {
     "id": "b045b773737a06dd",
     "title": "3 Wake Forest players Texas must prepare for in the CFP quarterfinals, other than QB Gio Lopez",
     "url": "https://hookemheadlines.com/3-wake-forest-players-texas-must-prepare-for-in-cfp-quarterfinals-other-than-qb-gio-lopez",
@@ -21256,30 +21275,6 @@
       "Rasheem Biles"
     ],
     "clusterId": "a64caa6ac7d82feb"
-  },
-  {
-    "id": "528a70d53eb67e7a",
-    "title": "Colin Simmons virtually confirms his intent to declare for 2027 NFL Draft in Lombardi speech",
-    "url": "https://hookemheadlines.com/colin-simmons-virtually-confirms-his-intent-to-declare-for-2027-nfl-draft-in-lombardi-speech",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-10T16:15:00.000Z",
-    "snippet": "While accepting the Lombardi Trophy, Texas's star edge rusher Colin Simmons all but announced that this is his last season with the Longhorns before going to…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4311,h_2424,x_945,y_15/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9g78b6pjfjzp72448.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "528a70d53eb67e7a"
   },
   {
     "id": "ac555928034066aa",
