@@ -1,5 +1,23 @@
 [
   {
+    "id": "431acc719ca53cf9",
+    "title": "Texas Football Is Bringing Bevo to Pasadena for the Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/texas-football-is-bringing-bevo-to-pasadena-for-the-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-26T23:30:00.000Z",
+    "snippet": "The Longhorns will have one of college football's most recognizable live mascots with them when they travel to California for their College Football Playoff…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6240,h_3510,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mat44v9z0vqkvt16a2.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "clusterId": "431acc719ca53cf9"
+  },
+  {
     "id": "fe275f2c8e71eff6",
     "title": "Will Muschamp Should Make Wake Forest Earn Every Yard in Pasadena",
     "url": "https://www.si.com/college/texas/football/will-muschamp-should-make-wake-forest-earn-every-yard-in-pasadena",
@@ -21252,24 +21270,6 @@
       "Arch Manning"
     ],
     "clusterId": "2ad7fc50ffb633df"
-  },
-  {
-    "id": "c0ae4deb2b2103e2",
-    "title": "Deep Dive: Texas and Its Biggest Playoff Threats",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/35a5467e-f680-4510-8e5a-3a49a26930c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=35a5467e-f680-4510-8e5a-3a49a26930c1&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-10T20:38:27.000Z",
-    "snippet": "Where does Texas stack up against the field?",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/74a466df-3859-4487-8788-548ff4b62594/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "clusterId": "c0ae4deb2b2103e2"
   },
   {
     "id": "096d61dc423181bc",

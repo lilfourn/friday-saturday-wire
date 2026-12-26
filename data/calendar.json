@@ -20991,7 +20991,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        118,
         124,
         123,
         117,
@@ -21017,7 +21016,8 @@
         128,
         120,
         119,
-        127
+        127,
+        118
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21445,7 +21445,17 @@
         "Sarah Ott": "Houston Christian",
         "Stephanie Bickford": "Hamilton",
         "Taylar Williams": "Katy",
-        "Whitney Glick": "Phillips Academy Andover"
+        "Whitney Glick": "Phillips Academy Andover",
+        "Charity McDonald": "Monta Vista",
+        "Emily Lantz": "Westwood",
+        "Emma Dirks": "Eden",
+        "Jelena Zunic": "X Gymnasium",
+        "Jennifer VanderMaarel": "Eden",
+        "Kassandra Budzik": "Friendswood",
+        "Katie Sayre": "Lamar",
+        "Margaret Harlow": "McLean",
+        "Sally Tunell": "Bishop Lynch",
+        "Tajana Lovric": "VII Gymnasium"
       },
       "indexed": 564
     },
@@ -21851,9 +21861,7 @@
     "Women's Tennis": {
       "slug": "womens-tennis",
       "current": 568,
-      "pending": [
-        55
-      ],
+      "pending": [],
       "completed": [
         491,
         469,
@@ -21873,7 +21881,8 @@
         60,
         59,
         58,
-        57
+        57,
+        55
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21947,7 +21956,9 @@
         "Sarah Lancaster": "Alamo Heights",
         "Vanja Corovic": "Gimnazija Svetisava",
         "Marija Milic": "Silverthorn Collegiate Institute",
-        "Stephanie Davison": "South Kitsap"
+        "Stephanie Davison": "South Kitsap",
+        "Courtney Zauft": "Thomas Clark",
+        "Jane Pringle": "Spier Academy"
       },
       "indexed": 568
     },
