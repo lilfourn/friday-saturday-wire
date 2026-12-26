@@ -21717,7 +21717,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        156,
         109,
         108,
         107,
@@ -21740,7 +21739,8 @@
         266,
         244,
         223,
-        191
+        191,
+        156
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21822,7 +21822,11 @@
         "Khat Bell": "North Mesquite",
         "Pilar Victoria": "",
         "Sara Hattis": "Cleveland HS",
-        "Tiffany Baker": ""
+        "Tiffany Baker": "",
+        "Bailey Webster": "St. Paul's School for Girls",
+        "Hannah Allison": "Siloam Springs",
+        "Megan Futch": "West Ranch",
+        "Sarah Palmer": "Hawaii Baptist Academy"
       },
       "indexed": 554
     },

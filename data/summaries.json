@@ -4230,13 +4230,14 @@
     "summary": null
   },
   "b22df3a2d9c3d438": {
-    "createdAt": "2026-12-25T20:13:57.529Z",
-    "inputHash": "874ca2316b3fe85d",
+    "createdAt": "2026-12-26T02:19:05.231Z",
+    "inputHash": "f9ca03ea95a940f0",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "Texas Longhorns On SI videos"
     ],
-    "summary": "Wake Forest is willing to concede short completions, presenting a challenge for Steve Sarkisian's passing attack and Arch Manning in the Rose Bowl."
+    "summary": "Wake Forest is willing to concede completions underneath, presenting a challenge for Steve Sarkisian’s passing attack. Arch Manning could complete 70% of his passes and still struggle in the Rose Bowl."
   },
   "b3004bee74431731": {
     "createdAt": "2026-12-18T17:47:21.824Z",
