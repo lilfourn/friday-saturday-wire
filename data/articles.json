@@ -1,5 +1,51 @@
 [
   {
+    "id": "2b212a9d4b52eb02",
+    "title": "Texas' Live Mascot Bevo to Make Trip to Rose Bowl for CFP Quarterfinal vs. Wake Forest",
+    "url": "https://bleacherreport.com/articles/25549171-texas-live-mascot-bevo-make-trip-rose-bowl-cfp-quarterfinal-vs-wake-forest",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-26T16:30:02.000Z",
+    "snippet": "Bevo is headed to the College Football Playoff.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310422409_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "2b212a9d4b52eb02"
+  },
+  {
+    "id": "a18e5265937f4dd4",
+    "title": "Steve Sarkisian annoyed by speculation on Arch Manning's future: 'It pisses me off'",
+    "url": "https://www.cbssports.com/college-football/news/steve-sarkisian-speculation-arch-manning-future/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T16:12:41.000Z",
+    "snippet": "Manning faces a big decision after the Longhorns' season concludes",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/26/9a703189-83e7-4ead-ae2b-47ef8a438ef7/arch.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "a18e5265937f4dd4"
+  },
+  {
     "id": "f9e78961a500df9f",
     "title": "4 Texas Longhorns who can skyrocket their NFL Draft stock against Wake Forest",
     "url": "https://hookemheadlines.com/4-texas-longhorns-who-can-skyrocket-their-nfl-draft-stock-against-wake-forest",
@@ -21218,52 +21264,6 @@
       "Colin Simmons"
     ],
     "clusterId": "f3017c1702901215"
-  },
-  {
-    "id": "902d5f3111827b23",
-    "title": "SPECIAL: Why Will Muschamp's Texas Defense Gives HOPE that the CFP Can Be Memorable | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/c51c6f30-e52e-4f8e-a36d-ce2af9afe2a3/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=c51c6f30-e52e-4f8e-a36d-ce2af9afe2a3&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-10T10:00:00.000Z",
-    "snippet": "Texas Longhorns’ defense rises to the playoff challenge despite Georgia setback—can the offense catch up?",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/6b9965e0-3978-48b8-93ed-5c4cdab54014/3000x3000/photo_cutout_version_logo_right_2026_12_09t221828533.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Will Muschamp",
-      "Georgia"
-    ],
-    "clusterId": "902d5f3111827b23"
-  },
-  {
-    "id": "4e290399f68f25ae",
-    "title": "Texas Longhorns edge rusher Colin Simmons wins 2026 Lombardi Award",
-    "url": "https://www.kvue.com/article/sports/ncaa/longhorns/texas-longhorns-colin-simmons-2026-lombardi-award-winner-houston/285-8c343a04-2903-429c-8670-0f0e98e45c75",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-12-10T04:29:34.000Z",
-    "snippet": "The former Duncanville High School standout, who helped defeat North Shore in back-to-back state championship games, earned national recognition in Houston.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KHOU/images/e095acca-8ccc-4145-b8f8-e4ab6b532c88/20261210T015052/e095acca-8ccc-4145-b8f8-e4ab6b532c88_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-longhorns",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "4e290399f68f25ae"
   },
   {
     "id": "ac555928034066aa",

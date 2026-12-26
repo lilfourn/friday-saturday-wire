@@ -1195,6 +1195,15 @@
     ],
     "summary": "NFL teams are monitoring Week 16 injuries as fantasy managers play semifinals. Trevor Lawrence cleared concussion protocol and will start for the Jaguars Sunday night against the Cowboys. Bijan Robinson, Drake London and Bucky Irving are ruled out, while Chase Brown is questionable with an ankle injury."
   },
+  "2b212a9d4b52eb02": {
+    "createdAt": "2026-12-26T16:38:09.202Z",
+    "inputHash": "9c289130eb81641d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": null
+  },
   "2c271922451b0b71": {
     "createdAt": "2026-12-19T17:37:33.118Z",
     "inputHash": "3f21279cb935b09f",
@@ -1979,15 +1988,6 @@
       "KXAN"
     ],
     "summary": "Texas took a weekend off from football before the College Football Playoff after nine consecutive games against Southeastern Conference opponents."
-  },
-  "4e290399f68f25ae": {
-    "createdAt": "2026-12-16T21:46:26.376Z",
-    "inputHash": "5ad4eb971cd665ad",
-    "model": "anthropic/claude-haiku-5.5",
-    "sources": [
-      "KVUE"
-    ],
-    "summary": "Texas edge rusher Colin Simmons earned national recognition with the 2026 Lombardi Award, presented in Houston. The former Duncanville High School standout helped defeat North Shore in back-to-back state championship games."
   },
   "4e60bc2c275a6ea0": {
     "createdAt": "2026-12-22T23:38:06.424Z",
@@ -3931,6 +3931,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas kicker Gianni Spetic made three field goals against Boise State, including attempts from 53 and 51 yards, as the Longhorns reached the playoff quarterfinals. He is 25-of-26 this season (96.2 percent), with 17 consecutive makes and five field goals of 50-plus yards. His accuracy could break Jeff Ward's school record of 93.8 percent if he maintains it through the end of the season."
+  },
+  "a18e5265937f4dd4": {
+    "createdAt": "2026-12-26T16:38:09.202Z",
+    "inputHash": "b2d672034c1def31",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": "Steve Sarkisian said speculation about Arch Manning's future angers him. Manning faces a big decision after the Longhorns' season concludes."
   },
   "a1f701a3920d41eb": {
     "createdAt": "2026-12-22T03:08:48.776Z",

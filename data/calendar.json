@@ -20182,9 +20182,7 @@
     "Men's Swimming and Diving": {
       "slug": "mens-swimming-and-diving",
       "current": 560,
-      "pending": [
-        38
-      ],
+      "pending": [],
       "completed": [
         495,
         461,
@@ -20203,7 +20201,8 @@
         61,
         50,
         44,
-        41
+        41,
+        38
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20447,7 +20446,13 @@
         "Ryan Verlatti": "Bellarmine Prep",
         "Scott Drews": "The Bolles School",
         "Scott Trompeter": "Reagan",
-        "Sean Patton": "Butler"
+        "Sean Patton": "Butler",
+        "Caleb McDermott": "Rolling Hill Academy",
+        "Christopher Seitz": "Scott",
+        "Daniel Rohleder": "St. Michael's",
+        "Jeremy Harris": "St. Thomas",
+        "Matthew Lowe": "Minot",
+        "Matthew McGinnis": "Ravenscroft"
       },
       "indexed": 560
     },
