@@ -1,5 +1,26 @@
 [
   {
+    "id": "f9e78961a500df9f",
+    "title": "4 Texas Longhorns who can skyrocket their NFL Draft stock against Wake Forest",
+    "url": "https://hookemheadlines.com/4-texas-longhorns-who-can-skyrocket-their-nfl-draft-stock-against-wake-forest",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T16:00:00.000Z",
+    "snippet": "Which Texas Longhorns can send themselves flying up NFL Mock Draft boards with a good performance in the College Football Playoff quarterbacks?",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4683,h_2634,x_0,y_345/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01macr5p9d39pxey31dv.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "f9e78961a500df9f"
+  },
+  {
     "id": "3a09fc4c70a3a06e",
     "title": "Can Texas basketball reach a Final Four | CBS Sports Isaac Trotter joins the Horns247 Podcast",
     "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/9277522/9277522_2026-12-26-141622.192.mp3?rssID=6016",
@@ -34,6 +55,32 @@
     ],
     "feedId": "pod-inside-texas-football",
     "clusterId": "fb4b3e3781318ea8"
+  },
+  {
+    "id": "0f79c3ce89699e45",
+    "title": "Arch Manning Offers Glimpse Into His Life Outside of Football Ahead of Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-offers-glimpse-life-124500325.html",
+    "source": "Athlon Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T12:45:00.000Z",
+    "snippet": "Arch Manning Offers Glimpse Into His Life Outside of Football Ahead of Rose Bowla",
+    "image": {
+      "url": "https://media.zenfs.com/en/athlon_sports_articles_610/8e1ad248d6e3f98a87c1b84ab97fae39.jpg",
+      "width": 3840,
+      "height": 2560
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "0f79c3ce89699e45"
   },
   {
     "id": "cda3a71f3a0bfd43",
@@ -5966,6 +6013,25 @@
     "clusterId": "5babd089aa00f10a"
   },
   {
+    "id": "2afa879556dd0b6e",
+    "title": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Bijan Robinson, Drake London, Bucky Irving ruled out, Chase Brown questionable",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-16-latest-news-fantasy-football-implications-as-bijan-robinson-drake-london-bucky-irving-ruled-out-chase-brown-questionable-154010416.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-21T17:59:38.000Z",
+    "snippet": "Everything you need to know injury-wise for Week 16 of the NFL season.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "2afa879556dd0b6e"
+  },
+  {
     "id": "31947649c2faef44",
     "title": "NFL Injury Report, Week 16: Latest news, updates for Bijan Robinson, Bucky Irving, Trevor Lawrence and more players for fantasy football",
     "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-16-latest-news-updates-for-bijan-robinson-bucky-irving-trevor-lawrence-and-more-players-for-fantasy-football-175938161.html",
@@ -5982,7 +6048,7 @@
     "athletes": [
       "Bijan Robinson"
     ],
-    "clusterId": "31947649c2faef44"
+    "clusterId": "2afa879556dd0b6e"
   },
   {
     "id": "7dd0e1cac7d9e2d1",
@@ -6001,7 +6067,7 @@
     "athletes": [
       "Bijan Robinson"
     ],
-    "clusterId": "31947649c2faef44"
+    "clusterId": "2afa879556dd0b6e"
   },
   {
     "id": "7fbe743cd0cacbad",
@@ -6020,7 +6086,7 @@
     "athletes": [
       "Bijan Robinson"
     ],
-    "clusterId": "31947649c2faef44"
+    "clusterId": "2afa879556dd0b6e"
   },
   {
     "id": "b045b773737a06dd",
@@ -20983,7 +21049,7 @@
     "entities": [
       "Rasheem Biles"
     ],
-    "clusterId": "6446683e0c1d0974"
+    "clusterId": "758762ba86cba727"
   },
   {
     "id": "1a78c3293cf3b78a",
@@ -21197,68 +21263,7 @@
     "athletes": [
       "Colin Simmons"
     ],
-    "clusterId": "44fd9eb5b2c15051"
-  },
-  {
-    "id": "7a14059d9bdd3153",
-    "title": "Two Texas defenders win major awards",
-    "url": "https://www.kxan.com/sports-general/two-texas-defenders-win-major-awards/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-10T04:03:59.000Z",
-    "snippet": "Biles, Simmons and the Longhorns will begin what they hope is a long playoff run at home against Boise State.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/GettyImages-2304985948.jpg?w=504"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Rasheem Biles",
-      "Boise State"
-    ],
-    "clusterId": "7a14059d9bdd3153"
-  },
-  {
-    "id": "44fd9eb5b2c15051",
-    "title": "No. 5 Football’s Simmons wins 2026 Lombardi Award",
-    "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-simmons-wins-2026-lombardi-award",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/football",
-    "kind": "article",
-    "publishedAt": "2026-12-10T02:50:00.000Z",
-    "snippet": "Simmons becomes the fifth Longhorn to win the award, including the second in the last two seasons.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/9/DSC06840.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-football",
-    "clusterId": "44fd9eb5b2c15051"
-  },
-  {
-    "id": "6446683e0c1d0974",
-    "title": "No. 5 Football’s Biles wins 2026 Lott IMPACT Trophy",
-    "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-biles-wins-2026-lott-impact-trophy",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/football",
-    "kind": "article",
-    "publishedAt": "2026-12-10T02:10:00.000Z",
-    "snippet": "Biles becomes the first Longhorn in program history to take home the award.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/9/Lott_Biles_trophy_120926_2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-football",
-    "entities": [
-      "Rasheem Biles"
-    ],
-    "clusterId": "6446683e0c1d0974"
+    "clusterId": "4e290399f68f25ae"
   },
   {
     "id": "ac555928034066aa",

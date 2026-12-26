@@ -18743,7 +18743,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        498,
         499,
         501,
         502,
@@ -18808,7 +18807,8 @@
         77,
         73,
         51,
-        46
+        46,
+        498
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19122,7 +19122,28 @@
         "Marcus Tackett": "Memorial",
         "Pat McCrory": "Kilgore",
         "Runey Davis": "Georgetown",
-        "Todd Gilfillan": "Westwood"
+        "Todd Gilfillan": "Westwood",
+        "Adrian Alaniz": "Sinton",
+        "Alex Posey": "St. Stephen's",
+        "Andy Reese": "Westlake",
+        "Blake Williams": "Sweeny",
+        "Bradley Suttle": "Boerne",
+        "Brett Lewis": "Rockwall",
+        "Chais Fuller": "Fairfield",
+        "Chance Wheeless": "Round Rock",
+        "Clay Van Hook": "Brenham",
+        "Clint Stubbs": "Atlanta",
+        "Hondo Gonzalez": "Kingwood",
+        "James Russell": "Heritage",
+        "Jeff Boes": "Jesuit College Prep.",
+        "Jordan Pellien": "Westlake",
+        "Joseph Krebs": "Bridgeport",
+        "Josh Prince": "Barbe",
+        "Michael Demperio": "Kell",
+        "Nick Peoples": "Round Rock HS",
+        "Randy Boone": "Yoakum",
+        "Travis Tucker": "Ellison",
+        "Tyler Newton": "Rockwall"
       },
       "indexed": 551
     },

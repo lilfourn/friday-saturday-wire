@@ -474,6 +474,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 in its College Football Playoff win. The Longhorns then trolled the visiting Broncos with the phrase \"Bronco busters.\""
   },
+  "0f79c3ce89699e45": {
+    "createdAt": "2026-12-26T16:13:20.673Z",
+    "inputHash": "e18a71ced06bf191",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Athlon Sports"
+    ],
+    "summary": "Arch Manning is balancing college life and training as Texas prepares to face Wake Forest in the College Football Playoff quarterfinals. Manning recently graduated and says his class schedule was light this semester, so he spends much of his extra time in the facility working on his body. He also plans to hang out with friends and keep things fun."
+  },
   "0fa39775fe9a4cca": {
     "createdAt": "2026-12-22T00:47:33.581Z",
     "inputHash": "565783d2cb1bbfc6",
@@ -1176,6 +1185,15 @@
       "ClutchPoints"
     ],
     "summary": "Texas beat Boise State 44-18 to reach the College Football Playoff's second round. Arch Manning threw three touchdown passes, and Derek Cooper added a 49-yard touchdown run for the No. 5 Longhorns. Texas will face No. 4 Wake Forest at the Rose Bowl Jan. 1."
+  },
+  "2afa879556dd0b6e": {
+    "createdAt": "2026-12-26T16:13:20.673Z",
+    "inputHash": "d51ffbda2ba9bd85",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "NFL teams are monitoring Week 16 injuries as fantasy managers play semifinals. Trevor Lawrence cleared concussion protocol and will start for the Jaguars Sunday night against the Cowboys. Bijan Robinson, Drake London and Bucky Irving are ruled out, while Chase Brown is questionable with an ankle injury."
   },
   "2c271922451b0b71": {
     "createdAt": "2026-12-19T17:37:33.118Z",
@@ -5630,6 +5648,15 @@
       "Longhorns On SI"
     ],
     "summary": "Texas safety Jelani McDonald and Wake Forest quarterback Gio Lopez will meet in the Rose Bowl. McDonald has spent the season establishing himself as one of the nation's top defensive playmakers, but Lopez will present a challenge unlike many he has faced."
+  },
+  "f9e78961a500df9f": {
+    "createdAt": "2026-12-26T16:13:20.673Z",
+    "inputHash": "52d319e681570af9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
   },
   "fa5f427a79e973d1": {
     "createdAt": "2026-12-18T17:47:21.824Z",
