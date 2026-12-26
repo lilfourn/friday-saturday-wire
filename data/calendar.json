@@ -21437,7 +21437,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        83,
         80,
         76
       ],
@@ -21456,7 +21455,8 @@
         204,
         174,
         85,
-        84
+        84,
+        83
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -21608,7 +21608,13 @@
         "Leah Reinhardt": "Manual",
         "Melanie McClure": "Mansfield",
         "Sarah Gandy": "North Lamar",
-        "Spindrift Beck": "The Hockaday School"
+        "Spindrift Beck": "The Hockaday School",
+        "Adrienne Woods": "Dexter",
+        "Brie Powers": "Kalamazoo Central",
+        "Carlye Ellis": "Pioneer",
+        "Katie Hamilton": "Holy Trinity Episcopal",
+        "Lauren Caldwell": "Lee",
+        "Natalie Sacco": "Highland Park"
       },
       "indexed": 559
     },
@@ -21616,7 +21622,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        60,
         59,
         58,
         57,
@@ -21637,7 +21642,8 @@
         200,
         202,
         171,
-        62
+        62,
+        60
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21698,7 +21704,12 @@
         "Elizabeth Begley": "Hilton Head Island Prep (S.C.)",
         "Juliana Gajic": "Bridgeway Academy",
         "Aeriel Ellis": "Hayward",
-        "Noel Scott": "Laurel Springs"
+        "Noel Scott": "Laurel Springs",
+        "Carlene Leyden": "Stratford",
+        "Cierra Gaytan-Leach": "Corona del Mar",
+        "Julia Wiegand": "Churchill",
+        "Krista Damico": "Laurel Springs",
+        "Maya Zein-El-Abdin": "Hightower"
       },
       "indexed": 568
     },
