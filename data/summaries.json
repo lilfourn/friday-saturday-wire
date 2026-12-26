@@ -4275,6 +4275,15 @@
     ],
     "summary": null
   },
+  "b5f05bf2046ac003": {
+    "createdAt": "2026-12-26T10:39:41.620Z",
+    "inputHash": "14113ebebb847d73",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Several college football players are leaving or exploring the transfer portal before the January 4 window opens. Texas linebacker Ty’Anthony Smith is leaving after an indefinite season suspension. Syracuse All-ACC defensive back Davien Kerr and Penn State guard Cooper Cousins are also reportedly exploring new opportunities."
+  },
   "b66d6966d5ac4d3b": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "8748230952d32d55",

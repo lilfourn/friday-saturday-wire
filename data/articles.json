@@ -1,5 +1,23 @@
 [
   {
+    "id": "b5f05bf2046ac003",
+    "title": "Transfer Portal: Controversial Texas Athlete, Penn State Star, Multiple Big 12 WRs & More Leaving",
+    "url": "https://sports.yahoo.com/college-football/articles/transfer-portal-controversial-texas-athlete-101200259.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T10:12:00.000Z",
+    "snippet": "For many, the holiday season is the most wonderful time of year.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/bec314f3f9c73d87e023216919d8cd56.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "b5f05bf2046ac003"
+  },
+  {
     "id": "eab222f841b428aa",
     "title": "Arch Manning Makes Heartfelt Admission After Graduating From Texas",
     "url": "https://sports.yahoo.com/college-football/articles/arch-manning-makes-heartfelt-admission-000000385.html",
@@ -21242,27 +21260,6 @@
       "Georgia"
     ],
     "clusterId": "5b264d05db4a356e"
-  },
-  {
-    "id": "a3d83486f50c150e",
-    "title": "Texas can't look past Boise State with the Broncos' history of upsetting big teams",
-    "url": "https://hookemheadlines.com/texas-cant-look-past-boise-state-with-broncos-history-of-upsetting-big-teams",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-09T23:00:00.000Z",
-    "snippet": "The Boise State Broncos are known as giant killers, so the Texas Longhorns can't just gloss over their first-round College Football Playoff matchup.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4978,h_2800,x_0,y_396/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9e15vz7nmgx3af22s.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a3d83486f50c150e"
   },
   {
     "id": "ac555928034066aa",

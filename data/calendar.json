@@ -18743,7 +18743,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        46,
         498,
         499,
         501,
@@ -18808,7 +18807,8 @@
         78,
         77,
         73,
-        51
+        51,
+        46
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19106,7 +19106,23 @@
         "Michael Torres": "Mater Dei",
         "Morgan Mickan": "Georgetown",
         "Preston Clark": "Rockwall",
-        "Robert Fondren": "The Kinkaid School"
+        "Robert Fondren": "The Kinkaid School",
+        "Bobby Buckner": "Boise",
+        "Casey Whitmer": "Kilgore",
+        "Drew Bishop": "Rockwall",
+        "Garrett Clyde": "Humble",
+        "Hunter Hill": "Prestonwood Christian Academy",
+        "Jordan Danks": "Round Rock",
+        "Juston Street": "Westlake",
+        "Kawika Emsley-Pai": "Jackson",
+        "Kenn Kasparek": "Weimar",
+        "Kyle Russell": "Tomball",
+        "Kyle Walker": "The Woodlands",
+        "Lee Johnson": "Round Rock",
+        "Marcus Tackett": "Memorial",
+        "Pat McCrory": "Kilgore",
+        "Runey Davis": "Georgetown",
+        "Todd Gilfillan": "Westwood"
       },
       "indexed": 551
     },
@@ -20052,9 +20068,7 @@
     "Men's Golf": {
       "slug": "mens-golf",
       "current": 558,
-      "pending": [
-        64
-      ],
+      "pending": [],
       "completed": [
         485,
         465,
@@ -20072,7 +20086,8 @@
         70,
         68,
         67,
-        65
+        65,
+        64
       ],
       "schools": {
         "Adam Villanueva": "Westlake",
@@ -20136,7 +20151,10 @@
         "Bobby Hudson": "Memphis University School",
         "Chris Causey": "The Woodlands",
         "Charlie Holland": "Highland Park",
-        "Lance Lopez": "Fort Bend Elkins"
+        "Lance Lopez": "Fort Bend Elkins",
+        "Austin Traweek": "Cy-Fair",
+        "Devin Miertschin": "Hanks",
+        "Donald Constable": "Minnetonka"
       },
       "indexed": 558
     },
@@ -20144,7 +20162,6 @@
       "slug": "mens-swimming-and-diving",
       "current": 560,
       "pending": [
-        41,
         38
       ],
       "completed": [
@@ -20164,7 +20181,8 @@
         71,
         61,
         50,
-        44
+        44,
+        41
       ],
       "schools": {
         "Aiden Hammer": "Gig Harbor HS",
@@ -20396,7 +20414,19 @@
         "Peter Jameson": "North Central",
         "Richard Dunham": "Wayzata",
         "Ricky Berens": "South Mecklenburg",
-        "Trey Hoover": "Cannon"
+        "Trey Hoover": "Cannon",
+        "Agustin Magruder": "Regis Jesuit",
+        "Austin Stahley": "Sacred Heart Prep",
+        "Colin Murtagh": "St. Francis DeSales",
+        "Jonathan Jackson": "A&M Consolidated",
+        "Jonathan Wilcox": "",
+        "Matt Donch": "Knightdale",
+        "Michael Klueh": "Bowie",
+        "Mike Wong": "Cerritos",
+        "Ryan Verlatti": "Bellarmine Prep",
+        "Scott Drews": "The Bolles School",
+        "Scott Trompeter": "Reagan",
+        "Sean Patton": "Butler"
       },
       "indexed": 560
     },
@@ -20891,7 +20921,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        120,
         119,
         127,
         118,
@@ -20917,7 +20946,8 @@
         239,
         199,
         179,
-        128
+        128,
+        120
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21290,7 +21320,22 @@
         "Taylor Wilson": "Friendswood",
         "Teresa Thuydiem Nguyen": "Fossil Ridge",
         "Vanessa Vandenworm": "Second Baptist High School",
-        "Victoria Centeno": "Loretto Academy"
+        "Victoria Centeno": "Loretto Academy",
+        "Audrey Springer-Wilson": "Dearborn",
+        "Brenna Coldren": "Plano Senior",
+        "Chelsea Burns": "Earl Warren",
+        "Hannah Moon": "Sir Roger Manwood's",
+        "Heather Leighton": "Challenge Early College",
+        "Kara Turner": "Evergreen",
+        "Kassie Budzik": "Friendswood",
+        "Katarina Susac": "X Gymnasium",
+        "Laurel McCaig": "Tabor Academy",
+        "Lauren Moberg": "Lyons Township",
+        "Lyndsey DuBose": "Bandera",
+        "Rachel Donnelly": "Alamo Heights",
+        "Shari Singh": "Burges",
+        "Taylor Dorsey": "Willis",
+        "Taylor Parker": "Austin"
       },
       "indexed": 564
     },
@@ -21298,7 +21343,6 @@
       "slug": "womens-soccer",
       "current": 553,
       "pending": [
-        56,
         45
       ],
       "completed": [
@@ -21317,7 +21361,8 @@
         129,
         72,
         66,
-        63
+        63,
+        56
       ],
       "schools": {
         "Amalia Villarreal": "J.W. Sexton",
@@ -21472,7 +21517,16 @@
         "Kate Nicholson": "Atholton",
         "Kirsten Birkhold": "Paradise Valley",
         "Leah Fortune": "Wheaton Academy",
-        "Sophie Campise": "Ursuline Academy"
+        "Sophie Campise": "Ursuline Academy",
+        "Becka Rivera": "Plano West",
+        "Casey Mogk": "Lake Highlands",
+        "Emily Anderson": "Westlake",
+        "Erin Child": "West Ranch",
+        "Jordan Godbolt": "Bowie",
+        "Melanie Foncham": "Plano West",
+        "Niki Arlitt": "Clear Lake",
+        "Shaine Millheiser": "San Clemente",
+        "Stephanie Gibson": "Holy Trinity"
       },
       "indexed": 553
     },
@@ -21480,7 +21534,6 @@
       "slug": "womens-swimming-and-diving",
       "current": 559,
       "pending": [
-        80,
         76
       ],
       "completed": [
@@ -21499,7 +21552,8 @@
         174,
         85,
         84,
-        83
+        83,
+        80
       ],
       "schools": {
         "Alejandra Estudillo": "Preparatoria 16 UANL HS",
@@ -21657,7 +21711,12 @@
         "Carlye Ellis": "Pioneer",
         "Katie Hamilton": "Holy Trinity Episcopal",
         "Lauren Caldwell": "Lee",
-        "Natalie Sacco": "Highland Park"
+        "Natalie Sacco": "Highland Park",
+        "Alexi Spann": "Bowie",
+        "Caroline McElhany": "Friendswood",
+        "Kathleen Hersey": "Marist",
+        "Susana Escobar": "Instituto Orrente Arboledas",
+        "Traci Van Matre": "Klein Oak"
       },
       "indexed": 559
     },
@@ -21665,7 +21724,6 @@
       "slug": "womens-tennis",
       "current": 568,
       "pending": [
-        59,
         58,
         57,
         55
@@ -21686,7 +21744,8 @@
         202,
         171,
         62,
-        60
+        60,
+        59
       ],
       "schools": {
         "Anastasia Abbagnato": "",
@@ -21752,7 +21811,10 @@
         "Cierra Gaytan-Leach": "Corona del Mar",
         "Julia Wiegand": "Churchill",
         "Krista Damico": "Laurel Springs",
-        "Maya Zein-El-Abdin": "Hightower"
+        "Maya Zein-El-Abdin": "Hightower",
+        "Amanda Craddock": "U. of Missouri HS",
+        "Caroline Larsson": "De La Gardie Gymnasiel",
+        "Maggie Mello": "Mission Viejo"
       },
       "indexed": 568
     },
@@ -21760,7 +21822,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        109,
         108,
         107,
         106,
@@ -21783,7 +21844,8 @@
         244,
         223,
         191,
-        156
+        156,
+        109
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -21869,7 +21931,9 @@
         "Bailey Webster": "St. Paul's School for Girls",
         "Hannah Allison": "Siloam Springs",
         "Megan Futch": "West Ranch",
-        "Sarah Palmer": "Hawaii Baptist Academy"
+        "Sarah Palmer": "Hawaii Baptist Academy",
+        "Madelyn Hutson": "Ravenwood",
+        "Sha'Dare McNeal": "Fallbrook"
       },
       "indexed": 554
     },
