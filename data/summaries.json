@@ -3282,6 +3282,15 @@
     ],
     "summary": "Texas hosts Prairie View A&M at the Moody Center on Monday, December 21, 2026. The game starts at 7 p.m. CT and airs on SEC Network+."
   },
+  "8362574369e46998": {
+    "createdAt": "2026-12-26T21:37:43.523Z",
+    "inputHash": "040f593a5b710628",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "837258e5e7b4118d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "1d9c56e715a7d8e4",

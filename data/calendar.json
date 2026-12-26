@@ -20563,9 +20563,7 @@
     "Softball": {
       "slug": "softball",
       "current": 557,
-      "pending": [
-        87
-      ],
+      "pending": [],
       "completed": [
         493,
         463,
@@ -20585,7 +20583,8 @@
         99,
         98,
         96,
-        94
+        94,
+        87
       ],
       "schools": {
         "Adayah Wallace": "Plano West Senior",
@@ -20708,7 +20707,14 @@
         "Erin Tresselt": "Elkins",
         "Kori Cook": "Klein Forest",
         "Loryn Johnson": "Alvin",
-        "Tallie Thrasher": "Carroll"
+        "Tallie Thrasher": "Carroll",
+        "Brittany Barnhill": "Northwest",
+        "Crystal Saenz": "Bryan",
+        "Desiree Williams": "Flowing Wells",
+        "Kacie Gaskin": "A&M Consolidated",
+        "Kelly Melone": "Loara",
+        "Megan Paris": "",
+        "Torrey Schroeder": "Buchanan"
       },
       "indexed": 557
     },

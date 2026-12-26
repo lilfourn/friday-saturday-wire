@@ -1,5 +1,30 @@
 [
   {
+    "id": "8362574369e46998",
+    "title": "Arch Manning and Gio Lopez Are Closer in Production Than You Think",
+    "url": "https://www.si.com/college/texas/football/arch-manning-and-gio-lopez-are-closer-in-production-than-you-think",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-26T21:34:56.000Z",
+    "snippet": "Arch Manning stacks up well against the Wake Forest quarterback.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6000,h_3375,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01masr5bpa0h5b8mzexn.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "8362574369e46998"
+  },
+  {
     "id": "59134ace691fdd24",
     "title": "Inside the Program: Offensive Changes, Practice Plans and Injury Updates",
     "url": "https://on3.com/teams/texas-longhorns/news/inside-the-program-offensive-changes-practice-plans-and-injury-updates/",
@@ -21259,27 +21284,6 @@
       "Ryan Wingo"
     ],
     "clusterId": "281775bae6a32381"
-  },
-  {
-    "id": "f6fd5341c90a9281",
-    "title": "Video: Sean Miller media availability (Dec. 10)",
-    "url": "https://texaslonghorns.com/news/2026/12/10/mens-basketball-video-sean-miller-media-availability-dec-10",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-10T17:47:00.000Z",
-    "snippet": "Men's Basketball head coach met with the local media on Thursday morning..",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/10/19/Sean_Miller_presser_image_Oct_19.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "entities": [
-      "Sean Miller"
-    ],
-    "clusterId": "f6fd5341c90a9281"
   },
   {
     "id": "ac555928034066aa",
