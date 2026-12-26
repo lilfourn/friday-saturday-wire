@@ -4641,6 +4641,15 @@
     ],
     "summary": "Texas will face Wake Forest in the Rose Bowl on New Year’s Day, with coach Steve Sarkisian’s tenure at the center of scrutiny. Ari Wasserman, one of Sarkisian’s defenders, said a loss would make it harder to argue he can’t coach. The 11-3 Longhorns are two wins away from playing for the national championship."
   },
+  "c9e1607daf006f5a": {
+    "createdAt": "2026-12-26T17:10:40.470Z",
+    "inputHash": "79bcc69b16512269",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Wake Forest ranks first in several important offensive metrics entering a Rose Bowl matchup with Texas, whose elite defense will face the test."
+  },
   "ca2b91d1bf3b202b": {
     "createdAt": "2026-12-20T18:39:25.522Z",
     "inputHash": "94c04435a1488862",

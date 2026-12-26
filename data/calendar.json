@@ -20460,7 +20460,6 @@
       "slug": "mens-tennis",
       "current": 567,
       "pending": [
-        211,
         212,
         213
       ],
@@ -20482,7 +20481,8 @@
         52,
         48,
         47,
-        43
+        43,
+        211
       ],
       "schools": {
         "Abel Forger": "Comenius College",
@@ -20551,7 +20551,11 @@
         "Rook Schellenberg": "Highland Park",
         "Jonah Kane-West": "",
         "Miguel Reyes Varela": "Centro Educativo Coloyoc",
-        "Olivier Sajous": ""
+        "Olivier Sajous": "",
+        "Bernhard Deussner": "ORG Giesshuebl",
+        "Hubert Chodkiewicz": "St. Stephen's",
+        "Luis Diaz Barriga": "Sagemont Virtual School",
+        "Milan Mihailovic": "Gimnazija Svetozar Markovic"
       },
       "indexed": 567
     },

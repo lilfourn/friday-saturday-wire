@@ -1,5 +1,28 @@
 [
   {
+    "id": "c9e1607daf006f5a",
+    "title": "Wake Forest First Look: Is this the best offense Texas has seen all year?",
+    "url": "https://on3.com/teams/texas-longhorns/news/wake-forest-first-look-is-this-the-best-offense-texas-has-seen-all-year/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T16:52:09.000Z",
+    "snippet": "Wake Forest ranks first in a number of important offensive metrics.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/05153227/2026-12-05T193736Z_1325584665_MT1USATODAY30517762_RTRMADP_3_NCAA-FOOTBALL-ACC-CHAMPIONSHIP-WAKE-FOREST-AT-MIAMI.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "c9e1607daf006f5a"
+  },
+  {
     "id": "2b212a9d4b52eb02",
     "title": "Texas' Live Mascot Bevo to Make Trip to Rose Bowl for CFP Quarterfinal vs. Wake Forest",
     "url": "https://bleacherreport.com/articles/25549171-texas-live-mascot-bevo-make-trip-rose-bowl-cfp-quarterfinal-vs-wake-forest",
@@ -21239,31 +21262,6 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "24d164c0621f5324"
-  },
-  {
-    "id": "f3017c1702901215",
-    "title": "SEC DEFENSIVE STUDS: Texas' Colin Simmons & Georgia's Chris Cole Join the Show!",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/1d9767/lockedon.simplecastaudio.com/efd998ec-d4e2-4bd7-9aca-39d585bf38af/episodes/fa3f00ac-75be-4a5d-a0ee-d38da84b536c/audio/128/default.mp3?aid=rss_feed&awCollectionId=efd998ec-d4e2-4bd7-9aca-39d585bf38af&awEpisodeId=fa3f00ac-75be-4a5d-a0ee-d38da84b536c&feed=GHj4UQQY",
-    "source": "Locked On SEC",
-    "sourceHomepage": "https://lockedonpodcasts.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-10T11:00:00.000Z",
-    "snippet": "Texas Longhorns’ edge Collin Simmons and Georgia Bulldogs LB Chris Cole headline SEC award season with dominant defensive campaigns.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/c537b543-f863-4d10-8f6c-29648fedcda8/bfc6a010-d6e5-4856-9d95-addc705d8bdf/3000x3000/photo_insert_version_logo_right_2026_12_09t175452715.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-sec",
-    "entities": [
-      "Colin Simmons",
-      "Georgia"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "f3017c1702901215"
   },
   {
     "id": "ac555928034066aa",
