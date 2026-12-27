@@ -1,5 +1,28 @@
 [
   {
+    "id": "2062112cc5374e60",
+    "title": "Texas Longhorns Football – The Kyle Flood Deep Dive",
+    "url": "https://www.orangebloods.com/2026/12/26/texas-longhorns-football-the-kyle-flood-deep-dive/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T01:25:31.000Z",
+    "snippet": "More than 4 years ago, I did a deep dive on Texas Longhorns Football offensive line coach Kyle Flood in the name of trying to identify both the profile of…",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2025/09/17154331/Untitled-design-3.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Kyle Flood"
+    ],
+    "clusterId": "2062112cc5374e60"
+  },
+  {
     "id": "431acc719ca53cf9",
     "title": "Texas Football Is Bringing Bevo to Pasadena for the Rose Bowl",
     "url": "https://www.si.com/college/texas/football/texas-football-is-bringing-bevo-to-pasadena-for-the-rose-bowl",
@@ -21246,30 +21269,6 @@
       "Jelani McDonald"
     ],
     "clusterId": "84e0f96483bffc67"
-  },
-  {
-    "id": "2ad7fc50ffb633df",
-    "title": "Todd McShay remains high on Texas QB Arch Manning as a prospect",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108812/arch-manning-nfl-draft-prospect-todd-mcshay",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-10T21:32:04.000Z",
-    "snippet": "The buzz around Texas Longhorns quarterback Arch Manning going No. 1 in the 2027 NFL Draft has dissipated amidst an up-and-down season on the gridiron, but…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308444288.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "2ad7fc50ffb633df"
   },
   {
     "id": "096d61dc423181bc",

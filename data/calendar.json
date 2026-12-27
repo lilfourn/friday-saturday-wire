@@ -18732,7 +18732,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        501,
         502,
         503,
         504,
@@ -18797,7 +18796,8 @@
         51,
         46,
         498,
-        499
+        499,
+        501
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19142,7 +19142,20 @@
         "Michael Chambless": "",
         "Miles Claus": "",
         "Preston Pehrson": "",
-        "Zach Gallenkamp": ""
+        "Zach Gallenkamp": "",
+        "Brent Dawson": "",
+        "Buck Cody": "",
+        "Clayton Stewart": "",
+        "David Maroul": "",
+        "Diego Salas": "",
+        "Dooley Prince": "",
+        "Ismael Gonzalez": "",
+        "J. Brent Cox": "",
+        "Pack Landfair": "",
+        "Robby Hudson": "",
+        "Seth Johnston": "",
+        "Taylor Teagarden": "",
+        "Will Crouch": ""
       },
       "indexed": 551
     },
@@ -21966,7 +21979,6 @@
       "slug": "womens-volleyball",
       "current": 554,
       "pending": [
-        106,
         105,
         102
       ],
@@ -21989,7 +22001,8 @@
         156,
         109,
         108,
-        107
+        107,
+        106
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -22089,7 +22102,10 @@
         "Jennifer Doris": "Cypress Falls",
         "Juliann Faucette": "Westview",
         "Julie Olschwanger": "Pearce",
-        "Lauren Dickson": "Westlake"
+        "Lauren Dickson": "Westlake",
+        "Ashley Engle": "Esperanza",
+        "Destinee Hooker": "Southwest",
+        "Heather Kisner": "Fort Bend Clements"
       },
       "indexed": 554
     },
