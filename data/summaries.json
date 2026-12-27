@@ -3262,6 +3262,15 @@
     ],
     "summary": null
   },
+  "7fa10c9b299be86f": {
+    "createdAt": "2026-12-27T15:41:23.001Z",
+    "inputHash": "b351ad8d88e0d56c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": null
+  },
   "7ffc534e803b1058": {
     "createdAt": "2026-12-22T23:11:16.470Z",
     "inputHash": "bb84e2185d15c36d",
@@ -3434,6 +3443,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas right-hander Brett Crossland will undergo Tommy John surgery after a UCL injury Tuesday, leaving the Longhorns without the sophomore from Arizona for the 2027 season."
+  },
+  "8722d29212583b5f": {
+    "createdAt": "2026-12-27T15:41:23.001Z",
+    "inputHash": "02542a2b8dc27103",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Arch Manning and Darian Mensah's decisions to declare for the 2027 NFL draft are being questioned by insiders. The draft is expected to feature talented quarterback prospects, but it is unclear how many will enter."
   },
   "87966fcfeacd1347": {
     "createdAt": "2026-12-22T03:08:48.776Z",

@@ -18732,7 +18732,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        507,
         508,
         509,
         510,
@@ -18797,7 +18796,8 @@
         503,
         504,
         505,
-        506
+        506,
+        507
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19236,7 +19236,22 @@
         "Skip Adams": "",
         "Todd West": "",
         "Tom Caple": "",
-        "Tommy Nicholson": ""
+        "Tommy Nicholson": "",
+        "Brandon Natale": "",
+        "Brian Snapp": "",
+        "Carlos Sepulveda": "",
+        "Curt Kautsch": "",
+        "Jason Aspito": "",
+        "Jason Cox": "",
+        "Jason Moore": "",
+        "Jim Munroe": "",
+        "Justin Welch": "",
+        "Mike Kolbach": "",
+        "Robby Baker": "",
+        "Scott Dunn": "",
+        "Scott Hild": "",
+        "Sean Braswell": "",
+        "Steve Woodward": ""
       },
       "indexed": 551
     },

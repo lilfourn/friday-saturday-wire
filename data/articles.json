@@ -1,5 +1,29 @@
 [
   {
+    "id": "8722d29212583b5f",
+    "title": "Arch Manning, Darian Mensah Declaring for 2027 NFL Draft Questioned by Insiders as Decisions Loom",
+    "url": "https://bleacherreport.com/articles/25549370-arch-manning-darian-mensah-declaring-2027-nfl-draft-questioned-insiders-decisions-loom",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-27T15:11:36.000Z",
+    "snippet": "The 2027 NFL draft is expected to be filled with talented quarterback prospects, but it's unclear how many.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311315731_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "8722d29212583b5f"
+  },
+  {
     "id": "e6ae952f9122a3bd",
     "title": "2027 Bracketology: Updated NCAA Tournament projections heading into conference play",
     "url": "https://on3.com/news/2027-bracketology-updated-ncaa-tournament-projections-heading-into-conference-play/",
@@ -37,6 +61,24 @@
       "Bijan Robinson"
     ],
     "clusterId": "0582c80af660bfb0"
+  },
+  {
+    "id": "7fa10c9b299be86f",
+    "title": "No. 3 Women’s Basketball preview: Harvard",
+    "url": "https://texaslonghorns.com/news/2026/12/27/womens-basketball-no-3-womens-basketball-preview-harvard",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
+    "kind": "article",
+    "publishedAt": "2026-12-27T14:01:00.000Z",
+    "snippet": "Longhorns close out non-conference action at Moody Center vs. Harvard.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/27/__Women_s_Basketball_vs_UCLA_12-20-26_AOL242.JPG"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-wbball",
+    "clusterId": "7fa10c9b299be86f"
   },
   {
     "id": "53321671ba3d9936",
@@ -14502,8 +14544,8 @@
       "Colin Simmons"
     ],
     "athletes": [
-      "Jelani McDonald",
-      "Colin Simmons"
+      "Colin Simmons",
+      "Jelani McDonald"
     ],
     "clusterId": "a391a96e0d7ea922"
   },
@@ -18555,9 +18597,9 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "athletes": [
+      "Cari Spears",
       "Nya Bunton",
       "Ramsey Gary",
-      "Cari Spears",
       "Torrey Stafford"
     ],
     "clusterId": "49f995c915c12e7f"
@@ -21012,8 +21054,8 @@
       "Colin Simmons"
     ],
     "athletes": [
-      "Jelani McDonald",
-      "Colin Simmons"
+      "Colin Simmons",
+      "Jelani McDonald"
     ],
     "clusterId": "6366cf22e10b742c"
   },
@@ -21231,46 +21273,6 @@
     ],
     "feedId": "pod-inside-texas-football",
     "clusterId": "bda6a423bdb55943"
-  },
-  {
-    "id": "7ae034fc39d0a5e5",
-    "title": "Michigan Makes Its Move, Texas Basketball Gears Up & Friday Predictions Fly",
-    "url": "https://www.spreaker.com/episode/michigan-makes-its-move-texas-basketball-gears-up-friday-predictions-fly--76987761",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T15:20:15.000Z",
-    "snippet": "Michigan has its new head coach, and The Morning Kickoff broke down the hiring of Jake Dickert and what comes next for one of college football's biggest…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football",
-      "texas-athletics"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "clusterId": "7ae034fc39d0a5e5"
-  },
-  {
-    "id": "c6956af8c45fbdcb",
-    "title": "Anne-Parker Clifton: Why Texas' Playoff Draw Could Be a Best-Case Scenario",
-    "url": "https://www.spreaker.com/episode/anne-parker-clifton-why-texas-playoff-draw-could-be-a-best-case-scenario--76987733",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T15:17:40.000Z",
-    "snippet": "Anne-Parker Clifton from KVUE joined The Morning Kickoff to break down Texas' SEC Championship Game loss to Georgia and explain why the result wasn't all that…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "c6956af8c45fbdcb"
   },
   {
     "id": "096d61dc423181bc",
