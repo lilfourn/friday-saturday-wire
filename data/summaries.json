@@ -5477,6 +5477,15 @@
     ],
     "summary": "Boise radio host John Mallory believes the Broncos can make their College Football Playoff game against Texas competitive despite entering as heavy underdogs. Texas is favored by roughly 20.5 to 21 points. Mallory cited Boise State's history of upsetting powerhouse programs, dating to its 2007 Fiesta Bowl victory over Oklahoma, and Texas' tendency to commit costly turnovers."
   },
+  "e6ae952f9122a3bd": {
+    "createdAt": "2026-12-27T15:11:02.160Z",
+    "inputHash": "dec9a025be44cfd5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "On3's latest bracketology looks ahead to conference play as the NCAA Tournament field expands from 68 teams to 76 this season. Illinois remains the No. 1 overall seed, while Duke returns to the 2-seed line after beating Texas Tech in its final nonconference matchup."
+  },
   "e835841b59e1a27b": {
     "createdAt": "2026-12-22T23:11:16.470Z",
     "inputHash": "2cc666d9a2636869",

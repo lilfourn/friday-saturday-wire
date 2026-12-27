@@ -1,5 +1,25 @@
 [
   {
+    "id": "e6ae952f9122a3bd",
+    "title": "2027 Bracketology: Updated NCAA Tournament projections heading into conference play",
+    "url": "https://on3.com/news/2027-bracketology-updated-ncaa-tournament-projections-heading-into-conference-play/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T15:00:00.000Z",
+    "snippet": "As the holiday season continues, college basketball is preparing to come back from its extended break.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/13104737/CBB-Bracketology-afi-copy.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "e6ae952f9122a3bd"
+  },
+  {
     "id": "0582c80af660bfb0",
     "title": "Week 16 NFL schedule, scores, live updates: Bijan Robinson, Drake London, Bucky Irving ruled out; Jeremiyah Love expected to return",
     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-16-schedule-inactives-highlights-stats-where-to-watch-140634046.html",
@@ -21251,27 +21271,6 @@
       "Georgia"
     ],
     "clusterId": "c6956af8c45fbdcb"
-  },
-  {
-    "id": "0a4a030118077dc3",
-    "title": "Rod Babers: Texas Must Fix Its Offensive Line Issues to Make a CFP Run",
-    "url": "https://www.spreaker.com/episode/rod-babers-texas-must-fix-its-offensive-line-issues-to-make-a-cfp-run--76987734",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T15:16:21.000Z",
-    "snippet": "Former Longhorn and Texas analyst Rod Babers joined The Morning Kickoff to break down what went wrong against Georgia and what must improve if Texas wants to…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "0a4a030118077dc3"
   },
   {
     "id": "096d61dc423181bc",
