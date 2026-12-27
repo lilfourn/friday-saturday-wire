@@ -840,15 +840,6 @@
     ],
     "summary": "Texas and Miami won first-round matchups Saturday and are favored in the CFP quarterfinals, along with Georgia and Notre Dame."
   },
-  "1d9c3318615c4ff9": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "355ef6dc0d3dcb67",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "1def633253971478": {
     "createdAt": "2026-12-20T02:18:22.876Z",
     "inputHash": "a2d5efd2876d07b7",
@@ -2250,6 +2241,15 @@
     ],
     "summary": "Texas coach Steve Sarkisian admitted that parts of his offense have not worked and said his staff must build its plan around what the team can execute. He spoke December 21 after Texas beat Boise State 44-18 on December 19, when the Longhorns finished with 455 total yards. Sarkisian said Texas would continue that process against Wake Forest."
   },
+  "55a14191ec59c9a1": {
+    "createdAt": "2026-12-27T19:38:26.384Z",
+    "inputHash": "42b96afff2dfb4e3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas coach Vic Schaefer's pressure-and-possession approach has produced a 15-0 start and three consecutive No. 1 tournament seeds, but the Longhorns are still pursuing their first national championship since 1986. Their 63-52 rematch win over UCLA showed the system working, with 28 forced turnovers and 31 points created from them. The question is whether Texas can develop enough offensive flexibility to finish as champion."
+  },
   "55ade922d50ee8ce": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "41d2bbd806383068",
@@ -3629,15 +3629,6 @@
       "Bleacher Report"
     ],
     "summary": "Texas quarterback Arch Manning said Monday he was feeling good after a photo of him wearing an arm sling drew attention. He suffered a minor clavicle injury on a hit by a Georgia defender in the SEC Championship game and was at practice Monday. Coach Steve Sarkisian said Manning looked really good, and Texas is preparing for Saturday's College Football Playoff matchup against Boise State."
-  },
-  "91cafc330378798e": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "c013679fb07eb1a0",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Austin Horns Fan"
-    ],
-    "summary": "Georgia beat No. 3 Texas 34-17 in the SEC championship, leading 24-10 at halftime. Arch Manning scored on a 98-yard drive to close the half, but Texas lost its final two possessions after failing fourth downs. Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday, December 19, 2:30 p.m."
   },
   "91d293f0ea996067": {
     "createdAt": "2026-12-20T18:15:55.715Z",

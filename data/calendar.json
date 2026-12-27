@@ -18732,7 +18732,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        509,
         510,
         511,
         512,
@@ -18797,7 +18796,8 @@
         505,
         506,
         507,
-        508
+        508,
+        509
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19270,7 +19270,32 @@
         "Nick Webb": "",
         "Rad Weaver": "",
         "Rodney Guerrero": "",
-        "Shawn Schumacher": ""
+        "Shawn Schumacher": "",
+        "Brian McKinney": "",
+        "Brock Rumfield": "",
+        "Camilo Gutierrez": "",
+        "Carl McClosky": "",
+        "Cash Lambin": "",
+        "Charley Carter": "",
+        "Chris Barnes": "",
+        "Chris Speerstra": "",
+        "Clint Kiemsteadt": "",
+        "David Johnson": "",
+        "Eric French": "",
+        "Joey Hart": "",
+        "Justin Lee": "",
+        "Kelly Clements": "",
+        "Kendal Adare": "",
+        "Kip Harkrider": "",
+        "Michael Sifuentes": "",
+        "Mike Koeth": "",
+        "Mike Scarborough": "",
+        "Morgan Hull": "",
+        "Patrick Walsh": "",
+        "Ryan Chappel": "",
+        "Seth Spiker": "",
+        "Todd Faulkner": "",
+        "Tony Zamarripa": ""
       },
       "indexed": 551
     },

@@ -1,5 +1,49 @@
 [
   {
+    "id": "281103216a9888c5",
+    "title": "Missouri hires Texas analyst Mark Stoops as defensive coordinator, per Pete Thamel",
+    "url": "https://on3.com/teams/texas-longhorns/news/missouri-hires-mark-stoops-defensive-coordinator-per-report-longhorns-tigers-sec/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T19:18:46.000Z",
+    "snippet": "Mark Stoops' next major opportunity has arrived after one year as an analyst at Texas.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/08/05195119/KSR-2026-08-05T205117.441.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Missouri"
+    ],
+    "clusterId": "4aef28a4348f5033"
+  },
+  {
+    "id": "55a14191ec59c9a1",
+    "title": "Built differently: Can Vic Schaefer’s formula deliver Texas a national championship?",
+    "url": "https://www.burntorangenation.com/texas-longhorns-womens-basketball/109453/vic-schaefer-texas-longhorns-strategy",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T19:14:41.000Z",
+    "snippet": "When the Texas Longhorns walked off the floor following their 51–44 loss to the UCLA Bruins in the Final Four last April, head coach Vic Schaefer was left with…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/reuters-tagreuters.com2024newsml_MT1USATODAY227406751162017594.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Vic Schaefer"
+    ],
+    "clusterId": "55a14191ec59c9a1"
+  },
+  {
     "id": "4aef28a4348f5033",
     "title": "Report: Missouri to hire Mark Stoops as defensive coordinator",
     "url": "https://on3.com/news/missouri-hire-mark-stoops-defensive-coordinator/",
@@ -21255,47 +21299,6 @@
       "Kevin Durant"
     ],
     "clusterId": "52b3d72f6ef76679"
-  },
-  {
-    "id": "1d9c3318615c4ff9",
-    "title": "What Jake Dickert's Rose Bowl Absence Could Mean For Texas",
-    "url": "https://www.si.com/college/texas/football/what-jake-dickert-rose-bowl-absence-could-mean-for-texas",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-11T18:30:00.000Z",
-    "snippet": "The Texas Longhorns would receive a huge boost if they advanced in the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5514,h_3101,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9k2s8htvtcfwc682p.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "1d9c3318615c4ff9"
-  },
-  {
-    "id": "91cafc330378798e",
-    "title": "SEC Championship Game Recap",
-    "url": "https://austinhornsfan.com/sec-championship-game-recap/",
-    "source": "Austin Horns Fan",
-    "sourceHomepage": "https://austinhornsfan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-11T18:13:56.000Z",
-    "snippet": "No. 3 Texas Longhorns 17, No. 1 Georgia Bulldogs 34 Photo from The Daily Texan Kirby Smart’s and the Bulldogs’…",
-    "image": {
-      "url": "https://austinhornsfan.com/wp-content/uploads/2026/12/Arch-endzone-dive-daily-texan.png",
-      "width": 994,
-      "height": 656
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "austin-horns-fan",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "91cafc330378798e"
   },
   {
     "id": "096d61dc423181bc",
