@@ -461,7 +461,7 @@
     },
     {
       "sport": "Women's Basketball",
-      "title": "Texas vs South Carolina ",
+      "title": "Texas vs No. 1 South Carolina ",
       "start": "2027-01-03T20:00:00.000Z",
       "date": "2027-01-03",
       "venue": "Austin, Texas, Moody Center",
@@ -18732,7 +18732,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        506,
         507,
         508,
         509,
@@ -18797,7 +18796,8 @@
         502,
         503,
         504,
-        505
+        505,
+        506
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19217,7 +19217,26 @@
         "Kasey Baker": "",
         "Ryan Brooks": "",
         "Sam Anderson": "",
-        "Vincent Sinisi": ""
+        "Vincent Sinisi": "",
+        "Beau Hale": "",
+        "Ben Emond": "",
+        "Boone DuBose": "",
+        "Charlie Thames": "",
+        "Chris Houser": "",
+        "Cory Covert": "",
+        "D.J. Jones": "",
+        "Dax Leone": "",
+        "Eric Foster": "",
+        "Eric Tomlinson": "",
+        "Jason McMinn": "",
+        "Kevin Shannon": "",
+        "Matt Kaffel": "",
+        "Mike Pumo": "",
+        "Phil Seibel": "",
+        "Skip Adams": "",
+        "Todd West": "",
+        "Tom Caple": "",
+        "Tommy Nicholson": ""
       },
       "indexed": 551
     },
@@ -20797,7 +20816,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        161,
         160,
         153,
         152,
@@ -20850,7 +20868,8 @@
         165,
         164,
         163,
-        162
+        162,
+        161
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20986,7 +21005,12 @@
         "Kaira White": "Mansfield HS",
         "Kenya Larkin": "Duncanville HS",
         "Lindsey Ryan": "Westlake HS",
-        "Tracy Cook": "Cedar Hill HS"
+        "Tracy Cook": "Cedar Hill HS",
+        "Carla Littleton": "Junction City HS",
+        "JoRuth Woods": "Cedar Hill HS",
+        "Meg Brown": "Arlington HS",
+        "Randa Dobbs": "Poteet HS",
+        "Tina Cullen": "Texas City HS"
       },
       "indexed": 550
     },
@@ -21084,7 +21108,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        122,
         177,
         178
       ],
@@ -21110,7 +21133,8 @@
         124,
         123,
         117,
-        116
+        116,
+        122
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21618,7 +21642,32 @@
         "Mackenzie Gandy": "Georgetown",
         "Mariah McAfee": "Nathan Hale",
         "Sara Cottingham": "Kingwood",
-        "Tara Saad": "McNeil"
+        "Tara Saad": "McNeil",
+        "Ashley Hiatt": "Lamar Consolidated",
+        "Ashley Janowski": "St. Michaels Academy",
+        "Caitlin Cash": "Bowie",
+        "Danielle Mohling": "Sherman",
+        "Darci Martinez": "Klein Collins",
+        "Darielle Staggers": "Stevens",
+        "Daryn Ofczarzak": "Stratford",
+        "Elizabeth Bowlin": "Tomball",
+        "Elizabeth Flagg": "Dreyfoos School of the Arts",
+        "Erin Hoilett": "Earl Warren",
+        "Flannery Spinhirne": "Lakeridge",
+        "Jasmine Bell": "J.P. Stevens",
+        "Jennifer Michelle Kearby": "Tag Magnet",
+        "Jennifer Smith": "Lamar",
+        "Julie Bissinger": "Plano West",
+        "Kathryn Gibson": "Temple",
+        "Kelsey Davila": "Stony Point",
+        "Laura Caicedo": "Clearbrook",
+        "Liz Keenan": "Incarnate Word",
+        "Lucia Babar": "Westbrook",
+        "Madonna Bregon": "Westfield",
+        "Marika Whitehurst": "Jersey Village",
+        "Sharon Dietz": "San Marcos",
+        "Tatiana Dillon": "San Marcos Baptist Academy",
+        "Yvonne Ferrufino": "John Foster Dulles"
       },
       "indexed": 564
     },
