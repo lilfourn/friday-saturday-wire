@@ -1258,6 +1258,15 @@
     ],
     "summary": null
   },
+  "2b40dd4387e7ca63": {
+    "createdAt": "2026-12-27T21:37:34.156Z",
+    "inputHash": "bc07000634ef926f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Penn State offensive lineman Cooper Cousins is entering the NCAA transfer portal, and Texas is tracking other potential targets. Cousins earned honorable mention All-Big Ten honors this year, made 12 starts and has two years remaining. The list also includes Auburn linebacker Xavier Atkins, who led the Tigers with 9.0 sacks last season, Pitt safety Cruce Brookins and North Texas receiver Justin Stevenson."
+  },
   "2c271922451b0b71": {
     "createdAt": "2026-12-19T17:37:33.118Z",
     "inputHash": "3f21279cb935b09f",
@@ -3145,15 +3154,6 @@
       "Burnt Orange Nation"
     ],
     "summary": "Paris Patterson, a senior offensive lineman for Texas, plans to enter the NCAA transfer portal when it opens in January. He has one season of eligibility remaining and has played 12 games over the past two years between Texas and SMU."
-  },
-  "79be464a5a1caf02": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "a80b5b6185176875",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas finished the regular season 10-2 but could not consistently move the ball in its SEC Championship game against Georgia. The Longhorns dropped to No. 5 in the CFP rankings, missing a bye and setting up a game against Boise State in Austin and a potential Rose Bowl matchup with Wake Forest."
   },
   "7a03851a3bc7843e": {
     "createdAt": "2026-12-27T16:13:52.564Z",

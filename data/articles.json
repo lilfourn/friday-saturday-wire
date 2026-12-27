@@ -1,5 +1,26 @@
 [
   {
+    "id": "2b40dd4387e7ca63",
+    "title": "Tracking potential Texas transfer portal targets: Penn State RG Cooper Cousins to enter the portal",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-cooper-cousins",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T21:12:58.000Z",
+    "snippet": "As the No. 5 Texas Longhorns prepare to face off against the No. 4 Wake Forest Demon Deacons in the College Football Playoff quarterfinals, NCAA transfer…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2296086647.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "2b40dd4387e7ca63"
+  },
+  {
     "id": "083989b7bc09de48",
     "title": "Wake Forest Shows Off Rose Bowl-Themed Helmets in Photos Ahead of CFP Game vs. Arch Manning, Texas",
     "url": "https://bleacherreport.com/articles/25549507-wake-forest-shows-rose-bowl-themed-helmets-photos-ahead-cfp-game-vs-arch-manning-texas",
@@ -21250,27 +21271,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "5669ea9725da9fea"
-  },
-  {
-    "id": "79be464a5a1caf02",
-    "title": "BON Roundtable: Season recap and Early Signing Day",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108838/texas-longhorns-football-seaosn-recap-signing-day",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-11T20:43:34.000Z",
-    "snippet": "The Texas offense had some flashes of brilliance against Georgia, but couldn’t consistently move the ball in the SEC Championship.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308362664.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "79be464a5a1caf02"
   },
   {
     "id": "934e4a1352692031",

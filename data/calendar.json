@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        510,
         511,
         512,
         513,
@@ -18701,7 +18700,8 @@
         506,
         507,
         508,
-        509
+        509,
+        510
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19199,7 +19199,29 @@
         "Ryan Chappel": "",
         "Seth Spiker": "",
         "Todd Faulkner": "",
-        "Tony Zamarripa": ""
+        "Tony Zamarripa": "",
+        "Artie Johnson": "",
+        "Benji Kieth": "",
+        "Blake Davis": "",
+        "Chad Smith": "",
+        "Chad Winkelmann": "",
+        "Chris Anderson": "",
+        "Cody Hays": "",
+        "Danny Peoples": "",
+        "Dax Powell": "",
+        "J.P. Woodward": "",
+        "Jake O'Dell": "",
+        "Jason Layne": "",
+        "Joe Luis Lopez": "",
+        "JoJo Hinojosa": "",
+        "Josef Klam": "",
+        "Josh Milberger": "",
+        "MacGregor Byers": "",
+        "Mark Senterfitt": "",
+        "Roman Escamilla": "",
+        "Scott Leon": "",
+        "Trey Salinas": "",
+        "Wylie Campbell": ""
       },
       "indexed": 551
     },
