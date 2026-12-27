@@ -1,5 +1,30 @@
 [
   {
+    "id": "083989b7bc09de48",
+    "title": "Wake Forest Shows Off Rose Bowl-Themed Helmets in Photos Ahead of CFP Game vs. Arch Manning, Texas",
+    "url": "https://bleacherreport.com/articles/25549507-wake-forest-shows-rose-bowl-themed-helmets-photos-ahead-cfp-game-vs-arch-manning-texas",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-27T20:40:44.000Z",
+    "snippet": "Wake Forest is set to make its Rose Bowl debut in the College Football Playoff quarterfinal against Texas on Jan. 1, and the Demon Deacons are all in on the…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310072406_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "083989b7bc09de48"
+  },
+  {
     "id": "0487a2aefdb7bc61",
     "title": "Darian Mensah, Arch Manning may not declare for 2027 NFL Draft",
     "url": "https://www.yardbarker.com/college_football/articles/darian_mensah_arch_manning_may_not_declare_for_2027_nfl_draft/s1_13132_44765942",
@@ -21246,24 +21271,6 @@
       "Georgia"
     ],
     "clusterId": "79be464a5a1caf02"
-  },
-  {
-    "id": "49d68730a6f91abf",
-    "title": "No. 3 Women’s Basketball preview: UTRGV",
-    "url": "https://texaslonghorns.com/news/2026/12/11/womens-basketball-no-3-womens-basketball-preview-utrgv",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-11T20:02:00.000Z",
-    "snippet": "The Longhorns welcome UTRGV to Moody Center on Sunday.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/11/_Women_s_Basketball_vs_Arkansas_State_12-10-26_AOL118.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wbball",
-    "clusterId": "49d68730a6f91abf"
   },
   {
     "id": "934e4a1352692031",

@@ -296,6 +296,15 @@
     ],
     "summary": "Texas quarterback Arch Manning could play his final college game when Texas faces Wake Forest in the CFP quarterfinal at the Rose Bowl. He has spent the past four years in Austin, but his future after the 2026 season is unknown."
   },
+  "083989b7bc09de48": {
+    "createdAt": "2026-12-27T21:10:50.956Z",
+    "inputHash": "586a5d7bf5fc5661",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Wake Forest is set to make its Rose Bowl debut in the College Football Playoff quarterfinal against Texas on Jan. 1. The Demon Deacons displayed Rose Bowl-themed helmets in photos ahead of the game."
+  },
   "084b7977e8df53bc": {
     "createdAt": "2026-12-23T00:30:51.378Z",
     "inputHash": "bf9c2a34713cc097",
@@ -1959,16 +1968,6 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas played in college football’s two most-watched games this season. The SEC Championship Game loss to Georgia averaged 15.76 million viewers, while the 24-23 comeback win over Ohio State drew 13.99 million. Six of the season’s 11 most-watched games featured Texas."
-  },
-  "49d68730a6f91abf": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "077f07ae0c0d446a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com",
-      "Hook 'Em Headlines"
-    ],
-    "summary": "No. 3 Texas women's basketball will host UTRGV at Moody Center on Sunday. The Longhorns are coming off their 11th win of the season."
   },
   "49f995c915c12e7f": {
     "createdAt": "2026-12-18T17:47:21.824Z",
