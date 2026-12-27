@@ -296,6 +296,15 @@
     ],
     "summary": "Texas quarterback Arch Manning could play his final college game when Texas faces Wake Forest in the CFP quarterfinal at the Rose Bowl. He has spent the past four years in Austin, but his future after the 2026 season is unknown."
   },
+  "081e93734e434c18": {
+    "createdAt": "2026-12-27T22:16:07.635Z",
+    "inputHash": "a497d6f1f1fb7bb5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Texas hosts East Texas A&M in men's basketball on Tuesday at Moody Center. The game is set for 7 p.m. CT on SEC Network+."
+  },
   "083989b7bc09de48": {
     "createdAt": "2026-12-27T21:10:50.956Z",
     "inputHash": "586a5d7bf5fc5661",
@@ -2301,15 +2310,6 @@
     ],
     "summary": "Texas used a safer, conservative strategy against Boise State, running the ball with freshman Derrek Cooper, retooling the offensive line for soundness and throwing perimeter screens."
   },
-  "5669ea9725da9fea": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "0f28199a676f5aa8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": "Sedrick Alexander announced he is heading to the transfer portal. Texas will not need him on its roster despite his Austin roots."
-  },
   "57f09b351ada5504": {
     "createdAt": "2026-12-22T22:39:29.977Z",
     "inputHash": "03be857592aa3d2c",
@@ -3463,13 +3463,14 @@
     "summary": "Texas right-hander Brett Crossland will undergo Tommy John surgery after a UCL injury Tuesday, leaving the Longhorns without the sophomore from Arizona for the 2027 season."
   },
   "8722d29212583b5f": {
-    "createdAt": "2026-12-27T15:41:23.001Z",
-    "inputHash": "02542a2b8dc27103",
+    "createdAt": "2026-12-27T22:16:07.635Z",
+    "inputHash": "c537f6c89c994f26",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Bleacher Report"
+      "Bleacher Report",
+      "Yardbarker"
     ],
-    "summary": "Arch Manning and Darian Mensah's decisions to declare for the 2027 NFL draft are being questioned by insiders. The draft is expected to feature talented quarterback prospects, but it is unclear how many will enter."
+    "summary": null
   },
   "87966fcfeacd1347": {
     "createdAt": "2026-12-22T03:08:48.776Z",

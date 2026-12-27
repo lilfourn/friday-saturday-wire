@@ -14,7 +14,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Wake Forest"
     ],
@@ -89,7 +89,7 @@
     "title": "Video: Men's Basketball visits St. David's Medical Center (KXAN-TV)",
     "url": "https://texaslonghorns.com/news/2026/12/27/video-mens-basketball-visits-st-davids-medical-center-kxan-tv",
     "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
+    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
     "kind": "article",
     "publishedAt": "2026-12-27T19:43:00.000Z",
     "snippet": "Longhorn players spent time with families in the NICU and postpartum unit during the holidays.",
@@ -99,8 +99,26 @@
     "topics": [
       "texas-athletics"
     ],
-    "feedId": "texaslonghorns-all",
+    "feedId": "texaslonghorns-mbball",
     "clusterId": "dbd3bd07230b6ff9"
+  },
+  {
+    "id": "081e93734e434c18",
+    "title": "No. 2/2 Men's Basketball preview: East Texas A&M",
+    "url": "https://texaslonghorns.com/news/2026/12/27/no-2-2-mens-basketball-preview-east-texas-am",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
+    "kind": "article",
+    "publishedAt": "2026-12-27T19:22:00.000Z",
+    "snippet": "The Longhorns host the Lions on Tuesday (7 p.m. CT/SEC Network+) in Moody Center.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/19/Starting_5_Men_s_Basketball_vs._Memphis_BEH212.JPG"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-mbball",
+    "clusterId": "081e93734e434c18"
   },
   {
     "id": "281103216a9888c5",
@@ -21250,27 +21268,6 @@
       "Ryan Wingo"
     ],
     "clusterId": "164959608b2b5718"
-  },
-  {
-    "id": "5669ea9725da9fea",
-    "title": "There's no need for Steve Sarkisian to put an emphasis on bringing Sedrick Alexander home",
-    "url": "https://hookemheadlines.com/theres-no-need-for-steve-sarkisian-to-put-emphasis-on-bringing-sedrick-alexander-home",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-11T21:00:00.000Z",
-    "snippet": "Sedrick Alexander announced he was heading to the transfer portal, and while he may be an Austin native, the Texas Longhorns won't need him on their roster.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4639,h_2609,x_0,y_352/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9k2xjkb7gzmv9ahfh.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "5669ea9725da9fea"
   },
   {
     "id": "934e4a1352692031",
