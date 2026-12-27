@@ -1036,15 +1036,6 @@
     ],
     "summary": "Boise State faces Texas on Saturday as a nearly three-touchdown underdog."
   },
-  "24271f0908c662fb": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "a15e100e6801c71e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": null
-  },
   "248ac57113e2dd8e": {
     "createdAt": "2026-12-20T22:42:16.468Z",
     "inputHash": "5ffb2993289c83a5",
@@ -1464,6 +1455,15 @@
       "Yahoo Sports"
     ],
     "summary": "The Week 16 NFL injury report includes updates relevant to fantasy football. Trevor Lawrence missed the full practice week after concussion symptoms and was ruled out against Houston. Bijan Robinson was day-to-day with a knee injury after tests showed no structural damage, while Kedon Slovis's abdomen injury was expected to give rookie Carson Beck a start against the Saints on Sunday."
+  },
+  "3227814ca729300a": {
+    "createdAt": "2026-12-27T19:10:04.184Z",
+    "inputHash": "0f833e16e6c91ee7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
   },
   "3260f4d5933239dd": {
     "createdAt": "2026-12-22T03:17:31.878Z",
@@ -1997,6 +1997,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": "Texas women's basketball hosts Little Rock Wednesday at the Moody Center as the Longhorns return to action."
+  },
+  "4aef28a4348f5033": {
+    "createdAt": "2026-12-27T19:10:04.184Z",
+    "inputHash": "cd28669f020530dd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Missouri is expected to hire Mark Stoops as its defensive coordinator after he spent the past season as an analyst at Texas. Stoops coached at Kentucky through the 2025 campaign and would replace Corey Batoon, who is set to leave for the defensive coordinator spot at Stanford."
   },
   "4b658a2ba9246598": {
     "createdAt": "2026-12-22T03:17:31.878Z",

@@ -20850,7 +20850,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        152,
         151,
         150,
         149,
@@ -20903,7 +20902,8 @@
         162,
         161,
         160,
-        153
+        153,
+        152
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21054,7 +21054,10 @@
         "Shilah Hudson": "Granbury HS",
         "Taryn Brown": "White Station HS",
         "Vanessa Wallace": "Trinity HS",
-        "Virginia Viverette": "Barbers Hill HS"
+        "Virginia Viverette": "Barbers Hill HS",
+        "Angela Jackson": "Central HS",
+        "Carrie White": "Marcus HS",
+        "Jaime Bailey": "Hanks HS"
       },
       "indexed": 550
     },
@@ -21152,8 +21155,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,
