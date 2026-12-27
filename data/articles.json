@@ -44,6 +44,33 @@
     "clusterId": "2062112cc5374e60"
   },
   {
+    "id": "1cdee853d6d3479e",
+    "title": "- NFL Legend Cris Carter Urges Arch Manning to Return to Texas in 2027",
+    "url": "https://sports.yahoo.com/college-football/articles/nfl-legend-cris-carter-urges-000000955.html",
+    "source": "Athlon Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T00:00:00.000Z",
+    "snippet": "NFL legend Cris Carter has a blunt message for Arch Manning ahead of the Texas Longhorns' game against the Wake Forest Demon Deacons",
+    "image": {
+      "url": "https://media.zenfs.com/en/athlon_sports_articles_610/e8b4af0091d1acc779f3580d4c530142.jpg",
+      "width": 3840,
+      "height": 2554
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "1cdee853d6d3479e"
+  },
+  {
     "id": "431acc719ca53cf9",
     "title": "Texas Football Is Bringing Bevo to Pasadena for the Rose Bowl",
     "url": "https://www.si.com/college/texas/football/texas-football-is-bringing-bevo-to-pasadena-for-the-rose-bowl",
@@ -20566,7 +20593,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "3d118c519b167513"
+    "clusterId": "592570c1990a3f87"
   },
   {
     "id": "ed1d08541fdd76e3",
@@ -21244,27 +21271,6 @@
     ],
     "feedId": "orangebloods",
     "clusterId": "92bce3608da3de2a"
-  },
-  {
-    "id": "3d118c519b167513",
-    "title": "OTF Clubhouse: Latest Texas Football News | CFP Countdown! | Arch Manning",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/6a599c37-752d-42b3-81a5-bd4626dda33a/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=6a599c37-752d-42b3-81a5-bd4626dda33a&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T04:57:47.000Z",
-    "snippet": "OTF Clubhouse: Latest Texas Football News | CFP Countdown! | Arch Manning Hosted by Simplecast, an AdsWizz company.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "3d118c519b167513"
   },
   {
     "id": "096d61dc423181bc",

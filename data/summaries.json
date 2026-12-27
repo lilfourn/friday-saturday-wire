@@ -777,6 +777,15 @@
     ],
     "summary": null
   },
+  "1cdee853d6d3479e": {
+    "createdAt": "2026-12-27T03:37:53.469Z",
+    "inputHash": "d4ae77a8950ab984",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Athlon Sports"
+    ],
+    "summary": "Cris Carter urged Arch Manning to return to Texas in 2027 instead of entering the NFL Draft. Carter said on the Fully Loaded podcast that Manning was not ready for the pros and should stay in school another year. Manning has one year of college eligibility left and can return to college or declare for the 2027 NFL Draft."
+  },
   "1d41ed7d836db58c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "e570c3f3f560fcb9",

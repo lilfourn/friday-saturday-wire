@@ -21010,7 +21010,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        124,
         123,
         117,
         116,
@@ -21036,7 +21035,8 @@
         120,
         119,
         127,
-        118
+        118,
+        124
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21474,7 +21474,34 @@
         "Katie Sayre": "Lamar",
         "Margaret Harlow": "McLean",
         "Sally Tunell": "Bishop Lynch",
-        "Tajana Lovric": "VII Gymnasium"
+        "Tajana Lovric": "VII Gymnasium",
+        "Ashley McCrory": "Calhoun",
+        "Carissa Ford": "Clear Horizons",
+        "Catherine Williams": "John Jay",
+        "Celina Guerra": "Jay W. Nixon",
+        "Danny Taimuty": "Austin",
+        "Deidra Perez": "McAllen Memorial",
+        "Elizabeth Albrecht": "Vista Ridge",
+        "Gabrielle Frankel": "",
+        "Jessica Hobson": "Smithson Valley",
+        "Jessica Jin": "Sandra Day O'Connor",
+        "Jillian Byron": "Springside",
+        "Joanne Ponniah": "Cinco Ranch",
+        "Kaylinh Ly": "Keller Central",
+        "Kelsey Aubrey": "Campolindo",
+        "Kiera Tate": "Thornton Fractional",
+        "Kimberly Albert": "North Shore",
+        "Laura Garcia": "Math and Science Acadmey",
+        "Megan Sinclair": "Cinco Ranch",
+        "Michelle Cuellar": "Weslaco East",
+        "Nicole Amendola": "McKinney Boyd",
+        "Phoebe Jordan": "Lolani",
+        "Rachel Haungs": "Gates Chili",
+        "Renee Gutberlet": "Evergreen Senior",
+        "Samantha McPherson": "Burleson",
+        "Sarah Jones": "Visual and Performing Arts",
+        "Sonia Puente": "Ross S. Sterling",
+        "Tannis Owens": "Trimble Tech"
       },
       "indexed": 564
     },
