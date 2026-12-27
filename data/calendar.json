@@ -18732,7 +18732,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        508,
         509,
         510,
         511,
@@ -18797,7 +18796,8 @@
         504,
         505,
         506,
-        507
+        507,
+        508
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19251,7 +19251,26 @@
         "Scott Dunn": "",
         "Scott Hild": "",
         "Sean Braswell": "",
-        "Steve Woodward": ""
+        "Steve Woodward": "",
+        "Arnold Gonzalez": "",
+        "Bradley Wells": "",
+        "Brett Loeffler": "",
+        "Brian Ivy": "",
+        "Brian Starcich": "",
+        "Chris Edelstein": "",
+        "Corey Richardson": "",
+        "Coy Lowden": "",
+        "Dan Roth": "",
+        "Donny Barker": "",
+        "Frank Halter": "",
+        "Kade Johnson": "",
+        "Kenny Covert": "",
+        "Mark Cridland": "",
+        "Matt Simpson": "",
+        "Nick Webb": "",
+        "Rad Weaver": "",
+        "Rodney Guerrero": "",
+        "Shawn Schumacher": ""
       },
       "indexed": 551
     },

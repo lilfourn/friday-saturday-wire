@@ -114,6 +114,24 @@
     "clusterId": "7a03851a3bc7843e"
   },
   {
+    "id": "8a445119c3ed8977",
+    "title": "Texas Portal Update: Position-by-Position Breakdown",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/ba786710-f835-4006-94fa-f0cf790e2007/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=ba786710-f835-4006-94fa-f0cf790e2007&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-27T15:39:39.000Z",
+    "snippet": "Here's the latest on where Texas stands in the portal right now.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/6b270698-f1e7-45e7-95e6-9d294fa70744/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "clusterId": "8a445119c3ed8977"
+  },
+  {
     "id": "8722d29212583b5f",
     "title": "Arch Manning, Darian Mensah Declaring for 2027 NFL Draft Questioned by Insiders as Decisions Loom",
     "url": "https://bleacherreport.com/articles/25549370-arch-manning-darian-mensah-declaring-2027-nfl-draft-questioned-insiders-decisions-loom",
@@ -159,7 +177,7 @@
   },
   {
     "id": "0582c80af660bfb0",
-    "title": "Week 16 NFL schedule, scores, live updates: Bijan Robinson, Drake London, Bucky Irving ruled out; Jeremiyah Love expected to return",
+    "title": "Week 16 NFL live updates, injury news: Bijan Robinson, Drake London, Bucky Irving ruled out; Jeremiyah Love to play",
     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-16-schedule-inactives-highlights-stats-where-to-watch-140634046.html",
     "source": "Yahoo Sports",
     "sourceHomepage": "https://sports.yahoo.com/nfl/",
@@ -21268,24 +21286,6 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "24271f0908c662fb"
-  },
-  {
-    "id": "92e47b8b4575464a",
-    "title": "The Perfect Texas Longhorns Offensive Line Transfer Target Just Became Available",
-    "url": "https://www.si.com/college/texas/football/the-perfect-texas-longhorns-offensive-line-transfer-target-just-became-available",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-11T18:00:00.000Z",
-    "snippet": "An elite Texas native has entered the transfer portal and could be a key answer for the Texas Longhorns offensive line struggles.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2190,h_1231,x_0,y_107/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9j137bh021d528m7c.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "92e47b8b4575464a"
   },
   {
     "id": "096d61dc423181bc",
