@@ -1,5 +1,48 @@
 [
   {
+    "id": "cae20dccf4ac502e",
+    "title": "Ranking the most impactful 2026 transfer portal additions",
+    "url": "https://on3.com/news/ranking-the-most-impactful-2026-transfer-portal-additions/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T12:00:00.000Z",
+    "snippet": "This is premium content.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/23094320/Mensah-Gilliam-Lopez-Portal-AFI.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "cae20dccf4ac502e"
+  },
+  {
+    "id": "0c74cbcf61319fed",
+    "title": "Texas football one win away from making history in Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-football-one-win-away-113103477.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T11:31:03.000Z",
+    "snippet": "Texas can achieve a program-record seventh-ranked win and reach its third CFP semifinal in four seasons with a Rose Bowl victory over Wake Forest.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/e929a762ea6bb10221c5150ab0d9ab02b70d74e88b9e616b800493259cb041b5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2F051ed2b283dbecd67c5e7d605fff79a1.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0c74cbcf61319fed"
+  },
+  {
     "id": "985ec0adde489e24",
     "title": "OTF Clubhouse: Latest Texas Football News | Wake Forest Preview | Arch Manning",
     "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/85422a3d-6718-4f13-b7bf-98fd8f049500/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=85422a3d-6718-4f13-b7bf-98fd8f049500&feed=oflDcJp_",
@@ -3053,8 +3096,8 @@
       "Wardell Mack"
     ],
     "athletes": [
-      "Smith Orogbo",
       "Ty'Anthony Smith",
+      "Smith Orogbo",
       "Wardell Mack"
     ],
     "clusterId": "cc70402b0a7641e1"
@@ -3753,8 +3796,8 @@
       "Arch Manning"
     ],
     "athletes": [
-      "Ryan Wingo",
-      "Arch Manning"
+      "Arch Manning",
+      "Ryan Wingo"
     ],
     "clusterId": "7ffc534e803b1058"
   },
@@ -9921,8 +9964,8 @@
       "Boise State"
     ],
     "athletes": [
-      "Ryan Wingo",
-      "Arch Manning"
+      "Arch Manning",
+      "Ryan Wingo"
     ],
     "clusterId": "7dd8dd814167b9e0"
   },
@@ -21228,44 +21271,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "954e2182b5573f41"
-  },
-  {
-    "id": "bc76b7ab50a1aa27",
-    "title": "There’s More at Stake for Texas in the College Football Playoff Than a National Title",
-    "url": "https://www.si.com/college/texas/football/there-more-at-stake-for-texas-in-the-college-football-playoff-than-a-national-title",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-11T13:00:02.000Z",
-    "snippet": "Texas enters the College Football Playoff with multiple questions left.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4740,h_2666,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9grym9xwydyaj8k36.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "bc76b7ab50a1aa27"
-  },
-  {
-    "id": "4936bbb13ca5b14b",
-    "title": "Texas Longhorns Football: Jackpot!",
-    "url": "https://www.orangebloods.com/2026/12/11/texas-longhorns-football-jackpot/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-11T11:58:28.000Z",
-    "snippet": "One of the most important additions to the Texas Longhorns Football program this month is super blue chip defensive lineman Kasi Currie.",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/01/17181922/Kasi-Currie-1.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "orangebloods",
-    "clusterId": "4936bbb13ca5b14b"
   },
   {
     "id": "096d61dc423181bc",

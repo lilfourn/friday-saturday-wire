@@ -18732,7 +18732,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        505,
         506,
         507,
         508,
@@ -18797,7 +18796,8 @@
         501,
         502,
         503,
-        504
+        504,
+        505
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19204,7 +19204,20 @@
         "Ray Clark": "",
         "Ryan France": "",
         "Ryan Hubele": "",
-        "Tim McGough": ""
+        "Tim McGough": "",
+        "Albert Montes": "",
+        "Bankston McMath": "",
+        "Chase Lambin": "",
+        "Clark Todd": "",
+        "Clint Goocher": "",
+        "Dylan Freytag": "",
+        "Eddie Romprey": "",
+        "Gerrit Simpson": "",
+        "Jake Duncan": "",
+        "Kasey Baker": "",
+        "Ryan Brooks": "",
+        "Sam Anderson": "",
+        "Vincent Sinisi": ""
       },
       "indexed": 551
     },
@@ -20784,7 +20797,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        162,
         161,
         160,
         153,
@@ -20837,7 +20849,8 @@
         166,
         165,
         164,
-        163
+        163,
+        162
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20967,7 +20980,13 @@
         "Alisha Sare": "Lewisville HS",
         "BranDee Fry": "Moss Point HS",
         "Stephanie Thiel": "Nazareth HS",
-        "Tai Dillard": "Sam Houston HS"
+        "Tai Dillard": "Sam Houston HS",
+        "Asha Hill": "Del Valle HS",
+        "Dana Godfrey": "Duncanville HS",
+        "Kaira White": "Mansfield HS",
+        "Kenya Larkin": "Duncanville HS",
+        "Lindsey Ryan": "Westlake HS",
+        "Tracy Cook": "Cedar Hill HS"
       },
       "indexed": 550
     },
@@ -21065,7 +21084,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        116,
         122,
         177,
         178
@@ -21091,7 +21109,8 @@
         118,
         124,
         123,
-        117
+        117,
+        116
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21586,7 +21605,20 @@
         "Mary Cait McPherson": "Holy Spirit",
         "Meg George": "Westbury Christian",
         "Nancy Arrington": "Pope",
-        "Stephanie Matejka": "Miss Porters"
+        "Stephanie Matejka": "Miss Porters",
+        "Allison Weiland": "Northgate",
+        "Angela Kirchner": "Kauai",
+        "Annie Heiner": "Madison West",
+        "Charli Brickner": "Cy Fair",
+        "Colby Lowrey": "Bruceville",
+        "Elizabeth Meserve": "Crowley",
+        "Emily Cook": "Plano East",
+        "Jessika Monroe": "Tampa Preparatory School",
+        "Laura Perkins": "Kilgore",
+        "Mackenzie Gandy": "Georgetown",
+        "Mariah McAfee": "Nathan Hale",
+        "Sara Cottingham": "Kingwood",
+        "Tara Saad": "McNeil"
       },
       "indexed": 564
     },
