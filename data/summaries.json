@@ -650,6 +650,15 @@
     ],
     "summary": null
   },
+  "158817f6f6da7025": {
+    "createdAt": "2026-12-27T16:13:52.564Z",
+    "inputHash": "63d0dd79fbd23733",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
+  },
   "1595aef792fd4890": {
     "createdAt": "2026-12-20T15:11:30.177Z",
     "inputHash": "9b2dd8d002933a16",
@@ -2303,6 +2312,16 @@
     ],
     "summary": "Nike ended its partnership with Kevin Durant after he violated his contract by backing the under-18 Futures Basketball League, which competes with Nike’s AUU pathway. Stephen A. Smith warned that LeBron James, also an FBL investor, could face a similar end to his deal. Nike says nothing has changed with James, while James and Nike discuss whether he must dissolve his FBL stake."
   },
+  "58556f68038d74e9": {
+    "createdAt": "2026-12-27T16:13:52.564Z",
+    "inputHash": "cb0e75b2bbd17f11",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns Wire",
+      "The Big Lead"
+    ],
+    "summary": "Texas will wear its icy white road jerseys with a Rose Bowl patch when it plays Wake Forest in the CFP quarterfinal. The No. 5 Longhorns take the field at 7 p.m. Central on New Year's Day. The winner will face Georgia or BYU in the semifinal at the Orange Bowl game on Jan. 14."
+  },
   "589489051271597a": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "c45b7141824212d1",
@@ -3145,6 +3164,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas finished the regular season 10-2 but could not consistently move the ball in its SEC Championship game against Georgia. The Longhorns dropped to No. 5 in the CFP rankings, missing a bye and setting up a game against Boise State in Austin and a potential Rose Bowl matchup with Wake Forest."
+  },
+  "7a03851a3bc7843e": {
+    "createdAt": "2026-12-27T16:13:52.564Z",
+    "inputHash": "69c44c35dcc067d6",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas faces Wake Forest in the CFP without having played a game this year in which the team was complementary for a full four quarters."
   },
   "7a1c10147441ca0c": {
     "createdAt": "2026-12-26T19:10:16.182Z",
@@ -4048,6 +4076,15 @@
       "KCEN"
     ],
     "summary": "Texas safety Jelani McDonald was named the 2026 Jim Thorpe Award winner Friday as the nation's top defensive back. He becomes the fourth Longhorn to win the award, giving Texas the most winners in college football history."
+  },
+  "a0aba193468e2cfb": {
+    "createdAt": "2026-12-27T16:13:52.564Z",
+    "inputHash": "d5c045697da988ca",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
   },
   "a0e8750c21ef096d": {
     "createdAt": "2026-12-19T19:09:50.705Z",

@@ -1,5 +1,94 @@
 [
   {
+    "id": "58556f68038d74e9",
+    "title": "Texas Longhorns uniform, Rose Bowl patch revealed for CFP quarterfinal",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-uniform-rose-bowl-160209318.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T16:02:09.000Z",
+    "snippet": "The Texas Longhorns icy white jerseys get an upgrade with a Rose Bowl patch as UT prepares to take on Wake Forest in the College Football Playoff.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/635d9015e173adb180e14d96d0d34958acfdbf4bb87a6a5fab8d43d020675894/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2F73bc870c3aceabd272815a4ec5af58a6.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "fa2b312afc93eff1"
+  },
+  {
+    "id": "a0aba193468e2cfb",
+    "title": "Steve Sarkisian Has a Compelling Reason to Leave His Punter on the Sideline",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-has-a-compelling-reason-to-leave-his-punter-on-the-sideline",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-27T15:50:13.000Z",
+    "snippet": "The Texas Longhorns should take more risks against the Wake Forest Demon Deacons.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2902,h_1632,x_43,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mav0rqe62nxcpsz0c6.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "clusterId": "a0aba193468e2cfb"
+  },
+  {
+    "id": "158817f6f6da7025",
+    "title": "Updated 2027 NFL Draft order: Dolphins, Chargers and more on track for top picks in Week 16",
+    "url": "https://www.sportingnews.com/us/nfl/news/2027-nfl-draft-order-dolphins-chargers-picks-week-16/23eb7d3964b5ad4e08bb9642",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-27T15:50:02.000Z",
+    "snippet": "Jeremiah Smith, Drew Mestemaker and Colin Simmons could land with any of these NFL teams as the 2027 NFL Draft order continues shaking out.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-11/2026-11-15T190241Z_1360791284_MT1USATODAY30358816_RTRMADP_3_NFL-MIAMI-DOLPHINS-AT-INDIANAPOLIS-COLTS.JPG?itok=FKvyEiiA"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
+      "Colin Simmons"
+    ],
+    "clusterId": "158817f6f6da7025"
+  },
+  {
+    "id": "7a03851a3bc7843e",
+    "title": "Is Texas turning the corner on complementary football heading into the Rose Bowl?",
+    "url": "https://on3.com/teams/texas-longhorns/news/is-texas-turning-the-corner-on-complementary-football-heading-into-the-rose-bowl/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T15:46:41.000Z",
+    "snippet": "The Texas Longhorns have yet to play a game this year where the team was complementary for a full four quarters.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/16124417/2026-12-05T210000Z_1847674316_MT1USATODAY30521669_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "7a03851a3bc7843e"
+  },
+  {
     "id": "8722d29212583b5f",
     "title": "Arch Manning, Darian Mensah Declaring for 2027 NFL Draft Questioned by Insiders as Decisions Loom",
     "url": "https://bleacherreport.com/articles/25549370-arch-manning-darian-mensah-declaring-2027-nfl-draft-questioned-insiders-decisions-loom",
@@ -21193,86 +21282,6 @@
       "Jerritt Elliott"
     ],
     "clusterId": "fa5f427a79e973d1"
-  },
-  {
-    "id": "c713143c95af9109",
-    "title": "Bucky & BK - 12/11/26 - Hour 1 - Will Jake Dickert Coach the Rose Bowl, Could Hollywood Smothers Return, Changes Coming to the Texas OL",
-    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/e52947a9-8363-4ea5-9c5f-a21f848eb544/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=e52947a9-8363-4ea5-9c5f-a21f848eb544&feed=geZ_6X0f",
-    "source": "Bucky & BK",
-    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T16:59:33.000Z",
-    "snippet": "Happy Friday!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-bucky-and-bk",
-    "entities": [
-      "Hollywood Smothers"
-    ],
-    "clusterId": "c713143c95af9109"
-  },
-  {
-    "id": "9e92821f931db05d",
-    "title": "Coffee and Football: Latest Texas Football News | Smothers, Kanu Injury Updates | Arch Manning",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/939e1584-8bb2-4239-a8c8-57805b28821b/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=939e1584-8bb2-4239-a8c8-57805b28821b&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T16:29:48.000Z",
-    "snippet": "OTF's Coffee and Football: is LIVE reacting to the latest Texas football news and taking your questions!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Hollywood Smothers",
-      "Hero Kanu",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "9e92821f931db05d"
-  },
-  {
-    "id": "d652670f846ee6cc",
-    "title": "Texas RB Hollywood Smothers Could Make Surprise Return During CFP",
-    "url": "https://www.si.com/college/texas/football/texas-rb-hollywood-smothers-could-make-surprise-return-during-cfp",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-11T16:00:02.000Z",
-    "snippet": "Texas Longhorns running back Hollywood Smothers has missed seven games this season due to injury.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4823,h_2712,x_0,y_225/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9j0azseercq7kx53r.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Hollywood Smothers"
-    ],
-    "clusterId": "d652670f846ee6cc"
-  },
-  {
-    "id": "bda6a423bdb55943",
-    "title": "Inside the Program: Texas’ New OL Changes, Arch’s Injury Status & RB Depth Chart",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/6c234215-6d9b-40d3-b873-36650f9d6d56/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=6c234215-6d9b-40d3-b873-36650f9d6d56&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T15:33:48.000Z",
-    "snippet": "Here's the latest Texas team news.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/af67fc56-f34d-41ea-9e15-c2ab0d52c232/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "clusterId": "bda6a423bdb55943"
   },
   {
     "id": "096d61dc423181bc",
