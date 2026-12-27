@@ -5921,15 +5921,6 @@
     ],
     "summary": "Texas will bring Bevo, its 12-year-old live mascot, to Friday's College Football Playoff quarterfinal against Wake Forest. The Rose Bowl takes place Jan. 1 at 8 p.m. ET on ABC in Pasadena, California. Texas and Wake Forest are playing for a spot in the semifinals, with the winner facing the BYU-Georgia winner in the Orange Bowl on Jan. 14."
   },
-  "fa5f427a79e973d1": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "cfc2ad0774e7c90a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas defeated TCU in four sets last Saturday to reach its 21st consecutive NCAA Tournament Sweet 16, the longest streak in NCAA women’s volleyball history. Top-ranked, undefeated Nebraska (33-0) faces Texas (17-9) for an Elite Eight spot, with first serve scheduled for approximately 8pm Central on Friday, Dec. 11, at the Bob Devaney Sports Center in Lincoln, Nebraska, on ESPN2."
-  },
   "fb4b3e3781318ea8": {
     "createdAt": "2026-12-26T22:11:36.039Z",
     "inputHash": "87e156e2e138edc8",
@@ -5938,6 +5929,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "fbb03a2ee7367154": {
+    "createdAt": "2026-12-27T17:10:50.829Z",
+    "inputHash": "8d614ec3cbb4c257",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Wake Forest's penalties give Arch Manning and Texas a major Rose Bowl advantage. The team surrendered 992 penalty yards in 2026, ranking 135th in the FBS."
   },
   "fbcb8d79d6b49210": {
     "createdAt": "2026-12-22T00:31:10.463Z",

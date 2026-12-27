@@ -20831,7 +20831,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        153,
         152,
         151,
         150,
@@ -20884,7 +20883,8 @@
         163,
         162,
         161,
-        160
+        160,
+        153
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21028,7 +21028,14 @@
         "Tina Cullen": "Texas City HS",
         "Edwina Brown": "Lockhart HS",
         "Katie Holley": "Van Alstyne HS",
-        "Rashunda Johnson": "Waco Midway HS"
+        "Rashunda Johnson": "Waco Midway HS",
+        "Dee Smith": "Union HS",
+        "Eryn McMahan": "Goldthwaite HS",
+        "Kim Lummus": "Cleburne HS",
+        "Shilah Hudson": "Granbury HS",
+        "Taryn Brown": "White Station HS",
+        "Vanessa Wallace": "Trinity HS",
+        "Virginia Viverette": "Barbers Hill HS"
       },
       "indexed": 550
     },
@@ -21126,8 +21133,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        178,
-        177
+        177,
+        178
       ],
       "completed": [
         496,

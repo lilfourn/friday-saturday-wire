@@ -1,5 +1,30 @@
 [
   {
+    "id": "fbb03a2ee7367154",
+    "title": "One Wake Forest Weakness May Be Texas Longhorns' Biggest Rose Bowl Advantage",
+    "url": "https://www.si.com/college/texas/football/one-wake-forest-weakness-may-be-texas-longhorns-biggest-rose-bowl-advantage",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-27T17:00:02.000Z",
+    "snippet": "Wake Forest has surrendered 992 penalty yards in 2026, ranking 135th in the FBS and handing Arch Manning and Texas a major advantage in the Rose Bowl.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4026,h_2264,x_0,y_93/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mata1814a4s907ktdm.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "fbb03a2ee7367154"
+  },
+  {
     "id": "58556f68038d74e9",
     "title": "Texas Longhorns uniform, Rose Bowl patch revealed for CFP quarterfinal",
     "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-uniform-rose-bowl-160209318.html",
@@ -18686,9 +18711,9 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "athletes": [
-      "Cari Spears",
       "Nya Bunton",
       "Ramsey Gary",
+      "Cari Spears",
       "Torrey Stafford"
     ],
     "clusterId": "49f995c915c12e7f"
@@ -21261,27 +21286,6 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "92e47b8b4575464a"
-  },
-  {
-    "id": "fa5f427a79e973d1",
-    "title": "Longhorns Daily News: Texas volleyball’s record-setting Sweet 16 streak continues",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108824/texas-longhorns-volleyball-sweet-16",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-11T17:54:13.000Z",
-    "snippet": "Few programs in college volleyball can match the consistency of the Texas Longhorns under head coach Jerritt Elliott.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/voll.jpeg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Jerritt Elliott"
-    ],
-    "clusterId": "fa5f427a79e973d1"
   },
   {
     "id": "096d61dc423181bc",
