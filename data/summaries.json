@@ -939,14 +939,14 @@
     ],
     "summary": "Atlanta Falcons running back Bijan Robinson is day-to-day after a knee injury in Sunday's win over the Washington Commanders. Coach Kevin Stefanski said the knee had no structural damage, but it was stiff and swollen. Robinson left the fourth-quarter game after being tackled at the end of a run and did not play another down."
   },
-  "217ca381645039d4": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "4f41e319f4b7a945",
+  "2152798222047fb9": {
+    "createdAt": "2026-12-27T20:13:41.378Z",
+    "inputHash": "4ef50bf540c36274",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Longhorns On SI"
     ],
-    "summary": "Steve Sarkisian's previous playoff experience gives Texas a blueprint for handling the preparation and pressure of a College Football Playoffs run."
+    "summary": null
   },
   "21dee9a7b90a216e": {
     "createdAt": "2026-12-18T18:17:35.678Z",
@@ -2162,15 +2162,6 @@
     ],
     "summary": "TaylorMade released its latest December holiday photo shoot featuring Scottie Scheffler, Charley Hull, Rory McIlroy and Collin Morikawa. Fans shared playful jokes and reactions on Instagram as the golfers took part in the offseason tradition. Separately, Centroid Investment Partners said on December 18 it had agreed to sell TaylorMade in a multibillion-dollar deal to a United States-based group."
   },
-  "52b3d72f6ef76679": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "10e6870de80811b3",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report"
-    ],
-    "summary": null
-  },
   "53321671ba3d9936": {
     "createdAt": "2026-12-27T14:37:50.799Z",
     "inputHash": "706c39f83136d1bf",
@@ -2685,15 +2676,6 @@
       "Inside Texas"
     ],
     "summary": "Texas edge Colin Simmons says it is 'a little hard' to ignore NFL Draft talk as he prepares for the Rose Bowl. Simmons, who won the Lombardi Award and Nagurski Trophy in December, said his focus is on Wake Forest and what his team needs now."
-  },
-  "6366cf22e10b742c": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "42a2bda2d3ddd06d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods"
-    ],
-    "summary": "Texas football players Rasheem Biles, Jelani McDonald and Colin Simmons were named to Walter Camp's First-Team All-America on Friday evening. Biles and McDonald are seniors, while Simmons is a junior, and the Walter Camp Foundation announced the honors."
   },
   "6371f29ecbd54680": {
     "createdAt": "2026-12-22T03:08:48.776Z",
@@ -5169,6 +5151,15 @@
       "USA TODAY Sports"
     ],
     "summary": "Kevin Durant took aim at former Cavaliers J.R. Smith, Kevin Love, Iman Shumpert and Richard Jefferson in an X post Thursday, saying his 'life's mission' was to 'piss on their parade.' He also teased Smith over his on-court blunder in Game 1 of the 2018 NBA Finals, writing, 'That was my championship.'"
+  },
+  "dbd3bd07230b6ff9": {
+    "createdAt": "2026-12-27T20:13:41.378Z",
+    "inputHash": "2c7aa9c96ff32f4f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Longhorn players spent time with families in the NICU and postpartum unit at St. David's Medical Center during the holidays."
   },
   "dc25b0bfeb76154d": {
     "createdAt": "2026-12-22T03:17:31.878Z",

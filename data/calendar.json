@@ -7304,7 +7304,7 @@
           "athletes": [
             "Chase Shugart"
           ],
-          "start": "2027-05-19T17:35:00.000Z",
+          "start": "2027-05-19T17:05:00.000Z",
           "date": "2027-05-19"
         },
         {
@@ -13744,38 +13744,6 @@
       "events": [
         {
           "sport": "NBA",
-          "start": "2026-12-26T18:00:00.000Z",
-          "date": "2026-12-26",
-          "title": "Portland Trail Blazers at Washington Wizards",
-          "athletes": [
-            "Jayson Kent",
-            "Tre Johnson"
-          ],
-          "venue": "Capital One Arena"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-26T22:00:00.000Z",
-          "date": "2026-12-26",
-          "title": "Indiana Pacers at Utah Jazz",
-          "athletes": [
-            "Jaxson Hayes",
-            "Mo Bamba"
-          ],
-          "venue": "Delta Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-27T01:00:00.000Z",
-          "date": "2026-12-26",
-          "title": "Detroit Pistons at Chicago Bulls",
-          "athletes": [
-            "Dailyn Swain"
-          ],
-          "venue": "United Center"
-        },
-        {
-          "sport": "NBA",
           "start": "2026-12-27T20:30:00.000Z",
           "date": "2026-12-27",
           "title": "Oklahoma City Thunder at Houston Rockets",
@@ -18122,70 +18090,6 @@
         "Zuri Henry"
       ],
       "events": [
-        {
-          "sport": "NFL",
-          "title": "Green Bay Packers at Chicago Bears",
-          "athletes": [
-            "Barryn Sorrell",
-            "Isaiah Neyor",
-            "Matthew Golden",
-            "Christian Jones",
-            "Malik Muhammad II",
-            "Roschon Johnson"
-          ],
-          "start": "2026-12-25T18:00:00.000Z",
-          "date": "2026-12-25"
-        },
-        {
-          "sport": "NFL",
-          "title": "Buffalo Bills at Denver Broncos",
-          "athletes": [
-            "Brandon Jones",
-            "Jahdae Barron",
-            "Lil'Jordan Humphrey",
-            "Malcolm Roach",
-            "Sam Ehlinger"
-          ],
-          "start": "2026-12-25T21:30:00.000Z",
-          "date": "2026-12-25"
-        },
-        {
-          "sport": "NFL",
-          "title": "Los Angeles Rams at Seattle Seahawks",
-          "athletes": [
-            "Bill Norton",
-            "Jack Bouwmeester",
-            "Jordan Whittington",
-            "Matthew Caldwell",
-            "Poona Ford",
-            "Byron Murphy II",
-            "Cole Brevard",
-            "Michael Dickson"
-          ],
-          "start": "2026-12-26T01:15:00.000Z",
-          "date": "2026-12-25"
-        },
-        {
-          "sport": "NFL",
-          "title": "Cincinnati Bengals at Indianapolis Colts",
-          "athletes": [
-            "Jack Endries",
-            "Shane Buechele"
-          ],
-          "start": "2026-12-26T21:30:00.000Z",
-          "date": "2026-12-26"
-        },
-        {
-          "sport": "NFL",
-          "title": "Washington Commanders at Minnesota Vikings",
-          "athletes": [
-            "Charles Omenihu",
-            "Sam Cosmi",
-            "Tyler Owens"
-          ],
-          "start": "2026-12-27T01:00:00.000Z",
-          "date": "2026-12-26"
-        },
         {
           "sport": "NFL",
           "title": "Tampa Bay Buccaneers at Atlanta Falcons",
