@@ -686,15 +686,6 @@
     ],
     "summary": "Texas heads to the Rose Bowl after its playoff victory, with Steve Sarkisian eyeing another national semifinal appearance."
   },
-  "164959608b2b5718": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "7ff0a0c468be3d5a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "1659016dd980dec9": {
     "createdAt": "2026-12-19T19:58:53.619Z",
     "inputHash": "96889552513c2703",
@@ -2863,6 +2854,15 @@
     ],
     "summary": "Nike ended its business relationship with Kevin Durant after nearly 20 years together. Durant signed a lifetime contract with Nike in 2023, joining only Michael Jordan and LeBron James in securing such a deal."
   },
+  "6ac0f0a52d48a35f": {
+    "createdAt": "2026-12-27T22:38:08.118Z",
+    "inputHash": "1a1c235e9d32392b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "An atmospheric river is forecast to bring heavy rain to southern California before Friday’s Rose Bowl between the No. 4 Wake Forest Demon Deacons and the No. 5 Texas Longhorns. The latest projections have decreased, and the heavy rain is not expected to affect kickoff. A cold front behind the atmospheric river could bring gusty winds during the game."
+  },
   "6b0e14fab669b1bd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "f7ade6148b48de6d",
@@ -3553,6 +3553,15 @@
       "Longhorns Wire"
     ],
     "summary": "Texas will host Boise State in the first round of the 2026 College Football Playoff after earning the No. 5 seed. The game is set for Saturday, Dec. 19, at 3:30 p.m. ET at DKR-Texas Memorial Stadium in Austin. The cheapest available tickets start at $74, with TNT and HBO Max listed as the TV channels."
+  },
+  "8d563e8b98c18e4e": {
+    "createdAt": "2026-12-27T22:38:08.118Z",
+    "inputHash": "0605122f3b27ae6a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "No. 5 Texas and No. 4 Wake Forest meet in a College Football Playoff quarterfinal at the Rose Bowl, with Texas listed as a 3-point favorite. One betting pick calls for Wake Forest to win outright at +142, citing its 42.6 points per game and the three weeks its players have to respond to Jake Dickert's departure for Michigan."
   },
   "8ee5a54befac64af": {
     "createdAt": "2026-12-22T03:17:31.878Z",
@@ -5208,15 +5217,6 @@
     ],
     "summary": "Texas set up a Rose Bowl meeting with No. 4/4/4 Wake Forest by beating Boise State 44-18 in the College Football Playoff opening round. The game is on Jan. 1."
   },
-  "dceae2afd76bab92": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "30e87a7a88e882f1",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report"
-    ],
-    "summary": "Kevin Durant says the Houston Rockets should not build around one player. The star responded to a fan’s comment about Alperen Sengun, saying, \"We're All Priorities Over Here.\""
-  },
   "dd2882541c13961b": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "c1899db4a6cf2ffc",
@@ -5595,6 +5595,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "ea2906b0910b7280": {
+    "createdAt": "2026-12-27T22:38:08.118Z",
+    "inputHash": "309a38bb519f83c7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Our Austin"
+    ],
+    "summary": "Texas defensive coordinator Will Muschamp says keeping sophomore Lance Jackson out of the starting lineup against UTSA sparked his competitive edge."
   },
   "ea5f1912ebff8119": {
     "createdAt": "2026-12-22T03:08:48.776Z",

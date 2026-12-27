@@ -1,5 +1,74 @@
 [
   {
+    "id": "6ac0f0a52d48a35f",
+    "title": "Heavy rain in the Los Angeles area could impact the Rose Bowl game",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109478/texas-wake-forest-weather-forecast-rose-bowl",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T22:33:57.000Z",
+    "snippet": "A plume of subtropical moisture over the Pacific Ocean is forecast to cause an atmospheric river creating heavy rainfall in southern California over the coming…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2253726018.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "clusterId": "6ac0f0a52d48a35f"
+  },
+  {
+    "id": "8d563e8b98c18e4e",
+    "title": "College Football Playoff quarterfinal odds, picks: Best bets for Texas-Wake Forest",
+    "url": "https://sports.yahoo.com/college-football/betting/article/college-football-playoff-quarterfinal-odds-picks-best-bets-for-texas-wake-forest-222507120.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T22:25:07.000Z",
+    "snippet": "Our college football experts give their best bets for the Texas-Wake Forest College Football Playoff game.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/172c5f6434a33b21c113133f677c34b2e0feea56d8271aed2b45ec9760bb72f8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ffd19a54c-a20e-4593-91bf-1b1855eb97dd",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "8d563e8b98c18e4e"
+  },
+  {
+    "id": "ea2906b0910b7280",
+    "title": "Texas Sophomore Lance Jackson Responds to Benching With Competitive Edge",
+    "url": "https://ouraustin.org/news/2026/12/27/texas-lance-jackson-benching-competitive-edge",
+    "source": "Our Austin",
+    "sourceHomepage": "https://ouraustin.org",
+    "kind": "article",
+    "publishedAt": "2026-12-27T22:06:56.467Z",
+    "snippet": "Defensive coordinator Will Muschamp says keeping Jackson out of the starting lineup against UTSA sparked his competitive edge.",
+    "image": {
+      "url": "https://images.highwise.com/stories/578071-1798409617473.jpg",
+      "width": 1280,
+      "height": 704
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "ouraustin-news",
+    "entities": [
+      "Lance Jackson",
+      "Will Muschamp",
+      "UTSA"
+    ],
+    "athletes": [
+      "Lance Jackson"
+    ],
+    "clusterId": "ea2906b0910b7280"
+  },
+  {
     "id": "2b40dd4387e7ca63",
     "title": "Tracking potential Texas transfer portal targets: Penn State RG Cooper Cousins to enter the portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-cooper-cousins",
@@ -21207,67 +21276,6 @@
       "Arch Manning"
     ],
     "clusterId": "a744c269c5ea3285"
-  },
-  {
-    "id": "5fefd5e2c97aafc6",
-    "title": "Dr. Evan Miyakawa on Why Depth Means Texas Basketball is Right on Schedule",
-    "url": "https://www.spreaker.com/episode/dr-evan-miyakawa-on-why-depth-means-texas-basketball-is-right-on-schedule--76994961",
-    "source": "The Craig Way Show",
-    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T21:49:24.000Z",
-    "snippet": "Dr. Evan Miyakawa, whose college basketball analytics website EvanMiya.com provides metrics used by coaches and media across the sport, joins Jake Herman for a…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "pod-craig-way",
-    "clusterId": "5fefd5e2c97aafc6"
-  },
-  {
-    "id": "dceae2afd76bab92",
-    "title": "Kevin Durant Responds to Rockets Fan's Alperen Sengun Comment, 'We're All Priorities Over Here'",
-    "url": "https://bleacherreport.com/articles/25544159-kevin-durant-responds-rockets-fans-alperen-sengun-comment-were-all-priorities-over-here",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-11T21:16:30.000Z",
-    "snippet": "Houston Rockets star Kevin Durant doesn't think that the organization should prioritize building around one specific player.",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2303102393_large_cropped.jpg"
-    },
-    "topics": [],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Kevin Durant"
-    ],
-    "clusterId": "dceae2afd76bab92"
-  },
-  {
-    "id": "164959608b2b5718",
-    "title": "The Best of Ryan Wingo's Season at Texas May Still Be Ahead",
-    "url": "https://www.si.com/college/texas/football/the-best-of-ryan-wingo-s-season-at-texas-may-still-be-ahead",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-11T21:00:00.000Z",
-    "snippet": "Could Ryan Wingo hit his stride in the College Football Playoff?",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3587,h_2017,x_795,y_57/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9jywyj1dqn2rvdgpn.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Ryan Wingo"
-    ],
-    "athletes": [
-      "Ryan Wingo"
-    ],
-    "clusterId": "164959608b2b5718"
   },
   {
     "id": "934e4a1352692031",

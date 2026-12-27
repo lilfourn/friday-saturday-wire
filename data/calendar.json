@@ -20801,7 +20801,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        150,
         149,
         148,
         147,
@@ -20854,7 +20853,8 @@
         160,
         153,
         152,
-        151
+        151,
+        150
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21013,7 +21013,9 @@
         "Amie Smith": "Bishop Lynch HS",
         "Angela Brown": "Fulton HS",
         "Angie Jo Ogletree": "Panhandle HS",
-        "Danielle Viglione": "Del Campo HS"
+        "Danielle Viglione": "Del Campo HS",
+        "Erica Routt": "Kempner HS",
+        "Stefani Andrus": "Amarillo HS"
       },
       "indexed": 550
     },
