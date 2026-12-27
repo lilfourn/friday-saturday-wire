@@ -18732,7 +18732,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        504,
         505,
         506,
         507,
@@ -18797,7 +18796,8 @@
         499,
         501,
         502,
-        503
+        503,
+        504
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19188,7 +19188,23 @@
         "Ryan Greives": "",
         "Scott Dodge": "",
         "Shawn Ferguson": "",
-        "Tim Moss": ""
+        "Tim Moss": "",
+        "Alan Bomer": "",
+        "Ben King": "",
+        "Brad Halsey": "",
+        "Brandon Fahey": "",
+        "Chas Taylor": "",
+        "Chris Carmichael": "",
+        "Chris Neuman": "",
+        "Chris Scofield": "",
+        "Jeff Ontiveros": "",
+        "Kalani Napoleon": "",
+        "Luis Cortez": "",
+        "Matt Rosenberg": "",
+        "Ray Clark": "",
+        "Ryan France": "",
+        "Ryan Hubele": "",
+        "Tim McGough": ""
       },
       "indexed": 551
     },
@@ -20768,7 +20784,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        163,
         162,
         161,
         160,
@@ -20821,7 +20836,8 @@
         167,
         166,
         165,
-        164
+        164,
+        163
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20947,7 +20963,11 @@
         "Kala Bowers": "Woodward HS",
         "Merecedes Williams": "Westfield HS",
         "Janna Jepersen": "Duncanville HS",
-        "Stacy Stephens": "Winnsboro HS"
+        "Stacy Stephens": "Winnsboro HS",
+        "Alisha Sare": "Lewisville HS",
+        "BranDee Fry": "Moss Point HS",
+        "Stephanie Thiel": "Nazareth HS",
+        "Tai Dillard": "Sam Houston HS"
       },
       "indexed": 550
     },
@@ -21045,7 +21065,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        117,
         116,
         122,
         177,
@@ -21071,7 +21090,8 @@
         127,
         118,
         124,
-        123
+        123,
+        117
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21555,7 +21575,18 @@
         "Molly Allender": "Bastrop",
         "Spencer White": "Dripping Springs",
         "Tehya Cantu": "Mayo",
-        "Wendy Whipple": "Tom C. Clark"
+        "Wendy Whipple": "Tom C. Clark",
+        "Audrey Ullman": "Round Rock",
+        "Callie Mattrisch": "Martin Luther",
+        "Colleen Irby": "Westwood",
+        "Julia Stevens": "Kingwood",
+        "Kait Postle": "Westside",
+        "Kaitlin Lewallen": "Palos Verdes Peninsula",
+        "Katrina Cerk": "Brazoswood",
+        "Mary Cait McPherson": "Holy Spirit",
+        "Meg George": "Westbury Christian",
+        "Nancy Arrington": "Pope",
+        "Stephanie Matejka": "Miss Porters"
       },
       "indexed": 564
     },
