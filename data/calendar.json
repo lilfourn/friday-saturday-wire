@@ -18732,8 +18732,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        502,
-        503,
         504,
         505,
         506,
@@ -18797,7 +18795,9 @@
         46,
         498,
         499,
-        501
+        501,
+        502,
+        503
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19155,7 +19155,40 @@
         "Robby Hudson": "",
         "Seth Johnston": "",
         "Taylor Teagarden": "",
-        "Will Crouch": ""
+        "Will Crouch": "",
+        "Curtis Thigpen": "",
+        "Drew Johnson": "",
+        "Huston Street": "",
+        "J.D. Reininger": "",
+        "J.P. Howell": "",
+        "Justin Simmons": "",
+        "Kyle Yates": "",
+        "Matt Goodson": "",
+        "Matt Spencer": "",
+        "Michael Holliman": "",
+        "Nathan Warrick": "",
+        "Ruben Gonzalez": "",
+        "Ryan Russ": "",
+        "Sam LeCure": "",
+        "Stephen Ripper": "",
+        "Andrew Casares": "",
+        "Andrew Marcus": "",
+        "Brantley Jordan": "",
+        "Danny Muegge": "",
+        "Dustin Majewski": "",
+        "Eric Sultemeier": "",
+        "Eugene Espineli": "",
+        "Garrett White": "",
+        "Jesse Merle": "",
+        "Joe Ferin": "",
+        "Josh Smith": "",
+        "Kevin Frizzell": "",
+        "Nic Crosta": "",
+        "Omar Quintanilla": "",
+        "Ryan Greives": "",
+        "Scott Dodge": "",
+        "Shawn Ferguson": "",
+        "Tim Moss": ""
       },
       "indexed": 551
     },
@@ -20735,7 +20768,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        164,
         163,
         162,
         161,
@@ -20788,7 +20820,8 @@
         81,
         167,
         166,
-        165
+        165,
+        164
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20912,7 +20945,9 @@
         "Jamie Carey": "Horizon HS",
         "Jody Bell": "Chestermere HS",
         "Kala Bowers": "Woodward HS",
-        "Merecedes Williams": "Westfield HS"
+        "Merecedes Williams": "Westfield HS",
+        "Janna Jepersen": "Duncanville HS",
+        "Stacy Stephens": "Winnsboro HS"
       },
       "indexed": 550
     },
@@ -21010,7 +21045,6 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        123,
         117,
         116,
         122,
@@ -21036,7 +21070,8 @@
         119,
         127,
         118,
-        124
+        124,
+        123
       ],
       "schools": {
         "Abby Dawson": "Chingford Foundation School",
@@ -21501,7 +21536,26 @@
         "Samantha McPherson": "Burleson",
         "Sarah Jones": "Visual and Performing Arts",
         "Sonia Puente": "Ross S. Sterling",
-        "Tannis Owens": "Trimble Tech"
+        "Tannis Owens": "Trimble Tech",
+        "Abby Bohn": "College",
+        "Allison Kent": "Lufkin",
+        "Briana Bridges": "MacArthur",
+        "Britanny Jensen": "Lutheran South",
+        "Callan Wingo": "Westfield",
+        "Erin Gamez": "Saint Joseph Academy",
+        "Evita Montes": "John Marshall",
+        "Jillian Domingue": "Clear Creek",
+        "Kaylyn Fenner": "Bellaire",
+        "Lindsay Brettmann": "Stephen F. Austin",
+        "Madeline Shaw": "Highland Park",
+        "Magen Elenz": "Copperas Cove",
+        "Malika Wu": "McNeil",
+        "Marissa LaMoure": "Plano West",
+        "Megan Stanfield": "Hays",
+        "Molly Allender": "Bastrop",
+        "Spencer White": "Dripping Springs",
+        "Tehya Cantu": "Mayo",
+        "Wendy Whipple": "Tom C. Clark"
       },
       "indexed": 564
     },
@@ -22011,10 +22065,7 @@
     "Volleyball": {
       "slug": "womens-volleyball",
       "current": 554,
-      "pending": [
-        105,
-        102
-      ],
+      "pending": [],
       "completed": [
         474,
         452,
@@ -22035,7 +22086,9 @@
         109,
         108,
         107,
-        106
+        106,
+        105,
+        102
       ],
       "schools": {
         "Abby Vander Wal": "Timothy Christian",
@@ -22138,7 +22191,18 @@
         "Lauren Dickson": "Westlake",
         "Ashley Engle": "Esperanza",
         "Destinee Hooker": "Southwest",
-        "Heather Kisner": "Fort Bend Clements"
+        "Heather Kisner": "Fort Bend Clements",
+        "Alexandra Lewis": "Bowie",
+        "Chelsey Klein": "Westview",
+        "Clayton Crum": "St. John's School",
+        "Elizabeth Graham": "Vista Ridge",
+        "Kiley Hall": "Newport Harbor",
+        "Lauren Paolini": "Saline",
+        "Alyson Jennings": "Newport Harbor",
+        "Brandy Magee": "Capistrano Valley",
+        "Jen Christian": "Gilbert",
+        "Michelle Moriarty": "Stratford",
+        "RuthAnn Feist": "Baytown Christian Academy"
       },
       "indexed": 554
     },

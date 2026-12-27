@@ -1,5 +1,27 @@
 [
   {
+    "id": "985ec0adde489e24",
+    "title": "OTF Clubhouse: Latest Texas Football News | Wake Forest Preview | Arch Manning",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/85422a3d-6718-4f13-b7bf-98fd8f049500/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=85422a3d-6718-4f13-b7bf-98fd8f049500&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-27T03:00:00.000Z",
+    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "985ec0adde489e24"
+  },
+  {
     "id": "74ac7fda03a5e83e",
     "title": "Writer reveals ‘automatic play’ that could prove to be crucial for Texas vs. Wake Forest",
     "url": "https://sports.yahoo.com/college-football/articles/writer-reveals-automatic-play-could-014159675.html",
@@ -87,6 +109,24 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "431acc719ca53cf9"
+  },
+  {
+    "id": "677ce9f294be7683",
+    "title": "FILM: WHAT went wrong with the Texas defense vs Boise State?",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/c4fd0393-6faf-4ed8-baa0-4211263355c6/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=c4fd0393-6faf-4ed8-baa0-4211263355c6&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-26T23:00:00.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Boise State"
+    ],
+    "clusterId": "677ce9f294be7683"
   },
   {
     "id": "fe275f2c8e71eff6",
@@ -415,6 +455,25 @@
     "clusterId": "7a1c10147441ca0c"
   },
   {
+    "id": "642033adbd00300b",
+    "title": "Did Boise State Expose a Texas Weakness Wake Forest Can Exploit?",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/0372b016-47b7-4722-987b-b9cf00383ed7/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=0372b016-47b7-4722-987b-b9cf00383ed7&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-26T18:00:00.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Boise State",
+      "Wake Forest"
+    ],
+    "clusterId": "642033adbd00300b"
+  },
+  {
     "id": "fa2b312afc93eff1",
     "title": "Texas football bringing larger-than-life tradition to Rose Bowl for CFP quarterfinal",
     "url": "https://sports.yahoo.com/college-football/articles/texas-football-bringing-larger-life-174731894.html",
@@ -577,6 +636,25 @@
     ],
     "feedId": "pod-inside-texas-football",
     "clusterId": "57d3d6be26caaccf"
+  },
+  {
+    "id": "cea4d786e8961846",
+    "title": "Ohio State or LSU? The Texas Win We’ll Remember in 20 Years",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/199b17c3-98f1-417d-8b08-77051d64fb44/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=199b17c3-98f1-417d-8b08-77051d64fb44&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-26T14:00:00.000Z",
+    "snippet": "From an improbable 21-point fourth-quarter comeback against Ohio State to an unforgettable finish against LSU, the 2026 Texas Longhorns have delivered some of…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Ohio State",
+      "LSU"
+    ],
+    "clusterId": "cea4d786e8961846"
   },
   {
     "id": "0f79c3ce89699e45",
@@ -21188,89 +21266,6 @@
     ],
     "feedId": "orangebloods",
     "clusterId": "4936bbb13ca5b14b"
-  },
-  {
-    "id": "03cd662a81fe6151",
-    "title": "Texas Longhorns volleyball vs. Nebraska in the Sweet 16: How to watch, prediction, more",
-    "url": "https://hookemheadlines.com/texas-longhorns-volleyball-vs-nebraska-in-sweet-16-how-to-watch-prediction-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-11T11:00:00.000Z",
-    "snippet": "We're about to see a clash of two titans in the Sweet 16 of the NCAA Volleyball Tournament as the Texas Longhorns meet the top-seeded Nebraska Cornhuskers.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4747,h_2670,x_0,y_362/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9e6avqr25g8nn3sm5.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "03cd662a81fe6151"
-  },
-  {
-    "id": "4a77f7dc11d3d9b6",
-    "title": "SEC Championship Review + CFP Preview",
-    "url": "https://podcasters.spotify.com/pod/show/robbiepricejr/episodes/SEC-Championship-Review--CFP-Preview-e3u0fht",
-    "source": "The Longhorn Huddle",
-    "sourceHomepage": "https://thelonghornhuddle.substack.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T11:00:00.000Z",
-    "snippet": "Ky and Robbie break down Georgia's domination of Texas in the SEC championship, the revealed CFP bracket, and Texas' draw as the 5 seed",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44325493/44325493-1756440971247-b439ccb15c135.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-huddle",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "4a77f7dc11d3d9b6"
-  },
-  {
-    "id": "0a16a9b00650ea38",
-    "title": "URGENT: Texas MUST Consider REAL Changes on the OL Before the Playoff Starts | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/7a244c92-7269-48ed-9bdc-03eb190e8ca6/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=7a244c92-7269-48ed-9bdc-03eb190e8ca6&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T10:00:00.000Z",
-    "snippet": "Texas Longhorns’ playoff hopes hinge on their struggling offensive line—can Arch Manning survive elite defenses on the road to a national championship?",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/69d4a17c-9172-4d38-9ea2-3f8d992c0d1e/3000x3000/photo_cutout_version_logo_right_2026_12_10t182016007.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "0a16a9b00650ea38"
-  },
-  {
-    "id": "92bce3608da3de2a",
-    "title": "Texas Basketball: No.15 Miami Preview",
-    "url": "https://www.orangebloods.com/2026/12/11/texas-longhorns-hoops-miami-preview/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-11T09:49:00.000Z",
-    "snippet": "The Texas Longhorns men's basketball team takes on No.15 Miami on Saturday in one of college basketball's games of the weekend.",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2025/11/18222950/Sean-Miller-7.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "orangebloods",
-    "clusterId": "92bce3608da3de2a"
   },
   {
     "id": "096d61dc423181bc",
