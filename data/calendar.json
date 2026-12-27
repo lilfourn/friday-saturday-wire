@@ -20779,7 +20779,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        151,
         150,
         149,
         148,
@@ -20832,7 +20831,8 @@
         161,
         160,
         153,
-        152
+        152,
+        151
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20986,7 +20986,12 @@
         "Virginia Viverette": "Barbers Hill HS",
         "Angela Jackson": "Central HS",
         "Carrie White": "Marcus HS",
-        "Jaime Bailey": "Hanks HS"
+        "Jaime Bailey": "Hanks HS",
+        "Amber Hasenmyer": "Empire HS",
+        "Amie Smith": "Bishop Lynch HS",
+        "Angela Brown": "Fulton HS",
+        "Angie Jo Ogletree": "Panhandle HS",
+        "Danielle Viglione": "Del Campo HS"
       },
       "indexed": 550
     },
