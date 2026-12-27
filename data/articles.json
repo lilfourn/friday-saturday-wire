@@ -1,5 +1,26 @@
 [
   {
+    "id": "74ac7fda03a5e83e",
+    "title": "Writer reveals ‘automatic play’ that could prove to be crucial for Texas vs. Wake Forest",
+    "url": "https://sports.yahoo.com/college-football/articles/writer-reveals-automatic-play-could-014159675.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T01:41:59.000Z",
+    "snippet": "Texas has high hopes of winning and advancing in the College Football Playoff.",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/947afbae8c2867219ab5194117c3a6f1.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "74ac7fda03a5e83e"
+  },
+  {
     "id": "2062112cc5374e60",
     "title": "Texas Longhorns Football – The Kyle Flood Deep Dive",
     "url": "https://www.orangebloods.com/2026/12/26/texas-longhorns-football-the-kyle-flood-deep-dive/",
@@ -81,6 +102,29 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "779d0b942535e98d"
+  },
+  {
+    "id": "0e6f9a71debbdd19",
+    "title": "Texas Longhorns Football: Orangebloods Live (Saturday)",
+    "url": "https://www.orangebloods.com/2026/12/26/texas-longhorns-football-orangebloods-live-saturday/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-26T21:52:00.000Z",
+    "snippet": "Texas Longhorns Football is officially a week away from taking on Wake Forest in the Rose Bowl and Orangebloods publisher Geoff Ketchum continued to breakdown…",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/21155204/arch-manning.jpeg",
+      "width": 1280,
+      "height": 853
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0e6f9a71debbdd19"
   },
   {
     "id": "2feb9d6a6fc65ca4",
@@ -1218,6 +1262,29 @@
       "Julia Grosso"
     ],
     "clusterId": "9eb0877ccd8ad0f4"
+  },
+  {
+    "id": "b84891b1d5e46aeb",
+    "title": "Texas Longhorns Football: Orangebloods Live",
+    "url": "https://www.orangebloods.com/2026/12/24/texas-longhorns-football-orangebloods-live/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-25T02:00:04.000Z",
+    "snippet": "Texas Longhorns Football is a week away from taking on Wake Forest in the Rose Bowl and Orangebloods publisher Geoff Ketchum continued to breakdown the game in…",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/11/28112705/Image-11-28-26-at-11.26%E2%80%AFAM.jpeg",
+      "width": 1474,
+      "height": 902
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "b84891b1d5e46aeb"
   },
   {
     "id": "7a45c15845ee6859",
@@ -21198,77 +21265,6 @@
       "Arch Manning"
     ],
     "clusterId": "3d118c519b167513"
-  },
-  {
-    "id": "fdce71fec2ee091d",
-    "title": "No. 3 Women’s Basketball takes down Arkansas State, 104-42",
-    "url": "https://texaslonghorns.com/news/2026/12/10/womens-basketball-no-3-texas-womens-basketball-takes-down-arkansas-state-104-42",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-11T03:49:00.000Z",
-    "snippet": "Six Longhorns score double-digits while Madison Booker records 20th career double-double.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/10/AMA08521.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wbball",
-    "athletes": [
-      "Madison Booker"
-    ],
-    "clusterId": "fdce71fec2ee091d"
-  },
-  {
-    "id": "362c6c3f57ba012e",
-    "title": "Colin Simmons' Historic Texas Season Just Added Another Naitonal Honor",
-    "url": "https://www.si.com/college/texas/football/colin-simmons-historic-texas-season-just-added-another-naitonal-honor",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-11T00:53:03.000Z",
-    "snippet": "After winning the Bronko Nagurski Trophy earlier this week, the Texas edge rusher claimed another award on Wednesday night, putting his name alongside some of…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6829,h_3841,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9grbs9psm0spnssdx.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "362c6c3f57ba012e"
-  },
-  {
-    "id": "84e0f96483bffc67",
-    "title": "Jahdae Barron's support for Jelani McDonald should help lock him in as the Thorpe Award winner",
-    "url": "https://hookemheadlines.com/jahdae-barrons-support-for-jelani-mcdonald-should-help-lock-him-in-as-thorpe-award-winner",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-10T23:00:01.000Z",
-    "snippet": "Longhorn Legend and Thorpe Award winner Jahdae Barron has a winner in mind for the best defensive back in college football, and it's Texas safety Jelani…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6960,h_3915,x_0,y_185/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9gq0gzs4b8z70cm0m.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Jelani McDonald",
-      "Jahdae Barron"
-    ],
-    "athletes": [
-      "Jahdae Barron",
-      "Jelani McDonald"
-    ],
-    "clusterId": "84e0f96483bffc67"
   },
   {
     "id": "096d61dc423181bc",

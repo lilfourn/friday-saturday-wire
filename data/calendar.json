@@ -20735,7 +20735,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        165,
         164,
         163,
         162,
@@ -20788,7 +20787,8 @@
         86,
         81,
         167,
-        166
+        166,
+        165
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -20906,7 +20906,13 @@
         "Daria Mieloszynska": "Charles de Gaulle HS",
         "Kalee Carey": "Canyon HS",
         "Nina Norman": "Jersey Village HS",
-        "Tamra Cobbins": "F.L. Schlagle HS"
+        "Tamra Cobbins": "F.L. Schlagle HS",
+        "Annissa Hastings": "Sam Houston HS",
+        "Heather Schreiber": "Windthorst HS",
+        "Jamie Carey": "Horizon HS",
+        "Jody Bell": "Chestermere HS",
+        "Kala Bowers": "Woodward HS",
+        "Merecedes Williams": "Westfield HS"
       },
       "indexed": 550
     },

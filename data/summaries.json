@@ -434,6 +434,15 @@
     ],
     "summary": "Greg McElroy broke down the College Football Playoff quarterfinals, leaning toward Utah over Miami in the Fiesta Bowl on Wednesday. He cited Utah's dynamic offense and Miami's inconsistent defense, and called Iowa-Notre Dame in Friday's Cotton Bowl a physical matchup."
   },
+  "0e6f9a71debbdd19": {
+    "createdAt": "2026-12-27T02:19:22.791Z",
+    "inputHash": "d5d1bec0278c4718",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": null
+  },
   "0eebff299ae2e5cc": {
     "createdAt": "2026-12-24T06:22:18.064Z",
     "inputHash": "d13cd43166bac841",
@@ -2975,6 +2984,15 @@
     ],
     "summary": null
   },
+  "74ac7fda03a5e83e": {
+    "createdAt": "2026-12-27T02:19:22.791Z",
+    "inputHash": "9c2a77d092604620",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "Texas is expected to use Emmett Mosley's slot corner pass play against Wake Forest in the Rose Bowl. The play has produced consistent results, and Mosley is the team's second-leading receiver with 51 catches for 747 yards and two touchdowns. The fifth-seeded Longhorns (11-3) face the fourth-seeded Demon Deacons (12-1) on New Year's Day."
+  },
   "75cd1fb9f4162362": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4fa1e6caa3b11b01",
@@ -4417,6 +4435,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Longhorns On SI"
+    ],
+    "summary": null
+  },
+  "b84891b1d5e46aeb": {
+    "createdAt": "2026-12-27T02:19:22.791Z",
+    "inputHash": "e7103091279b90d3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
     ],
     "summary": null
   },
