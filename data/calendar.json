@@ -20816,7 +20816,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        160,
         153,
         152,
         151,
@@ -20869,7 +20868,8 @@
         164,
         163,
         162,
-        161
+        161,
+        160
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21010,7 +21010,10 @@
         "JoRuth Woods": "Cedar Hill HS",
         "Meg Brown": "Arlington HS",
         "Randa Dobbs": "Poteet HS",
-        "Tina Cullen": "Texas City HS"
+        "Tina Cullen": "Texas City HS",
+        "Edwina Brown": "Lockhart HS",
+        "Katie Holley": "Van Alstyne HS",
+        "Rashunda Johnson": "Waco Midway HS"
       },
       "indexed": 550
     },
