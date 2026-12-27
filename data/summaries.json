@@ -669,13 +669,13 @@
     "summary": null
   },
   "158817f6f6da7025": {
-    "createdAt": "2026-12-27T16:13:52.564Z",
-    "inputHash": "63d0dd79fbd23733",
+    "createdAt": "2026-12-27T23:11:16.958Z",
+    "inputHash": "38cacdf24163995b",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Sporting News"
     ],
-    "summary": null
+    "summary": "The Dolphins are close to claiming the top pick in the 2027 NFL Draft after a late collapse against the Chargers. Jeremiah Smith, Drew Mestemaker and Colin Simmons could land with any of these NFL teams as the draft order continues to change."
   },
   "1595aef792fd4890": {
     "createdAt": "2026-12-20T15:11:30.177Z",
@@ -2113,6 +2113,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Sports"
+    ],
+    "summary": null
+  },
+  "50ad4628c60d7548": {
+    "createdAt": "2026-12-27T23:11:16.958Z",
+    "inputHash": "bfa9d08402837184",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
     ],
     "summary": null
   },

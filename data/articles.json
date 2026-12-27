@@ -1,5 +1,52 @@
 [
   {
+    "id": "158817f6f6da7025",
+    "title": "Updated 2027 NFL Draft order: Dolphins all but lock up No. 1 pick with late-game collapse vs. Chargers",
+    "url": "https://www.sportingnews.com/us/nfl/news/2027-nfl-draft-order-dolphins-chargers-picks-week-16/23eb7d3964b5ad4e08bb9642",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-27T22:50:02.000Z",
+    "snippet": "Jeremiah Smith, Drew Mestemaker and Colin Simmons could land with any of these NFL teams as the 2027 NFL Draft order continues shaking out.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-11/2026-11-15T190241Z_1360791284_MT1USATODAY30358816_RTRMADP_3_NFL-MIAMI-DOLPHINS-AT-INDIANAPOLIS-COLTS.JPG?itok=FKvyEiiA"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
+      "Colin Simmons"
+    ],
+    "clusterId": "158817f6f6da7025"
+  },
+  {
+    "id": "50ad4628c60d7548",
+    "title": "Ketch’s Thoughts From The Weekend (Ascending vs. Descending)",
+    "url": "https://www.orangebloods.com/2026/12/27/ketchs-thoughts-from-the-weekend-ascending-vs-descending/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T22:39:27.000Z",
+    "snippet": "Texas Longhorns Football head coach Steve Sarkisian is at his best in a press conference format when his next game is more than a week away.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/uploads/2025/06/29180157/sark.webp",
+      "width": 768,
+      "height": 599
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "50ad4628c60d7548"
+  },
+  {
     "id": "6ac0f0a52d48a35f",
     "title": "Heavy rain in the Los Angeles area could impact the Rose Bowl game",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109478/texas-wake-forest-weather-forecast-rose-bowl",
@@ -348,30 +395,6 @@
       "Wake Forest"
     ],
     "clusterId": "a0aba193468e2cfb"
-  },
-  {
-    "id": "158817f6f6da7025",
-    "title": "Updated 2027 NFL Draft order: Dolphins, Chargers and more on track for top picks in Week 16",
-    "url": "https://www.sportingnews.com/us/nfl/news/2027-nfl-draft-order-dolphins-chargers-picks-week-16/23eb7d3964b5ad4e08bb9642",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-27T15:50:02.000Z",
-    "snippet": "Jeremiah Smith, Drew Mestemaker and Colin Simmons could land with any of these NFL teams as the 2027 NFL Draft order continues shaking out.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-11/2026-11-15T190241Z_1360791284_MT1USATODAY30358816_RTRMADP_3_NFL-MIAMI-DOLPHINS-AT-INDIANAPOLIS-COLTS.JPG?itok=FKvyEiiA"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "158817f6f6da7025"
   },
   {
     "id": "7a03851a3bc7843e",
@@ -21251,31 +21274,6 @@
       "Arch Manning"
     ],
     "clusterId": "ed1d08541fdd76e3"
-  },
-  {
-    "id": "a744c269c5ea3285",
-    "title": "SCOOP: Texas INSIDER Updates on OL Changes + Injury Note on Arch Manning & MORE | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/987bb6a2-2578-4a5f-b363-1bfc3006795b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=987bb6a2-2578-4a5f-b363-1bfc3006795b&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T21:50:31.000Z",
-    "snippet": "Texas Longhorns shake up the offensive line ahead of their playoff clash with Boise State.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/f9956ef9-47fd-443c-aca5-fffa9dec8a1e/3000x3000/photo_cutout_version_logo_right_2026_12_11t154845873.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Arch Manning",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "a744c269c5ea3285"
   },
   {
     "id": "934e4a1352692031",
