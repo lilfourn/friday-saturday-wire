@@ -2824,6 +2824,15 @@
     ],
     "summary": "College football analyst Josh Pate says Arch Manning's Texas career has been defined more by potential than production, citing his last name and five-star recruiting reputation. He said a postseason run could change that perception, with Texas set to open the College Football Playoff against Boise State this Saturday. Manning's decision on the NFL draft follows the CFP."
   },
+  "680a7128c8bec2c0": {
+    "createdAt": "2026-12-27T23:37:57.665Z",
+    "inputHash": "72c04c2048c3e94c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Wake Forest unveiled the helmet design it plans to wear for its College Football Playoff quarterfinal against Texas. The No. 4 Demon Deacons, 12-1 after beating Miami in the ACC Championship Game, will face No. 5 Texas, 11-3, at the Rose Bowl on New Year’s Day. The winner advances to the Playoff semifinals."
+  },
   "6929d0af545f0954": {
     "createdAt": "2026-12-21T17:39:56.967Z",
     "inputHash": "9197ead099b165b0",
@@ -4614,6 +4623,15 @@
     ],
     "summary": "Texas advanced to the College Football Playoff quarterfinals with a 44-18 win over Boise State on Saturday. Arch Manning threw for 248 yards and three touchdowns without an interception, and Steve Sarkisian called him the toughest player he has coached. Texas plays No. 4 Wake Forest at the Rose Bowl on Jan. 1."
   },
+  "bf0f3700ef7cf040": {
+    "createdAt": "2026-12-27T23:37:57.665Z",
+    "inputHash": "0def14b892350a85",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "bf64f428c698e1a8": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "3e74c2d9a197c69d",
@@ -5141,15 +5159,6 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas edge Smith Orogbo plans to enter the NCAA transfer portal after two seasons with the Longhorns. He played in five games, recording three tackles, 1.5 tackles for a loss, 1.5 sacks and a forced fumble. Orogbo would be the fifth Longhorn to announce plans to leave when the portal opens January 4."
-  },
-  "d8a2365998205a3f": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "af61c360a4130aa1",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Talk 1370"
-    ],
-    "summary": "Texas will use an open week to recover from its loss to Georgia before its Dec. 19 College Football Playoff opener against Boise State. Analyst Chad Hastings said quarterback Arch Manning's clavicle injury should not cost him playing time unless he misses practice. He also expects Nagurski Award-winning linebacker Colin Simmons to return closer to full strength."
   },
   "d9fad6d16d7a6418": {
     "createdAt": "2026-12-23T00:30:51.378Z",

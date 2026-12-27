@@ -1,5 +1,47 @@
 [
   {
+    "id": "bf0f3700ef7cf040",
+    "title": "Texas Transfer Portal Intel: Sunday Scoop on Two Top Potential Portal Targets",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-transfer-portal-intel-sunday-scoop-on-two-top-potential-portal-targets/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T23:34:57.000Z",
+    "snippet": "While Steve Sarkisian and the Texas Longhorns are preparing for the Wake Forest Demon Deacons in the 2027 Rose Bowl on New Year's Day, Brandon Harris and the…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/04/18154836/Tyree-and-Wilkin.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "clusterId": "bf0f3700ef7cf040"
+  },
+  {
+    "id": "680a7128c8bec2c0",
+    "title": "Wake Forest reveals helmet design for CFP quarterfinal showdown against Texas",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/wake-forest-reveals-helmet-design-for-cfp-quarterfinal-showdown-against-texas/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T23:09:21.000Z",
+    "snippet": "Wake Forest had a special treat for its fans on Sunday, as it released its helmet design for the Rose Bowl Playoff showdown with Texas.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "680a7128c8bec2c0"
+  },
+  {
     "id": "158817f6f6da7025",
     "title": "Updated 2027 NFL Draft order: Dolphins all but lock up No. 1 pick with late-game collapse vs. Chargers",
     "url": "https://www.sportingnews.com/us/nfl/news/2027-nfl-draft-order-dolphins-chargers-picks-week-16/23eb7d3964b5ad4e08bb9642",
@@ -48,7 +90,7 @@
   },
   {
     "id": "6ac0f0a52d48a35f",
-    "title": "Heavy rain in the Los Angeles area could impact the Rose Bowl game",
+    "title": "The latest weather forecast for the Rose Bowl game",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109478/texas-wake-forest-weather-forecast-rose-bowl",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -234,7 +276,7 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-mbball",
-    "clusterId": "081e93734e434c18"
+    "clusterId": "bd8cb4585004bff5"
   },
   {
     "id": "281103216a9888c5",
@@ -535,6 +577,26 @@
       "Derrek Cooper"
     ],
     "clusterId": "53321671ba3d9936"
+  },
+  {
+    "id": "bd8cb4585004bff5",
+    "title": "Texas Basketball vs East Texas A&M preview",
+    "url": "https://www.orangebloods.com/2026/12/27/texas-basketball-vs-east-texas-am-preview/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T12:30:00.000Z",
+    "snippet": "Catch the action of Texas Basketball against East Texas A&M. Watch the game live on SEC Network+ for all the excitement.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/11/09202625/OB-Headline-picture-template-9.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "bd8cb4585004bff5"
   },
   {
     "id": "cae20dccf4ac502e",
@@ -21210,72 +21272,6 @@
     "clusterId": "a033a52c28a45c98"
   },
   {
-    "id": "d8a2365998205a3f",
-    "title": "Longhorns Need to Regroup Ahead of Playoff Opener",
-    "url": "https://www.audacy.com/talk1370/sports/local/longhorns-need-to-regroup-ahead-of-playoff-opener",
-    "source": "Talk 1370",
-    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-11T22:58:18.000Z",
-    "snippet": "AUSTIN, Texas — Following a bruising loss to Georgia , the Texas Longhorns are using an open week to heal and recalibrate ahead of their Dec. 19 College…",
-    "image": {
-      "url": "https://www.audacy.com/media-library/a-texas-longhorns-football-player-in-a-white-uniform-points-forward-on-the-field.jpg?id=68913911&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "audacy-talk1370-sports",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "d8a2365998205a3f"
-  },
-  {
-    "id": "592570c1990a3f87",
-    "title": "OTF Clubhouse: Latest Texas Football News | CFP Countdown! | Arch Manning",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/3d1b7189-28ef-413b-9fc3-7c81ef1cd8bb/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=3d1b7189-28ef-413b-9fc3-7c81ef1cd8bb&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T22:20:16.000Z",
-    "snippet": "OTF Clubhouse: Latest Texas Football News | CFP Countdown! | Arch Manning Hosted by Simplecast, an AdsWizz company.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "592570c1990a3f87"
-  },
-  {
-    "id": "ed1d08541fdd76e3",
-    "title": "Arch Manning Throws After Sling Scare, Hollywood Smothers Timeline & Texas Tests New CFP O-Line",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/0d19f23e-4194-47cd-852f-f5c0c2e66f34/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=0d19f23e-4194-47cd-852f-f5c0c2e66f34&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-11T22:13:36.000Z",
-    "snippet": "Arch Manning Throws After Sling Scare, Hollywood Smothers Timeline & Texas Tests New CFP O-Line Hosted by Simplecast, an AdsWizz company.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Arch Manning",
-      "Hollywood Smothers"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "ed1d08541fdd76e3"
-  },
-  {
     "id": "934e4a1352692031",
     "title": "THE BIG TICKET: C.E. King vs. Westlake | Recruiting Breakdown for the 6A-DII State Semifinal",
     "url": "https://www.vype.com/Texas/Houston/the-big-ticket-ce-king-vs-westlake-recruiting-breakdown-for-the-6a-dii-state-semifinal",
@@ -21645,28 +21641,5 @@
     ],
     "feedId": "pod-westlake-nation",
     "clusterId": "2b0f4539abe0f2cd"
-  },
-  {
-    "id": "7d81f7a71a6801c7",
-    "title": "Chaps Steamroll Crosstown Rival Lake Travis With All Three Phases of Football",
-    "url": "https://westlakefeatherduster.com/2026/10/28/chaps-steamroll-crosstown-rival-lake-travis-with-all-three-phases-of-football/",
-    "source": "The Featherduster",
-    "sourceHomepage": "https://westlakefeatherduster.com/",
-    "kind": "article",
-    "publishedAt": "2026-10-28T23:22:35.000Z",
-    "snippet": "LAKE TRAVIS – The Cavaliers swung early on a 55-yard passing touchdown that got the Chaps behind the count early.",
-    "image": {
-      "url": "https://westlakefeatherduster.com/wp-content/uploads/2026/10/63A0879.jpeg",
-      "width": 2001,
-      "height": 1600
-    },
-    "topics": [
-      "westlake"
-    ],
-    "feedId": "featherduster-sports",
-    "entities": [
-      "Lake Travis"
-    ],
-    "clusterId": "7d81f7a71a6801c7"
   }
 ]

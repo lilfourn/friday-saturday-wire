@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        511,
         512,
         513,
         515,
@@ -18701,7 +18700,8 @@
         507,
         508,
         509,
-        510
+        510,
+        511
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19221,7 +19221,27 @@
         "Roman Escamilla": "",
         "Scott Leon": "",
         "Trey Salinas": "",
-        "Wylie Campbell": ""
+        "Wylie Campbell": "",
+        "Brian Cravey": "",
+        "Chad Blessing": "",
+        "Chad Spear": "",
+        "Chris Carter": "",
+        "Clay Carter": "",
+        "Cory Hall": "",
+        "David Paris": "",
+        "J.D. Smart": "",
+        "J.P. Webb": "",
+        "Jason Duke": "",
+        "Jerry Taylor": "",
+        "Lane Ladewig": "",
+        "Lee Roy Gonzalez": "",
+        "Ryan Kjos": "",
+        "Scott Zuehlke": "",
+        "Shea Morenz": "",
+        "Steve Randolph": "",
+        "Taylor Holladay": "",
+        "Tommy Penders": "",
+        "Troy Ahrens": ""
       },
       "indexed": 551
     },
