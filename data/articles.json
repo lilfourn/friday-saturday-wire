@@ -1,5 +1,105 @@
 [
   {
+    "id": "475b4ad13d44f995",
+    "title": "No. 5 Texas vs. No. 4 Wake Forest opponent preview: Stout Demon Deacon squad awaits Longhorns in Rose Bowl",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109454/texas-longhorns-wake-forest-demon-deacons-preview",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T16:07:00.000Z",
+    "snippet": "The granddaddy of them all is days away as the No. 5 Texas Longhorns take on the No. 4 Wake Forest Demon Deacons in the Rose Bowl on New Year’s Day with a…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308447979.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "fbb03a2ee7367154"
+  },
+  {
+    "id": "858e25103f793f1a",
+    "title": "2026-27 SEC Basketball Champion Polymarket odds updated after Week 8",
+    "url": "https://on3.com/pro/news/2026-27-sec-basketball-champion-polymarket-odds-updated-after-week-8/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T15:50:06.000Z",
+    "snippet": "The latest SEC Basketball Champion odds, via Polymarket, are here after Week 8 of the college basketball regular season.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/28093854/SEC-title-odds-AFI-.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "858e25103f793f1a"
+  },
+  {
+    "id": "0c9430e52b0f9e33",
+    "title": "IT Stat Dive: What we know about Wake Forest from two matchups with Miami",
+    "url": "https://on3.com/teams/texas-longhorns/news/it-stat-dive-what-we-know-about-wake-forest-from-two-matchups-with-miami/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T15:44:54.000Z",
+    "snippet": "Wake Forest has played only two games against a CFP-level team this year, facing Miami early in the season and in the ACC Championship Game.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/05140220/2026-12-05T193729Z_686931657_MT1USATODAY30517770_RTRMADP_3_NCAA-FOOTBALL-ACC-CHAMPIONSHIP-WAKE-FOREST-AT-MIAMI.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0c9430e52b0f9e33"
+  },
+  {
+    "id": "75b93bb71d10eee9",
+    "title": "This Texas visit to the Rose Bowl is purely a business trip",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-visit-rose-bowl-purely-154020264.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T15:40:20.000Z",
+    "snippet": "With the College Football Playoff expansion, Rose Bowl game week traditions have ended.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/0aa9e526ee5005be15ccaee99b38c55b.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "75b93bb71d10eee9"
+  },
+  {
+    "id": "f4b1f3556cbdeafe",
+    "title": "This Texas visit to the Rose Bowl is purely a business trip",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109539/texas-longhorns-rose-bowl-traditions-disneyland",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T15:40:20.000Z",
+    "snippet": "“These guys make enough money — they can go to Disneyland on their own time.”",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2304931609.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "clusterId": "75b93bb71d10eee9"
+  },
+  {
     "id": "89381e557a46ad84",
     "title": "Wake Forest vs. Texas playoff tickets: See the latest prices, seats, time for CFP Quarterfinal game at Rose Bowl",
     "url": "https://www.sportingnews.com/us/tickets/news/wake-forest-texas-playoff-tickets-cfp-quarterfinal-rose-bowl/32c3c36347080ce9eeb098db",
@@ -21008,7 +21108,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "db73afeb05011e94"
+    "clusterId": "591da4cb53df383a"
   },
   {
     "id": "fa192d412ade034e",
@@ -21149,102 +21249,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "e0d050366371b823"
-  },
-  {
-    "id": "db73afeb05011e94",
-    "title": "Everything Jelani McDonald Said After Winning the Jim Thorpe Award",
-    "url": "https://www.si.com/college/texas/football/everything-jelani-mcdonald-said-after-winning-the-jim-thorpe-award",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-13T15:17:36.000Z",
-    "snippet": "Here's everything Texas safety Jelani McDonald said after becoming the fourth Longhorn to win the Jim Thorpe Award.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3246,h_1825,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9p711sh3hzq9fw7ad.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Jelani McDonald"
-    ],
-    "clusterId": "db73afeb05011e94"
-  },
-  {
-    "id": "a917392f818f1c1f",
-    "title": "Texas Longhorns women's basketball vs. UTRGV: How to watch, prediction, and more",
-    "url": "https://hookemheadlines.com/texas-longhorns-womens-basketball-vs-utrgv-how-to-watch-prediction-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-13T11:00:00.000Z",
-    "snippet": "Fresh off the Longhorns' 11th win of the season, the No. 3 Texas women's basketball team is set to face the struggling UT Rio Grande Valley Vaqueros.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5312,h_2988,x_0,y_317/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9k8mrz4e19jnh2b7s.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "a917392f818f1c1f"
-  },
-  {
-    "id": "5d76780c1af0441f",
-    "title": "College basketball, winners and losers: Texas survives OT scare vs. Miami, Louisville falls short vs. Kentucky",
-    "url": "https://www.cbssports.com/college-basketball/news/ncaa-scores-winners-losers-kentucky-louisville-texas-miami/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-basketball/",
-    "kind": "article",
-    "publishedAt": "2026-12-13T04:12:15.000Z",
-    "snippet": "The Longhorns needed OT vs. Miami to remain undefeated on a busy Saturday in college basketball",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/13/1f1737c3-8b03-47eb-9cb9-9f6819c85a92/louisville.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "cbssports-cbb",
-    "clusterId": "5d76780c1af0441f"
-  },
-  {
-    "id": "bf64f428c698e1a8",
-    "title": "No. 3/3 Men's Basketball tops No. 16/15 Miami (Fla.), 85-80, in overtime",
-    "url": "https://texaslonghorns.com/news/2026/12/12/no-3-3-mens-basketball-tops-no-16-15-miami-fla-85-80-in-overtime",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-13T04:07:00.000Z",
-    "snippet": "Punch posts 20 points and a game-high 11 rebounds, while Freeman adds 20 points on Saturday.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/12/LHL_781.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "clusterId": "bf64f428c698e1a8"
-  },
-  {
-    "id": "755ecf569aa08277",
-    "title": "THRILLER: Texas Knocks Off #16 Miami in INSTANT CLASSIC to Stay Unbeaten! | Texas Basketball",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/e4be681a-8cf5-46d5-9790-a4287e29ddb4/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=e4be681a-8cf5-46d5-9790-a4287e29ddb4&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-13T01:57:49.000Z",
-    "snippet": "Texas Longhorns outlast Miami Hurricanes in an overtime thriller, staying unbeaten in a wild 85-80 battle.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/6051b6fb-4bf7-49e6-b60c-eeace6c4ef29/3000x3000/photo_cutout_version_logo_right_5.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "clusterId": "755ecf569aa08277"
   },
   {
     "id": "14ea12af018b36b0",

@@ -419,6 +419,15 @@
     ],
     "summary": "Texas can set a program record by earning its seventh win over a ranked opponent with a Rose Bowl victory over Wake Forest on New Year's Day. The Longhorns beat Boise State 44-18 to reach the semifinals. Another win would mark their third College Football Playoff semifinal in four seasons."
   },
+  "0c9430e52b0f9e33": {
+    "createdAt": "2026-12-28T16:14:53.235Z",
+    "inputHash": "16faf917483b98a5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "0c9464ee053d40f1": {
     "createdAt": "2026-12-22T15:13:05.802Z",
     "inputHash": "af718862b2655e45",
@@ -1942,6 +1951,18 @@
     ],
     "summary": null
   },
+  "475b4ad13d44f995": {
+    "createdAt": "2026-12-28T16:14:53.235Z",
+    "inputHash": "d89a50d678f82e3b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "Locked On Longhorns",
+      "Orangebloods",
+      "Longhorns On SI"
+    ],
+    "summary": "No. 5 Texas will face No. 4 Wake Forest at the Rose Bowl on New Year’s Day for a College Football Playoff semifinal berth. It is Texas’ first Pasadena bowl game since the 2009 national championship game. Wake Forest enters 11-1, with Heisman finalist Gio Lopez throwing for 25 touchdowns and running for 12."
+  },
   "47848d4d8fdb80f2": {
     "createdAt": "2026-12-21T15:12:50.864Z",
     "inputHash": "bfe00d28b17b77e7",
@@ -2486,15 +2507,6 @@
       "Yardbarker"
     ],
     "summary": "NFL scouts reportedly disagree on Arch Manning's outlook for a first-round pick in the 2027 draft. His career in Austin has been a mixed bag since he arrived there, though he has been hyped since his freshman year."
-  },
-  "5d76780c1af0441f": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "d1ad0e5a2ebd79a6",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports"
-    ],
-    "summary": "Texas stayed undefeated with an overtime win over Miami on Saturday. Louisville lost to Kentucky."
   },
   "5dfb6289d73321fd": {
     "createdAt": "2026-12-25T03:14:39.529Z",
@@ -3486,6 +3498,15 @@
       "Inside Texas"
     ],
     "summary": "Texas coach Steve Sarkisian says the Longhorns' pass protection has improved since the SEC championship game. Texas ranks 117th nationally in sacks allowed per game, and Saturday will test that claim in the College Football Playoff."
+  },
+  "858e25103f793f1a": {
+    "createdAt": "2026-12-28T16:14:53.235Z",
+    "inputHash": "8faa50e4479facc6",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Polymarket odds after Week 8 make Florida and Vanderbilt the favorites to win the 2026-27 SEC basketball championship. Texas and LSU remain in contention, while Alabama is also in the conversation. South Carolina, Mississippi State and Georgia each have 1% odds, while Kentucky, Tennessee, Oklahoma, Missouri, Auburn and Arkansas each have 2%."
   },
   "86619008f3eb51bb": {
     "createdAt": "2026-12-20T01:39:49.505Z",
@@ -4662,15 +4683,6 @@
       "Inside Texas"
     ],
     "summary": null
-  },
-  "bf64f428c698e1a8": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "3e74c2d9a197c69d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": "Texas beat No. 16/15 Miami (Fla.) 85-80 in overtime on Saturday. Punch scored 20 points and grabbed a game-high 11 rebounds, while Freeman also posted 20 points."
   },
   "bf7b6fc1bba1a523": {
     "createdAt": "2026-12-20T05:12:24.031Z",
@@ -5869,6 +5881,16 @@
       "Inside Texas"
     ],
     "summary": "Texas is set to lose Jelani McDonald, and three players from its defensive back room have entered the transfer portal."
+  },
+  "f4b1f3556cbdeafe": {
+    "createdAt": "2026-12-28T16:14:53.235Z",
+    "inputHash": "c0bc19f43a91b83d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "SB Nation"
+    ],
+    "summary": "Some Rose Bowl traditions have ended for Texas as the expanded College Football Playoff shortens bowl week. Coach Steve Sarkisian joked that his players can take their own Disneyland trips, and the Longhorns play Wake Forest in a quarterfinal on New Year’s Day. He expects the game itself to feel like the Rose Bowl despite losing events such as the Beef Bowl."
   },
   "f5565a5fd6a087a9": {
     "createdAt": "2026-12-18T17:47:21.824Z",
