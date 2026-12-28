@@ -1048,6 +1048,16 @@
     ],
     "summary": null
   },
+  "232f37c116c0f99d": {
+    "createdAt": "2026-12-28T17:11:50.565Z",
+    "inputHash": "51e7d50c5b842f0f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY",
+      "Bleacher Report"
+    ],
+    "summary": "Arch Manning's future with Texas remains uncertain as the Longhorns prepare for a College Football Playoff quarterfinal against fourth-seeded Wake Forest on Jan. 1. Ralph Russo raised the possibility that this could be his final games in a Texas uniform, but did not report that Manning intends to enter the transfer portal. Manning threw three touchdown passes in Texas' 44-18 win over Boise State in the opening round."
+  },
   "234532816fd36668": {
     "createdAt": "2026-12-25T16:13:51.251Z",
     "inputHash": "22d30e6fbfa2c098",
@@ -2381,6 +2391,15 @@
     ],
     "summary": "Nike ended its partnership with Kevin Durant after he violated his contract by backing the under-18 Futures Basketball League, which competes with Nike’s AUU pathway. Stephen A. Smith warned that LeBron James, also an FBL investor, could face a similar end to his deal. Nike says nothing has changed with James, while James and Nike discuss whether he must dissolve his FBL stake."
   },
+  "5828247f35fe9ee8": {
+    "createdAt": "2026-12-28T17:11:50.565Z",
+    "inputHash": "c96e72749bc77d8a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "KVUE anchor Anne-Parker Clifton backed Steve Sarkisian’s claim that Texas draws national attention after Dan Patrick dismissed the school’s popularity. Citing Nielsen rankings, she said Texas is the second most-watched college football team and has the second-highest merchandise sales, both behind Ohio State. Texas’ 24-23 win over the Buckeyes on September 12 drew 13.99 million viewers on ABC, the season’s most-watched regular-season game."
+  },
   "58556f68038d74e9": {
     "createdAt": "2026-12-27T16:13:52.564Z",
     "inputHash": "cb0e75b2bbd17f11",
@@ -3057,15 +3076,6 @@
     ],
     "summary": null
   },
-  "70c694b347c097cf": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "3bd2a5f12a8316e6",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports"
-    ],
-    "summary": "Texas stayed unbeaten after defeating Miami in overtime, improving to 11-0. The Longhorns are just behind No. 1 Houston in the Top 25."
-  },
   "70dcc5d9c0b347ca": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "97235fdca446e510",
@@ -3653,6 +3663,15 @@
       "Inside Texas"
     ],
     "summary": "Texas has key roster decisions at every position in its 2027 outlook, with Arch Manning and other potential returners shaping the plan."
+  },
+  "904a84b391ddbdfe": {
+    "createdAt": "2026-12-28T17:11:50.565Z",
+    "inputHash": "a341f4b281f72192",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
   },
   "904fe30f96569ad6": {
     "createdAt": "2026-12-22T03:17:31.878Z",
@@ -4545,6 +4564,15 @@
     ],
     "summary": null
   },
+  "b5a8e01ccbacc2ab": {
+    "createdAt": "2026-12-28T17:11:50.565Z",
+    "inputHash": "5cae28a68e9fc0c2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Jett Walker is set to enter the NCAA transfer portal after playing in one game for Texas this season. The freshman was part of Texas' Class of 2026 and will have four seasons of eligibility. The transfer portal opens on January 4th."
+  },
   "b5f05bf2046ac003": {
     "createdAt": "2026-12-26T10:39:41.620Z",
     "inputHash": "14113ebebb847d73",
@@ -4755,15 +4783,6 @@
       "Inside Texas"
     ],
     "summary": "Texas beat Boise State in a big win, with Arch Manning at the center of it. Manning has often played a central role during his two-year career as UT's QB1."
-  },
-  "c36c618deb4288bc": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "1dc7250ac8d528c9",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "c3b0e1ee0e52b2b5": {
     "createdAt": "2026-12-22T03:17:31.878Z",

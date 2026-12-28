@@ -1,5 +1,105 @@
 [
   {
+    "id": "904a84b391ddbdfe",
+    "title": "Emmett Mosley V Could Make Wake Forest Pay for Focusing on Ryan Wingo",
+    "url": "https://www.si.com/college/texas/football/emmett-mosley-v-could-make-wake-forest-pay-for-focusing-on-ryan-wingo",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-28T17:00:01.000Z",
+    "snippet": "With Wake Forest's defense focused on Ryan Wingo, Emmett Mosley V could be the key offensive threat in the Rose Bowl",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3582,h_2014,x_0,y_373/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mawsvvr039d24x1akv.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Emmett Mosley V",
+      "Wake Forest",
+      "Ryan Wingo"
+    ],
+    "athletes": [
+      "Emmett Mosley V",
+      "Ryan Wingo"
+    ],
+    "clusterId": "904a84b391ddbdfe"
+  },
+  {
+    "id": "b5a8e01ccbacc2ab",
+    "title": "Texas RB Jett Walker to enter the NCAA Transfer Portal",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-rb-jett-walker-to-enter-the-ncaa-transfer-portal/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T16:50:22.000Z",
+    "snippet": "Texas freshman running back Jett Walker is set to enter the NCAA Transfer Portal, On3 reported on Monday.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/12113748/ut_spring_2026_day_01-0508_walker.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Jett Walker"
+    ],
+    "clusterId": "b5a8e01ccbacc2ab"
+  },
+  {
+    "id": "5828247f35fe9ee8",
+    "title": "Steve Sarkisian Gets Unexpected Validation After Dan Patrick Dismisses Texas’ Popularity With Harsh Arch Manning Verdict",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-gets-unexpected-validation-162747424.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T16:27:47.000Z",
+    "snippet": "College football’s transfer speculation rarely slows down in Austin, even with a Rose Bowl quarterfinal matchup against Wake Forest coming up on New Year’s Day.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/0eb6be191ce9d6aac3ad18c289e1e416.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "5828247f35fe9ee8"
+  },
+  {
+    "id": "232f37c116c0f99d",
+    "title": "Arch Manning’s Texas Future Questioned Ahead of Rose Bowl",
+    "url": "https://sports.yahoo.com/general/articles/arch-manning-texas-future-questioned-162108732.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T16:21:08.000Z",
+    "snippet": "The Rose Bowl could mark the beginning of the most memorable stretch of Arch Manning’s college career.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/82e3b5e9e50f579e2f13e940631ac29a.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "083989b7bc09de48"
+  },
+  {
     "id": "475b4ad13d44f995",
     "title": "No. 5 Texas vs. No. 4 Wake Forest opponent preview: Stout Demon Deacon squad awaits Longhorns in Rose Bowl",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109454/texas-longhorns-wake-forest-demon-deacons-preview",
@@ -21163,87 +21263,6 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "a8e53dc834ebebcd"
-  },
-  {
-    "id": "a57805b18c5315d8",
-    "title": "Is Boise State Texas’ Last Chance to Fix the Offense?",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/08b7795c-c629-4d1a-805b-29cfec49353f/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=08b7795c-c629-4d1a-805b-29cfec49353f&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-13T17:24:57.000Z",
-    "snippet": "Jeff Howe and Rod Babers take their first film-room look at Texas’ College Football Playoff matchup with Boise State.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a57805b18c5315d8"
-  },
-  {
-    "id": "8e491a65843769d9",
-    "title": "Texas Portal Primer Before the Chaos Begins",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/49e263ae-c110-45dd-bcb9-bb657614468e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=49e263ae-c110-45dd-bcb9-bb657614468e&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-13T17:03:12.000Z",
-    "snippet": "Here's where everything stands with the Texas portal currently.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/16832aa6-8ab9-4cd8-964b-7a8a82562fd4/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "clusterId": "8e491a65843769d9"
-  },
-  {
-    "id": "70c694b347c097cf",
-    "title": "College basketball rankings: Sean Miller has Texas undefeated, just behind No. 1 Houston in Top 25 And 1",
-    "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-texas-sean-miller-undefeated-houston-top-25-and-1/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-basketball/",
-    "kind": "article",
-    "publishedAt": "2026-12-13T16:53:18.000Z",
-    "snippet": "The Longhorns needed overtime to defeat Miami to improve to 11-0",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/13/d4e061df-7c05-4c3a-9906-1e4a5ac34cc2/texas-top-25.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "cbssports-cbb",
-    "entities": [
-      "Sean Miller"
-    ],
-    "clusterId": "70c694b347c097cf"
-  },
-  {
-    "id": "c36c618deb4288bc",
-    "title": "Arch Manning Is Closing In on a Milestone at Texas",
-    "url": "https://www.si.com/college/texas/football/arch-manning-is-closing-in-on-milestone-at-texas",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-13T16:30:00.000Z",
-    "snippet": "With more to play for this season, Arch Manning could reach the top-10 rankings for one Texas Longhorns record",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3346,h_1882,x_837,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9npdka3h36qwnhyv1.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "c36c618deb4288bc"
   },
   {
     "id": "14ea12af018b36b0",
