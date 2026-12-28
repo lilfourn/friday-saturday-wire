@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        517,
         518,
         519,
         520,
@@ -18701,7 +18700,8 @@
         511,
         512,
         513,
-        515
+        515,
+        517
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19303,7 +19303,29 @@
         "Scott Johnson": "",
         "Shannon Dorsey": "",
         "Shawn Pagee": "",
-        "Troy Turman": ""
+        "Troy Turman": "",
+        "Alex King": "",
+        "Brian Toronto": "",
+        "Chris Cox": "",
+        "Greg McEldowney": "",
+        "Greg Rosar": "",
+        "Kenny Neal": "",
+        "Kevin Pate": "",
+        "Kyle Moody": "",
+        "Mark Lummus": "",
+        "Maury Fogle": "",
+        "Mike Moreland": "",
+        "Paul Cherrone": "",
+        "Reed Secrist": "",
+        "Reid Ryan": "",
+        "Rodney Pedraza": "",
+        "Roger Luce": "",
+        "Roger Nussenblatt": "",
+        "Scott Becker": "",
+        "Scott Pugh": "",
+        "Shane Halter": "",
+        "Steve Farmer": "",
+        "Tim Belk": ""
       },
       "indexed": 551
     },
@@ -20883,7 +20905,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        146,
         145,
         144,
         143,
@@ -20936,7 +20957,8 @@
         150,
         149,
         148,
-        147
+        147,
+        146
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21112,7 +21134,10 @@
         "Judy Holcomb": "Midway HS",
         "Kim Brandl": "Lockhart HS",
         "Michelle McCutchen": "Greenville HS",
-        "Vicki Hall": "Brebeuf Prep"
+        "Vicki Hall": "Brebeuf Prep",
+        "Johnna Pointer": "Shallowater HS",
+        "Kelli Donaldson": "Westlake HS",
+        "Yolanda Phillips": "Stephenville HS"
       },
       "indexed": 550
     },
@@ -21210,8 +21235,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,

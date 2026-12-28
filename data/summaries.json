@@ -4253,14 +4253,15 @@
     "summary": "Ryan Wingo caught seven passes for 127 yards and three touchdowns in a 2026 College Football Playoff game against Boise State. His three receiving scores left him with Justin Jefferson and DeVonta Smith as the only college receivers since 2014 to record at least three in one CFP game. Wingo also gained 55 yards after the catch."
   },
   "a7ba7431855bce09": {
-    "createdAt": "2026-12-28T01:41:44.455Z",
-    "inputHash": "f70403d773c5c17c",
+    "createdAt": "2026-12-28T10:41:54.421Z",
+    "inputHash": "8753d0c9f0cc20a9",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Orangebloods",
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "Locked On Longhorns"
     ],
-    "summary": "Texas and Wake Forest meet in the Rose Bowl with a new head coach, and Wake Forest has released its Rose Bowl helmet. Wake Forest has surrendered 992 penalty yards in 2026, ranking 135th in the FBS and handing Arch Manning and Texas a major advantage."
+    "summary": "Texas will face Wake Forest in the Rose Bowl with a new head coach. Wake Forest has surrendered 992 penalty yards in 2026, ranking 135th in the FBS and handing Arch Manning and Texas a major advantage."
   },
   "a7c8161970c95268": {
     "createdAt": "2026-12-22T04:17:20.489Z",
