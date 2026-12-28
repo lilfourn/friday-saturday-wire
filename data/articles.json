@@ -1,5 +1,26 @@
 [
   {
+    "id": "4e9a8545999df606",
+    "title": "Steve Sarkisian Has the Right Approach to Texas' Rose Bowl Trip",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-has-the-right-approach-to-texas-rose-bowl-trip",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-28T00:27:44.000Z",
+    "snippet": "The Longhorns have plenty to appreciate about their return to Pasadena, but Sarkisian is right to prioritize preparation over pageantry with a national…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4038,h_2271,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mawrt8np3s57h7te40.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "4e9a8545999df606"
+  },
+  {
     "id": "bf0f3700ef7cf040",
     "title": "Texas Transfer Portal Intel: Sunday Scoop on Two Top Potential Portal Targets",
     "url": "https://on3.com/teams/texas-longhorns/news/texas-transfer-portal-intel-sunday-scoop-on-two-top-potential-portal-targets/",
@@ -210,7 +231,7 @@
     "source": "Yardbarker",
     "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
     "kind": "article",
-    "publishedAt": "2026-12-27T20:06:05.000Z",
+    "publishedAt": "2026-12-27T20:17:21.000Z",
     "snippet": "Perhaps Mensah and Manning will be playing in the College Football Playoff again next season.",
     "topics": [
       "texas-football"
@@ -20817,7 +20838,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "a033a52c28a45c98"
+    "clusterId": "0735e81114b5c2f4"
   },
   {
     "id": "589489051271597a",
@@ -20877,7 +20898,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "a033a52c28a45c98"
+    "clusterId": "0735e81114b5c2f4"
   },
   {
     "id": "9024c4841a8cd684",
@@ -21158,7 +21179,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "a033a52c28a45c98"
+    "clusterId": "0735e81114b5c2f4"
   },
   {
     "id": "0735e81114b5c2f4",
@@ -21182,7 +21203,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "a033a52c28a45c98"
+    "clusterId": "0735e81114b5c2f4"
   },
   {
     "id": "5c992b4b1164ace4",
@@ -21252,24 +21273,6 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "070ee7ab9639c27f"
-  },
-  {
-    "id": "a033a52c28a45c98",
-    "title": "No. 5 Football’s McDonald wins 2026 Paycom Jim Thorpe Award",
-    "url": "https://texaslonghorns.com/news/2026/12/11/no-5-footballs-mcdonald-wins-2026-paycom-jim-thorpe-award",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/football",
-    "kind": "article",
-    "publishedAt": "2026-12-11T23:01:00.000Z",
-    "snippet": "McDonald becomes the fourth Longhorn to win the award.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/11/CFB_Awards_McDonald_Thorpe_DSC06390.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-football",
-    "clusterId": "a033a52c28a45c98"
   },
   {
     "id": "934e4a1352692031",
