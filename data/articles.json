@@ -64,6 +64,28 @@
     "clusterId": "2420519c4ea7a9be"
   },
   {
+    "id": "9a7af680b88acbc7",
+    "title": "OTF Clubhouse: Latest Texas Football News | Wake Forest Preview | Arch Manning",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/3a9ff21f-b267-499f-8809-f607f4ee4ae6/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=3a9ff21f-b267-499f-8809-f607f4ee4ae6&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-28T03:00:00.000Z",
+    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "985ec0adde489e24"
+  },
+  {
     "id": "5bfe41bb61acc3fb",
     "title": "Cut Scottie Scheffler’s World Ranking Average in Half. He’d Still Be No. 1",
     "url": "https://sports.yahoo.com/golf/articles/cut-scottie-scheffler-world-ranking-023500418.html",
@@ -227,6 +249,24 @@
       "Wake Forest"
     ],
     "clusterId": "680a7128c8bec2c0"
+  },
+  {
+    "id": "bfcc66d9e296d7a7",
+    "title": "Is Gio Lopez the BEST QB Texas Has Faced ALL YEAR?",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/f6d931d3-0a60-4c6d-b367-db177c14b8d8/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=f6d931d3-0a60-4c6d-b367-db177c14b8d8&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-27T23:00:00.000Z",
+    "snippet": "Is Wake Forest's Gio Lopez the best quarterback Texas has faced all season?",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "bfcc66d9e296d7a7"
   },
   {
     "id": "cce9498e1457b0d3",
@@ -508,6 +548,21 @@
     "clusterId": "4aef28a4348f5033"
   },
   {
+    "id": "cadbc19ebbf13535",
+    "title": "What Does Texas Have to Do to Win Rose Bowl? | Burning Questions",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/0f644d30-d9bf-49b5-b9fa-39daf015acc7/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=0f644d30-d9bf-49b5-b9fa-39daf015acc7&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-27T19:00:00.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "0c74cbcf61319fed"
+  },
+  {
     "id": "3227814ca729300a",
     "title": "Wakey Wakey! A First Look at Wake Forest Football",
     "url": "https://on3.com/teams/texas-longhorns/news/wakey-wakey-a-first-look-at-wake-forest-football/",
@@ -739,6 +794,24 @@
       "Derrek Cooper"
     ],
     "clusterId": "53321671ba3d9936"
+  },
+  {
+    "id": "ce52d84dfbc9d9d9",
+    "title": "Why Wake Forest's Offense is More Dangerous Than You Think",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/fb7a0355-7aae-4d65-b7a6-0d9ef2a7afb8/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=fb7a0355-7aae-4d65-b7a6-0d9ef2a7afb8&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-27T14:00:00.000Z",
+    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "ce52d84dfbc9d9d9"
   },
   {
     "id": "bd8cb4585004bff5",
@@ -21163,45 +21236,6 @@
     "clusterId": "ea2b0e3263d19652"
   },
   {
-    "id": "837258e5e7b4118d",
-    "title": "Sean Miller Already Has Texas Playing Like a National Championship Contender",
-    "url": "https://www.si.com/college/texas/basketball/sean-miller-already-has-texas-playing-like-national-championship-contender",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-12T13:00:01.000Z",
-    "snippet": "The Longhorns have given the college basketball world plenty of reasons to believe in their championship aspirations, and Saturday’s matchup against Miami…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5519,h_3104,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9kcqpdbkz6hf7m7zm.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Sean Miller"
-    ],
-    "clusterId": "837258e5e7b4118d"
-  },
-  {
-    "id": "cfd974888dc09ccf",
-    "title": "No. 3 Texas Longhorns men's basketball vs. No. 16 Miami: How to watch, odds, and more",
-    "url": "https://hookemheadlines.com/no-3-texas-longhorns-mens-basketball-vs-no-16-miami-how-to-watch-odds-and-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-12T11:00:02.000Z",
-    "snippet": "There's a big-time matchup in men's college basketball today, and it gives the Texas Longhorns a chance at another ranked win as they face the Miami Hurricanes.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5568,h_3132,x_0,y_294/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9k07nh8txq10kdpy2.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "cfd974888dc09ccf"
-  },
-  {
     "id": "14ea12af018b36b0",
     "title": "2026 playoffs Week 5: Westlake vs C.E. King",
     "url": "https://www.fox7austin.com/video/fmc-oak9yykm583olz5r",
@@ -21239,42 +21273,6 @@
       "C.E. King"
     ],
     "clusterId": "ed4017f2f40a174b"
-  },
-  {
-    "id": "75cd1fb9f4162362",
-    "title": "Texas's season comes to an end despite giving Nebraska one of its biggest challenges this year",
-    "url": "https://hookemheadlines.com/texas-season-comes-to-end-despite-giving-nebraska-one-of-biggest-challenges-this-year",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-12T04:40:26.000Z",
-    "snippet": "The Longhorns' volleyball season ended after their NCAA Tournament run to the Sweet 16 when Texas couldn't keep pace with the No. 1 Nebraska Cornhuskers.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6857,h_3857,x_0,y_336/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01m9m7qfdx76m5pns06m.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "75cd1fb9f4162362"
-  },
-  {
-    "id": "ea32526f5ce6c888",
-    "title": "No. 15 Volleyball falls to No. 1 Nebraska in NCAA Regional Semifinal",
-    "url": "https://texaslonghorns.com/news/2026/12/11/no-15-volleyball-falls-to-no-1-nebraska-in-ncaa-regional-semifinal",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
-    "kind": "article",
-    "publishedAt": "2026-12-12T04:34:00.000Z",
-    "snippet": "Stafford led all players with 19 kills, while Anderson set a career high with 17 in season-ending loss.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/15/Prematch_VB.png"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wvball",
-    "clusterId": "ea32526f5ce6c888"
   },
   {
     "id": "934e4a1352692031",

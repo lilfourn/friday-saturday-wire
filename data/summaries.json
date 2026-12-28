@@ -410,13 +410,14 @@
     "summary": "The Inside Texas staff discussed priorities and predictions for Texas' first-round College Football Playoff game against Boise State on Saturday, September 19. Contributors focused heavily on the Longhorns' offensive line, pass protection and giving quarterback Arch Manning more time in the pocket. Several named player health or offensive-line improvements as the top priority during the bye week."
   },
   "0c74cbcf61319fed": {
-    "createdAt": "2026-12-27T12:17:27.312Z",
-    "inputHash": "92097fd7568102db",
+    "createdAt": "2026-12-28T08:19:53.955Z",
+    "inputHash": "255a05c9c1c31487",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Longhorns Wire"
+      "Longhorns Wire",
+      "On Texas Football"
     ],
-    "summary": "Texas can make College Football Playoff history with a Rose Bowl win over No. 4 Wake Forest on New Year's Day. The victory would give the Longhorns a program-record seventh win over a ranked opponent and a third CFP semifinal in four seasons. Texas beat Boise State 44-18 in the first round for its sixth ranked win, tying the program record set in 2024."
+    "summary": "Texas can set a program record by earning its seventh win over a ranked opponent with a Rose Bowl victory over Wake Forest on New Year's Day. The Longhorns beat Boise State 44-18 to reach the semifinals. Another win would mark their third College Football Playoff semifinal in four seasons."
   },
   "0c9464ee053d40f1": {
     "createdAt": "2026-12-22T15:13:05.802Z",
@@ -3086,15 +3087,6 @@
     ],
     "summary": "Texas is expected to use Emmett Mosley's slot corner pass play against Wake Forest in the Rose Bowl. The play has produced consistent results, and Mosley is the team's second-leading receiver with 51 catches for 747 yards and two touchdowns. The fifth-seeded Longhorns (11-3) face the fourth-seeded Demon Deacons (12-1) on New Year's Day."
   },
-  "75cd1fb9f4162362": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "4fa1e6caa3b11b01",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": "Texas volleyball's season ended in the NCAA Tournament Sweet 16 after the Longhorns could not keep pace with the No. 1 Nebraska Cornhuskers, though they gave Nebraska one of its biggest challenges this year."
-  },
   "75f914d72bf2e006": {
     "createdAt": "2026-12-20T23:39:35.884Z",
     "inputHash": "227d07d020f69cb1",
@@ -3432,15 +3424,6 @@
   "8362574369e46998": {
     "createdAt": "2026-12-26T21:37:43.523Z",
     "inputHash": "040f593a5b710628",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
-  "837258e5e7b4118d": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "1d9c56e715a7d8e4",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Longhorns On SI"

@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        515,
         517,
         518,
         519,
@@ -18701,7 +18700,8 @@
         510,
         511,
         512,
-        513
+        513,
+        515
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19278,7 +19278,32 @@
         "Peter Gardere": "",
         "Ryan Rothe": "",
         "Tim Harkrider": "",
-        "Todd Spurck": ""
+        "Todd Spurck": "",
+        "Brad Porterfield": "",
+        "Brian Betts": "",
+        "Brian Selensky": "",
+        "Byron Doyle": "",
+        "Calvin Murray": "",
+        "Chad Trahan": "",
+        "Charles Abernathy": "",
+        "Chris Abbe": "",
+        "Chris Gaskill": "",
+        "Clay King": "",
+        "Cory Dial": "",
+        "Dean Haskins": "",
+        "Doug Petitt": "",
+        "Jason Garrett": "",
+        "Jason Scott": "",
+        "Joey Herring": "",
+        "John Dickens": "",
+        "John Ohnemiller": "",
+        "Mike Malone": "",
+        "Robert DeLeon": "",
+        "Scott Harrison": "",
+        "Scott Johnson": "",
+        "Shannon Dorsey": "",
+        "Shawn Pagee": "",
+        "Troy Turman": ""
       },
       "indexed": 551
     },
@@ -21185,8 +21210,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        178,
-        177
+        177,
+        178
       ],
       "completed": [
         496,
