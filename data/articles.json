@@ -264,7 +264,7 @@
     "sourceHomepage": "https://sports.yahoo.com/nfl/",
     "kind": "article",
     "publishedAt": "2026-12-28T14:04:22.000Z",
-    "snippet": "Titans rookie middle linebacker Anthony Hill Jr. got a close look from the NFL on Sunday.",
+    "snippet": "The rookie middle linebacker got a close look from the NFL on Sunday.",
     "image": {
       "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/a26e15b7d007cef073dd5bd11dadc31f.jpg"
     },
@@ -379,7 +379,25 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "3c079e3f07e1bf15"
+    "clusterId": "bd1de8bf5bc194ce"
+  },
+  {
+    "id": "bd1de8bf5bc194ce",
+    "title": "Texas Vs. Wake Forest: Preview, Kickoff Time and More",
+    "url": "https://www.yardbarker.com/college_football/articles/texas_vs_wake_forest_preview_kickoff_time_and_more/s1_17702_44768214",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-28T10:04:14.000Z",
+    "snippet": "The Texas Longhorns are one win away from reaching the College Football Playoff semifinals; however, they must overcome a historic Wake Forest Demon Deacons…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "bd1de8bf5bc194ce"
   },
   {
     "id": "8b38156f175f983f",
@@ -21226,29 +21244,6 @@
       "Arch Manning"
     ],
     "clusterId": "c36c618deb4288bc"
-  },
-  {
-    "id": "e0d050366371b823",
-    "title": "Texas Longhorns Football: What Defines Postseason Success?",
-    "url": "https://www.orangebloods.com/2026/12/13/texas-longhorns-football-postseason-success/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-13T15:19:38.000Z",
-    "snippet": "What must the Texas Longhorns football team accomplish in the College Football Playoff for Steve Sarkisian’s season to be deemed a success?",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/11/08093149/Steve-Sarkisian-Win-Against-Missouri.webp",
-      "width": 1200,
-      "height": 675
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "orangebloods",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "e0d050366371b823"
   },
   {
     "id": "14ea12af018b36b0",

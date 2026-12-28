@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        520,
         521,
         522,
         523,
@@ -18701,7 +18700,8 @@
         515,
         517,
         518,
-        519
+        519,
+        520
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19363,7 +19363,27 @@
         "Scott Flanagan": "",
         "Shane Reynolds": "",
         "Shayne Dutton": "",
-        "Steve Bethea": ""
+        "Steve Bethea": "",
+        "Brian Cisarik": "",
+        "Brian Johnson": "",
+        "Chris Rimmer": "",
+        "Darrin White": "",
+        "Eric Stones": "",
+        "Greg Landry": "",
+        "Jeff Kalebick": "",
+        "Joel Chimelis": "",
+        "John Jensen": "",
+        "John Meyer": "",
+        "Lance Hillard": "",
+        "Mike Patrick": "",
+        "Pete Conlin": "",
+        "Preston Watson": "",
+        "Richard Leigh": "",
+        "Rusty Crockett": "",
+        "Scott Bethea": "",
+        "Steve Cantu": "",
+        "Terry Suggs": "",
+        "Thomas McGee": ""
       },
       "indexed": 551
     },

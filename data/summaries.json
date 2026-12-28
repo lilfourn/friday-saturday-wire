@@ -5389,15 +5389,6 @@
     ],
     "summary": null
   },
-  "e0d050366371b823": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "98f7976d63ac33dc",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods"
-    ],
-    "summary": null
-  },
   "e1881ed36a98270d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9fb364a446a37624",
