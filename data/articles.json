@@ -64,6 +64,30 @@
     "clusterId": "2420519c4ea7a9be"
   },
   {
+    "id": "5bfe41bb61acc3fb",
+    "title": "Cut Scottie Scheffler’s World Ranking Average in Half. He’d Still Be No. 1",
+    "url": "https://sports.yahoo.com/golf/articles/cut-scottie-scheffler-world-ranking-023500418.html",
+    "source": "Athlon Sports",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T02:35:00.000Z",
+    "snippet": "Rory McIlroy and Cameron Young have 607.95 world ranking points between them.",
+    "image": {
+      "url": "https://media.zenfs.com/en/athlon_sports_articles_610/29947851b330e8353396a2e2624eec1a.jpg",
+      "width": 3840,
+      "height": 2160
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "5bfe41bb61acc3fb"
+  },
+  {
     "id": "e8b2a0b4eab081ce",
     "title": "Cavs center Jarrett Allen takes to the court in Chuck Taylors, records double-double in win over Wizards",
     "url": "https://sports.yahoo.com/nba/article/cavs-center-jarrett-allen-takes-to-the-court-in-chuck-taylors-records-double-double-in-win-over-wizards-014525529.html",
@@ -21251,28 +21275,6 @@
     ],
     "feedId": "texaslonghorns-wvball",
     "clusterId": "ea32526f5ce6c888"
-  },
-  {
-    "id": "79a72176e938414c",
-    "title": "Texas OL Paris Patterson to enter the NCAA transfer portal",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108848/paris-patterson-ncaa-transfer-portal-texas-longhorns",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-12T01:40:51.000Z",
-    "snippet": "Texas Longhorns senior offensive lineman Paris Patterson will enter the NCAA transfer portal when it opens in January, according to a Friday report from…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2307878560.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Paris Patterson",
-      "Alex January"
-    ],
-    "clusterId": "79a72176e938414c"
   },
   {
     "id": "934e4a1352692031",

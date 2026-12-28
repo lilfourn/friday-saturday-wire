@@ -2440,6 +2440,15 @@
     ],
     "summary": null
   },
+  "5bfe41bb61acc3fb": {
+    "createdAt": "2026-12-28T06:30:01.311Z",
+    "inputHash": "bdaf40ada2b597a0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Athlon Sports"
+    ],
+    "summary": "Halving Scottie Scheffler’s published ranking average of 14.6317 would leave him No. 1. The reduced figure would round to 7.3159, still ahead of Rory McIlroy’s 6.9833. Scheffler has 614.53 ranking points, 6.58 more than McIlroy and Cameron Young’s 607.95 combined."
+  },
   "5c63651aa96ca7ce": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4beddbf38df1f49f",
@@ -3174,15 +3183,6 @@
       "Our Austin"
     ],
     "summary": "Texas players reflected on Vince Young's 2006 Rose Bowl win before the Wake Forest College Football Playoff quarterfinal. The Longhorns' most recent national title game in Pasadena is now the backdrop for the playoff game at the same stadium."
-  },
-  "79a72176e938414c": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "58c12850fc8d25be",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Paris Patterson, a senior offensive lineman for Texas, plans to enter the NCAA transfer portal when it opens in January. He has one season of eligibility remaining and has played 12 games over the past two years between Texas and SMU."
   },
   "7a03851a3bc7843e": {
     "createdAt": "2026-12-27T16:13:52.564Z",
