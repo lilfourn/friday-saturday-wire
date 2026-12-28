@@ -20858,7 +20858,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        147,
         146,
         145,
         144,
@@ -20911,7 +20910,8 @@
         151,
         150,
         149,
-        148
+        148,
+        147
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21079,7 +21079,15 @@
         "Tammy Jones": "Elsik HS",
         "Tracie Swayden": "Amarillo HS",
         "Benita Pollard": "Waco HS",
-        "Kristi Inman": "Savanna HS"
+        "Kristi Inman": "Savanna HS",
+        "Cinietra Henderson": "Duncanville HS",
+        "Fey Meeks": "Northeast HS",
+        "Jennifer Clark": "Quitman HS",
+        "Joanne Benton": "Richland HS",
+        "Judy Holcomb": "Midway HS",
+        "Kim Brandl": "Lockhart HS",
+        "Michelle McCutchen": "Greenville HS",
+        "Vicki Hall": "Brebeuf Prep"
       },
       "indexed": 550
     },

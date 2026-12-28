@@ -2099,13 +2099,14 @@
     "summary": "Texas is weighing another round of offensive transfer portal moves before the 2027 roster takes shape. The Longhorns are presumably losing Trevor Goosby to the NFL Draft, while Cole Hutson and Connor Robertson will be out of eligibility, leaving needs at left tackle and center. Tight end is another priority, because Texas cannot enter 2027 with Emaree Winston as its only viable option."
   },
   "4e9a8545999df606": {
-    "createdAt": "2026-12-28T00:33:15.317Z",
-    "inputHash": "206a5e4dc65a71b9",
+    "createdAt": "2026-12-28T06:54:16.487Z",
+    "inputHash": "152bc61e322420f1",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "Texas Longhorns On SI videos"
     ],
-    "summary": "Steve Sarkisian backs focusing on preparation rather than pageantry for Texas' Rose Bowl trip to Pasadena, with a national championship still within reach."
+    "summary": null
   },
   "4fd8313605cd1236": {
     "createdAt": "2026-12-18T17:47:21.824Z",
