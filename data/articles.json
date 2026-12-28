@@ -1,5 +1,42 @@
 [
   {
+    "id": "1704c0a6e09bdbe5",
+    "title": "Titans rookie linebacker Anthony Hill Jr. lines up as Raiders quarterback in bizarre scene",
+    "url": "https://sports.yahoo.com/nfl/articles/titans-rookie-linebacker-anthony-hill-140422533.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T14:04:22.000Z",
+    "snippet": "Titans rookie middle linebacker Anthony Hill Jr. got a close look from the NFL on Sunday.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/a26e15b7d007cef073dd5bd11dadc31f.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "athletes": [
+      "Anthony Hill Jr."
+    ],
+    "clusterId": "1704c0a6e09bdbe5"
+  },
+  {
+    "id": "36a6515ab4f2a109",
+    "title": "5 biggest Texas sports moments of 2026",
+    "url": "https://www.fox4news.com/news/texas-sports-moments-2026",
+    "source": "FOX 4 Dallas-Fort Worth",
+    "sourceHomepage": "https://www.fox4news.com/tag/college-sports",
+    "kind": "article",
+    "publishedAt": "2026-12-28T14:00:04.000Z",
+    "snippet": "From Lionel Messi making history in Arlington to a record-setting night on the baseball diamond in Houston, relive five of the biggest sports moments in Texas…",
+    "image": {
+      "url": "https://static.fox4news.com/www.fox4news.com/content/uploads/2026/12/gettyimages-2278993133.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "fox4-college-sports",
+    "clusterId": "36a6515ab4f2a109"
+  },
+  {
     "id": "77c3ba805d2aa0f3",
     "title": "Texas WBB vs. Harvard: How to watch the Horns' final non-conference game and more",
     "url": "https://hookemheadlines.com/texas-wbb-vs-harvard-how-to-watch-longhorns-final-non-conference-game-more",
@@ -21201,45 +21238,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "589489051271597a"
-  },
-  {
-    "id": "80d3a3801d78de52",
-    "title": "Should Texas Pursue Jackson Cantwell? | #1 2026 Recruit Enters Transfer Portal | Offensive Line",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/d92e2d80-2a25-41ca-a884-ee0bf3d2caff/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=d92e2d80-2a25-41ca-a884-ee0bf3d2caff&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-12T20:55:43.000Z",
-    "snippet": "Should Texas Pursue Jackson Cantwell? | #1 2026 Recruit Enters Transfer Portal | Offensive Line Hosted by Simplecast, an AdsWizz company.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "clusterId": "80d3a3801d78de52"
-  },
-  {
-    "id": "cf2ba6a76918f49d",
-    "title": "ESPN Botches Jelani McDonald's Photo During Thorpe Award Announcement",
-    "url": "https://www.si.com/college/texas/football/espn-botches-jelani-mcdonald-photo-during-thorpe-award-announcement",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-12T18:58:22.000Z",
-    "snippet": "ESPN made an unfortunate error on Friday.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7475,h_4204,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9nkvmxzh759xa04qn.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Jelani McDonald"
-    ],
-    "clusterId": "cf2ba6a76918f49d"
   },
   {
     "id": "14ea12af018b36b0",

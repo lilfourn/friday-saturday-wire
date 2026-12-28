@@ -707,6 +707,15 @@
     ],
     "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the CFP First Round, with former Auburn wide receiver Cam Coleman catching one pass for four yards on three targets. Ryan Wingo caught all seven of his targets for 105 yards and three touchdowns as the Longhorns advanced."
   },
+  "1704c0a6e09bdbe5": {
+    "createdAt": "2026-12-28T14:38:02.867Z",
+    "inputHash": "c32a87889aed77ea",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NY Post Sports"
+    ],
+    "summary": "Titans rookie Anthony Hill Jr. lined up at Raiders quarterback on the wrong side of the play in Sunday’s 16-10 loss. Coach Robert Saleh said he told Hill to jump offsides on third-and-goal with a 13-0 deficit in the third quarter. Hill was evaluated for a concussion and cleared to return."
+  },
   "175e3fe11216ff17": {
     "createdAt": "2026-12-21T00:36:07.933Z",
     "inputHash": "a8557f10573f1b96",
@@ -1627,6 +1636,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas senior offensive lineman Trevor Goosby won the 2026 Capital One Orange Bowl-FWAA Courage Award. The fourth-year left tackle overcame open-heart surgery as a teenager and multiple other injuries, and became the first Texas player to win the award."
+  },
+  "36a6515ab4f2a109": {
+    "createdAt": "2026-12-28T14:38:02.867Z",
+    "inputHash": "2b4998852e0299f2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "FOX 4 Dallas-Fort Worth"
+    ],
+    "summary": null
   },
   "36e053e5f4338a94": {
     "createdAt": "2026-12-20T17:15:25.458Z",

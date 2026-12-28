@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        519,
         520,
         521,
         522,
@@ -18701,7 +18700,8 @@
         513,
         515,
         517,
-        518
+        518,
+        519
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19345,7 +19345,25 @@
         "Ruben Grajeda": "",
         "Scott Fredrickson": "",
         "Todd Hotz": "",
-        "Trent Turner": ""
+        "Trent Turner": "",
+        "Arthur Butcher": "",
+        "Brett Patrick": "",
+        "Craig Newkirk": "",
+        "David Klvac": "",
+        "Eddie Toledo": "",
+        "Jason Gonzalez": "",
+        "Jeff Shults": "",
+        "Jon Prather": "",
+        "Link Hudson": "",
+        "Mike Copple": "",
+        "Mike Michaux": "",
+        "Nick DeVincentis": "",
+        "Russell Lane": "",
+        "Scott Bryant": "",
+        "Scott Flanagan": "",
+        "Shane Reynolds": "",
+        "Shayne Dutton": "",
+        "Steve Bethea": ""
       },
       "indexed": 551
     },
@@ -20925,7 +20943,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        144,
         143,
         142,
         141,
@@ -20978,7 +20995,8 @@
         148,
         147,
         146,
-        145
+        145,
+        144
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21161,7 +21179,11 @@
         "Amy Claborn": "Canyon HS",
         "Courtney Canavan": "Clark HS",
         "Edna Campbell": "Allderdice HS",
-        "Eurica Johnson": "Kilgore College"
+        "Eurica Johnson": "Kilgore College",
+        "Denise Forestier": "Lee HS",
+        "Ellen Bayer": "Saguaro HS",
+        "Lyssa McBride": "Clear Creek HS",
+        "Susan Anderson": "Mt. Baker HS"
       },
       "indexed": 550
     },
@@ -21259,8 +21281,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,
