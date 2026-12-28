@@ -1,5 +1,26 @@
 [
   {
+    "id": "d3221f41887a9ace",
+    "title": "Texas RB Jett Walker to enter the NCAA transfer portal",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109553/jett-walker-ncaa-transfer-portal-texas-longhorns",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T18:30:47.000Z",
+    "snippet": "Thirteen months after flipping from the Minnesota Golden Gophers to play for the home-state Texas Longhorns, Georgetown product Jett Walker will enter the NCAA…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2272084500.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Jett Walker"
+    ],
+    "clusterId": "b5a8e01ccbacc2ab"
+  },
+  {
     "id": "fe4ef0b2bf5ceb08",
     "title": "Texas Football: NCAA extends 2027 transfer portal window",
     "url": "https://www.orangebloods.com/2026/12/28/texas-football-2027-transfer-portal-window/",
@@ -34,11 +55,52 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Steve Sarkisian"
     ],
     "clusterId": "5a42648de4c7c0e5"
+  },
+  {
+    "id": "c7402865b2bfe5e9",
+    "title": "Longhorns Daily News: Texas football is chasing its third CFP semifinal appearance in four seasons",
+    "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-football-180601363.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T18:06:01.000Z",
+    "snippet": "Consider how far Texas football has come under head coach Steve Sarkisian.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/2856566ee2cc1add4e50056684c1ece9.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "5a42648de4c7c0e5"
+  },
+  {
+    "id": "f164d3595fb797bc",
+    "title": "Texas Longhorns remain No. 2 in latest college basketball Coaches Poll",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-longhorns-remain-no-2-180230468.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-basketball/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T18:02:30.000Z",
+    "snippet": "Texas remains No. 2 team in the nation in the latest USA TODAY Sports Men's Basketball Coaches Poll after one of the best starts in program history.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/75a1e324c157e296e3c72118531d2b54acd9be5dda1ef9219d16c104cead8976/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2Fa39259d38219e5c49022f90ff0d5ba17.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yahoo-ncaab",
+    "clusterId": "f164d3595fb797bc"
   },
   {
     "id": "f2afe5b264acb06f",
@@ -20817,7 +20879,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "e6836b6f55578aa8"
+    "clusterId": "362f05be305ba544"
   },
   {
     "id": "4488a6bef7b66b9c",
@@ -21198,65 +21260,6 @@
       "Boise State"
     ],
     "clusterId": "0043b1e432b28f20"
-  },
-  {
-    "id": "e6836b6f55578aa8",
-    "title": "Boise State Embraces Playoff Underdog Role Facing Texas",
-    "url": "https://www.audacy.com/talk1370/sports/local/boise-state-embraces-playoff-underdog-role-facing-texas",
-    "source": "Talk 1370",
-    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-14T04:32:44.000Z",
-    "snippet": "AUSTIN, Texas — Ahead of the College Football Playoff matchup between the Boise State Broncos and the Texas Longhorns , Boise radio host John Mallory “Johnny…",
-    "image": {
-      "url": "https://www.audacy.com/media-library/a-blue-boise-state-broncos-football-helmet-with-a-silver-horse-logo-on-the-side-resting-on-a-metal-surface.jpg?id=68922977&width=1245&height=700&coordinates=0%2C102%2C0%2C103",
-      "width": 1245,
-      "height": 700
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "audacy-talk1370-sports",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "e6836b6f55578aa8"
-  },
-  {
-    "id": "89b51eed9963aa2b",
-    "title": "OTF Clubhouse: Latest Texas Football News | CFP Countdown! | Arch Manning",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/f0b03d6c-b8a9-40b4-aadf-ef90ba79327c/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=f0b03d6c-b8a9-40b4-aadf-ef90ba79327c&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-14T04:09:14.000Z",
-    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "89b51eed9963aa2b"
-  },
-  {
-    "id": "7192c5f805a0dc9f",
-    "title": "What’s REALLY Wrong With Texas’ Offensive Line?",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/cb580880-f40a-4b23-b129-69197e0e1108/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=cb580880-f40a-4b23-b129-69197e0e1108&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-14T04:04:55.000Z",
-    "snippet": "Jeff Howe, Rod Babers and Coach Bryan Erwin go to the film to determine what has gone wrong with the Texas offense—and whether the offensive line deserves all…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "clusterId": "7192c5f805a0dc9f"
   },
   {
     "id": "14ea12af018b36b0",

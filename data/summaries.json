@@ -4814,6 +4814,16 @@
     ],
     "summary": "Texas beat Boise State 44-18 in its College Football Playoff opener. Arch Manning said he did not feel hampered by any injury during the first-round win. The debate over Manning's NFL draft stock remained unsettled after an inconsistent regular season."
   },
+  "c7402865b2bfe5e9": {
+    "createdAt": "2026-12-28T18:38:18.278Z",
+    "inputHash": "da4ff84664cea9e0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas plays fourth-seeded Wake Forest in Friday’s Rose Bowl, with a win making the Longhorns the only program to reach three College Football Playoff semifinals in four seasons. The No. 5 Texas team (11-3) and No. 4 Wake Forest (12-1) kick off at 7 p.m. Central on New Year’s Day on ESPN. A victory would also give Steve Sarkisian his 60th win at Texas."
+  },
   "c74031ab64f0d69e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "816c303108c2d34e",
@@ -5544,21 +5554,6 @@
     ],
     "summary": "Texas and Boise State are approaching finances, recruiting and talent retention differently as they prepare for a College Football Playoff game. Boise State visits Texas on Saturday at 3:30 p.m. ET in the first round. The Broncos are 11-2, while the Longhorns are 10-3."
   },
-  "e6836b6f55578aa8": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "e820b4051dec3ecd",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Talk 1370",
-      "On Texas Football",
-      "Inside Texas Football",
-      "Longhorns Sports Zone",
-      "College Football News",
-      "The Longhorn Republic",
-      "Longhorns On SI"
-    ],
-    "summary": "Boise radio host John Mallory believes the Broncos can make their College Football Playoff game against Texas competitive despite entering as heavy underdogs. Texas is favored by roughly 20.5 to 21 points. Mallory cited Boise State's history of upsetting powerhouse programs, dating to its 2007 Fiesta Bowl victory over Oklahoma, and Texas' tendency to commit costly turnovers."
-  },
   "e6ae952f9122a3bd": {
     "createdAt": "2026-12-27T15:11:02.160Z",
     "inputHash": "dec9a025be44cfd5",
@@ -5783,6 +5778,15 @@
       "Longhorns On SI"
     ],
     "summary": "Texas beat Boise State in the first round, and an imperfect victory still showed the Longhorns developing the offensive balance they will need to contend for a national championship."
+  },
+  "f164d3595fb797bc": {
+    "createdAt": "2026-12-28T18:38:18.278Z",
+    "inputHash": "d1869e2131c60be0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns Wire"
+    ],
+    "summary": "Texas remains No. 2 in the latest USA TODAY Sports Coaches Poll behind Illinois, which has held the top spot for three weeks. The Longhorns beat Prairie View A&M 117-55 before the Christmas break. Texas hosts East Texas A&M tomorrow before opening SEC play against No. 6 Florida on Saturday, Jan. 2."
   },
   "f18454d616fc0c12": {
     "createdAt": "2026-12-18T17:47:21.824Z",

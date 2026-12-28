@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        521,
         522,
         523,
         524,
@@ -18701,7 +18700,8 @@
         517,
         518,
         519,
-        520
+        520,
+        521
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19383,7 +19383,25 @@
         "Scott Bethea": "",
         "Steve Cantu": "",
         "Terry Suggs": "",
-        "Thomas McGee": ""
+        "Thomas McGee": "",
+        "Coby Kerlin": "",
+        "Curt Krippner": "",
+        "Dale Funk": "",
+        "Dale Ray": "",
+        "Donovan Forbes": "",
+        "Doug Lindauer": "",
+        "Elanis Westbrooks": "",
+        "John Morton": "",
+        "Kevin Garner": "",
+        "Lenny Bell": "",
+        "Mark Petkovsek": "",
+        "Mark Ramirez": "",
+        "Rick Appelt": "",
+        "Scott Coolbaugh": "",
+        "Tim Davis": "",
+        "Todd Haney": "",
+        "Ty Harrington": "",
+        "Wes Turney": ""
       },
       "indexed": 551
     },
