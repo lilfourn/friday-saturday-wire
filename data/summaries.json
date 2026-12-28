@@ -3141,6 +3141,15 @@
     ],
     "summary": "Texas is tracking several players planning to enter the NCAA transfer portal before facing Boise State in the College Football Playoff’s first round. Pitt safety Cruce Brookins, a two-time All-ACC selection with 172 career tackles, four interceptions and nine pass breakups, is one of them. North Texas receiver Justin Stevenson and Oklahoma running back Tory Blaylock also plan to enter."
   },
+  "77c3ba805d2aa0f3": {
+    "createdAt": "2026-12-28T12:19:26.557Z",
+    "inputHash": "4c8a87cacb315a15",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
+  },
   "77d2de1fae8ee57e": {
     "createdAt": "2026-12-19T15:36:24.992Z",
     "inputHash": "3be1ddaa1a472b38",
@@ -3557,15 +3566,6 @@
       "Bleacher Report"
     ],
     "summary": "Kevin Durant responded in a video to former Cavaliers players JR Smith, Kevin Love and Richard Jefferson, who mocked his 2016 decision to sign with the Golden State Warriors on a recent podcast. Patrick Beverley weighed in on Durant's social media comments about Smith's costly mistake in the 2018 NBA Finals."
-  },
-  "8c8bf9ff9085b9ce": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "c318370c16fa58dc",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "8d1cdbf6a616c29b": {
     "createdAt": "2026-12-18T21:09:28.655Z",

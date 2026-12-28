@@ -20905,7 +20905,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        145,
         144,
         143,
         142,
@@ -20958,7 +20957,8 @@
         149,
         148,
         147,
-        146
+        146,
+        145
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21137,7 +21137,11 @@
         "Vicki Hall": "Brebeuf Prep",
         "Johnna Pointer": "Shallowater HS",
         "Kelli Donaldson": "Westlake HS",
-        "Yolanda Phillips": "Stephenville HS"
+        "Yolanda Phillips": "Stephenville HS",
+        "Amy Claborn": "Canyon HS",
+        "Courtney Canavan": "Clark HS",
+        "Edna Campbell": "Allderdice HS",
+        "Eurica Johnson": "Kilgore College"
       },
       "indexed": 550
     },
@@ -21235,8 +21239,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        178,
-        177
+        177,
+        178
       ],
       "completed": [
         496,
