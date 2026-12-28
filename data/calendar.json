@@ -13744,70 +13744,6 @@
       "events": [
         {
           "sport": "NBA",
-          "start": "2026-12-27T20:30:00.000Z",
-          "date": "2026-12-27",
-          "title": "Oklahoma City Thunder at Houston Rockets",
-          "athletes": [
-            "Kevin Durant"
-          ],
-          "venue": "Toyota Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-27T23:00:00.000Z",
-          "date": "2026-12-27",
-          "title": "Washington Wizards at Cleveland Cavaliers",
-          "athletes": [
-            "Tre Johnson",
-            "Jarrett Allen",
-            "Jaylon Tyson"
-          ],
-          "venue": "Rocket Arena"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-27T23:00:00.000Z",
-          "date": "2026-12-27",
-          "title": "Milwaukee Bucks at Orlando Magic",
-          "athletes": [
-            "Jericho Sims",
-            "Myles Turner"
-          ],
-          "venue": "Kia Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-27T23:00:00.000Z",
-          "date": "2026-12-27",
-          "title": "Utah Jazz at Sacramento Kings",
-          "athletes": [
-            "Jaxson Hayes",
-            "Mo Bamba"
-          ],
-          "venue": "Golden 1 Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-28T00:00:00.000Z",
-          "date": "2026-12-27",
-          "title": "Portland Trail Blazers at Detroit Pistons",
-          "athletes": [
-            "Jayson Kent"
-          ],
-          "venue": "Little Caesars Arena"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-28T02:00:00.000Z",
-          "date": "2026-12-27",
-          "title": "Memphis Grizzlies at Los Angeles Lakers",
-          "athletes": [
-            "Arthur Kaluma"
-          ],
-          "venue": "Crypto.com Arena"
-        },
-        {
-          "sport": "NBA",
           "start": "2026-12-29T01:00:00.000Z",
           "date": "2026-12-28",
           "title": "Cleveland Cavaliers at Boston Celtics",
@@ -18092,110 +18028,6 @@
       "events": [
         {
           "sport": "NFL",
-          "title": "Tampa Bay Buccaneers at Atlanta Falcons",
-          "athletes": [
-            "Bijan Robinson",
-            "Cameron Williams"
-          ],
-          "start": "2026-12-27T18:00:00.000Z",
-          "date": "2026-12-27"
-        },
-        {
-          "sport": "NFL",
-          "title": "Cleveland Browns at Baltimore Ravens",
-          "athletes": [
-            "Isaiah Bond",
-            "Devin Duvernay",
-            "Ethan Burke"
-          ],
-          "start": "2026-12-27T18:00:00.000Z",
-          "date": "2026-12-27"
-        },
-        {
-          "sport": "NFL",
-          "title": "Los Angeles Chargers at Miami Dolphins",
-          "athletes": [
-            "Brenen Thompson",
-            "Cameron Dicker",
-            "DJ Campbell",
-            "Michael Taaffe",
-            "Trey Moore"
-          ],
-          "start": "2026-12-27T18:00:00.000Z",
-          "date": "2026-12-27"
-        },
-        {
-          "sport": "NFL",
-          "title": "Arizona Cardinals at New Orleans Saints",
-          "athletes": [
-            "Hayden Conner",
-            "Jaydon Blue",
-            "Jaylan Ford",
-            "Kelvin Banks Jr.",
-            "Vernon Broughton"
-          ],
-          "start": "2026-12-27T18:00:00.000Z",
-          "date": "2026-12-27"
-        },
-        {
-          "sport": "NFL",
-          "title": "New England Patriots at New York Jets",
-          "athletes": [
-            "Brenden Schooler",
-            "Adonai Mitchell",
-            "Andrew Beck",
-            "Joseph Ossai",
-            "T'Vondre Sweat"
-          ],
-          "start": "2026-12-27T18:00:00.000Z",
-          "date": "2026-12-27"
-        },
-        {
-          "sport": "NFL",
-          "title": "Carolina Panthers at Pittsburgh Steelers",
-          "athletes": [
-            "Ja'Tavion Sanders",
-            "Jonathon Brooks",
-            "DeShon Elliott"
-          ],
-          "start": "2026-12-27T18:00:00.000Z",
-          "date": "2026-12-27"
-        },
-        {
-          "sport": "NFL",
-          "title": "Tennessee Titans at Las Vegas Raiders",
-          "athletes": [
-            "Anthony Hill Jr.",
-            "Gunnar Helm"
-          ],
-          "start": "2026-12-27T21:05:00.000Z",
-          "date": "2026-12-27"
-        },
-        {
-          "sport": "NFL",
-          "title": "San Francisco 49ers at Kansas City Chiefs",
-          "athletes": [
-            "Alfred Collins",
-            "Jared Wiley",
-            "Justin Tucker",
-            "Xavier Worthy"
-          ],
-          "start": "2026-12-27T21:25:00.000Z",
-          "date": "2026-12-27"
-        },
-        {
-          "sport": "NFL",
-          "title": "Jacksonville Jaguars at Dallas Cowboys",
-          "athletes": [
-            "Quinn Ewers",
-            "DeMarvion Overshown",
-            "P.J. Locke"
-          ],
-          "start": "2026-12-28T01:20:00.000Z",
-          "date": "2026-12-27"
-        },
-        {
-          "sport": "NFL",
           "title": "Baltimore Ravens at Cincinnati Bengals",
           "athletes": [
             "Devin Duvernay",
@@ -21332,8 +21164,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        178,
-        177
+        177,
+        178
       ],
       "completed": [
         496,
