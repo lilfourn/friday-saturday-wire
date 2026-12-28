@@ -18468,7 +18468,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        522,
         523,
         524,
         525,
@@ -18533,7 +18532,8 @@
         518,
         519,
         520,
-        521
+        521,
+        522
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19233,7 +19233,23 @@
         "Tim Davis": "",
         "Todd Haney": "",
         "Ty Harrington": "",
-        "Wes Turney": ""
+        "Wes Turney": "",
+        "Billy Lutz": "",
+        "Bobby Behnsch": "",
+        "Brian Davenport": "",
+        "Chuck Oertli": "",
+        "Daniel Pena": "",
+        "Doug Hodo": "",
+        "Eric Koenig": "",
+        "Greg Swindell": "",
+        "Jay Searcy": "",
+        "Karl Rudison": "",
+        "Paul Hoelscher": "",
+        "Robby Byers": "",
+        "Rusty Richards": "",
+        "Scott George": "",
+        "Steve Hurst": "",
+        "Wade Phillips": ""
       },
       "indexed": 551
     },

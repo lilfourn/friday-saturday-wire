@@ -699,13 +699,13 @@
     "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the CFP First Round, with former Auburn wide receiver Cam Coleman catching one pass for four yards on three targets. Ryan Wingo caught all seven of his targets for 105 yards and three touchdowns as the Longhorns advanced."
   },
   "1704c0a6e09bdbe5": {
-    "createdAt": "2026-12-28T14:38:02.867Z",
-    "inputHash": "c32a87889aed77ea",
+    "createdAt": "2026-12-28T20:38:21.657Z",
+    "inputHash": "0d4b76e86141f2ac",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "NY Post Sports"
     ],
-    "summary": "Titans rookie Anthony Hill Jr. lined up at Raiders quarterback on the wrong side of the play in Sunday’s 16-10 loss. Coach Robert Saleh said he told Hill to jump offsides on third-and-goal with a 13-0 deficit in the third quarter. Hill was evaluated for a concussion and cleared to return."
+    "summary": "Anthony Hill Jr. appeared ready to snap the ball as the Raiders' quarterback during the Titans' 16-10 loss on Sunday. The rookie linebacker was on a third-and-goal play when the Raiders led 13-0 in the third quarter. Hill was evaluated for a concussion and cleared to return, and Titans coach Robert Saleh said he had ordered Hill to jump offsides."
   },
   "175e3fe11216ff17": {
     "createdAt": "2026-12-21T00:36:07.933Z",
@@ -1111,15 +1111,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Bleacher Report"
-    ],
-    "summary": null
-  },
-  "260c02e3ef6df242": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "28a62799202f6a0b",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
     ],
     "summary": null
   },
