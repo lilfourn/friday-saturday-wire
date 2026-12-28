@@ -20963,7 +20963,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        142,
         141,
         132,
         140,
@@ -21016,7 +21015,8 @@
         146,
         145,
         144,
-        143
+        143,
+        142
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21207,7 +21207,15 @@
         "Catarina Pollini": "P. Lioy",
         "Clarissa Davis": "John Jay HS",
         "Lisa Andrews": "Calallen HS",
-        "Marie Pesch": "Bovina HS"
+        "Marie Pesch": "Bovina HS",
+        "Aaron Farris": "Arlington Heights HS",
+        "Beverly Williams": "Del Valle HS",
+        "C.J. Jones": "Rancho HS",
+        "Doreatha Conwell": "Locke HS",
+        "Michele Eglinger": "Scarborough HS",
+        "Paulette Moegle": "San Marcos HS",
+        "Pennee Hall": "Barbers Hill HS",
+        "Yulonda Wimbish": "Victoria HS"
       },
       "indexed": 550
     },

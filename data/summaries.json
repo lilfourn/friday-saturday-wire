@@ -1747,14 +1747,24 @@
     ],
     "summary": "Scottie Scheffler ended 2026 with a bigger lead at No. 1 in the world, despite not winning a major for the first time since 2023. He lost nearly twice as many ranking points as anyone earned under the Official World Golf Ranking formula, yet his lead over Rory McIlroy will reach 7.65 points when the final rankings are published next week. Cameron Young is at No. 3."
   },
-  "3c079e3f07e1bf15": {
-    "createdAt": "2026-12-28T11:12:54.175Z",
-    "inputHash": "6e837f015064baa0",
+  "3b7194fa5d55276b": {
+    "createdAt": "2026-12-28T17:38:26.317Z",
+    "inputHash": "499de1330f221f6e",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Stadium Rant"
+      "Inside Texas"
     ],
-    "summary": "Texas and Wake Forest will play in the College Football Playoff quarterfinal at the Rose Bowl on Friday, January 1, 2027, with an 8 p.m. ET kickoff. No. 5 Texas enters after a 44-18 win over Boise State, while No. 4 Wake Forest has a 12-1 record and an ACC championship. The winner advances to the CFP semifinals."
+    "summary": "The NCAA has extended the 2027 transfer portal window by two weeks, closing it Feb. 8 instead of Jan. 13. The window will run Jan. 4 to Feb. 8, giving players five full weeks to enter the transfer market, in compliance with the Protect College Sports Act."
+  },
+  "3c079e3f07e1bf15": {
+    "createdAt": "2026-12-28T17:38:26.317Z",
+    "inputHash": "fddeac3a2e9c3cea",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Stadium Rant",
+      "Yardbarker"
+    ],
+    "summary": "Texas and Wake Forest will meet Friday, January 1, 2027, in the College Football Playoff quarterfinal at the Rose Bowl in Pasadena, with a semifinal berth on the line. Texas enters at 11-3 after beating Boise State 44-18, while Wake Forest is 12-1, won the ACC Championship and earned a first-round bye. Kickoff is 8 p.m. ET on ESPN."
   },
   "3c1ab389e263d078": {
     "createdAt": "2026-12-23T22:12:31.239Z",
@@ -2666,6 +2676,15 @@
     ],
     "summary": "Texas enters Saturday’s College Football Playoff opener against No. 12 Boise State without six players. The No. 5 Longhorns (10-3) will miss Hollywood Smothers, Trevor Goosby, Laurence Seymore III, Nick Townsend, Kobe Black and Hero Kanu. Their offensive line absences add pressure to protecting quarterback Arch Manning and sustaining the rushing attack. The game starts at 3:30 p.m. ET on TNT, TBS and truTV."
   },
+  "61ca464fdc71f469": {
+    "createdAt": "2026-12-28T17:38:26.317Z",
+    "inputHash": "a571cf5c81994b51",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "The Week 8 Coaches Poll has Illinois on top after a 103-91 win over Missouri, with Texas and Vanderbilt moving to 13-0. Texas beat Prairie View A&M 117-55, and Vanderbilt beat Milwaukee 93-62. LSU also remained unbeaten at 13-0 after an 83-66 win over Louisiana-Lafayette."
+  },
   "624e6833a8683fc7": {
     "createdAt": "2026-12-21T02:21:26.259Z",
     "inputHash": "c8d557507c80067f",
@@ -2820,15 +2839,6 @@
       "Inside Texas"
     ],
     "summary": null
-  },
-  "66e2477a948817a3": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "c91a1d5f7fbeea9a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": "David Punch is becoming indispensable to Sean Miller's Texas Longhorns. His ability to impact games without scoring and complement Matas Vokietaitis has given the team a dimension it lacked last season."
   },
   "66f22cdb5bb3ddec": {
     "createdAt": "2026-12-23T22:12:31.239Z",
@@ -4092,15 +4102,6 @@
     ],
     "summary": "Burnt Orange Nation named its top 20 commenters for 2026, led by l3randon with 1,858 comments. The list covers the start of the year through November, with SirHornsAlot (1,823) and texaz (1,719) next."
   },
-  "9f2cdf50258617a9": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "99761a0c587bfc7b",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report"
-    ],
-    "summary": "Shedeur Sanders led the Cleveland Browns to a 27-13 victory over the Atlanta Falcons on Sunday in Cleveland."
-  },
   "9f4683dfa78f2423": {
     "createdAt": "2026-12-20T02:18:22.876Z",
     "inputHash": "e68b4731aa041f4c",
@@ -4340,15 +4341,6 @@
       "KXAN"
     ],
     "summary": "The Longhorns are back in the Rose Bowl after another impressive campaign under head coach Steve Sarkisian."
-  },
-  "a8e53dc834ebebcd": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "5f3cd772356de4e7",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "a906d45d0bfb3076": {
     "createdAt": "2026-12-24T19:38:06.911Z",
@@ -4686,8 +4678,8 @@
     "summary": "No. 5 Texas remained unbeaten at 14-0 after Boise State missed a 50-yard field goal in the first round of the College Football Playoff. Dylan Riley dropped a potential 71-yard touchdown and later fumbled on an opening drive. Boise State was trying to end an 11-game losing streak against power conference opponents."
   },
   "be60f0d674e20c56": {
-    "createdAt": "2026-12-28T11:12:54.175Z",
-    "inputHash": "04d7cdb66ae7f699",
+    "createdAt": "2026-12-28T17:38:26.317Z",
+    "inputHash": "d3b94eeccc41e152",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic"

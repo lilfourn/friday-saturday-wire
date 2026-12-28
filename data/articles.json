@@ -1,5 +1,63 @@
 [
   {
+    "id": "61ca464fdc71f469",
+    "title": "College Basketball Rankings: Coaches Poll Top 25 released after Week 8",
+    "url": "https://on3.com/news/college-basketball-rankings-coaches-poll-top-25-released-after-week-8/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T17:27:24.000Z",
+    "snippet": "The college basketball Coaches Poll Top 25 rankings after Week 8 of the regular season have been released following some interesting results across the country.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/28104820/CBB-Coaches-Poll-AFI-1.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "61ca464fdc71f469"
+  },
+  {
+    "id": "3b7194fa5d55276b",
+    "title": "NCAA extends transfer window by two weeks",
+    "url": "https://on3.com/teams/texas-longhorns/news/ncaa-extends-transfer-window-by-two-weeks/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T17:26:43.000Z",
+    "snippet": "The NCAA has extended its transfer portal window by two weeks in compliance with the Protect College Sports Act, expected to be signed into law in early…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/04/24164043/ncaa-five-in-five-proposal-transfer-portal-impact.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "3b7194fa5d55276b"
+  },
+  {
+    "id": "d7b109c694003658",
+    "title": "Texas’ Biggest Needs Heading Into Portal Season | IT Live",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/dfddbad4-ba0c-4cf7-b331-ccecdf982d89/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=dfddbad4-ba0c-4cf7-b331-ccecdf982d89&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-28T17:21:55.000Z",
+    "snippet": "These positions need the portal this offseason.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/47c564ca-c275-43f5-89a2-955e74f9a33b/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "clusterId": "20133498273c8e86"
+  },
+  {
     "id": "904a84b391ddbdfe",
     "title": "Emmett Mosley V Could Make Wake Forest Pay for Focusing on Ryan Wingo",
     "url": "https://www.si.com/college/texas/football/emmett-mosley-v-could-make-wake-forest-pay-for-focusing-on-ryan-wingo",
@@ -121,6 +179,21 @@
     "clusterId": "fbb03a2ee7367154"
   },
   {
+    "id": "4e4ec4ce48d64e43",
+    "title": "Coffee and Football: Mention Texas And The Price Goes Up!",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/3a6f1419-65d8-4ef7-aeea-0ca122f07efb/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=3a6f1419-65d8-4ef7-aeea-0ca122f07efb&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-28T15:56:15.000Z",
+    "snippet": "OTF's Coffee and Football: is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "4e4ec4ce48d64e43"
+  },
+  {
     "id": "858e25103f793f1a",
     "title": "2026-27 SEC Basketball Champion Polymarket odds updated after Week 8",
     "url": "https://on3.com/pro/news/2026-27-sec-basketball-champion-polymarket-odds-updated-after-week-8/",
@@ -219,6 +292,28 @@
       "Wake Forest"
     ],
     "clusterId": "89381e557a46ad84"
+  },
+  {
+    "id": "46a4a4bb1f36b002",
+    "title": "Texas' National Championship Quest Begins | Sark vs. Wake Forest, CFP Showdowns & NFL Playoff Race",
+    "url": "https://www.spreaker.com/episode/texas-national-championship-quest-begins-sark-vs-wake-forest-cfp-showdowns-nfl-playoff-race--77279250",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-28T15:17:41.000Z",
+    "snippet": "Texas' National Championship dreams are on the line!",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "46a4a4bb1f36b002"
   },
   {
     "id": "68b07bddeb5748f7",
@@ -21159,110 +21254,6 @@
     ],
     "feedId": "orangebloods",
     "clusterId": "14f7dfbbd12a7774"
-  },
-  {
-    "id": "66e2477a948817a3",
-    "title": "One Player Is Becoming Indispensable to Sean Miller's Texas Longhorns",
-    "url": "https://www.si.com/college/texas/basketball/one-player-is-becoming-indispensable-to-sean-miller-s-texas-longhorns",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-13T21:57:44.000Z",
-    "snippet": "From his ability to impact games without scoring to how he complements Matas Vokietaitis, David Punch has given the Longhorns a dimension they lacked last…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6708,h_3773,x_0,y_4/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9rkh0ttzh1wrhbnj2.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Sean Miller"
-    ],
-    "athletes": [
-      "Matas Vokietaitis",
-      "David Punch"
-    ],
-    "clusterId": "66e2477a948817a3"
-  },
-  {
-    "id": "9f2cdf50258617a9",
-    "title": "Browns Beat Falcons, Box Score Stats, Highlights for Shedeur Sanders, Bijan, Top Players",
-    "url": "https://bleacherreport.com/articles/25544921-browns-beat-falcons-box-score-stats-highlights-shedeur-sanders-bijan-top-players",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-13T21:22:15.000Z",
-    "snippet": "Shedeur Sanders led the Cleveland Browns to a 27-13 victory over Bijan Robinson and the Atlanta Falcons on Sunday in Cleveland.",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-12/e3f5bad10f81428fa0f4618547a5f9d1/Falcons_Browns_Football_6_7_8_7849x4416_(0,128).jpg"
-    },
-    "topics": [],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Bijan Robinson"
-    ],
-    "clusterId": "9f2cdf50258617a9"
-  },
-  {
-    "id": "591da4cb53df383a",
-    "title": "Former Connally football standout Jelani McDonald wins Jim Thorpe Award",
-    "url": "https://www.kcentv.com/article/sports/local-sports/former-connally-football-standout-jelani-mcdonald-wins-jim-thorpe-award/500-2422d73b-bc1b-4c4b-9207-05ee5a1af7b7",
-    "source": "KCEN",
-    "sourceHomepage": "https://www.kcentv.com/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-13T20:13:31.000Z",
-    "snippet": "Jelani McDonald, a Connally High School grad was named the 2026 Jim Thorpe Award winner Friday.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KCEN/images/a038b4dc-dcf7-4ee4-bc87-cf15b85109db/20261213T200113/a038b4dc-dcf7-4ee4-bc87-cf15b85109db_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kcen-sports",
-    "entities": [
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Jelani McDonald"
-    ],
-    "clusterId": "591da4cb53df383a"
-  },
-  {
-    "id": "fa192d412ade034e",
-    "title": "Latest Updates on Retention for 2027 | Looking Ahead to Boise State | CFP | Texas Football",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/17faf300-a478-4e27-be23-1bc1171e04fa/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=17faf300-a478-4e27-be23-1bc1171e04fa&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-13T19:00:00.000Z",
-    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "fa192d412ade034e"
-  },
-  {
-    "id": "a8e53dc834ebebcd",
-    "title": "Texas Football's Defense Is Earning National Recognition at the Perfect Time",
-    "url": "https://www.si.com/college/texas/football/texas-football-s-defense-is-earning-national-recognition-at-the-perfect-time",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-13T18:00:00.000Z",
-    "snippet": "Texas is putting more and more hardware on the shelves with defensive awards.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3965,h_2230,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9p2nwjjw245haw8yj.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "a8e53dc834ebebcd"
   },
   {
     "id": "14ea12af018b36b0",
