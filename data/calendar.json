@@ -18468,7 +18468,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        523,
         524,
         525,
         526,
@@ -18533,7 +18532,8 @@
         519,
         520,
         521,
-        522
+        522,
+        523
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19249,7 +19249,22 @@
         "Rusty Richards": "",
         "Scott George": "",
         "Steve Hurst": "",
-        "Wade Phillips": ""
+        "Wade Phillips": "",
+        "Bill Bates": "",
+        "Bruce Ruffin": "",
+        "Bud Ray": "",
+        "David Denny": "",
+        "David Wrzesinski": "",
+        "Dennis Cook": "",
+        "Dodd Johnson": "",
+        "Don McCoy": "",
+        "James Harris": "",
+        "Lanny Hengst": "",
+        "Michael Poehl": "",
+        "Mike Anderson": "",
+        "Mike Simon": "",
+        "Rick Parker": "",
+        "Scott Vondernkamp": ""
       },
       "indexed": 551
     },
