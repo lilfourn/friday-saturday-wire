@@ -1,5 +1,69 @@
 [
   {
+    "id": "158817f6f6da7025",
+    "title": "Updated 2027 NFL Draft order: Dolphins all but lock up No. 1 pick with late-game collapse vs. Chargers",
+    "url": "https://www.sportingnews.com/us/nfl/news/2027-nfl-draft-order-dolphins-chargers-picks-week-16/23eb7d3964b5ad4e08bb9642",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-28T05:05:02.000Z",
+    "snippet": "Jeremiah Smith, Drew Mestemaker and Colin Simmons could land with any of these NFL teams as the 2027 NFL Draft order continues shaking out.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-11/2026-11-15T190241Z_1360791284_MT1USATODAY30358816_RTRMADP_3_NFL-MIAMI-DOLPHINS-AT-INDIANAPOLIS-COLTS.JPG?itok=FKvyEiiA"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Colin Simmons"
+    ],
+    "athletes": [
+      "Colin Simmons"
+    ],
+    "clusterId": "158817f6f6da7025"
+  },
+  {
+    "id": "0487a2aefdb7bc61",
+    "title": "Darian Mensah, Arch Manning may not declare for 2027 NFL Draft",
+    "url": "https://www.yardbarker.com/college_football/articles/darian_mensah_arch_manning_may_not_declare_for_2027_nfl_draft/s1_13132_44765942",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-28T04:42:46.000Z",
+    "snippet": "Perhaps Mensah and Manning will be playing in the College Football Playoff again next season.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "8722d29212583b5f"
+  },
+  {
+    "id": "2420519c4ea7a9be",
+    "title": "Cavs react to Jarrett Allen playing in Chucks: “Never do that again”",
+    "url": "https://sports.yahoo.com/nba/articles/cavs-react-jarrett-allen-playing-043104154.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T04:31:04.000Z",
+    "snippet": "The Cavs weren’t happy about Allen’s shoe selection tonight.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/9a113e5a3a6965df1ce6312c8558d9b3.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "athletes": [
+      "Jarrett Allen"
+    ],
+    "clusterId": "2420519c4ea7a9be"
+  },
+  {
     "id": "e8b2a0b4eab081ce",
     "title": "Cavs center Jarrett Allen takes to the court in Chuck Taylors, records double-double in win over Wizards",
     "url": "https://sports.yahoo.com/nba/article/cavs-center-jarrett-allen-takes-to-the-court-in-chuck-taylors-records-double-double-in-win-over-wizards-014525529.html",
@@ -40,6 +104,27 @@
       "Wake Forest"
     ],
     "clusterId": "fbb03a2ee7367154"
+  },
+  {
+    "id": "defb17e4ad327bea",
+    "title": "Steve Sarkisian Has the Right Approach to Texas' Rose Bowl Trip",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-approach-texas-rose-002745063.html",
+    "source": "Texas Longhorns On SI videos",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T00:27:45.000Z",
+    "snippet": "The Longhorns have plenty to appreciate about their return to Pasadena, but Sarkisian is right to prioritize preparation over pageantry with a national…",
+    "image": {
+      "url": "https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/e72df4b618d4c1132959d8e877fcd56a.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "4e9a8545999df606"
   },
   {
     "id": "4e9a8545999df606",
@@ -118,30 +203,6 @@
       "Wake Forest"
     ],
     "clusterId": "680a7128c8bec2c0"
-  },
-  {
-    "id": "158817f6f6da7025",
-    "title": "Updated 2027 NFL Draft order: Dolphins all but lock up No. 1 pick with late-game collapse vs. Chargers",
-    "url": "https://www.sportingnews.com/us/nfl/news/2027-nfl-draft-order-dolphins-chargers-picks-week-16/23eb7d3964b5ad4e08bb9642",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-27T22:50:02.000Z",
-    "snippet": "Jeremiah Smith, Drew Mestemaker and Colin Simmons could land with any of these NFL teams as the 2027 NFL Draft order continues shaking out.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-11/2026-11-15T190241Z_1360791284_MT1USATODAY30358816_RTRMADP_3_NFL-MIAMI-DOLPHINS-AT-INDIANAPOLIS-COLTS.JPG?itok=FKvyEiiA"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "158817f6f6da7025"
   },
   {
     "id": "cce9498e1457b0d3",
@@ -300,27 +361,6 @@
       "Arch Manning"
     ],
     "clusterId": "083989b7bc09de48"
-  },
-  {
-    "id": "0487a2aefdb7bc61",
-    "title": "Darian Mensah, Arch Manning may not declare for 2027 NFL Draft",
-    "url": "https://www.yardbarker.com/college_football/articles/darian_mensah_arch_manning_may_not_declare_for_2027_nfl_draft/s1_13132_44765942",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-27T20:17:21.000Z",
-    "snippet": "Perhaps Mensah and Manning will be playing in the College Football Playoff again next season.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "8722d29212583b5f"
   },
   {
     "id": "2152798222047fb9",
@@ -20571,7 +20611,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "db73afeb05011e94"
+    "clusterId": "c500830643b57310"
   },
   {
     "id": "fa192d412ade034e",
@@ -20735,7 +20775,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "db73afeb05011e94"
+    "clusterId": "c500830643b57310"
   },
   {
     "id": "a917392f818f1c1f",
@@ -20915,7 +20955,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "0735e81114b5c2f4"
+    "clusterId": "c500830643b57310"
   },
   {
     "id": "589489051271597a",
@@ -20975,7 +21015,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "0735e81114b5c2f4"
+    "clusterId": "cf2ba6a76918f49d"
   },
   {
     "id": "9024c4841a8cd684",
@@ -21233,54 +21273,6 @@
       "Alex January"
     ],
     "clusterId": "79a72176e938414c"
-  },
-  {
-    "id": "f6f0948ba612f2c6",
-    "title": "Texas S Jelani McDonald wins the Thorpe Award",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108843/jelani-mcdonald-thorpe-award-texas-longhorns",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-12T01:27:48.000Z",
-    "snippet": "On Friday, Texas Longhorns senior safety Jelani McDonald was named the Jim Thorpe Award winner as the nation’s top defensive back, earning the nod over Notre…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2307045256.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Jelani McDonald"
-    ],
-    "clusterId": "0735e81114b5c2f4"
-  },
-  {
-    "id": "0735e81114b5c2f4",
-    "title": "Jelani McDonald Wins Jim Thorpe Award, Texas Longhorns Make History",
-    "url": "https://www.si.com/college/texas/football/jelani-mcdonald-wins-jim-thorpe-award-texas-longhorns-make-history",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-12T01:03:22.000Z",
-    "snippet": "The Texas Longhorns have another defensive star earn national recognition.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5914,h_3326,x_1130,y_128/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9kvsm0mzp8xgb9gwh.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Jelani McDonald"
-    ],
-    "clusterId": "0735e81114b5c2f4"
   },
   {
     "id": "934e4a1352692031",

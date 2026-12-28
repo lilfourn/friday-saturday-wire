@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        513,
         515,
         517,
         518,
@@ -18701,7 +18700,8 @@
         509,
         510,
         511,
-        512
+        512,
+        513
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19260,7 +19260,25 @@
         "Stephen Larkin": "",
         "Steve Heinrich": "",
         "Tony Vasut": "",
-        "Zach Randle": ""
+        "Zach Randle": "",
+        "Braxton Hickman": "",
+        "Brian Carpenter": "",
+        "Brooks Kieschnick": "",
+        "C.L. Baskin": "",
+        "Darrick Duke": "",
+        "Greg Hillman": "",
+        "Greg Merrell": "",
+        "Greg Wolden": "",
+        "Jim Danhof": "",
+        "Joel Williamson": "",
+        "Josh Montgomery": "",
+        "Kenny Tipton": "",
+        "Mark Prather": "",
+        "Matthew Warner": "",
+        "Peter Gardere": "",
+        "Ryan Rothe": "",
+        "Tim Harkrider": "",
+        "Todd Spurck": ""
       },
       "indexed": 551
     },

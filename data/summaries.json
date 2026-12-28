@@ -127,6 +127,16 @@
     ],
     "summary": "Torrey Stafford earned second-team All-America honors from the American Volleyball Coaches Association, her fourth consecutive All-America selection. The Texas outside hitter started all 27 matches this season and led the team with 443 kills and 23 service aces."
   },
+  "0487a2aefdb7bc61": {
+    "createdAt": "2026-12-28T05:15:07.196Z",
+    "inputHash": "f3dc5f765fbf0dd5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker",
+      "Bleacher Report"
+    ],
+    "summary": "Darian Mensah and Arch Manning's 2027 NFL Draft decisions remain unclear, with the possibility they could play in the College Football Playoff again next season."
+  },
   "04d3b4d091a38fc2": {
     "createdAt": "2026-12-20T21:39:05.659Z",
     "inputHash": "e01ac3a9a3b5b731",
@@ -1027,6 +1037,15 @@
       "Inside Texas"
     ],
     "summary": "Boise State faces Texas on Saturday as a nearly three-touchdown underdog."
+  },
+  "2420519c4ea7a9be": {
+    "createdAt": "2026-12-28T05:15:07.196Z",
+    "inputHash": "745cb148a8b26aa0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "The Cleveland Cavaliers were unhappy that Jarrett Allen played in Chuck Taylor shoes, with Donovan Mitchell and coach Kenny Atkinson telling him not to do it again. Allen scored 16 points and grabbed 10 rebounds while shooting 6-of-9 in the Cavaliers' win over Washington. Allen gave the same postgame explanation twice, saying, \"It’s just one of them days.\""
   },
   "248ac57113e2dd8e": {
     "createdAt": "2026-12-20T22:42:16.468Z",
