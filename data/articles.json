@@ -1,5 +1,29 @@
 [
   {
+    "id": "771a3f0d68d1e784",
+    "title": "Rose Bowl: Four things to expect from Texas vs. Wake Forest based on the Boise State game",
+    "url": "https://on3.com/teams/texas-longhorns/news/rose-bowl-four-things-expect-texas-based-on-boise-state-game-wake-forest/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T21:33:56.000Z",
+    "snippet": "Texas won its first College Football Playoff game of the postseason by 26.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/28152837/arch-13.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest",
+      "Boise State"
+    ],
+    "clusterId": "771a3f0d68d1e784"
+  },
+  {
     "id": "1373c7cfecc3c678",
     "title": "Texas RB Jett Walker plans to enter transfer portal after one season",
     "url": "https://www.yardbarker.com/college_football/articles/texas_rb_jett_walker_plans_to_enter_transfer_portal_after_one_season/s1_17668_44770452",
@@ -21229,26 +21253,6 @@
       "Vince Young"
     ],
     "clusterId": "84a55cfb505e15f2"
-  },
-  {
-    "id": "6121a3d8cbc3415f",
-    "title": "Texas Basketball moves to #2 in latest AP Rankings",
-    "url": "https://www.orangebloods.com/2026/12/14/texas-basketball-moves-to-2-in-latest-ap-rankings/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-14T17:40:00.000Z",
-    "snippet": "Explore Texas basketball’s recent victory over Miami and the significance of their rise in the AP Top 25 rankings.",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/14121638/OB-Headline-picture-template-5.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "orangebloods",
-    "clusterId": "6121a3d8cbc3415f"
   },
   {
     "id": "14ea12af018b36b0",

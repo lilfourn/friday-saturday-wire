@@ -20829,7 +20829,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        132,
         140,
         139,
         137,
@@ -20882,7 +20881,8 @@
         144,
         143,
         142,
-        141
+        141,
+        132
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21082,7 +21082,13 @@
         "Paulette Moegle": "San Marcos HS",
         "Pennee Hall": "Barbers Hill HS",
         "Yulonda Wimbish": "Victoria HS",
-        "Andrea Lloyd": "Moscow HS"
+        "Andrea Lloyd": "Moscow HS",
+        "Annette Smith": "Bay City HS",
+        "Audrey Smith": "Bay City HS",
+        "Cara Priddy": "Central HS",
+        "Fran Harris": "South Oak Cliff HS",
+        "Gay Hemphill": "Plainview HS",
+        "Kamie Ethridge": "Monterey HS"
       },
       "indexed": 550
     },

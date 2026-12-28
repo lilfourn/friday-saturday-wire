@@ -2595,15 +2595,6 @@
     ],
     "summary": "Scottie Scheffler was named PGA Tour Player of the Year for a fifth consecutive season, an award also known as the Jack Nicklaus Award. His five straight honors tie Tiger Woods for the longest streak in the award's history. The announcement came on the Pat McAfee Show."
   },
-  "6121a3d8cbc3415f": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "1a81790dfe9cf3ff",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods"
-    ],
-    "summary": null
-  },
   "613ad9f0e875c281": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "2196cb33a6b1a521",
@@ -3148,6 +3139,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "771a3f0d68d1e784": {
+    "createdAt": "2026-12-28T21:38:10.042Z",
+    "inputHash": "af665f03d7e3f754",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas beat Boise State by 26 points in its first College Football Playoff game of the postseason. Four aspects of that performance are expected to shape the Rose Bowl matchup with Wake Forest."
   },
   "7791b9904dd90149": {
     "createdAt": "2026-12-18T17:47:21.824Z",
