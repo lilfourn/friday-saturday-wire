@@ -109,6 +109,15 @@
     ],
     "summary": "Texas edge Smith Orogbo plans to leave the Longhorns through the transfer portal, with three seasons of eligibility remaining. He made just five appearances across two seasons with the team and recorded 1.5 sacks. Orogbo, a Houston native, was ranked No. 5 among edge rushers in the 2025 Rivals300."
   },
+  "03dcc72fc11da93d": {
+    "createdAt": "2026-12-28T21:11:35.276Z",
+    "inputHash": "ae09545d3c830cc4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Off Day Chatter"
+    ],
+    "summary": null
+  },
   "0480a885ebe89382": {
     "createdAt": "2026-12-18T21:37:45.855Z",
     "inputHash": "8f8e9deccec1e544",
@@ -1076,15 +1085,6 @@
     ],
     "summary": null
   },
-  "24abb50c7f98d931": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "718ac173f0d04656",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "24bbbc59c00a2258": {
     "createdAt": "2026-12-25T13:16:15.461Z",
     "inputHash": "a26eb240878f33ae",
@@ -1995,15 +1995,6 @@
     ],
     "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the first round of the 2026 College Football Playoff. Ryan Wingo scored three touchdowns, and Derrek Cooper had a career high with 20 carries for 143 yards. Texas is set to return to Pasadena, California, for the 2027 Rose Bowl against ACC champion Wake Forest."
   },
-  "48f07b45c5ce48bc": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "b7a44c7fe3113353",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": null
-  },
   "490d8165e67f794b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "561729c4e3c91568",
@@ -2094,6 +2085,15 @@
       "Inside Texas"
     ],
     "summary": "Some results against Boise State point to an often hidden weakness in Will Muschamp's Texas defense, the lack of a lockdown cornerback on the outside."
+  },
+  "4d1e75d6759261b5": {
+    "createdAt": "2026-12-28T21:11:35.276Z",
+    "inputHash": "bc7fa2dd81f29321",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
   },
   "4e05ef39d17c01ab": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -5026,6 +5026,15 @@
     ],
     "summary": "ESPN's updated BPI rankings put South Carolina at the bottom of the SEC after Week 6, despite the Gamecocks' 9-2 record. LSU is outside the conference top 10 despite going 11-0 and beating then-No. 1 Houston 76-63. Oklahoma is projected to finish under .500 even though it won Bedlam 79-75 over Oklahoma State and is 7-4."
   },
+  "cf64703c09a810f7": {
+    "createdAt": "2026-12-28T21:11:35.276Z",
+    "inputHash": "0f07018c7e64920d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas will face Wake Forest in a College Football Playoff quarterfinal Friday at 7:10 p.m. Central on ESPN, the latest chapter in its long pursuit of the Rose Bowl. In 1941, Oregon State chose Duke over Texas, but Duke hosted the game in Durham after the Pearl Harbor attack and lost to Oregon State 20-16. Texas has won the Rose Bowl twice since finally getting there."
+  },
   "d24deee0b0d621fb": {
     "createdAt": "2026-12-19T21:10:08.344Z",
     "inputHash": "466a09ed12dbe8df",
@@ -5271,6 +5280,15 @@
       "TexasLonghorns.com"
     ],
     "summary": "Texas set up a Rose Bowl meeting with No. 4/4/4 Wake Forest by beating Boise State 44-18 in the College Football Playoff opening round. The game is on Jan. 1."
+  },
+  "dd27d6e189227d44": {
+    "createdAt": "2026-12-28T21:11:35.276Z",
+    "inputHash": "b90ea17c2b1c74e0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Texas is set to lose freshman running back Jett Walker from its 2026 recruiting class. Walker plans to enter the NCAA transfer portal and will have four years of eligibility remaining. His plans come as the Longhorns prepare to face Wake Forest in the College Football Playoff quarterfinals."
   },
   "dd2882541c13961b": {
     "createdAt": "2026-12-22T03:17:31.878Z",
