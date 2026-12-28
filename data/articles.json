@@ -1,5 +1,24 @@
 [
   {
+    "id": "2100af26851cc0bc",
+    "title": "NFL Injury Report, Week 17: Latest news, updates for CeeDee Lamb, Bijan Robinson, Geno Smith and more players for fantasy football championship week",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T19:05:43.000Z",
+    "snippet": "We break down the Week 17 NFL injury report, providing player updates with fantasy football analysis.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "2100af26851cc0bc"
+  },
+  {
     "id": "d3221f41887a9ace",
     "title": "Texas RB Jett Walker to enter the NCAA transfer portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109553/jett-walker-ncaa-transfer-portal-texas-longhorns",
@@ -256,6 +275,25 @@
       "Arch Manning"
     ],
     "clusterId": "5828247f35fe9ee8"
+  },
+  {
+    "id": "7609e904679bc317",
+    "title": "It’s time for JJ Redick to give Arthur Kaluma, Chris Mañon a chance",
+    "url": "https://sports.yahoo.com/nba/articles/time-jj-redick-arthur-kaluma-162400766.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T16:24:00.000Z",
+    "snippet": "With the Lakers looking for answers in their rotation, is it time to turn to their other two-way signees?",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/4ae4c5782f3f5c382744454fe97c4611.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "athletes": [
+      "Arthur Kaluma"
+    ],
+    "clusterId": "7609e904679bc317"
   },
   {
     "id": "232f37c116c0f99d",
@@ -21221,45 +21259,6 @@
       "Trevor Goosby"
     ],
     "clusterId": "038b1809ba184d3d"
-  },
-  {
-    "id": "7f96e02cb7fb2d01",
-    "title": "College basketball’s most confusing team, 11-0 Indiana, and how No. 3 Texas keeps finding a way",
-    "url": "https://www.nytimes.com/athletic/7860279/2026/12/14/college-basketball-best-of-texas-indiana-alabama/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-basketball/team/texas-longhorns-college-basketball/",
-    "kind": "article",
-    "publishedAt": "2026-12-14T11:03:41.000Z",
-    "snippet": "Six weeks into the college basketball season, we’ve seen enough to form some reasonable opinions.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/13195028/GettyImages-2309048808-scaled.jpeg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "athletic-texas-mbb",
-    "clusterId": "7f96e02cb7fb2d01"
-  },
-  {
-    "id": "0043b1e432b28f20",
-    "title": "CHALLENGE: Can Texas' ELITE Defense SHUT DOWN Boise State's HIGH-POWERED Offense? | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/f0501e37-4f42-424f-aa1c-684bd3ed3dde/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=f0501e37-4f42-424f-aa1c-684bd3ed3dde&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-14T10:00:00.000Z",
-    "snippet": "Texas Longhorns brace for Boise State’s high-powered offense, but does their schedule strength tell the whole story?",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/2b8c16d2-2712-449e-81c9-01c64e368eed/3000x3000/photo_cutout_version_logo_right_2026_12_13t204827639.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "0043b1e432b28f20"
   },
   {
     "id": "14ea12af018b36b0",

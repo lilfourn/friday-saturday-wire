@@ -951,6 +951,15 @@
     ],
     "summary": "Texas led Boise State 24-0 at halftime of a first-round College Football Playoff game, with quarterback Arch Manning driving the Longhorns' second-quarter attack. Manning finished the first half 14 of 20 for 204 yards with two touchdown passes and no interceptions, and also ran for 12 yards. The performance drew praise on social media."
   },
+  "2100af26851cc0bc": {
+    "createdAt": "2026-12-28T19:11:09.398Z",
+    "inputHash": "35260d3cbdc9107c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Fantasy football managers face a Week 17 injury report as several key players carry designations from earlier weeks. Jets quarterback Geno Smith suffered a knee injury in Week 16, and the team believes he has an MCL injury. Patriots quarterback Drake Maye will not practice while returning from a broken fibula, and CeeDee Lamb entered the NFL's concussion protocol during Sunday night's loss to the Jaguars."
+  },
   "21229ade324bc019": {
     "createdAt": "2026-12-21T18:38:26.968Z",
     "inputHash": "64f35a61ec941f45",
@@ -3149,6 +3158,15 @@
     ],
     "summary": "Texas' Steve Sarkisian is returning to Pasadena for the Rose Bowl, with a chance to reach the College Football Playoff semifinals. The trip is a homecoming decades in the making."
   },
+  "7609e904679bc317": {
+    "createdAt": "2026-12-28T19:11:09.398Z",
+    "inputHash": "395aec07de40b77a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "The Lakers have holes in their 15-man rotation that may not get filled until early February, prompting consideration of two-way players Arthur Kaluma and Chris Mañon. JJ Redick has mostly favored Jarred Vanderbilt and Adou Thiero in small-ball looks. Kaluma averaged 18.9 points, 6.1 rebounds and 2.4 assists in 16 Coachella Valley games, while Mañon posted 2.1 steals and 0.9 blocks per game."
+  },
   "76b77137ceef4001": {
     "createdAt": "2026-12-18T21:09:28.655Z",
     "inputHash": "2ced62cf395a7402",
@@ -3352,15 +3370,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Sporting News"
-    ],
-    "summary": null
-  },
-  "7f96e02cb7fb2d01": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "27f259fe5219c8f5",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Athletic"
     ],
     "summary": null
   },
