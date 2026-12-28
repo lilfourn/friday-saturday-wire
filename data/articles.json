@@ -1,5 +1,107 @@
 [
   {
+    "id": "f8dd419728b711da",
+    "title": "\"I called this some h*e s*t\" - Iman Shumpert Goes Ballistic On Kevin Durant With 'Bad B**ch' Remark Over Warriors Move",
+    "url": "https://www.sportskeeda.com/basketball/news-i-called-h-e-s-t-iman-shumpert-goes-ballistic-on-kevin-durant-with-bad-b-ch-remark-over-warriors-move",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-28T22:07:19.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "f8dd419728b711da"
+  },
+  {
+    "id": "c8012db6fb3c6de1",
+    "title": "Texas’ Elite Defense Meets Wake Forest’s Elite Offense",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/4db84cd7-4f0f-4a8b-9b0b-3a4cf1f9e0b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=4db84cd7-4f0f-4a8b-9b0b-3a4cf1f9e0b5&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-28T22:00:00.000Z",
+    "snippet": "It's good on good in the Rose Bowl.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/7be67294-aafe-4d9b-9cf8-0922b64326a0/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "1cbb3ca80556e8e6"
+  },
+  {
+    "id": "b9e63cf4e6e7682c",
+    "title": "Texas DL Josiah Sharma expected to enter NCAA Transfer Portal",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-dl-josiah-sharma-expected-to-enter-ncaa-transfer-portal/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T21:52:45.000Z",
+    "snippet": "A Texas Longhorns defensive lineman has decided to continue his college career somewhere other than Austin, Texas.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/07/31081746/ut_fall_25_day_01-6118_sharma.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Josiah Sharma"
+    ],
+    "athletes": [
+      "Josiah Sharma"
+    ],
+    "clusterId": "b9e63cf4e6e7682c"
+  },
+  {
+    "id": "75439e7e01c194e7",
+    "title": "WOW: Could Texas STEAL Former Texas A&M STARS in the Portal? Adams, Craver, MORE? | Texas Football",
+    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/6fbc8499-cb2d-4569-b48e-a692b7ff1d1f/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=6fbc8499-cb2d-4569-b48e-a692b7ff1d1f&feed=S6lYsUlD",
+    "source": "Locked On Longhorns",
+    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-28T21:45:00.000Z",
+    "snippet": "Texas Longhorns eye SEC rivals Texas A&M as the transfer portal buzz intensifies—could Tyree Adams, Dezz Ricks, Mario Craver, or Reuben Owens make the jump to…",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/d49e303f-e884-4ea6-a10e-00a73e69bb32/3000x3000/photo_cutout_version_logo_right_2026_12_28t142712894.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-locked-on-longhorns",
+    "entities": [
+      "Texas A&M"
+    ],
+    "clusterId": "75439e7e01c194e7"
+  },
+  {
+    "id": "3a472ebf45944305",
+    "title": "Kevin Durant Ripped by Shumpert on Video After Star's Richard Jefferson Feud, 'You Bogus as Hell'",
+    "url": "https://bleacherreport.com/articles/25549955-kevin-durant-ripped-shumpert-video-after-stars-richard-jefferson-feud-you-bogus-hell",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-28T21:40:42.000Z",
+    "snippet": "Iman Shumpert fired back at Kevin Durant, and he didn't hold back.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/693606560_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "3a472ebf45944305"
+  },
+  {
     "id": "771a3f0d68d1e784",
     "title": "Rose Bowl: Four things to expect from Texas vs. Wake Forest based on the Boise State game",
     "url": "https://on3.com/teams/texas-longhorns/news/rose-bowl-four-things-expect-texas-based-on-boise-state-game-wake-forest/",
@@ -21162,97 +21264,6 @@
       "Sean Miller"
     ],
     "clusterId": "4488a6bef7b66b9c"
-  },
-  {
-    "id": "cc2c2e5193df2c31",
-    "title": "Texas Longhorns basketball news: Men continue to climb ranks, women get 12th double-digit win, more",
-    "url": "https://hookemheadlines.com/texas-longhorns-basketball-news-men-continue-to-climb-ranks-women-get-12th-double-digit-win-more",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-14T18:45:00.000Z",
-    "snippet": "The Texas Longhorns are sailing through the start of the basketball season, and both the men's and women's teams continue to excel with SEC play still ahead.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2788,h_1568,x_0,y_22/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9twjxg8jw137btjgy.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "cc2c2e5193df2c31"
-  },
-  {
-    "id": "500408a67506cdf7",
-    "title": "5 Texas Players Who Must Step Up in the Playoffs",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/850964e1-e3e3-4213-a5c8-9cb97ae7dd53/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=850964e1-e3e3-4213-a5c8-9cb97ae7dd53&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-14T18:12:30.000Z",
-    "snippet": "If Texas wants to make a real run, these players have to play better.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/b5437e4e-74f7-483a-a70d-1727ed4c649a/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "clusterId": "500408a67506cdf7"
-  },
-  {
-    "id": "e2ad61d137c4c91f",
-    "title": "Texas Football Begins Its Playoff Push | IT Live",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/3f3369d1-ba09-4072-949a-926f04fa8465/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=3f3369d1-ba09-4072-949a-926f04fa8465&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-14T18:11:41.000Z",
-    "snippet": "It's time for the CFP.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/4323a670-a62b-4827-998f-83114876df1e/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "clusterId": "e2ad61d137c4c91f"
-  },
-  {
-    "id": "dfc5c3ea96d8bbc7",
-    "title": "College basketball rankings: Texas is the new No. 1, LSU jumps to No. 3 in Monday's Top 25 And 1",
-    "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-top-25-and-1-texas-new-no-1-lsu-will-wade-jumps-no-3/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-basketball/",
-    "kind": "article",
-    "publishedAt": "2026-12-14T17:55:59.000Z",
-    "snippet": "With Houston losing to LSU, the Longhorns claim the No. 1 spot.",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/14/0a6bb4dd-88bd-4981-90c7-f55bed3809ba/texas-top-25-and-1.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "cbssports-cbb",
-    "clusterId": "dfc5c3ea96d8bbc7"
-  },
-  {
-    "id": "84a55cfb505e15f2",
-    "title": "WATCH: Bob Ballou, Vince Young, and Urban Meyer at the Athletes First Tailgate in Austin",
-    "url": "https://cbsaustin.com/sports/the-stampede/join-bob-ballou-vince-young-and-urban-meyer-at-the-athletes-first-tailgate-in-austin",
-    "source": "CBS Austin",
-    "sourceHomepage": "https://cbsaustin.com/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-14T17:50:46.000Z",
-    "snippet": "WATCH: Bob Ballou, Vince Young, and Urban Meyer at the Athletes First Tailgate in Austin",
-    "image": {
-      "url": "https://cbsaustin.com/resources/media2/16x9/8064/986/0x756/90/c4a69d4a-f238-44bc-ab19-c719dff45b77-IMG_1569.jpeg"
-    },
-    "topics": [],
-    "feedId": "keye-sports",
-    "entities": [
-      "Vince Young"
-    ],
-    "clusterId": "84a55cfb505e15f2"
   },
   {
     "id": "14ea12af018b36b0",

@@ -817,13 +817,14 @@
     "summary": null
   },
   "1cbb3ca80556e8e6": {
-    "createdAt": "2026-12-28T15:38:21.698Z",
-    "inputHash": "bb170beaca255b27",
+    "createdAt": "2026-12-28T22:13:40.717Z",
+    "inputHash": "f76c10adf3e8ce68",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "Inside Texas Football"
     ],
-    "summary": "Wake Forest has one of college football's best \"bend-don't-break\" defenses, making every play difficult without generating much havoc."
+    "summary": null
   },
   "1cdee853d6d3479e": {
     "createdAt": "2026-12-27T03:37:53.469Z",
@@ -907,11 +908,12 @@
     "summary": "Texas will face Wake Forest in the Rose Bowl after the Longhorns advanced to the College Football Playoff quarterfinals. Wake Forest interim coach Justin Kramer will lead the team in the game after Jake Dickert’s exit to Michigan."
   },
   "20133498273c8e86": {
-    "createdAt": "2026-12-28T15:38:21.698Z",
-    "inputHash": "b2f6e7047574325c",
+    "createdAt": "2026-12-28T22:13:40.717Z",
+    "inputHash": "076c07696b25307f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "Inside Texas Football"
     ],
     "summary": null
   },
@@ -1690,6 +1692,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yardbarker"
+    ],
+    "summary": null
+  },
+  "3a472ebf45944305": {
+    "createdAt": "2026-12-28T22:13:40.717Z",
+    "inputHash": "9b9d18c1d6836c4e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
     ],
     "summary": null
   },
@@ -4583,6 +4594,15 @@
     ],
     "summary": "Miami moved to No. 5 in the reseeded College Football Playoff bracket, bumping Texas out of that spot entering the quarterfinals. Georgia holds the No. 1 seed, while four teams with first-round byes look to reverse a 1-7 quarterfinal record."
   },
+  "b9e63cf4e6e7682c": {
+    "createdAt": "2026-12-28T22:13:40.717Z",
+    "inputHash": "c4f7e332da503a66",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Josiah Sharma has decided to transfer from Texas and enter the NCAA transfer portal. The defensive lineman played in six games in 2026, logging two tackles against Texas State, and three games as a freshman. He spent two seasons at Texas after arriving as a four-star recruit in the 2025 signing class."
+  },
   "ba19dff1736baf21": {
     "createdAt": "2026-12-26T18:13:53.169Z",
     "inputHash": "42075e7b1e63eae8",
@@ -4929,15 +4949,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
-    ],
-    "summary": null
-  },
-  "cc2c2e5193df2c31": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "218195769fa451fd",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
     ],
     "summary": null
   },
@@ -5381,15 +5392,6 @@
       "Longhorns Wire"
     ],
     "summary": null
-  },
-  "dfc5c3ea96d8bbc7": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "f3aec5b2f25e3558",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports"
-    ],
-    "summary": "Houston's loss to LSU gave Texas the top spot in the latest college basketball rankings. LSU climbed to No. 3 after its win and sits at 11-0 under Will Wade."
   },
   "dfd50fcf7f40d70d": {
     "createdAt": "2026-12-20T06:41:02.251Z",
