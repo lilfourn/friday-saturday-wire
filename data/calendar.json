@@ -20981,7 +20981,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        141,
         132,
         140,
         139,
@@ -21034,7 +21033,8 @@
         145,
         144,
         143,
-        142
+        142,
+        141
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21233,7 +21233,8 @@
         "Michele Eglinger": "Scarborough HS",
         "Paulette Moegle": "San Marcos HS",
         "Pennee Hall": "Barbers Hill HS",
-        "Yulonda Wimbish": "Victoria HS"
+        "Yulonda Wimbish": "Victoria HS",
+        "Andrea Lloyd": "Moscow HS"
       },
       "indexed": 550
     },

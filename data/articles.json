@@ -1,5 +1,26 @@
 [
   {
+    "id": "5bca07883667e2eb",
+    "title": "Concerning Weather Forecast Emerges Ahead Of Texas-Wake Forest Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/concerning-weather-forecast-emerges-ahead-190634963.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T19:06:34.000Z",
+    "snippet": "PASADENA, Calif. — The Texas Longhorns and Wake Forest Demon Deacons may encounter an additional obstacle when they meet in Friday’s College Football Playoff…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/1f9c4c7e3847cc3bde4da1473cef966c.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "5bca07883667e2eb"
+  },
+  {
     "id": "2100af26851cc0bc",
     "title": "NFL Injury Report, Week 17: Latest news, updates for CeeDee Lamb, Bijan Robinson, Geno Smith and more players for fantasy football championship week",
     "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html",
@@ -21235,30 +21256,6 @@
       "Boise State"
     ],
     "clusterId": "24c31b323c092ae9"
-  },
-  {
-    "id": "038b1809ba184d3d",
-    "title": "Texas OL has personnel, protection problems heading into CFP",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108907/texas-longhorns-offensive-line-personnel-protection",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-14T13:10:00.000Z",
-    "snippet": "Trevor Goosby isn’t walking through the door of the Texas Longhorns football facility to do anything other than rehabilitate his torn patella tendon — which…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308365812.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Trevor Goosby"
-    ],
-    "athletes": [
-      "Trevor Goosby"
-    ],
-    "clusterId": "038b1809ba184d3d"
   },
   {
     "id": "14ea12af018b36b0",

@@ -92,15 +92,6 @@
     ],
     "summary": "Boise State quarterback Maddux Madsen suffered an apparent head injury in the first half of Saturday's College Football Playoff game at Texas. The fifth-year senior entered the medical blue tent and had thrown for 2,847 yards and 21 touchdowns this season."
   },
-  "038b1809ba184d3d": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "ef8ded42a5cddf0e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas' offensive line faces personnel and protection problems before the College Football Playoff matchup next Saturday against Boise State. Trevor Goosby is rehabilitating a torn patella tendon, while Brandon Baker and Andre Cojoe are dealing with high ankle sprains. Georgia sacked Arch Manning three times, hit him four times and pressured him nine more times in the SEC Championship game."
-  },
   "03ce1c7256d15f41": {
     "createdAt": "2026-12-23T04:20:13.678Z",
     "inputHash": "81a3704a8d14d216",
@@ -2482,6 +2473,15 @@
       "Inside Texas"
     ],
     "summary": "An early projection returns Kentucky to the Top 25 after an unranked week and places UConn at 18, down from 16. Kentucky beat North Carolina in the CBS Sports Classic, and the AP Poll Top 25 releases Monday."
+  },
+  "5bca07883667e2eb": {
+    "createdAt": "2026-12-28T19:38:51.519Z",
+    "inputHash": "8f349dd6a882899c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": null
   },
   "5bf624048ff4dfc9": {
     "createdAt": "2026-12-21T03:16:17.326Z",
