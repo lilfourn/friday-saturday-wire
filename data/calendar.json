@@ -20840,7 +20840,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        148,
         147,
         146,
         145,
@@ -20893,7 +20892,8 @@
         152,
         151,
         150,
-        149
+        149,
+        148
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21059,7 +21059,9 @@
         "Cobi Kennedy": "Duncanville HS",
         "Nekeshia Henderson": "South Oak Cliff HS",
         "Tammy Jones": "Elsik HS",
-        "Tracie Swayden": "Amarillo HS"
+        "Tracie Swayden": "Amarillo HS",
+        "Benita Pollard": "Waco HS",
+        "Kristi Inman": "Savanna HS"
       },
       "indexed": 550
     },

@@ -288,13 +288,14 @@
     "summary": "Texas quarterback Arch Manning could play his final college game when Texas faces Wake Forest in the CFP quarterfinal at the Rose Bowl. He has spent the past four years in Austin, but his future after the 2026 season is unknown."
   },
   "081e93734e434c18": {
-    "createdAt": "2026-12-27T22:16:07.635Z",
-    "inputHash": "a497d6f1f1fb7bb5",
+    "createdAt": "2026-12-28T04:21:57.132Z",
+    "inputHash": "350c3ec89f4978d4",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "TexasLonghorns.com"
+      "TexasLonghorns.com",
+      "Orangebloods"
     ],
-    "summary": "Texas hosts East Texas A&M in men's basketball on Tuesday at Moody Center. The game is set for 7 p.m. CT on SEC Network+."
+    "summary": "Texas hosts East Texas A&M on Tuesday at 7 p.m. CT in Moody Center. The game airs on SEC Network+."
   },
   "083989b7bc09de48": {
     "createdAt": "2026-12-27T21:10:50.956Z",
