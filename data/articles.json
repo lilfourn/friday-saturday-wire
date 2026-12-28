@@ -1,5 +1,51 @@
 [
   {
+    "id": "be60f0d674e20c56",
+    "title": "How Steve Sarkisian, Arch Manning and Texas survived a season-long circus of scrutiny",
+    "url": "https://www.nytimes.com/athletic/7892117/2026/12/28/arch-manning-steve-sarkisian-texas-cfp/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T10:45:22.000Z",
+    "snippet": "Millions tuned in weekly to watch Manning, Sarkisian and one of the most expensive teams in college football navigate a season of trials.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/27161005/GettyImages-2310736547-scaled-e1798405911395.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "be60f0d674e20c56"
+  },
+  {
+    "id": "3c079e3f07e1bf15",
+    "title": "Texas Vs. Wake Forest: How To Watch, Kickoff Time, TV Channel, And More",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-watch-103414302.html",
+    "source": "Stadium Rant",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T10:34:14.000Z",
+    "snippet": "The Texas Longhorns are one win away from reaching the College Football Playoff semifinals; however, they must overcome a historic Wake Forest Demon Deacons…",
+    "image": {
+      "url": "https://media.zenfs.com/en/stadium_rant_681/1d65091d9331c0e17bce6d179fe14c79.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "3c079e3f07e1bf15"
+  },
+  {
     "id": "8b38156f175f983f",
     "title": "CFP Quarterfinal Picks: Utah-Miami, Notre Dame-Iowa, Georgia-BYU & Wake Forest-Texas",
     "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM1953111890.mp3",
@@ -21192,51 +21238,6 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "8c8bf9ff9085b9ce"
-  },
-  {
-    "id": "1e76be1196b3c209",
-    "title": "Full CFP Bracket & National Championship Picks | Can Texas Finally Beat Georgia?",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/2b3d356d-3c06-4462-8601-b25acc87ec72/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=2b3d356d-3c06-4462-8601-b25acc87ec72&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-12T15:00:00.000Z",
-    "snippet": "Full CFP Bracket & National Championship Picks | Can Texas Finally Beat Georgia?",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "1e76be1196b3c209"
-  },
-  {
-    "id": "596b41b37dd25762",
-    "title": "AWESOME: Why Texas Defense CLEANING UP National Awards is HUGE for Recruiting | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/f3cd3a3d-b7c2-4190-b337-41adb764a36a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=f3cd3a3d-b7c2-4190-b337-41adb764a36a&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-12T14:35:00.000Z",
-    "snippet": "Texas Longhorns dominate college football awards season as Colin Simmons, Rasheem Biles, and Jelani McDonald rack up national honors, fueling the team’s…",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/409712a6-30e7-4d5a-af29-e27fe276eb02/3000x3000/photo_cutout_version_logo_right_2026_12_12t082646049.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Colin Simmons",
-      "Rasheem Biles",
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Colin Simmons",
-      "Jelani McDonald"
-    ],
-    "clusterId": "596b41b37dd25762"
   },
   {
     "id": "14ea12af018b36b0",

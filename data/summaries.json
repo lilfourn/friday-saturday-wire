@@ -1701,6 +1701,15 @@
     ],
     "summary": "Scottie Scheffler ended 2026 with a bigger lead at No. 1 in the world, despite not winning a major for the first time since 2023. He lost nearly twice as many ranking points as anyone earned under the Official World Golf Ranking formula, yet his lead over Rory McIlroy will reach 7.65 points when the final rankings are published next week. Cameron Young is at No. 3."
   },
+  "3c079e3f07e1bf15": {
+    "createdAt": "2026-12-28T11:12:54.175Z",
+    "inputHash": "6e837f015064baa0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Stadium Rant"
+    ],
+    "summary": "Texas and Wake Forest will play in the College Football Playoff quarterfinal at the Rose Bowl on Friday, January 1, 2027, with an 8 p.m. ET kickoff. No. 5 Texas enters after a 44-18 win over Boise State, while No. 4 Wake Forest has a 12-1 record and an ACC championship. The winner advances to the CFP semifinals."
+  },
   "3c1ab389e263d078": {
     "createdAt": "2026-12-23T22:12:31.239Z",
     "inputHash": "0733e699a89cd3e2",
@@ -4606,6 +4615,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "No. 5 Texas remained unbeaten at 14-0 after Boise State missed a 50-yard field goal in the first round of the College Football Playoff. Dylan Riley dropped a potential 71-yard touchdown and later fumbled on an opening drive. Boise State was trying to end an 11-game losing streak against power conference opponents."
+  },
+  "be60f0d674e20c56": {
+    "createdAt": "2026-12-28T11:12:54.175Z",
+    "inputHash": "04d7cdb66ae7f699",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
+    ],
+    "summary": null
   },
   "be985e8ad7abddb3": {
     "createdAt": "2026-12-20T13:11:34.324Z",
