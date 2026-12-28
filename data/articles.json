@@ -1,5 +1,24 @@
 [
   {
+    "id": "e8b2a0b4eab081ce",
+    "title": "Cavs center Jarrett Allen takes to the court in Chuck Taylors, records double-double in win over Wizards",
+    "url": "https://sports.yahoo.com/nba/article/cavs-center-jarrett-allen-takes-to-the-court-in-chuck-taylors-records-double-double-in-win-over-wizards-014525529.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T01:40:03.000Z",
+    "snippet": "Allen stepped out in high top Converse sneakers on Sunday, dropping 16 points in the 123-104 win.",
+    "image": {
+      "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/9a644150-f229-40d0-92bd-047e55f494b6"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "athletes": [
+      "Jarrett Allen"
+    ],
+    "clusterId": "e8b2a0b4eab081ce"
+  },
+  {
     "id": "a7ba7431855bce09",
     "title": "Texas Longhorns Football: Wake Releases Rose Bowl Helmet",
     "url": "https://www.orangebloods.com/2026/12/27/texas-longhorns-football-wake-releases-rose-bowl-helmet/",
@@ -123,6 +142,26 @@
       "Colin Simmons"
     ],
     "clusterId": "158817f6f6da7025"
+  },
+  {
+    "id": "cce9498e1457b0d3",
+    "title": "Texas Longhorns Football: Stoops Goes Bye-Bye?",
+    "url": "https://www.orangebloods.com/2026/12/27/texas-longhorns-football-stoops-goes-bye-bye/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-27T22:40:00.000Z",
+    "snippet": "Multiple sources all over the nation are reporting that Texas Longhorns Football Special Assistant to the Head Coach Mark Stoops will be taking over the…",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/08/06172612/Mark-Stoops-scaled.jpg",
+      "width": 2560,
+      "height": 1707
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "cce9498e1457b0d3"
   },
   {
     "id": "50ad4628c60d7548",
@@ -21096,7 +21135,7 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
-    "clusterId": "18ea0ae27e06e1f2"
+    "clusterId": "cfd974888dc09ccf"
   },
   {
     "id": "14ea12af018b36b0",
@@ -21242,42 +21281,6 @@
       "Jelani McDonald"
     ],
     "clusterId": "0735e81114b5c2f4"
-  },
-  {
-    "id": "5c992b4b1164ace4",
-    "title": "No. 5 Football trio named Walter Camp First-Team All-Americans",
-    "url": "https://texaslonghorns.com/news/2026/12/11/no-5-football-trio-named-to-walter-camp-first-team-all-americans",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/football",
-    "kind": "article",
-    "publishedAt": "2026-12-12T00:37:00.000Z",
-    "snippet": "It's the first time in program history that Texas has had three Walter Camp First-Team All-Americans on defense.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/9/Emmett_Mosley_V__Zina_Umeozulu__Rasheem_Biles__MJ_Morris__Lance_Jackson_Football_vs_UTSA_MY2502.JPG"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-football",
-    "clusterId": "5c992b4b1164ace4"
-  },
-  {
-    "id": "18ea0ae27e06e1f2",
-    "title": "How to Watch No. 3 Texas vs. No. 16 Miami, Injuries, Odds & More",
-    "url": "https://www.si.com/college/texas/basketball/how-to-watch-no-3-texas-vs-no-16-miami-injuries-odds-more",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-12T00:06:46.000Z",
-    "snippet": "The Texas Longhorns and Miami Hurricanes will face off for the first time since the 2023 Elite Eight.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2667,h_1500,x_0,y_213/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9kg9hy59q511svk7c.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "18ea0ae27e06e1f2"
   },
   {
     "id": "934e4a1352692031",

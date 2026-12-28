@@ -2438,15 +2438,6 @@
     ],
     "summary": "Quinn Ewers, a former Texas Longhorns quarterback, made his first career start as Jacksonville beat the Houston Texans in Houston. He finished 11 of 23 passes for 80 yards, no touchdowns and an interception."
   },
-  "5c992b4b1164ace4": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "6ab8ba390fae275c",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": "Texas had three defensive players named Walter Camp First-Team All-Americans, the first time the program had three on defense."
-  },
   "5d19509b8531dbbf": {
     "createdAt": "2026-12-19T18:11:29.577Z",
     "inputHash": "8005516eb63f6268",
@@ -4932,6 +4923,15 @@
     ],
     "summary": "No. 3 Texas beat No. 16 Duke 84-80 Saturday at the Players Era Women’s Basketball Showcase. Madison Booker led the Longhorns with a game-high 37 points and took over the third quarter, scoring 16 points on 6-of-8 shooting while outscoring Duke’s entire lineup. She went 4-for-4 at the free-throw line in the final 26 seconds as Texas held on after Duke cut the lead to one."
   },
+  "cce9498e1457b0d3": {
+    "createdAt": "2026-12-28T02:20:29.655Z",
+    "inputHash": "34a6859f7f320fe8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": "Mark Stoops is expected to take over as Missouri's defensive coordinator. He is the special assistant to the head coach at Texas."
+  },
   "cd4a5406410ee011": {
     "createdAt": "2026-12-24T19:11:27.206Z",
     "inputHash": "b743655ef7c01f9a",
@@ -5565,6 +5565,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "e8b2a0b4eab081ce": {
+    "createdAt": "2026-12-28T02:20:29.655Z",
+    "inputHash": "76ff3e85fb0ad35f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Cleveland center Jarrett Allen wore high-top Converse Chuck Taylors against the Washington Wizards on Sunday. Allen recorded 16 points and 10 rebounds in Cleveland's 123-104 win. The victory was Cleveland's second over Washington in four days and gave the Cavs four straight wins."
   },
   "e8ba59ff8934d54c": {
     "createdAt": "2026-12-18T17:47:21.824Z",

@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        512,
         513,
         515,
         517,
@@ -18701,7 +18700,8 @@
         508,
         509,
         510,
-        511
+        511,
+        512
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19241,7 +19241,26 @@
         "Steve Randolph": "",
         "Taylor Holladay": "",
         "Tommy Penders": "",
-        "Troy Ahrens": ""
+        "Troy Ahrens": "",
+        "Arnie Chavera": "",
+        "Brandon Brydson": "",
+        "Brannon Peters": "",
+        "Clint Koppe": "",
+        "David Bell": "",
+        "Dudley Haas": "",
+        "Ernie Arrendondo": "",
+        "Hugh Jons": "",
+        "Jay Vaught": "",
+        "Jeff Conway": "",
+        "Jose Flores": "",
+        "Marcus Hendry": "",
+        "Mark Lummis": "",
+        "Michael Burris": "",
+        "Roger Martinez": "",
+        "Stephen Larkin": "",
+        "Steve Heinrich": "",
+        "Tony Vasut": "",
+        "Zach Randle": ""
       },
       "indexed": 551
     },
