@@ -2865,13 +2865,13 @@
     "summary": "Nike ended its business relationship with Kevin Durant after nearly 20 years together. Durant signed a lifetime contract with Nike in 2023, joining only Michael Jordan and LeBron James in securing such a deal."
   },
   "6ac0f0a52d48a35f": {
-    "createdAt": "2026-12-27T22:38:08.118Z",
-    "inputHash": "1a1c235e9d32392b",
+    "createdAt": "2026-12-28T04:42:58.608Z",
+    "inputHash": "a861f926a87d3483",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Burnt Orange Nation"
     ],
-    "summary": "An atmospheric river is forecast to bring heavy rain to southern California before Friday’s Rose Bowl between the No. 4 Wake Forest Demon Deacons and the No. 5 Texas Longhorns. The latest projections have decreased, and the heavy rain is not expected to affect kickoff. A cold front behind the atmospheric river could bring gusty winds during the game."
+    "summary": "An atmospheric river is forecast to bring heavy rainfall to southern California before Friday’s Rose Bowl between the No. 4 Wake Forest Demon Deacons and the No. 5 Texas Longhorns. Rain projections have decreased from earlier models, and heavy rain is not expected to affect kickoff, but a cold front could cause gusty winds during the game."
   },
   "6b0e14fab669b1bd": {
     "createdAt": "2026-12-18T17:47:21.824Z",
