@@ -3096,6 +3096,15 @@
     ],
     "summary": "Texas is expected to use Emmett Mosley's slot corner pass play against Wake Forest in the Rose Bowl. The play has produced consistent results, and Mosley is the team's second-leading receiver with 51 catches for 747 yards and two touchdowns. The fifth-seeded Longhorns (11-3) face the fourth-seeded Demon Deacons (12-1) on New Year's Day."
   },
+  "74feaadd48b8146b": {
+    "createdAt": "2026-12-28T13:14:37.977Z",
+    "inputHash": "1690f446ea8e918f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Arch Manning’s NIL valuation was listed at $6.8 million in August 2025 and $2.5 million a year later, though a formula change affects the figures and they are not his actual earnings. He reportedly agreed to take less team money so Texas could invest in players around him. The 11-3 Longhorns are in the CFP quarterfinals, two wins from the national championship game."
+  },
   "75f914d72bf2e006": {
     "createdAt": "2026-12-20T23:39:35.884Z",
     "inputHash": "227d07d020f69cb1",
@@ -3602,16 +3611,6 @@
       "Inside Texas"
     ],
     "summary": "Texas has key roster decisions at every position in its 2027 outlook, with Arch Manning and other potential returners shaping the plan."
-  },
-  "9024c4841a8cd684": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "19e44519c6dd82a3",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI",
-      "Locked On Longhorns"
-    ],
-    "summary": "Boise State's two-headed rushing attack presents a challenge for Texas's defense. Will Muschamp must prepare his team for two different styles of running the football."
   },
   "904fe30f96569ad6": {
     "createdAt": "2026-12-22T03:17:31.878Z",

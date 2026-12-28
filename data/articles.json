@@ -18,6 +18,30 @@
     "clusterId": "77c3ba805d2aa0f3"
   },
   {
+    "id": "74feaadd48b8146b",
+    "title": "Arch Manning's Perplexing $4.3M Loss Suggests He Took Massive Pay Cut For Texas Teammates",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-mannings-perplexing-4-3m-113000309.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T11:30:00.000Z",
+    "snippet": "Arch Manning’s NIL valuation has fallen by $4.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/41ac5fd3314d0598e41db460110e074e.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "74feaadd48b8146b"
+  },
+  {
     "id": "be60f0d674e20c56",
     "title": "How Steve Sarkisian, Arch Manning and Texas survived a season-long circus of scrutiny",
     "url": "https://www.nytimes.com/athletic/7892117/2026/12/28/arch-manning-steve-sarkisian-texas-cfp/",
@@ -21216,28 +21240,6 @@
       "Jelani McDonald"
     ],
     "clusterId": "cf2ba6a76918f49d"
-  },
-  {
-    "id": "9024c4841a8cd684",
-    "title": "Boise State's Backfield Presents a Unique Challenge for the Texas Defense",
-    "url": "https://www.si.com/college/texas/football/boise-state-backfield-presents-a-unique-challenge-for-the-texas-defense",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-12T18:00:00.000Z",
-    "snippet": "Boise State's two-headed rushing attack gives Texas a unique defensive challenge, forcing Will Muschamp to prepare for two styles of running the football.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1080,h_607,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/longhorns_country/01m3ymn1jvwcw5rtsy4d.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State",
-      "Will Muschamp"
-    ],
-    "clusterId": "9024c4841a8cd684"
   },
   {
     "id": "14ea12af018b36b0",

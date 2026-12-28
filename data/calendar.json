@@ -18636,7 +18636,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        518,
         519,
         520,
         521,
@@ -18701,7 +18700,8 @@
         512,
         513,
         515,
-        517
+        517,
+        518
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19325,7 +19325,27 @@
         "Scott Pugh": "",
         "Shane Halter": "",
         "Steve Farmer": "",
-        "Tim Belk": ""
+        "Tim Belk": "",
+        "Brian Dare": "",
+        "Curry Harden": "",
+        "David Lowery": "",
+        "David Tollison": "",
+        "Gene Taylor": "",
+        "Henry Werland": "",
+        "Jason Heath": "",
+        "Jeff Seale": "",
+        "Joel Heath": "",
+        "Johnny Walker": "",
+        "Kirk Dressendorfer": "",
+        "Lance Jones": "",
+        "Mark Smith": "",
+        "Mike Bradley": "",
+        "Mike Purvis": "",
+        "Paul Meade": "",
+        "Ruben Grajeda": "",
+        "Scott Fredrickson": "",
+        "Todd Hotz": "",
+        "Trent Turner": ""
       },
       "indexed": 551
     },
