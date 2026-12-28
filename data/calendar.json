@@ -20821,7 +20821,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        149,
         148,
         147,
         146,
@@ -20874,7 +20873,8 @@
         153,
         152,
         151,
-        150
+        150,
+        149
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21035,7 +21035,12 @@
         "Angie Jo Ogletree": "Panhandle HS",
         "Danielle Viglione": "Del Campo HS",
         "Erica Routt": "Kempner HS",
-        "Stefani Andrus": "Amarillo HS"
+        "Stefani Andrus": "Amarillo HS",
+        "Christine Ruffner": "Lassiter HS",
+        "Cobi Kennedy": "Duncanville HS",
+        "Nekeshia Henderson": "South Oak Cliff HS",
+        "Tammy Jones": "Elsik HS",
+        "Tracie Swayden": "Amarillo HS"
       },
       "indexed": 550
     },
