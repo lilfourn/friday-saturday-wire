@@ -662,15 +662,6 @@
     ],
     "summary": null
   },
-  "157d5a48abd0c3fc": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "ec9fb6c44b0a8eb9",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "158817f6f6da7025": {
     "createdAt": "2026-12-27T23:11:16.958Z",
     "inputHash": "38cacdf24163995b",
@@ -2947,6 +2938,15 @@
     ],
     "summary": "Arch Manning could play in the final game of his college football career when Texas faces Wake Forest in the Rose Bowl."
   },
+  "6bea63b479c2e138": {
+    "createdAt": "2026-12-28T23:11:13.805Z",
+    "inputHash": "fcd9980c041af1de",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": "Luke Wafle is looking to leave USC after one year with the Trojans. Ohio State and Texas are among the top options for the standout freshman in the transfer portal."
+  },
   "6cb04dbf1fdcfeed": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "7b37db42bddaedeb",
@@ -3686,16 +3686,6 @@
       "ESPN"
     ],
     "summary": "Boise State quarterback Maddux Madsen went to the medical tent after slamming his helmet on the turf in the College Football Playoff game against Texas. He was being evaluated for a concussion, and trainers later took his helmet as he appeared to be done for the day. Boise State trailed 14-0 with six minutes remaining in the first half."
-  },
-  "91900349a029586b": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "bea66b0eea9bda2f",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation",
-      "Bleacher Report"
-    ],
-    "summary": "Texas quarterback Arch Manning said Monday he was feeling good after a photo of him wearing an arm sling drew attention. He suffered a minor clavicle injury on a hit by a Georgia defender in the SEC Championship game and was at practice Monday. Coach Steve Sarkisian said Manning looked really good, and Texas is preparing for Saturday's College Football Playoff matchup against Boise State."
   },
   "91d293f0ea996067": {
     "createdAt": "2026-12-20T18:15:55.715Z",
@@ -5917,6 +5907,16 @@
       "SB Nation"
     ],
     "summary": "Some Rose Bowl traditions have ended for Texas as the expanded College Football Playoff shortens bowl week. Coach Steve Sarkisian joked that his players can take their own Disneyland trips, and the Longhorns play Wake Forest in a quarterfinal on New Year’s Day. He expects the game itself to feel like the Rose Bowl despite losing events such as the Beef Bowl."
+  },
+  "f54b4c98d7ab306f": {
+    "createdAt": "2026-12-28T23:11:13.805Z",
+    "inputHash": "d7ace788c9e64d67",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "SB Nation"
+    ],
+    "summary": "Texas coach Steve Sarkisian says the new one-time transfer rule should make players pause and lead to more rational, fewer emotional decisions. The Protect College Sports Act allows one transfer without penalty, and a later transfer makes a player ineligible for the next season unless an exception applies, including graduating or having their head coach leave."
   },
   "f5565a5fd6a087a9": {
     "createdAt": "2026-12-18T17:47:21.824Z",

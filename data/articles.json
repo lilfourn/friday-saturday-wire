@@ -1,5 +1,89 @@
 [
   {
+    "id": "b06253339476bc3b",
+    "title": "Texas women's basketball legend Annette Smith-Knight dies at 64",
+    "url": "https://www.kxan.com/sports-general/horns-report/texas-womens-basketball-legend-annette-smith-knight-dies-at-64/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T22:57:27.000Z",
+    "snippet": "Annette Smith-Knight, Texas basketball's all-time leading scorer and a member of the Longhorns' undefeated 1986 national championship team, died Sunday at the…",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP24075542662367.jpg?w=900"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "kxan-horns-report",
+    "athletes": [
+      "Annette Smith"
+    ],
+    "clusterId": "6e44aa0523adb4d8"
+  },
+  {
+    "id": "486e7613c0f51f7c",
+    "title": "Steve Sarkisian believes changing transfer rules will lead to more ‘rational’ instead of ‘emotional’ decisions",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-believes-changing-transfer-224000964.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T22:40:00.000Z",
+    "snippet": "“I think it's forcing a little bit more pause in the decision making.”",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/b9d74ccaaca714f8a046137d853f479c.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "486e7613c0f51f7c"
+  },
+  {
+    "id": "f54b4c98d7ab306f",
+    "title": "Steve Sarkisian believes changing transfer rules will lead to more ‘rational’ instead of ‘emotional’ decisions",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109545/steve-sarkisian-pcsa-transfer-rule-changes",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T22:40:00.000Z",
+    "snippet": "“Out of control.”",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310364148.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "486e7613c0f51f7c"
+  },
+  {
+    "id": "6bea63b479c2e138",
+    "title": "Luke Wafle landing spots: Ohio State, Texas among top options for USC star in transfer portal",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/luke-wafle-landing-spots-transfer-portal/0e32749ea4be8ea409b0381b",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-28T22:37:41.000Z",
+    "snippet": "USC's standout freshman is looking to move on after one year with the Trojans.",
+    "image": {
+      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/2026-11-28T204449Z_402468359_MT1USATODAY30467149_RTRMADP_3_NCAA-FOOTBALL-SOUTHERN-CALIFORNIA-AT-UCLA.JPG?itok=5U2Wd7-2"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Ohio State"
+    ],
+    "clusterId": "6bea63b479c2e138"
+  },
+  {
     "id": "d659dd862b3a3489",
     "title": "Texas is Losing a Defensive Linemen to the Transfer Portal Before CFP",
     "url": "https://www.si.com/college/texas/football/texas-is-losing-a-defensive-linemen-to-the-transfer-portal-before-cfp",
@@ -19837,7 +19921,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "6198ce50ddc8d333"
+    "clusterId": "2b7521fbd0efcfe7"
   },
   {
     "id": "cc2bb20c8ae01acd",
@@ -20559,7 +20643,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "9e75e4e58c460d0f"
+    "clusterId": "2b7521fbd0efcfe7"
   },
   {
     "id": "9ba4f528eb8ec8bd",
@@ -20600,7 +20684,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "9e75e4e58c460d0f"
+    "clusterId": "2b7521fbd0efcfe7"
   },
   {
     "id": "a43fdeb352bcd1ba",
@@ -21116,7 +21200,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "9e75e4e58c460d0f"
+    "clusterId": "5ca1ba84a8143c68"
   },
   {
     "id": "3faf22e0c34a4fca",
@@ -21183,92 +21267,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "91900349a029586b"
-  },
-  {
-    "id": "91900349a029586b",
-    "title": "Texas QB Arch Manning: ‘I’m fine, feeling good’ after wearing sling",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108923/arch-manning-sling-injury-report-steve-sarkisian",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-14T20:09:23.000Z",
-    "snippet": "AUSTIN — Steve Sarkisian couldn’t believe it.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308458836.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Arch Manning",
-      "Steve Sarkisian"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "91900349a029586b"
-  },
-  {
-    "id": "9e75e4e58c460d0f",
-    "title": "Steve Sarkisian Previews Texas vs. Boise State in the CFP First Round | Full Press Conference",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/38c1c358-6f47-4496-b18f-55f7a07a91ba/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=38c1c358-6f47-4496-b18f-55f7a07a91ba&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-14T20:03:46.000Z",
-    "snippet": "Steve Sarkisian meets with media prior to Boise State game.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/6e884fc7-eca6-44c6-86bd-bdc6022ef1a3/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Steve Sarkisian",
-      "Boise State"
-    ],
-    "clusterId": "9e75e4e58c460d0f"
-  },
-  {
-    "id": "a45ab7d1d86f98c4",
-    "title": "Video: Steve Sarkisian game week press conference (Dec. 14)",
-    "url": "https://texaslonghorns.com/news/2026/12/14/football-video-steve-sarkisian-game-week-press-conference-dec-14",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/football",
-    "kind": "article",
-    "publishedAt": "2026-12-14T20:03:00.000Z",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/14/Screenshot_2026-12-14_at_2.03.28_PM.png"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-football",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "a45ab7d1d86f98c4"
-  },
-  {
-    "id": "157d5a48abd0c3fc",
-    "title": "Three Texas Veterans Whose Returns Would Change the 2027 Roster",
-    "url": "https://www.si.com/college/texas/football/three-texas-veterans-whose-returns-would-change-the-2027-roster",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-14T20:00:01.000Z",
-    "snippet": "Looking ahead to the 2027 College Football season, some players' decisions whether or not to return to the roster could make all the difference.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3317,h_1865,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9s6tphjafpey3ktte.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "157d5a48abd0c3fc"
+    "clusterId": "8aceb7aac5e2db63"
   },
   {
     "id": "14ea12af018b36b0",
