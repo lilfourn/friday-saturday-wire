@@ -1805,15 +1805,6 @@
     ],
     "summary": "Fresno State coach Matt Entz is leaving after two seasons to replace Jake Dickert as Wake Forest's head coach. The move comes as the college football coaching carousel picks up speed."
   },
-  "3faf22e0c34a4fca": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "8194e46db4bdb4c4",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas safety Zelus Hicks will enter the NCAA transfer portal when it opens in January, with three seasons of eligibility remaining. Hicks appeared in just six snaps during his two seasons at Texas, all in the win over Sam Houston. He is the fourth current Longhorn intending to enter the portal, joining dismissed linebacker Ty’Anthony Smith."
-  },
   "4043c328ecb16e00": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "fafe2ef98e4b813f",
@@ -3097,15 +3088,6 @@
     ],
     "summary": "Booker was named national and SEC player of the week after averaging 29.5 points per game and leading Texas to two ranked wins."
   },
-  "7330f4af3610ba19": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "7ab63e9f85a1cdf0",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "74ac7fda03a5e83e": {
     "createdAt": "2026-12-27T02:19:22.791Z",
     "inputHash": "9c2a77d092604620",
@@ -3475,6 +3457,16 @@
       "TexasLonghorns.com"
     ],
     "summary": "Texas hosts Prairie View A&M at the Moody Center on Monday, December 21, 2026. The game starts at 7 p.m. CT and airs on SEC Network+."
+  },
+  "8283a5a50debef4c": {
+    "createdAt": "2026-12-28T23:38:06.975Z",
+    "inputHash": "f396727fd2843cd1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Sporting News",
+      "Sporting News"
+    ],
+    "summary": "Luke Wafle is entering the transfer portal after one year with USC, despite a deal meant to last multiple years. The former five-star pass-rusher is looking to move on after an impressive season. USC could try to fight his decision, but he appears ready to start fresh elsewhere."
   },
   "8362574369e46998": {
     "createdAt": "2026-12-26T21:37:43.523Z",
@@ -4540,13 +4532,15 @@
     "summary": null
   },
   "b5a8e01ccbacc2ab": {
-    "createdAt": "2026-12-28T17:11:50.565Z",
-    "inputHash": "5cae28a68e9fc0c2",
+    "createdAt": "2026-12-28T23:38:06.975Z",
+    "inputHash": "085b47187dc20ef9",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "Burnt Orange Nation",
+      "Yardbarker"
     ],
-    "summary": "Jett Walker is set to enter the NCAA transfer portal after playing in one game for Texas this season. The freshman was part of Texas' Class of 2026 and will have four seasons of eligibility. The transfer portal opens on January 4th."
+    "summary": "Texas freshman running back Jett Walker plans to enter the NCAA transfer portal after playing in one game this season. Walker told On3 on Monday he will have four seasons of eligibility."
   },
   "b5f05bf2046ac003": {
     "createdAt": "2026-12-26T10:39:41.620Z",

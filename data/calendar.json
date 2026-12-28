@@ -20844,7 +20844,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        140,
         139,
         137,
         135,
@@ -20897,7 +20896,8 @@
         143,
         142,
         141,
-        132
+        132,
+        140
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21103,7 +21103,11 @@
         "Cara Priddy": "Central HS",
         "Fran Harris": "South Oak Cliff HS",
         "Gay Hemphill": "Plainview HS",
-        "Kamie Ethridge": "Monterey HS"
+        "Kamie Ethridge": "Monterey HS",
+        "Andrea Llyod": "Moscow HS",
+        "Kriss Ethridge": "Monterey HS",
+        "Lisa Lukefahr": "Hanna HS",
+        "Shell Bollin": "McKinney HS"
       },
       "indexed": 550
     },
