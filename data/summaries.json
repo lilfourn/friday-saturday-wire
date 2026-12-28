@@ -644,15 +644,6 @@
     ],
     "summary": "The Westlake Chaparrals' season ended Friday night with a close playoff loss to Houston-area school C.E. King. Westlake was the last Central Texas team remaining in the postseason."
   },
-  "14f7dfbbd12a7774": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "c7e41e399b5cd8a1",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods"
-    ],
-    "summary": null
-  },
   "15033b11824b4701": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "ba70600311ebb79e",
@@ -930,15 +921,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
-    ],
-    "summary": null
-  },
-  "203ee9239a58b03e": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "181dc70dd3bb3ade",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
     ],
     "summary": null
   },
@@ -2215,15 +2197,6 @@
     ],
     "summary": "Texas will face No. 4 Wake Forest in the Rose Bowl on January 1 after beating Boise State 44-18 in the playoff's first round. The Longhorns will play in Pasadena at 8 p.m. ET, with the winner advancing to the College Football Playoff semifinals. Wake Forest enters on a 12-1 record after winning the ACC championship and making its first Rose Bowl appearance."
   },
-  "519580e3f4197572": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "00377103b582f3f9",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": "Texas' No. 3 women's basketball team beat UTRGV 102-51. Breya Cunningham posted her fifth double-double of the season with 25 points and 12 rebounds."
-  },
   "51a2c8afeb3282ed": {
     "createdAt": "2026-12-23T15:38:16.401Z",
     "inputHash": "e7436e523b7ba71e",
@@ -2428,6 +2401,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "5a42648de4c7c0e5": {
+    "createdAt": "2026-12-28T18:15:45.578Z",
+    "inputHash": "97a0e0c091830133",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas will play fourth-seeded Wake Forest in the Rose Bowl for a chance to become the only program to reach three College Football Playoff semifinals over the past four seasons. The 11-3 Longhorns and 12-1 Demon Deacons kick off at 7 p.m. Central on New Year’s Day on ESPN. A win would give coach Steve Sarkisian his 60th victory at Texas."
   },
   "5a5533a6dd99b292": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -5847,6 +5829,15 @@
       "USA TODAY Sports"
     ],
     "summary": "Kevin Durant fired back at former Cavaliers players J.R. Smith, Kevin Love, Richard Jefferson and Iman Shumpert, saying he never wanted them to celebrate and that his mission was to spoil their parade. He responded after they discussed his move to Golden State on the Road Trippin' podcast. Durant helped the Warriors win NBA championships over Cleveland in 2017 and 2018 and earned Finals MVP honors both times."
+  },
+  "f2afe5b264acb06f": {
+    "createdAt": "2026-12-28T18:15:45.578Z",
+    "inputHash": "32533723e27894f7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Texas coach Steve Sarkisian shared a private message to players and staff after consecutive losses to Oklahoma and Florida, warning against whining and urging unity. Texas responded with six straight wins, entered the playoff as the No. 5 seed and beat Boise State 44-18 on Dec. 19. The Longhorns (11-3) face fourth-seeded Wake Forest (12-1) on Jan. 1 in the Rose Bowl."
   },
   "f2dc3013e7e38fb9": {
     "createdAt": "2026-12-19T09:11:00.388Z",
