@@ -20943,7 +20943,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        143,
         142,
         141,
         132,
@@ -20996,7 +20995,8 @@
         147,
         146,
         145,
-        144
+        144,
+        143
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21183,7 +21183,11 @@
         "Denise Forestier": "Lee HS",
         "Ellen Bayer": "Saguaro HS",
         "Lyssa McBride": "Clear Creek HS",
-        "Susan Anderson": "Mt. Baker HS"
+        "Susan Anderson": "Mt. Baker HS",
+        "Catarina Pollini": "P. Lioy",
+        "Clarissa Davis": "John Jay HS",
+        "Lisa Andrews": "Calallen HS",
+        "Marie Pesch": "Bovina HS"
       },
       "indexed": 550
     },

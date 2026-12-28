@@ -1,5 +1,26 @@
 [
   {
+    "id": "89381e557a46ad84",
+    "title": "Wake Forest vs. Texas playoff tickets: See the latest prices, seats, time for CFP Quarterfinal game at Rose Bowl",
+    "url": "https://www.sportingnews.com/us/tickets/news/wake-forest-texas-playoff-tickets-cfp-quarterfinal-rose-bowl/32c3c36347080ce9eeb098db",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-28T15:28:01.000Z",
+    "snippet": "Wake Forest and Texas will meet in the CFP Quarterfinals at the Rose Bowl.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/Split%20%286%29.png?itok=prjUqYF9"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "89381e557a46ad84"
+  },
+  {
     "id": "68b07bddeb5748f7",
     "title": "Tracking potential Texas transfer portal targets: Texas A&M OT Tyree Adams to enter the portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-tyree-adams",
@@ -14,7 +35,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Texas A&M",
       "Wake Forest"
@@ -216,7 +237,7 @@
   },
   {
     "id": "be60f0d674e20c56",
-    "title": "How Steve Sarkisian, Arch Manning and Texas survived a season-long circus of scrutiny",
+    "title": "How Steve Sarkisian, Arch Manning and Texas came back from a season on the brink",
     "url": "https://www.nytimes.com/athletic/7892117/2026/12/28/arch-manning-steve-sarkisian-texas-cfp/",
     "source": "The Athletic",
     "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
@@ -4680,27 +4701,6 @@
       "Boise State"
     ],
     "clusterId": "5963852e3e542654"
-  },
-  {
-    "id": "89381e557a46ad84",
-    "title": "Wake Forest vs. Texas playoff tickets: See the latest prices, seats, time for CFP Quarterfinal game at Rose Bowl",
-    "url": "https://www.sportingnews.com/us/tickets/news/wake-forest-texas-playoff-tickets-cfp-quarterfinal-rose-bowl/32c3c36347080ce9eeb098db",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-23T08:30:01.000Z",
-    "snippet": "Wake Forest and Texas will meet in the CFP Quarterfinals at the Rose Bowl.",
-    "image": {
-      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/Split%20%286%29.png?itok=prjUqYF9"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "89381e557a46ad84"
   },
   {
     "id": "6b6dd506cf82b454",

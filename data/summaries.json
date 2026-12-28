@@ -825,6 +825,15 @@
     ],
     "summary": null
   },
+  "1cbb3ca80556e8e6": {
+    "createdAt": "2026-12-28T15:38:21.698Z",
+    "inputHash": "bb170beaca255b27",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Wake Forest has one of college football's best \"bend-don't-break\" defenses, making every play difficult without generating much havoc."
+  },
   "1cdee853d6d3479e": {
     "createdAt": "2026-12-27T03:37:53.469Z",
     "inputHash": "d4ae77a8950ab984",
@@ -905,6 +914,15 @@
       "CBS Sports"
     ],
     "summary": "Texas will face Wake Forest in the Rose Bowl after the Longhorns advanced to the College Football Playoff quarterfinals. Wake Forest interim coach Justin Kramer will lead the team in the game after Jake Dickert’s exit to Michigan."
+  },
+  "20133498273c8e86": {
+    "createdAt": "2026-12-28T15:38:21.698Z",
+    "inputHash": "b2f6e7047574325c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
   },
   "203ee9239a58b03e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1040,13 +1058,13 @@
     "summary": "Boise State faces Texas on Saturday as a nearly three-touchdown underdog."
   },
   "2420519c4ea7a9be": {
-    "createdAt": "2026-12-28T05:15:07.196Z",
-    "inputHash": "745cb148a8b26aa0",
+    "createdAt": "2026-12-28T15:38:21.698Z",
+    "inputHash": "7cc30c1fce4699c8",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "SB Nation"
     ],
-    "summary": "The Cleveland Cavaliers were unhappy that Jarrett Allen played in Chuck Taylor shoes, with Donovan Mitchell and coach Kenny Atkinson telling him not to do it again. Allen scored 16 points and grabbed 10 rebounds while shooting 6-of-9 in the Cavaliers' win over Washington. Allen gave the same postgame explanation twice, saying, \"It’s just one of them days.\""
+    "summary": "Jarrett Allen wore Converse Chuck Taylors while playing for the Cleveland Cavaliers against the Washington Wizards, surprising his teammates. Allen scored 16 points and grabbed 10 rebounds while shooting 6-of-9 from the field. Donovan Mitchell and Cavaliers coach Kenny Atkinson criticized the shoes after the win, and Mitchell told Allen never to play in them again."
   },
   "248ac57113e2dd8e": {
     "createdAt": "2026-12-20T22:42:16.468Z",
@@ -2846,6 +2864,15 @@
     ],
     "summary": "Wake Forest unveiled the helmet design it plans to wear for its College Football Playoff quarterfinal against Texas. The No. 4 Demon Deacons, 12-1 after beating Miami in the ACC Championship Game, will face No. 5 Texas, 11-3, at the Rose Bowl on New Year’s Day. The winner advances to the Playoff semifinals."
   },
+  "68b07bddeb5748f7": {
+    "createdAt": "2026-12-28T15:38:21.698Z",
+    "inputHash": "cffc83b0bfe1421e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas A&M offensive tackle Tyree Adams is set to enter the transfer portal next month. Adams started 12 games at left tackle for the Aggies last season."
+  },
   "6929d0af545f0954": {
     "createdAt": "2026-12-21T17:39:56.967Z",
     "inputHash": "9197ead099b165b0",
@@ -2995,6 +3022,18 @@
       "Yahoo Sports"
     ],
     "summary": "Week 15 ended with the Jacksonville Jaguars clinching the AFC South and guaranteeing wild-card home-field advantage with a 16-10 win over the Houston Texans. The Dallas Cowboys, Tampa Bay Buccaneers and Indianapolis Colts were eliminated from playoff contention. Falcons running back Bijan Robinson was ruled out late with a knee injury, though initial testing was positive."
+  },
+  "6fee6fe77215b655": {
+    "createdAt": "2026-12-28T15:38:21.698Z",
+    "inputHash": "86d864825b253ca1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "SB Nation",
+      "Texas Longhorns On SI videos",
+      "Longhorns On SI"
+    ],
+    "summary": "Steve Sarkisian is leading Texas to the Rose Bowl after the Longhorns beat Boise State, setting up Friday's College Football Playoff quarterfinal against Wake Forest in Pasadena. He won four of five Rose Bowls as a USC assistant, but calls the play that led to USC's 41-38 loss to Texas in 2006 the worst of his career. USC's website now lists that game as a vacated loss."
   },
   "7062d7b56400a52d": {
     "createdAt": "2026-12-21T04:41:02.322Z",
@@ -5623,6 +5662,15 @@
       "Our Austin"
     ],
     "summary": "Texas defensive coordinator Will Muschamp says keeping sophomore Lance Jackson out of the starting lineup against UTSA sparked his competitive edge."
+  },
+  "ea556d9064174f48": {
+    "createdAt": "2026-12-28T15:38:21.698Z",
+    "inputHash": "1409176d8a261e71",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
   },
   "ea5f1912ebff8119": {
     "createdAt": "2026-12-22T03:08:48.776Z",
