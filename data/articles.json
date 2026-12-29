@@ -88,7 +88,7 @@
     "title": "Video: Vic Schaefer media availability (Dec. 29)",
     "url": "https://texaslonghorns.com/news/2026/12/29/womens-basketball-video-vic-schaefer-media-availability-dec-29",
     "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
+    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
     "kind": "article",
     "publishedAt": "2026-12-29T21:11:00.000Z",
     "image": {
@@ -97,7 +97,7 @@
     "topics": [
       "texas-athletics"
     ],
-    "feedId": "texaslonghorns-all",
+    "feedId": "texaslonghorns-wbball",
     "entities": [
       "Vic Schaefer"
     ],
@@ -6831,8 +6831,8 @@
       "Wardell Mack"
     ],
     "athletes": [
-      "Smith Orogbo",
       "Ty'Anthony Smith",
+      "Smith Orogbo",
       "Wardell Mack"
     ],
     "clusterId": "cc70402b0a7641e1"
@@ -7510,8 +7510,8 @@
       "Arch Manning"
     ],
     "athletes": [
-      "Ryan Wingo",
-      "Arch Manning"
+      "Arch Manning",
+      "Ryan Wingo"
     ],
     "clusterId": "7ffc534e803b1058"
   },
@@ -13678,8 +13678,8 @@
       "Boise State"
     ],
     "athletes": [
-      "Ryan Wingo",
-      "Arch Manning"
+      "Arch Manning",
+      "Ryan Wingo"
     ],
     "clusterId": "7dd8dd814167b9e0"
   },
