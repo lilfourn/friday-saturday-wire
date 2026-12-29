@@ -1,5 +1,46 @@
 [
   {
+    "id": "55aad46e9ba7ba0d",
+    "title": "2027 Texas Longhorns Football Schedule",
+    "url": "https://www.orangebloods.com/2026/12/28/2027-texas-longhorns-football-schedule/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T02:44:06.000Z",
+    "snippet": "The 2027 Texas Longhorns football schedule opens with four straight home games, including Michigan on Sept. 4.",
+    "image": {
+      "url": "https://www.orangebloods.com/wp-content/uploads/2026/12/steve-sarkisian-texas-vs-boise-state-cfp-edited.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "55aad46e9ba7ba0d"
+  },
+  {
+    "id": "1877fb87aacaf10c",
+    "title": "Texas’ Offensive Line Woes Meet the Nation’s Worst Pass Protection in Wake Forest",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-offensive-line-woes-meet-the-nations-worst-pass-protection-in-wake-forest/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T02:33:41.000Z",
+    "snippet": "Texas enters the Rose Bowl with a 36.4% pressure rate allowed against Power Four teams, yet Wake Forest’s 43.2% ranks as the worst in the Power Four.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29172713/Muschamp.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "1877fb87aacaf10c"
+  },
+  {
     "id": "e25071ac9182cb6c",
     "title": "Rose Bowl makes announcement on Wake Forest-Texas game after weather forecast warns of worst conditions in 71 years",
     "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-makes-announcement-wake-020801515.html",
@@ -44,6 +85,21 @@
       "Wake Forest"
     ],
     "clusterId": "9f8488d41dc28176"
+  },
+  {
+    "id": "3e5bd524d4e44c04",
+    "title": "Should Texas Take a QB in the Transfer Portal?",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/e45c7fcd-2841-4ef9-b162-3bc6ff8bbc7e/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=e45c7fcd-2841-4ef9-b162-3bc6ff8bbc7e&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T01:14:54.000Z",
+    "snippet": "Could a Rose Bowl victory actually complicate Texas’ quarterback situation in 2027?",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "3e5bd524d4e44c04"
   },
   {
     "id": "e939114bed82489c",
@@ -19101,7 +19157,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "23e19e1fd2cddfe0"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "2ff284bce59d52ff",
@@ -19879,7 +19935,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8373e4e8f0ab14f3"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "4e05ef39d17c01ab",
@@ -20044,7 +20100,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8373e4e8f0ab14f3"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "e23a0043566e8722",
@@ -20107,7 +20163,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "8373e4e8f0ab14f3"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "cdc2cc5780f20115",
@@ -20254,7 +20310,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8373e4e8f0ab14f3"
+    "clusterId": "184338fdce1e3498"
   },
   {
     "id": "1c3323fbc3224dab",
@@ -20664,7 +20720,7 @@
     "entities": [
       "Sean Miller"
     ],
-    "clusterId": "2dafea7a41a76c4d"
+    "clusterId": "dc25b0bfeb76154d"
   },
   {
     "id": "669534d8666af30d",
@@ -20978,7 +21034,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "8373e4e8f0ab14f3"
+    "clusterId": "7257a650b03f844b"
   },
   {
     "id": "a2e5728f509c49df",
@@ -21229,71 +21285,6 @@
       "Arch Manning"
     ],
     "clusterId": "fecc661facc915fe"
-  },
-  {
-    "id": "c0ba456d884e7230",
-    "title": "DANGER: Boise State EXPERT Says Texas is in for NAIL-BITER Saturday - Is He Right? | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/d0907fa0-2291-4bdb-b588-95dc286f235f/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=d0907fa0-2291-4bdb-b588-95dc286f235f&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T10:00:00.000Z",
-    "snippet": "Texas Longhorns and Boise State Broncos clash in a high-stakes College Football Playoff showdown.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/30082748-1f3a-4994-bd03-4f90c16fe5b8/3000x3000/photo_cutout_version_logo_right_2026_12_14t180330015.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "c0ba456d884e7230"
-  },
-  {
-    "id": "8373e4e8f0ab14f3",
-    "title": "Boise State vs Texas Prediction: College Football Playoff First Round",
-    "url": "https://collegefootballnews.com/college-football/boise-state-vs-texas-prediction-college-football-playoff-first-round-2026",
-    "source": "College Football News",
-    "sourceHomepage": "https://collegefootballnews.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T09:38:42.000Z",
-    "snippet": "Is this when Texas turns its game up a few notches, or can Boise State make this a thriller and pull off the upset?",
-    "image": {
-      "url": "https://collegefootballnews.com/.image/NjE6MDAwMDAwMDAwMDQ5Nzk1/ncaa-football-texas-at-oklahoma.jpg?profile=rss&x=50&y=29",
-      "width": 1013,
-      "height": 675
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "college-football-news",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "8373e4e8f0ab14f3"
-  },
-  {
-    "id": "2dafea7a41a76c4d",
-    "title": "Video: Sean Miller appears on ‘Fanta in 60’ (NBC Sports)",
-    "url": "https://texaslonghorns.com/news/2026/12/14/mens-basketball-video-sean-miller-appears-on-fanta-in-60-nbc-sports",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-15T04:01:00.000Z",
-    "snippet": "Men's Basketball head coach joined NBC's John Fanta to discuss the Longhorns' 11-0 start to the season.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/14/Sean_Miller_pic__courtesy_Kenneth_Richmond-Getty_Images_.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "entities": [
-      "Sean Miller"
-    ],
-    "clusterId": "2dafea7a41a76c4d"
   },
   {
     "id": "14ea12af018b36b0",

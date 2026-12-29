@@ -706,6 +706,15 @@
     ],
     "summary": "Texas beat UCLA 63-52 in a rematch of the 2026 Final Four game, giving the Longhorns their fourth ranked win and leaving them unbeaten at 14-0. Madison Booker scored 22 points, including 10 in the third quarter, after UCLA led by seven late in the first half. The Bruins fell to 10-3 and enter Big Ten play on a three-game losing streak."
   },
+  "1877fb87aacaf10c": {
+    "createdAt": "2026-12-29T02:52:21.551Z",
+    "inputHash": "1e1dc7b759ffe3f0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas and Wake Forest meet in the Rose Bowl with their quarterbacks facing very different pass protection. Texas has allowed pressure at a 36.4% rate against Power Four teams, while Wake Forest’s 43.2% ranks as the worst in the Power Four. Gio Lopez has thrived under constant pressure while Arch Manning has struggled in Pasadena."
+  },
   "187ec1408618f304": {
     "createdAt": "2026-12-19T16:11:39.635Z",
     "inputHash": "084971b75295f021",
@@ -1318,15 +1327,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
-    ],
-    "summary": null
-  },
-  "2dafea7a41a76c4d": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "2cc6a5bb4823cf97",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
     ],
     "summary": null
   },
@@ -2259,6 +2259,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas coach Vic Schaefer's pressure-and-possession approach has produced a 15-0 start and three consecutive No. 1 tournament seeds, but the Longhorns are still pursuing their first national championship since 1986. Their 63-52 rematch win over UCLA showed the system working, with 28 forced turnovers and 31 points created from them. The question is whether Texas can develop enough offensive flexibility to finish as champion."
+  },
+  "55aad46e9ba7ba0d": {
+    "createdAt": "2026-12-29T02:52:21.551Z",
+    "inputHash": "3a2872aa99d437be",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": "Texas opens its 2027 football schedule with four straight home games, including Michigan on Sept. 4. The Longhorns play seven games at DKR."
   },
   "55ade922d50ee8ce": {
     "createdAt": "2026-12-22T03:08:48.776Z",
