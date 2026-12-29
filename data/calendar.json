@@ -13736,18 +13736,6 @@
       "events": [
         {
           "sport": "NBA",
-          "start": "2026-12-29T01:00:00.000Z",
-          "date": "2026-12-28",
-          "title": "Cleveland Cavaliers at Boston Celtics",
-          "athletes": [
-            "Jarrett Allen",
-            "Jaylon Tyson",
-            "Dillon Mitchell"
-          ],
-          "venue": "TD Garden"
-        },
-        {
-          "sport": "NBA",
           "start": "2026-12-30T00:00:00.000Z",
           "date": "2026-12-29",
           "title": "Chicago Bulls at Atlanta Hawks",

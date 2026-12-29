@@ -2547,15 +2547,6 @@
     ],
     "summary": null
   },
-  "6198ce50ddc8d333": {
-    "createdAt": "2026-12-22T05:13:14.749Z",
-    "inputHash": "8932367efb6102fb",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": "Texas Longhorns coach Steve Sarkisian said Monday that their December break began with a few days off for players."
-  },
   "619ad639ab5d7ecb": {
     "createdAt": "2026-12-23T00:30:51.378Z",
     "inputHash": "d1b916d4837fde00",
@@ -2671,6 +2662,15 @@
     "sources": [
       "CBS Austin",
       "The Stampede"
+    ],
+    "summary": null
+  },
+  "63bf77bf2e49338a": {
+    "createdAt": "2026-12-29T20:15:02.965Z",
+    "inputHash": "66a235722d0df963",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
     ],
     "summary": null
   },
@@ -4472,6 +4472,15 @@
     ],
     "summary": "Texas freshman running back Jett Walker plans to enter the NCAA transfer portal after playing in one game this season. Walker told On3 on Monday he will have four seasons of eligibility."
   },
+  "b5d8dc55a6590540": {
+    "createdAt": "2026-12-29T20:15:02.965Z",
+    "inputHash": "744a49a1b032d104",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HITC"
+    ],
+    "summary": "Scottie Scheffler’s per-start PGA Tour earnings trail those of Bryson DeChambeau and Jon Rahm on LIV Golf. Scheffler has averaged about $1,148,473 per start since the 2021/22 season, DeChambeau $1,174,459 across 59 events and Rahm $2,818,938 across 38."
+  },
   "b5f05bf2046ac003": {
     "createdAt": "2026-12-26T10:39:41.620Z",
     "inputHash": "14113ebebb847d73",
@@ -5209,8 +5218,8 @@
     "summary": "Texas edge Smith Orogbo plans to enter the NCAA transfer portal after two seasons with the Longhorns. He played in five games, recording three tackles, 1.5 tackles for a loss, 1.5 sacks and a forced fumble. Orogbo would be the fifth Longhorn to announce plans to leave when the portal opens January 4."
   },
   "d9e11eb27c0c6f90": {
-    "createdAt": "2026-12-29T14:14:00.934Z",
-    "inputHash": "48b9c7d00b2bfeee",
+    "createdAt": "2026-12-29T20:15:02.965Z",
+    "inputHash": "4cd83d74316a1e61",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
@@ -5786,13 +5795,14 @@
     "summary": "Texas beat Boise State 44-18 in the first round of the College Football Playoff on Saturday. Ryan Wingo caught seven passes for 105 yards and three touchdowns, the last a Texas record for a single postseason game. His performance made him the third player with at least three receiving touchdowns in a CFP game, joining Justin Jefferson and DeVonta Smith."
   },
   "ef8e73027ee08740": {
-    "createdAt": "2026-12-29T12:18:47.076Z",
-    "inputHash": "87e054f0903eaf16",
+    "createdAt": "2026-12-29T20:15:02.965Z",
+    "inputHash": "3ba8919c6f43c378",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "Longhorns Wire"
     ],
-    "summary": "Steve Sarkisian is keeping Raleek Brown in focus ahead of the Rose Bowl against Wake Forest. Derrek Cooper has earned his increased workload, but Brown's receiving ability could prove valuable."
+    "summary": "Steve Sarkisian says Texas cannot overlook Raleek Brown's receiving ability against Wake Forest in the Rose Bowl. Derrek Cooper has earned his increased workload. Sarkisian is one win away from surpassing Mack Brown's win total through his first six seasons at Texas."
   },
   "efe83c637128fd9a": {
     "createdAt": "2026-12-20T05:12:24.031Z",
