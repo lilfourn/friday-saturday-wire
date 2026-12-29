@@ -1,5 +1,28 @@
 [
   {
+    "id": "79198c866d365362",
+    "title": "Texas football reveals special helmet details for Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-football-reveals-special-helmet-200916523.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T20:09:16.000Z",
+    "snippet": "The Texas Longhorns have unveiled special helmet decals ahead of their Rose Bowl matchup against Wake Forest on New Year's Day.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/117005f937513965dace6ffdd48633e8244e441f8b5515183a91c4302219361a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2Fa74ecaaa3fb878704f9c7ce507bc6a08.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "79198c866d365362"
+  },
+  {
     "id": "63bf77bf2e49338a",
     "title": "No. 1 QB Ryder Flugence reclassifies into the 2028 class and moves up his decision timeline",
     "url": "https://on3.com/rivals/news/no-1-qb-ryder-flugence-reclassifies-into-the-2028-class-and-moves-up-his-decision-timeline/",
@@ -18,6 +41,24 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "63bf77bf2e49338a"
+  },
+  {
+    "id": "b907ed2a8a6b85b0",
+    "title": "Kill the Will with Jackson Cook",
+    "url": "https://ice42.securenetsystems.net/media/WLATX/ondemand/Kill-the-Will-with-Jackson-Cook.mp3",
+    "source": "The Westlake Nation Podcast",
+    "sourceHomepage": "https://westlakechaps.com/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T19:53:28.000Z",
+    "snippet": "Senior captain and offensive lineman, Jackson Cook, is headed to the 40 acres, but his arrival in Westlake just over a year ago made an immediate impact.",
+    "image": {
+      "url": "https://cdnrf.securenetsystems.net/file_radio/stations_large/WLATX/podcasts/3309570/coverArt.jpg"
+    },
+    "topics": [
+      "westlake"
+    ],
+    "feedId": "pod-westlake-nation",
+    "clusterId": "b907ed2a8a6b85b0"
   },
   {
     "id": "5862c3e0ae8fb958",
@@ -88,7 +129,7 @@
       "Karle \"KJ\" Lacey Jr.",
       "AJ Milwee"
     ],
-    "clusterId": "f4707167c5b85f35"
+    "clusterId": "81debd7e3e40d2b8"
   },
   {
     "id": "4481681bacae4954",
@@ -126,6 +167,28 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "d659dd862b3a3489"
+  },
+  {
+    "id": "81debd7e3e40d2b8",
+    "title": "KJ Lacey Update, AJ Milwee’s Influence & Texas Portal Buzz | IT Q&A",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/37d85670-b8ea-4489-a12c-3e69db6ea8dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=37d85670-b8ea-4489-a12c-3e69db6ea8dd&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T18:20:48.000Z",
+    "snippet": "Here's the answers to your questions about Texas Football.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/aabcf486-50ec-4c84-a90b-8c6c0dfa1ce2/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Karle \"KJ\" Lacey Jr.",
+      "AJ Milwee"
+    ],
+    "clusterId": "81debd7e3e40d2b8"
   },
   {
     "id": "77fa69f802973787",
@@ -19711,7 +19774,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "49a469c4e7363494"
+    "clusterId": "bf43d6c20f1138d9"
   },
   {
     "id": "7f42524bc17b902c",
@@ -20272,7 +20335,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "49a469c4e7363494"
+    "clusterId": "bf43d6c20f1138d9"
   },
   {
     "id": "2ff284bce59d52ff",
@@ -21050,7 +21113,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "49a469c4e7363494"
+    "clusterId": "bf43d6c20f1138d9"
   },
   {
     "id": "4e05ef39d17c01ab",
@@ -21215,7 +21278,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "49a469c4e7363494"
+    "clusterId": "bf43d6c20f1138d9"
   },
   {
     "id": "e23a0043566e8722",
@@ -21257,50 +21320,6 @@
       "Jelani McDonald"
     ],
     "clusterId": "f2ea4f844a4d6227"
-  },
-  {
-    "id": "49a469c4e7363494",
-    "title": "Texas DC Will Muschamp Previews Texas vs. Boise State | Full Press Conference",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/3ec83224-1290-497a-99eb-7101b1a6dbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=3ec83224-1290-497a-99eb-7101b1a6dbd0&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T23:30:00.000Z",
-    "snippet": "Texas DC Will Muschamp speaks to media ahead of Boise State game.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/1a8effb3-1680-4634-8998-081a3cd3404d/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Will Muschamp",
-      "Boise State"
-    ],
-    "clusterId": "49a469c4e7363494"
-  },
-  {
-    "id": "cdc2cc5780f20115",
-    "title": "What Boise State Brings to Austin, Texas Tech QB Ruled Ineligible, UIL State Championship Week Preview",
-    "url": "https://www.spreaker.com/episode/what-boise-state-brings-to-austin-texas-tech-qb-ruled-ineligible-uil-state-championship-week-preview--77084468",
-    "source": "The Craig Way Show",
-    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T23:17:05.000Z",
-    "snippet": "Craig Way and Jake Herman dive into Texas' CFP First Round matchup with Boise State, featuring soundbites from both head coaches Steve Sarkisian and Spencer…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-craig-way",
-    "entities": [
-      "Boise State",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "cdc2cc5780f20115"
   },
   {
     "id": "14ea12af018b36b0",

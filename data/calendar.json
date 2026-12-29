@@ -20985,9 +20985,7 @@
     "Women's Basketball": {
       "slug": "womens-basketball",
       "current": 550,
-      "pending": [
-        185
-      ],
+      "pending": [],
       "completed": [
         477,
         457,
@@ -21039,7 +21037,8 @@
         189,
         188,
         187,
-        186
+        186,
+        185
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21296,7 +21295,16 @@
         "Lorene McClellan": "",
         "Marieta Hildebrandt": "",
         "Rita Egger": "",
-        "Sheila Blume": ""
+        "Sheila Blume": "",
+        "Frances Seidensticker": "",
+        "Jere Thornhill": "",
+        "Jo Ann Holmes": "",
+        "Jody Thorne": "",
+        "Labob Toles": "",
+        "Linda Dvorak": "",
+        "Pam Smith": "",
+        "Treva Trice": "",
+        "Yvonne Johnson": ""
       },
       "indexed": 550
     },
