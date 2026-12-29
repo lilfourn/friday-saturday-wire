@@ -18448,7 +18448,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        536,
         534,
         535,
         537,
@@ -18513,7 +18512,8 @@
         530,
         531,
         532,
-        533
+        533,
+        536
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19406,7 +19406,16 @@
         "Martin Flores": "",
         "Rick Bradley": "",
         "Rusty Pounds": "",
-        "Terry Ray": ""
+        "Terry Ray": "",
+        "Bobby Clark": "",
+        "Bobby Cuellar": "",
+        "Curtis Cavanaugh": "",
+        "David Reeves": "",
+        "Jimmy Brown": "",
+        "Rick Burley": "",
+        "Terry Pyka": "",
+        "Tom Ball": "",
+        "Tom Cusick": ""
       },
       "indexed": 551
     },

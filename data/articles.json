@@ -1,5 +1,25 @@
 [
   {
+    "id": "9685713a1f6190c6",
+    "title": "Video: Vic Schaefer media availability (Dec. 29)",
+    "url": "https://texaslonghorns.com/news/2026/12/29/womens-basketball-video-vic-schaefer-media-availability-dec-29",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T21:11:00.000Z",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/10/15/Screenshot_2026-10-15_at_2.30.09_PM_copy.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "entities": [
+      "Vic Schaefer"
+    ],
+    "clusterId": "9685713a1f6190c6"
+  },
+  {
     "id": "c472be2cff484aa9",
     "title": "It Starts Up Front: How The Texas Defense Can Shut Down Wake Forest QB Gio Lopez",
     "url": "https://on3.com/teams/texas-longhorns/news/it-starts-up-front-how-the-texas-defense-can-shut-down-wake-forest-qb-gio-lopez/",
@@ -21302,21 +21322,6 @@
       "Boise State"
     ],
     "clusterId": "bf43d6c20f1138d9"
-  },
-  {
-    "id": "e23a0043566e8722",
-    "title": "The Players Texas CAN’T Afford to Lose This Offseason",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/7e9c0f57-2b61-4046-ba4a-72b5405a7d3e/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=7e9c0f57-2b61-4046-ba4a-72b5405a7d3e&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "snippet": "Jeff Howe, Gerry Hamilton, Jordan Scruggs and Hank South identify the players Texas must retain as the transfer portal and NFL Draft decisions begin shaping…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "clusterId": "e23a0043566e8722"
   },
   {
     "id": "14ea12af018b36b0",
