@@ -420,14 +420,6 @@
   },
   "events": [
     {
-      "sport": "Women's Basketball",
-      "title": "Texas vs Harvard",
-      "start": "2026-12-29T01:00:00.000Z",
-      "date": "2026-12-28",
-      "venue": "Austin, Texas, Moody Center",
-      "tv": "SECN+"
-    },
-    {
       "sport": "Men's Basketball",
       "title": "Texas vs East Texas A&M",
       "start": "2026-12-30T01:00:00.000Z",
@@ -20895,7 +20887,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        135,
         133,
         190,
         189,
@@ -20948,7 +20939,8 @@
         132,
         140,
         139,
-        137
+        137,
+        135
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21165,7 +21157,10 @@
         "Cheryl Hartman": "Nazareth HS",
         "Esoleta Whaley": "Slaton HS",
         "Joy Williams": "Richfield HS",
-        "Nancy Walling": "Canyon HS"
+        "Nancy Walling": "Canyon HS",
+        "Debra Rankin": "Phillips HS",
+        "Lesa Jones": "Hudson HS",
+        "Melissa Scott": "Harlingen HS"
       },
       "indexed": 550
     },
