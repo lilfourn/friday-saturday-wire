@@ -724,6 +724,15 @@
     ],
     "summary": "The Baltimore Ravens added Devin Duvernay, Adisa Isaac and Rayshawn Jenkins to the active roster Saturday, Dec. 19. Placekicker Tyler Loop was activated from the reserve/injured list, while Trey Hendrickson and Devontez Walker were placed on the list, ending their seasons."
   },
+  "1a093c0ee0514b21": {
+    "createdAt": "2026-12-29T17:11:38.357Z",
+    "inputHash": "63b352d5902010e8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports - Golfweek"
+    ],
+    "summary": "Farah O'Keefe was named Golfweek's Female Amateur of the Year for 2026. The world's No. 1 amateur won three times in the spring, finished runner-up at the SEC Championship and captured the NCAA Women's Golf Championship. She also led the U.S. with a 5-0 record to a Curtis Cup victory and made the semifinals of the Women's British Amateur."
+  },
   "1a6d99336973be3a": {
     "createdAt": "2026-12-29T14:14:00.934Z",
     "inputHash": "d7e978f8a7a6ab8e",
@@ -3090,20 +3099,20 @@
     "summary": null
   },
   "771a3f0d68d1e784": {
-    "createdAt": "2026-12-29T03:50:10.094Z",
-    "inputHash": "5a627d75f5e34e61",
+    "createdAt": "2026-12-29T17:11:38.357Z",
+    "inputHash": "1e690d61882d1966",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
-      "USA TODAY Sports",
       "The Stampede",
-      "Bleacher Report",
       "CBS Austin",
-      "SEC Country",
-      "Awful Announcing",
-      "The Comeback"
+      "Burnt Orange Nation",
+      "The Longhorn Republic",
+      "Stadium Rant",
+      "Yardbarker",
+      "Locked On Longhorns"
     ],
-    "summary": "Texas will face Wake Forest in Friday's Rose Bowl College Football Playoff quarterfinal after beating Boise State by 26 points in its first College Football Playoff game of the postseason. Kickoff is set for 8:10 p.m. ET. Heavy rain and possible thunderstorms are in the forecast, but Rose Bowl officials say the game will not be moved despite a flood watch."
+    "summary": "Texas faces Wake Forest in the Rose Bowl College Football Playoff quarterfinal, with a semifinal spot at stake. Texas won its first College Football Playoff game of the postseason by 26 points."
   },
   "7791b9904dd90149": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3301,6 +3310,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "7e872a171965fada": {
+    "createdAt": "2026-12-29T17:11:38.357Z",
+    "inputHash": "7310ab125de8f193",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns Wire"
+    ],
+    "summary": "Rose Bowl officials are monitoring severe weather in Pasadena but do not expect delays or a postponement. More than 6 inches of rain is forecast before the 5 pm PT kickoff for the Texas Longhorns vs. Wake Forest CFP quarterfinal, with a 90% chance of rain during the game."
   },
   "7f3dcf1001a5476f": {
     "createdAt": "2026-12-21T18:38:26.968Z",
@@ -4021,15 +4039,6 @@
       "USA TODAY Sports"
     ],
     "summary": "Atlanta Falcons running back Bijan Robinson left the Week 15 game against the Washington Commanders with a knee injury. He had 23 carries for 68 yards and three receptions for 37 yards, totaling 105 scrimmage yards, before departing in the fourth quarter. Robinson did not return and was listed as questionable to return, leaving his status for the Week 16 game against the New Orleans Saints uncertain."
-  },
-  "a00a181d2bce8ed5": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "9e70b182d273a5a2",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "a0aba193468e2cfb": {
     "createdAt": "2026-12-27T16:13:52.564Z",
@@ -5501,6 +5510,15 @@
       "Orangebloods"
     ],
     "summary": "Arch Manning appears ready for Texas's first-round playoff game despite a shoulder injury that has not fully healed. Coach Steve Sarkisian does not plan to drastically change his play-calling, and Manning is not expected to operate under different instructions because of the injury. Sarkisian does not want Manning to take unnecessary risks."
+  },
+  "e554257d5af906bb": {
+    "createdAt": "2026-12-29T17:11:38.357Z",
+    "inputHash": "266efee0ed1705c8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Rose Bowl ticket prices dropped 50% in a week as a flood watch and heavy rain threaten Pasadena. Texas and Wake Forest will play for a College Football Playoff semifinal spot on New Year's Day at 8:10 p.m. ET, with Ticketmaster listing admission at $113, down from a $225 minimum last week. Rose Bowl officials said the game will stay in Pasadena and keep its time slot."
   },
   "e5bb2ba632e8260e": {
     "createdAt": "2026-12-20T21:39:05.659Z",

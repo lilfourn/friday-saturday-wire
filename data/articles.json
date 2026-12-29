@@ -1,5 +1,90 @@
 [
   {
+    "id": "e554257d5af906bb",
+    "title": "Rose Bowl ticket prices plummet amid Pasadena flood watch",
+    "url": "https://on3.com/news/rose-bowl-ticket-prices-plummet-amid-pasadena-flood-watch/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T17:03:39.000Z",
+    "snippet": "Ticket prices for the Rose Bowl Game (College Football Playoff quarterfinals) plummeted 50% since last week, per David Rumsey of Front Office Sports.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/29110305/2025-01-01T182309Z_1330593180_MT1USATODAY25095162_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-OHIO-STATE-AT-OREGON-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "e554257d5af906bb"
+  },
+  {
+    "id": "1a093c0ee0514b21",
+    "title": "2026 Golfweek Awards: Female Amateur of the Year is Farah O'Keefe",
+    "url": "https://sports.yahoo.com/golf/articles/2026-golfweek-awards-female-amateur-170101935.html",
+    "source": "USA TODAY Sports - Golfweek",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T17:01:01.000Z",
+    "snippet": "Several female amateurs made a splash in 2026, but only one golfer can be Golfweek's Female Amateur of the Year.",
+    "image": {
+      "url": "https://media.zenfs.com/en/usa_today_sports_golfweek_articles_635/76d727a1ae5e3e3fcaa91c215b6761d0.jpg",
+      "width": 4825,
+      "height": 3217
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "athletes": [
+      "Farah O'Keefe"
+    ],
+    "clusterId": "1a093c0ee0514b21"
+  },
+  {
+    "id": "0423fc08b563ff74",
+    "title": "Updated Rose Bowl Ticket Prices amid Latest Weather Forecast for Texas-Wake Forest CFP Quarterfinal",
+    "url": "https://bleacherreport.com/articles/25550207-updated-rose-bowl-ticket-prices-amid-latest-weather-forecast-texas-wake-forest-cfp-quarterfinal",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-29T16:59:08.000Z",
+    "snippet": "Inclement weather for Friday's College Football Playoff quarterfinal at the Rose Bowl has affected ticket prices.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2307636132_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "5bca07883667e2eb"
+  },
+  {
+    "id": "7e872a171965fada",
+    "title": "Rose Bowl postponed? Grim weather forecast has officials scrambling",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-postponed-grim-weather-164611095.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T16:46:11.000Z",
+    "snippet": "Rose Bowl officials issue statement on status of Texas Longhorns vs. Wake Forest CFP quarterfinal amid severe weather forecast for Pasadena.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/0f7ed9d1cd0e7735744a7f44794083588e00cb1c955005c5ebf5625597187b07/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2F0684ce17679adfb25a916086d92e06c8.png",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "7e872a171965fada"
+  },
+  {
     "id": "e648a912462f3979",
     "title": "Rose Bowl Weather Concerns Won't Change Texas' CFP Quarterfinal Plans",
     "url": "https://www.si.com/college/texas/football/rose-bowl-weather-concerns-wont-change-texas-cfp-quarterfinal-plans",
@@ -429,7 +514,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "48cba8924c6a312f"
+    "clusterId": "5bca07883667e2eb"
   },
   {
     "id": "de66afe41b936994",
@@ -720,7 +805,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "9f8488d41dc28176"
+    "clusterId": "5bca07883667e2eb"
   },
   {
     "id": "1877fb87aacaf10c",
@@ -766,7 +851,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "9f8488d41dc28176"
+    "clusterId": "5bca07883667e2eb"
   },
   {
     "id": "820d55d417a0e3b2",
@@ -789,7 +874,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "9f8488d41dc28176"
+    "clusterId": "5bca07883667e2eb"
   },
   {
     "id": "ebfdf7de43f25aac",
@@ -948,7 +1033,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "9f8488d41dc28176"
+    "clusterId": "5bca07883667e2eb"
   },
   {
     "id": "2e116fd8b64c9f3e",
@@ -1201,7 +1286,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "9f8488d41dc28176"
+    "clusterId": "5bca07883667e2eb"
   },
   {
     "id": "c8012db6fb3c6de1",
@@ -1475,7 +1560,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "9f8488d41dc28176"
+    "clusterId": "5bca07883667e2eb"
   },
   {
     "id": "2100af26851cc0bc",
@@ -21221,94 +21306,6 @@
       "Will Muschamp"
     ],
     "clusterId": "a102a110724e026e"
-  },
-  {
-    "id": "a00a181d2bce8ed5",
-    "title": "Arch Manning Knows Texas’ Never-Say-Die Attitude Is Its Biggest Weapon",
-    "url": "https://www.si.com/college/texas/football/arch-manning-knows-texas-never-say-die-attitude-is-its-biggest-weapon",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-15T22:08:23.000Z",
-    "snippet": "Arch Manning is well aware that the Texas Longhorns will never go away quietly in big games.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2401,h_1350,x_740,y_12/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9xfzzn1zh04a60rdm.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "a00a181d2bce8ed5"
-  },
-  {
-    "id": "1f0533b691a263f9",
-    "title": "Video: Will Muschamp media availability",
-    "url": "https://texaslonghorns.com/news/2026/12/15/football-video-will-muschamp-media-availability",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/football",
-    "kind": "article",
-    "publishedAt": "2026-12-15T22:08:00.000Z",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/15/Will_Muschamp_TAMU_DSC08367.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-football",
-    "entities": [
-      "Will Muschamp"
-    ],
-    "clusterId": "1f0533b691a263f9"
-  },
-  {
-    "id": "8a7f2488359e2c54",
-    "title": "\"THEY BETTER STRAP THEIR SHIT UP!\" | Texas DC Will Muschamp Press Conference | CFP",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/aa2febbd-798d-402b-b0cc-6f0c06c0ce36/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=aa2febbd-798d-402b-b0cc-6f0c06c0ce36&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T22:00:16.000Z",
-    "snippet": "\"THEY BETTER STRAP THEIR SHIT UP!\" | Texas DC Will Muschamp Press Conference | CFP Hosted by Simplecast, an AdsWizz company.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Will Muschamp"
-    ],
-    "clusterId": "8a7f2488359e2c54"
-  },
-  {
-    "id": "21fd70839e23a8fe",
-    "title": "SCOOP: Texas Practice INTEL Ahead of Boise State - Arch Manning, OL, Simmons + MORE | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/00935bf0-a0ec-4a4a-bf83-bcee13e30c70/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=00935bf0-a0ec-4a4a-bf83-bcee13e30c70&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T21:45:00.000Z",
-    "snippet": "Texas Longhorns spark concern with stagnant offensive line as Boise State clash looms—will Steve Sarkisian make a bold move before playoff kickoff?",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/cb750e75-d034-4ce3-b5fd-7ce3da0d1477/3000x3000/photo_cutout_version_logo_right_2026_12_15t154141584.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Arch Manning",
-      "Boise State",
-      "Steve Sarkisian"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "21fd70839e23a8fe"
   },
   {
     "id": "14ea12af018b36b0",
