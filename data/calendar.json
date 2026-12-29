@@ -18460,7 +18460,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        532,
         533,
         536,
         534,
@@ -18525,7 +18524,8 @@
         528,
         529,
         530,
-        531
+        531,
+        532
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19388,7 +19388,25 @@
         "Rocky Thompson": "",
         "Steve Day": "",
         "Tony Brizzolara": "",
-        "Wendell Hibbett": ""
+        "Wendell Hibbett": "",
+        "Bob McNicol": "",
+        "Dan Steussy": "",
+        "Doug Duncan": "",
+        "Garry Pyka": "",
+        "Gary Bohne": "",
+        "Gralyn Wyatt": "",
+        "Howard Bushong": "",
+        "Joe Ayers": "",
+        "Johnny Olvera": "",
+        "Karl Pagel": "",
+        "Kenneth Ponder": "",
+        "Mark Griffin": "",
+        "Mark Guy": "",
+        "Marty Zolkoski": "",
+        "Mike Stein": "",
+        "Richard Wortham": "",
+        "Rob Stramp": "",
+        "Ronnie Jacobs": ""
       },
       "indexed": 551
     },

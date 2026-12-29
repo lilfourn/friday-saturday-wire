@@ -1,5 +1,25 @@
 [
   {
+    "id": "4fbd9b90748f2e30",
+    "title": "PFF reveals new 2027 NFL Mock Draft featuring six QBs in first round",
+    "url": "https://on3.com/pro/news/pff-reveals-new-2027-nfl-mock-draft-featuring-six-qbs-in-first-round/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T17:12:40.000Z",
+    "snippet": "The latest 2027 NFL Mock Draft from Pro Football Focus is in with six quarterbacks going in the first round!",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/29111214/On3-PFF-reveals-new-2027-NFL-Mock-Draft-featuring-six-QBs-in-fir-hookly.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "4fbd9b90748f2e30"
+  },
+  {
     "id": "e554257d5af906bb",
     "title": "Rose Bowl ticket prices plummet amid Pasadena flood watch",
     "url": "https://on3.com/news/rose-bowl-ticket-prices-plummet-amid-pasadena-flood-watch/",
@@ -21283,29 +21303,6 @@
       "Boise State"
     ],
     "clusterId": "07598bec3cf43f7c"
-  },
-  {
-    "id": "a102a110724e026e",
-    "title": "'Good in his space,' Texas DC Will Muschamp sets tone for Longhorn CFP run",
-    "url": "https://on3.com/teams/texas-longhorns/news/good-in-his-space-texas-dc-defensive-coordinator-will-muschamp-sets-texas-tone-cfp/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T22:12:02.000Z",
-    "snippet": "Texas will go as far in the College Football Playoff as its defense allows.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/25075134/ut_vs_arkansas-9100_muschamp-1.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Will Muschamp"
-    ],
-    "clusterId": "a102a110724e026e"
   },
   {
     "id": "14ea12af018b36b0",

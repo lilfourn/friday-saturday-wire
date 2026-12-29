@@ -1972,13 +1972,19 @@
     "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the first round of the 2026 College Football Playoff. Ryan Wingo scored three touchdowns, and Derrek Cooper had a career high with 20 carries for 143 yards. Texas is set to return to Pasadena, California, for the 2027 Rose Bowl against ACC champion Wake Forest."
   },
   "48cba8924c6a312f": {
-    "createdAt": "2026-12-29T11:15:50.434Z",
-    "inputHash": "c4a48dfe7c7daace",
+    "createdAt": "2026-12-29T17:41:47.633Z",
+    "inputHash": "1b359f70a7da7fa3",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Pro Football Network"
+      "Pro Football Network",
+      "Bleacher Report",
+      "ClutchPoints",
+      "The Comeback",
+      "Awful Announcing",
+      "USA TODAY Sports",
+      "SEC Country"
     ],
-    "summary": "Texas and Wake Forest are still set to play their College Football Playoff quarterfinal in Pasadena on New Year’s Day despite a severe storm forecast. A flood watch is set to cover the area through Friday, and organizers are watching for lightning and severe wind. They have ruled out moving the game or postponing it, and the winner advances to face either Georgia or BYU."
+    "summary": "Rose Bowl organizers said Texas and Wake Forest will play their College Football Playoff quarterfinal in Pasadena on New Year’s Day despite a flood watch through Friday. They are watching for lightning and severe wind but have ruled out moving the game to another Los Angeles stadium or pushing it back a day. The winner advances to face Georgia or BYU in the semifinals."
   },
   "490d8165e67f794b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -2079,6 +2085,15 @@
       "Texas Longhorns On SI videos"
     ],
     "summary": null
+  },
+  "4fbd9b90748f2e30": {
+    "createdAt": "2026-12-29T17:41:47.633Z",
+    "inputHash": "f7ef5d55cf02f2a1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Pro Football Focus released a 2027 NFL mock draft with six quarterbacks in the first round. Oklahoma State QB Drew Mestemaker is projected to go first to Miami, while Ohio State WR Jeremiah Smith goes second to Tennessee. The draft is scheduled for April 29th to May 1st in Washington D.C."
   },
   "4fd8313605cd1236": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -4057,15 +4072,6 @@
       "Our Austin"
     ],
     "summary": "Arch Manning gave $100,000 to Austin's Hand to Hold for NICU families, St. David's HealthCare announced. The Dec. 15 gift follows his 2023 donation from his first trading card sale."
-  },
-  "a102a110724e026e": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "365d533f4e4bdbe8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Will Muschamp is leading Texas’ defense as the Longhorns prepare for their College Football Playoff run. They will face Boise State on Saturday and enter with the nation’s No. 3 defense in FEI ratings. Muschamp said the players are the reason he coaches, naming 2026 AP First Team All-Americans Colin Simmons, Rasheem Biles and Jelani McDonald."
   },
   "a16a6966cc2580af": {
     "createdAt": "2026-12-20T23:13:13.447Z",
