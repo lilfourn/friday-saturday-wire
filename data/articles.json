@@ -1,5 +1,52 @@
 [
   {
+    "id": "c98e9f0c9902e7d5",
+    "title": "Emaree Winston Gave Arch Manning Something to Build On Before the Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/emaree-winston-gave-arch-manning-something-to-build-on-before-the-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-29T13:30:00.000Z",
+    "snippet": "Emaree Winston hauled in two receptions for 40 yards against Boise State, and that may only be the first step in his development this playoff.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1485,h_835,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maz8jfqypcznkmfhrd.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Emaree Winston",
+      "Arch Manning",
+      "Boise State"
+    ],
+    "athletes": [
+      "Emaree Winston",
+      "Arch Manning"
+    ],
+    "clusterId": "c98e9f0c9902e7d5"
+  },
+  {
+    "id": "b6af617ae81c4bb9",
+    "title": "Texas Football's three best offensive weapons for a rainy Rose Bowl",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-footballs-three-best-offensive-weapons-for-a-rainy-rose-bowl/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T13:15:06.000Z",
+    "snippet": "Texas has three individual playmakers that can thrive in a potentially weather-altered matchup in the Rose Bowl this weekend.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21112846/ut_vs_boise_state-7973_cooper.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "b6af617ae81c4bb9"
+  },
+  {
     "id": "033d62a021d36d5d",
     "title": "Texas C Lewis Obiorah showing improvement as frontcourt depth",
     "url": "https://www.burntorangenation.com/texas-longhorns-basketball/109467/lewis-obiorah-texas-longhorns-basketball",
@@ -21258,47 +21305,6 @@
       "Boise State"
     ],
     "clusterId": "2e9a40e9b01c43a0"
-  },
-  {
-    "id": "f5565a5fd6a087a9",
-    "title": "Does Steve Sarkisian's Bold Claim About Texas' Schedule Hold Up Historically?",
-    "url": "https://www.si.com/college/texas/football/does-steve-sarkisians-bold-claim-about-texas-schedule-hold-up-historically",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-15T17:15:26.000Z",
-    "snippet": "Steve Sarkisian was honest about his team's schedule this year.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4537,h_2552,x_0,y_45/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9x7hgr9bccy153sv0.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "f5565a5fd6a087a9"
-  },
-  {
-    "id": "d84f812705d3859e",
-    "title": "Video: Vic Schaefer media availability (Dec. 15)",
-    "url": "https://texaslonghorns.com/news/2026/12/15/womens-basketball-video-vic-schaefer-media-availability-dec-15",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-15T17:02:00.000Z",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/10/15/Screenshot_2026-10-15_at_2.30.09_PM_copy.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wbball",
-    "entities": [
-      "Vic Schaefer"
-    ],
-    "clusterId": "d84f812705d3859e"
   },
   {
     "id": "14ea12af018b36b0",

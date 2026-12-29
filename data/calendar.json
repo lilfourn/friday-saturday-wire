@@ -18460,7 +18460,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        530,
         531,
         532,
         533,
@@ -18525,7 +18524,8 @@
         526,
         527,
         528,
-        529
+        529,
+        530
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19356,7 +19356,23 @@
         "Ronnie Rothe": "",
         "Scott Soden": "",
         "Ted Wendlandt": "",
-        "Terry Salazar": ""
+        "Terry Salazar": "",
+        "Bill Dunnigan": "",
+        "Bob Heuck": "",
+        "Bobby Stevens": "",
+        "Bobby Thompson": "",
+        "Chris Raper": "",
+        "Dan Moody": "",
+        "Gerry Standridge": "",
+        "Harley Alloway": "",
+        "Hollis Weiruscheske": "",
+        "Jim Churchill": "",
+        "Kyle Fauntleroy": "",
+        "Mike Fitzpatrick": "",
+        "Perry Nelson": "",
+        "Ricky Wright": "",
+        "Rusty Getter": "",
+        "Teddy Heaton": ""
       },
       "indexed": 551
     },
@@ -21324,8 +21340,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        178,
-        177
+        177,
+        178
       ],
       "completed": [
         496,
