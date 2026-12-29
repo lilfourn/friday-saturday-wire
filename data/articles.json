@@ -1,5 +1,69 @@
 [
   {
+    "id": "e648a912462f3979",
+    "title": "Rose Bowl Weather Concerns Won't Change Texas' CFP Quarterfinal Plans",
+    "url": "https://www.si.com/college/texas/football/rose-bowl-weather-concerns-wont-change-texas-cfp-quarterfinal-plans",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-29T16:33:45.000Z",
+    "snippet": "Despite a flood watch and forecasts calling for potentially historic rainfall in Southern California, Texas and Wake Forest is expected to proceed as scheduled.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7928,h_4459,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb154mpkxaf2abesn2.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e648a912462f3979"
+  },
+  {
+    "id": "c123b87a9c2a0917",
+    "title": "'Longhorn Legend' Annette Smith-Knight dies at 64",
+    "url": "https://www.kvue.com/article/sports/ncaa/longhorns/annette-smith-knight-dies-texas-longhorns/269-a33cc970-9e6c-4496-ab1b-a38cc4dd9d76",
+    "source": "KVUE",
+    "sourceHomepage": "https://www.kvue.com/longhorns",
+    "kind": "article",
+    "publishedAt": "2026-12-29T16:16:58.000Z",
+    "snippet": "Smith-Knight finished her career at the University of Texas as the all-time leading scorer in Longhorn basketball (men's and women's).",
+    "image": {
+      "url": "https://media.tegna-media.com/assets/KVUE/images/9fa48687-1ed4-4114-9342-efaed6bf011e/20261229T130136/9fa48687-1ed4-4114-9342-efaed6bf011e_750x422.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "kvue-longhorns",
+    "athletes": [
+      "Annette Smith"
+    ],
+    "clusterId": "6e44aa0523adb4d8"
+  },
+  {
+    "id": "30e1d2aab924f4fd",
+    "title": "Iman Shumpert eviscerates Kevin Durant in four-minute, profanity-laced tirade",
+    "url": "https://sports.yahoo.com/nba/articles/iman-shumpert-eviscerates-kevin-durant-160746088.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T16:07:46.000Z",
+    "snippet": "Iman Shumpert blasts Kevin Durant.Kevin Durant’s Christmas Eve feud continues to escalate, and now, Iman Shumpert has joined the chat.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/7d63fe977bfd04e5be042098333de560.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "30e1d2aab924f4fd"
+  },
+  {
     "id": "f8d49ee8fcd36491",
     "title": "Sean Miller is going head-to-head with a lot of P4 teams to land 5-star PG Tai Bell",
     "url": "https://hookemheadlines.com/sean-miller-is-going-head-to-head-with-lot-of-p4-teams-to-land-5-star-pg-tai-bell",
@@ -1417,6 +1481,25 @@
     "id": "2100af26851cc0bc",
     "title": "NFL Injury Report, Week 17: Latest news, updates for CeeDee Lamb, Bijan Robinson, Geno Smith and more players for fantasy football championship week",
     "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T19:05:43.000Z",
+    "snippet": "We break down the Week 17 NFL injury report, providing player updates with fantasy football analysis.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "2100af26851cc0bc"
+  },
+  {
+    "id": "f539f42da868066e",
+    "title": "NFL Injury Report, Week 17: Latest news, updates for CeeDee Lamb, Bijan Robinson, Jahmyr Gibbs and more players for fantasy football championship week",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-jahmyr-gibbs-and-more-players-for-fantasy-football-championship-week-161343174.html",
     "source": "Yahoo Sports",
     "sourceHomepage": "https://sports.yahoo.com/nfl/",
     "kind": "article",
@@ -21226,84 +21309,6 @@
       "Arch Manning"
     ],
     "clusterId": "21fd70839e23a8fe"
-  },
-  {
-    "id": "ab14e7e94b4f0eb1",
-    "title": "Will Muschamp Says Texas Needs to 'Strap Their S--t Up' to Face 'Really Good' Boise State Offense",
-    "url": "https://bleacherreport.com/articles/25545692-will-muschamp-says-texas-needs-strap-their-s-t-face-really-good-boise-state-offense",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-15T21:37:23.000Z",
-    "snippet": "Texas defensive coordinator Will Muschamp is not overlooking Boise State.",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2308371387_large_cropped.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Will Muschamp",
-      "Boise State"
-    ],
-    "clusterId": "ab14e7e94b4f0eb1"
-  },
-  {
-    "id": "cde616ebf626cf28",
-    "title": "Texas Longhorns Practice Observations, Injury Notes Before CFP",
-    "url": "https://www.si.com/college/texas/football/texas-longhorns-practice-observations-injury-notes-before-cfp",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-15T20:43:01.000Z",
-    "snippet": "We got a chance to watch the Texas Longhorns for 15 minutes at practice as the team prepares for the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3588,h_2018,x_0,y_40/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9xdewbjgch3r82pt9.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "cde616ebf626cf28"
-  },
-  {
-    "id": "81a7ec23e09776ea",
-    "title": "Recruiting Intel: Future Longhorns playing at the State Championships",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/7cb55888-8265-4da6-a28d-e3d9dc6c5bec/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=7cb55888-8265-4da6-a28d-e3d9dc6c5bec&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T20:37:46.000Z",
-    "snippet": "Let’s talk about Texas High School football state championship week and which future Longhorn targets are competing!",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/dd935a8a-8ce2-4799-8c11-9c6ff25b3b25/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "clusterId": "81a7ec23e09776ea"
-  },
-  {
-    "id": "04f783a5359568fe",
-    "title": "Texas can 'compete with anybody in the country,' but in the CFP that's not enough",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-can-compete-with-anybody-country-cfp-playoff-not-good-enough-longhorns/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T20:19:51.000Z",
-    "snippet": "Texas has been in close games with everyone on the schedule this season.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/15140737/jackson.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "04f783a5359568fe"
   },
   {
     "id": "14ea12af018b36b0",

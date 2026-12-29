@@ -155,15 +155,6 @@
     ],
     "summary": "Texas' weekly statistical review shows Derrek Cooper emerging at running back, Ryan Wingo performing strongly, an improved offensive line and the defense stopping Boise State's strong rushing attack."
   },
-  "04f783a5359568fe": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "0bfe1a9bb0730cd3",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
-  },
   "04fcafc99df7877e": {
     "createdAt": "2026-12-20T09:38:20.654Z",
     "inputHash": "3b11e788562cd3e0",
@@ -926,13 +917,13 @@
     "summary": "Texas led Boise State 24-0 at halftime of a first-round College Football Playoff game, with quarterback Arch Manning driving the Longhorns' second-quarter attack. Manning finished the first half 14 of 20 for 204 yards with two touchdown passes and no interceptions, and also ran for 12 yards. The performance drew praise on social media."
   },
   "2100af26851cc0bc": {
-    "createdAt": "2026-12-28T19:11:09.398Z",
-    "inputHash": "35260d3cbdc9107c",
+    "createdAt": "2026-12-29T16:38:19.238Z",
+    "inputHash": "01035491ee8a45a1",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yahoo Sports"
     ],
-    "summary": "Fantasy football managers face a Week 17 injury report as several key players carry designations from earlier weeks. Jets quarterback Geno Smith suffered a knee injury in Week 16, and the team believes he has an MCL injury. Patriots quarterback Drake Maye will not practice while returning from a broken fibula, and CeeDee Lamb entered the NFL's concussion protocol during Sunday night's loss to the Jaguars."
+    "summary": "Several NFL players enter Week 17 with injury concerns ahead of fantasy football championship week. Jets coach Aaron Glenn says Geno Smith has an MCL injury, and rookie Cade Klubnik played in Smith's place, throwing for 260 yards and two touchdowns. Drake Maye will not practice after a broken fibula, while Bucky Irving says he will not play for Tampa Bay again."
   },
   "211aec712eb30dfb": {
     "createdAt": "2026-12-29T12:18:47.076Z",
@@ -1415,6 +1406,15 @@
       "Gridiron Heroics"
     ],
     "summary": "Urban Meyer said Florida had security escort Tim Tebow to class and hide him behind towels on the equipment truck after practice to get away from fans waiting for autographs. Tebow won the Heisman Trophy as a sophomore in 2007. Meyer said Arch Manning has handled Texas attention well, and praised his final two drives in a 24-23 comeback win over Ohio State."
+  },
+  "30e1d2aab924f4fd": {
+    "createdAt": "2026-12-29T16:38:19.238Z",
+    "inputHash": "17a8022879c875ee",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NY Post Sports"
+    ],
+    "summary": "Iman Shumpert has publicly attacked Kevin Durant on his podcast, escalating their feud after Durant singled out Shumpert and three other former Cavaliers on Christmas Eve. In a four-minute, 32-second segment Monday, Shumpert criticized Durant for leaving the Thunder after they blew a 3-1 lead to the Warriors, and questioned his career and championship rings."
   },
   "311ca37fdc8b582e": {
     "createdAt": "2026-12-21T15:38:51.390Z",
@@ -4252,15 +4252,6 @@
     ],
     "summary": null
   },
-  "ab14e7e94b4f0eb1": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "a5ae74d6242e81c5",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report"
-    ],
-    "summary": null
-  },
   "ab94a8bb0ba31c3b": {
     "createdAt": "2026-12-23T15:38:16.401Z",
     "inputHash": "39aa48cf0a509e0c",
@@ -4709,6 +4700,17 @@
     ],
     "summary": null
   },
+  "c123b87a9c2a0917": {
+    "createdAt": "2026-12-29T16:38:19.238Z",
+    "inputHash": "0b4cdd39a29f0f3e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "KVUE",
+      "KXAN",
+      "TexasLonghorns.com"
+    ],
+    "summary": "Annette Smith-Knight died Sunday at 64. She finished her University of Texas career as the all-time leading scorer in Longhorn basketball, men's and women's, and was a member of the Longhorns' undefeated 1986 national championship team."
+  },
   "c12c2fe345a5d646": {
     "createdAt": "2026-12-25T16:13:51.251Z",
     "inputHash": "e00a0e1b08b1b0b0",
@@ -5012,15 +5014,6 @@
       "The Spun"
     ],
     "summary": "Former NBA player Kyle Collinsworth called Texas the worst team left in the 12-team College Football Playoff on X on Monday. The Longhorns are the five-seed and face Wake Forest in the Rose Bowl quarterfinal, where they are three-point favorites. Texas would next play BYU or Georgia before the semifinals on Jan. 14."
-  },
-  "cde616ebf626cf28": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "61cef6a0c29ccbcd",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "cf321c88a9846db4": {
     "createdAt": "2026-12-22T19:38:30.173Z",
@@ -5535,6 +5528,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "e648a912462f3979": {
+    "createdAt": "2026-12-29T16:38:19.238Z",
+    "inputHash": "0922765dbc3e7e10",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas and Wake Forest are expected to play their College Football Playoff quarterfinal as scheduled despite a flood watch and forecasts of potentially historic rainfall in Southern California."
   },
   "e6797700100301a9": {
     "createdAt": "2026-12-29T11:38:19.283Z",

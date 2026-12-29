@@ -20968,7 +20968,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        187,
         186,
         185
       ],
@@ -21021,7 +21020,8 @@
         133,
         190,
         189,
-        188
+        188,
+        187
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21265,7 +21265,12 @@
         "Jean Smith": "",
         "Patricia McKenna": "Comsewogue HS",
         "Tina Duncan": "",
-        "Trudie Richards": ""
+        "Trudie Richards": "",
+        "Carol Remus": "",
+        "Cathy Self": "Jourdanton HS",
+        "Linda Andrews": "",
+        "Nancy Olson": "",
+        "Sharon Andrews": ""
       },
       "indexed": 550
     },
