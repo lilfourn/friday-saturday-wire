@@ -706,6 +706,15 @@
     ],
     "summary": "The Baltimore Ravens added Devin Duvernay, Adisa Isaac and Rayshawn Jenkins to the active roster Saturday, Dec. 19. Placekicker Tyler Loop was activated from the reserve/injured list, while Trey Hendrickson and Devontez Walker were placed on the list, ending their seasons."
   },
+  "19e466b8bd6e2030": {
+    "createdAt": "2026-12-29T22:38:38.962Z",
+    "inputHash": "d7253e7cee4f6fee",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "1a093c0ee0514b21": {
     "createdAt": "2026-12-29T17:11:38.357Z",
     "inputHash": "63b352d5902010e8",
@@ -788,15 +797,6 @@
       "Athlon Sports"
     ],
     "summary": "Cris Carter urged Arch Manning to return to Texas in 2027 instead of entering the NFL Draft. Carter said on the Fully Loaded podcast that Manning was not ready for the pros and should stay in school another year. Manning has one year of college eligibility left and can return to college or declare for the 2027 NFL Draft."
-  },
-  "1d41ed7d836db58c": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "e570c3f3f560fcb9",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": null
   },
   "1d6267ec94bb18df": {
     "createdAt": "2026-12-22T03:17:31.878Z",
@@ -3589,15 +3589,6 @@
     ],
     "summary": "No. 5 Texas and No. 4 Wake Forest meet in a College Football Playoff quarterfinal at the Rose Bowl, with Texas listed as a 3-point favorite. One betting pick calls for Wake Forest to win outright at +142, citing its 42.6 points per game and the three weeks its players have to respond to Jake Dickert's departure for Michigan."
   },
-  "8ee5a54befac64af": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "4e8ae2d358755329",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": "Texas quarterback Arch Manning said Monday he was fine, days after a photo circulating on social media showed him with his right arm. The update came before the Boise State game."
-  },
   "8f0b858d157b9031": {
     "createdAt": "2026-12-23T15:38:16.401Z",
     "inputHash": "1f1067ef07d4d0c9",
@@ -5166,15 +5157,6 @@
     ],
     "summary": "Texas beat No. 12 Boise State 44-18 Saturday to reach the College Football Playoff quarterfinals. Ryan Wingo caught three touchdown passes, making him the third player with three receiving touchdowns in a CFP game, joining DeVonta Smith and Justin Jefferson. He finished with seven catches for 105 yards."
   },
-  "d615ec14baa65dd2": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "7606b52ed4516b8b",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "d659dd862b3a3489": {
     "createdAt": "2026-12-28T22:42:52.906Z",
     "inputHash": "36d8aaeb3db79565",
@@ -5803,15 +5785,6 @@
     ],
     "summary": "Texas is close to agreeing to a home-and-home series with Illinois as it builds its non-conference schedule for next season."
   },
-  "ee7a7e95bc048ce7": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "1b00d8e54ca1a521",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Austin"
-    ],
-    "summary": "Tickets for Saturday's Texas-Boise State game at DKR now start at $88, down more than 61% from last week."
-  },
   "ef792af2a225a7ab": {
     "createdAt": "2026-12-21T19:10:54.778Z",
     "inputHash": "25810b6cab5226b9",
@@ -5942,14 +5915,14 @@
     "summary": "Some Rose Bowl traditions have ended for Texas as the expanded College Football Playoff shortens bowl week. Coach Steve Sarkisian joked that his players can take their own Disneyland trips, and the Longhorns play Wake Forest in a quarterfinal on New Year’s Day. He expects the game itself to feel like the Rose Bowl despite losing events such as the Beef Bowl."
   },
   "f54b4c98d7ab306f": {
-    "createdAt": "2026-12-29T05:43:20.917Z",
-    "inputHash": "99992774909a52cd",
+    "createdAt": "2026-12-29T22:38:38.962Z",
+    "inputHash": "d7ace788c9e64d67",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Burnt Orange Nation",
       "SB Nation"
     ],
-    "summary": "The Protect College Sports Act will limit college athletes to one transfer without penalty, ending unlimited transfers. A subsequent transfer would make a player ineligible for the next season at the new school unless an exception applies, such as graduation or a head coach leaving the program. Texas coach Steve Sarkisian said the rule should make players pause before entering the portal and favor rational over emotional decisions."
+    "summary": "Texas coach Steve Sarkisian expects the new college transfer rules to make players think longer before entering the portal. The Protect College Sports Act, which President Donald Trump will soon sign, limits players to one transfer without penalty. Sarkisian says that restraint could lead to fewer emotional decisions about transferring."
   },
   "f5956bf5b609b2bf": {
     "createdAt": "2026-12-18T17:47:21.824Z",

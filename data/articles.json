@@ -1,5 +1,66 @@
 [
   {
+    "id": "02399a7171914c62",
+    "title": "Deep Dive Film Room: The Dangers and Opportunities Facing Texas in the Rose Bowl",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/be7e7c37-6649-4068-a5af-a2db099b8346/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=be7e7c37-6649-4068-a5af-a2db099b8346&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T22:30:00.000Z",
+    "snippet": "What are the threats Wake Forest poses to Texas?",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/d0104616-c447-4ae7-b4a9-c463a8fbbe3c/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "02399a7171914c62"
+  },
+  {
+    "id": "19e466b8bd6e2030",
+    "title": "Why Texas Found Success With a Reshuffled Offensive Line",
+    "url": "https://www.si.com/college/texas/football/why-texas-found-success-with-a-reshuffled-offensive-line",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-29T22:13:30.000Z",
+    "snippet": "How Steve Sarkisian's new offensive line dominated Boise State",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5399,h_3036,x_0,y_321/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maj9azp6kxzp82nvsq.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian",
+      "Boise State"
+    ],
+    "clusterId": "19e466b8bd6e2030"
+  },
+  {
+    "id": "7305fb175d08caa6",
+    "title": "MONSTERS: Should Texas Spend For SUPERSTARS Luke Wafle & Zion Elee in the Portal? | Texas Football",
+    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/5ed891a8-0671-46f8-8b0e-55df2cca04ec/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=5ed891a8-0671-46f8-8b0e-55df2cca04ec&feed=S6lYsUlD",
+    "source": "Locked On Longhorns",
+    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T22:00:00.000Z",
+    "snippet": "Texas Longhorns face a high-stakes portal battle as superstar edge rushers Zion Elee (Maryland) and Luke Wafle (USC) plan to test the transfer market.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/f929b0bc-35c5-4631-b7f7-35d17efa44ea/3000x3000/photo_cutout_version_logo_right_2026_12_29t153200274.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-locked-on-longhorns",
+    "clusterId": "7305fb175d08caa6"
+  },
+  {
     "id": "e661a31315de00ef",
     "title": "2026 College Football Playoff Quarterfinal Round Best Bets, Odds, Picks: Miami vs Utah, Texas vs Wake Forest",
     "url": "https://sports.yahoo.com/betting/articles/2026-college-football-playoff-quarterfinal-213615472.html",
@@ -64,6 +125,24 @@
       "Wake Forest"
     ],
     "clusterId": "c472be2cff484aa9"
+  },
+  {
+    "id": "11ca45875fe5ef9f",
+    "title": "Recruiting Intel: Recruits Are Keeping An Eye on Texas’ Playoff Run",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/aac560d9-ac45-409a-a00c-3bffed8f5b86/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=aac560d9-ac45-409a-a00c-3bffed8f5b86&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T20:50:59.000Z",
+    "snippet": "Recruits are still talking Texas football...",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/7d5424a0-8672-4de8-934e-76c2496c9d8e/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "clusterId": "11ca45875fe5ef9f"
   },
   {
     "id": "79198c866d365362",
@@ -1513,7 +1592,7 @@
   },
   {
     "id": "f54b4c98d7ab306f",
-    "title": "Steve Sarkisian believes altered transfer rules will lead to more ‘rational’ instead of ‘emotional’ decisions",
+    "title": "Steve Sarkisian believes changing transfer rules will lead to more ‘rational’ instead of ‘emotional’ decisions",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109545/steve-sarkisian-pcsa-transfer-rule-changes",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -21245,88 +21324,6 @@
       "Arch Manning"
     ],
     "clusterId": "626180fe0901b297"
-  },
-  {
-    "id": "1d41ed7d836db58c",
-    "title": "Ohio State's Julian Sayin becomes latest star QB to stay in college, skip 2027 NFL Draft",
-    "url": "https://www.yardbarker.com/college_football/articles/ohio_states_julian_sayin_becomes_latest_star_qb_to_stay_in_college_skip_2027_nfl_draft/s1_14819_44718209",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-16T00:31:27.000Z",
-    "snippet": "Ohio State quarterback Julian Sayin will play another season for the Buckeyes instead of entering the 2027 NFL Draft.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Ohio State"
-    ],
-    "clusterId": "1d41ed7d836db58c"
-  },
-  {
-    "id": "d615ec14baa65dd2",
-    "title": "Steve Sarkisian Takes Aim at a College Football Calendar That Is Failing Its Players",
-    "url": "https://www.si.com/college/texas/football/steve-sarkisian-takes-aim-at-a-college-football-calendar-that-is-failing-its-players",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-16T00:30:00.000Z",
-    "snippet": "Steve Sarkisian has made his opinions known about the college football calendar, and with each passing decision, his opinions seem more and more reasonable.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6497,h_3654,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9xszhev5m77aw18tq.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "d615ec14baa65dd2"
-  },
-  {
-    "id": "ee7a7e95bc048ce7",
-    "title": "Ticket prices plummet ahead of Texas-Boise State game Saturday",
-    "url": "https://cbsaustin.com/sports/ticket-prices-plummet-ahead-of-texas-boise-state-game-saturday",
-    "source": "CBS Austin",
-    "sourceHomepage": "https://cbsaustin.com/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-16T00:29:45.000Z",
-    "snippet": "A seat at DKR is now starting at just $88, down more than 61% from last week.",
-    "image": {
-      "url": "https://cbsaustin.com/resources/media2/16x9/1920/986/center/90/c966db64-990c-43db-b90b-5728e0f45d99-0_03UTDKRFootbal.mp4.png"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "keye-sports",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "ee7a7e95bc048ce7"
-  },
-  {
-    "id": "8ee5a54befac64af",
-    "title": "Longhorns Land Clear Arch Manning Update Before Boise State Game",
-    "url": "https://www.yardbarker.com/college_football/articles/longhorns_land_clear_arch_manning_update_before_boise_state_game/s1_17810_44718180",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-16T00:22:48.000Z",
-    "snippet": "AUSTIN, Texas — Arch Manning said Monday he was fine, days after a photo circulating on social media showed the Texas Longhorns quarterback with his right arm…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "8ee5a54befac64af"
   },
   {
     "id": "14ea12af018b36b0",
