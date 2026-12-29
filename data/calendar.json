@@ -20859,7 +20859,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        139,
         137,
         135,
         133,
@@ -20912,7 +20911,8 @@
         142,
         141,
         132,
-        140
+        140,
+        139
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21122,7 +21122,9 @@
         "Andrea Llyod": "Moscow HS",
         "Kriss Ethridge": "Monterey HS",
         "Lisa Lukefahr": "Hanna HS",
-        "Shell Bollin": "McKinney HS"
+        "Shell Bollin": "McKinney HS",
+        "Sherryl Hauglum": "Victoria HS",
+        "Terri Mackey": "Sapulpa HS"
       },
       "indexed": 550
     },

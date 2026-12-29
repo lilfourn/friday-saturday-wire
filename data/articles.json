@@ -1,5 +1,51 @@
 [
   {
+    "id": "e25071ac9182cb6c",
+    "title": "Rose Bowl makes announcement on Wake Forest-Texas game after weather forecast warns of worst conditions in 71 years",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-makes-announcement-wake-020801515.html",
+    "source": "The Comeback",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T02:08:01.000Z",
+    "snippet": "Kickoff for the Rose Bowl’s College Football Playoff quarterfinal game between the Wake Forest Demon Deacons and Texas Longhorns is scheduled for 8:10 p.m. ET…",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_comeback_288/0e8edeb1f99d0d0e4fcc7bf5f3346732.png",
+      "width": 2560,
+      "height": 1334
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "9f8488d41dc28176"
+  },
+  {
+    "id": "820d55d417a0e3b2",
+    "title": "Rose Bowl addresses Texas-Wake Forest game status amid severe weather forecast",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-addresses-texas-wake-020045348.html",
+    "source": "Awful Announcing",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T02:00:45.000Z",
+    "snippet": "The 137th Rose Bowl came into question when torrential rain flooded the iconic Rose Bowl stadium in Pasadena, California, hours before kickoff.",
+    "image": {
+      "url": "https://media.zenfs.com/en/awful_announcing_173/c138b25a2a9aebc42c2d9cb971d13bb2.jpg",
+      "width": 2500,
+      "height": 1334
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "9f8488d41dc28176"
+  },
+  {
     "id": "e939114bed82489c",
     "title": "Sarkisian emphasizes ball security with heavy rain in Rose Bowl forecast",
     "url": "https://www.kxan.com/sports-general/horns-report/sarkisian-emphasizes-ball-security-with-heavy-rain-in-rose-bowl-forecast/",
@@ -93,7 +139,7 @@
     "athletes": [
       "Vince Young"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "4e76f5ee36770cb8",
@@ -114,7 +160,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "2e116fd8b64c9f3e",
@@ -134,7 +180,7 @@
       "texas-football"
     ],
     "feedId": "on3-inside-texas",
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "b06253339476bc3b",
@@ -179,7 +225,7 @@
     "athletes": [
       "Vince Young"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "486e7613c0f51f7c",
@@ -367,7 +413,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "c8012db6fb3c6de1",
@@ -478,7 +524,7 @@
       "Wake Forest",
       "Boise State"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "1373c7cfecc3c678",
@@ -641,7 +687,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "2100af26851cc0bc",
@@ -1018,7 +1064,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "4e4ec4ce48d64e43",
@@ -1416,7 +1462,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "bd1de8bf5bc194ce"
   },
   {
     "id": "bd1de8bf5bc194ce",
@@ -1434,7 +1480,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "bd1de8bf5bc194ce"
   },
   {
     "id": "8b38156f175f983f",
@@ -1473,7 +1519,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "158817f6f6da7025",
@@ -1625,7 +1671,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "a7ba7431855bce09"
+    "clusterId": "fbb03a2ee7367154"
   },
   {
     "id": "defb17e4ad327bea",
@@ -21248,45 +21294,6 @@
       "Sean Miller"
     ],
     "clusterId": "2dafea7a41a76c4d"
-  },
-  {
-    "id": "92fba1c5f811b87f",
-    "title": "Longhorns thankful for week off before home playoff game against Boise State",
-    "url": "https://www.kxan.com/sports-general/horns-report/longhorns-thankful-for-week-off-before-home-playoff-game-against-boise-state/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T02:19:52.000Z",
-    "snippet": "After nine consecutive games against Southeastern Conference opponents, perhaps the most valuable thing the Texas Longhorns gained heading into the College…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP26325723339397.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "92fba1c5f811b87f"
-  },
-  {
-    "id": "80dde9c6379e7537",
-    "title": "Texas is Well Represented on the AP All-American Teams",
-    "url": "https://www.si.com/college/texas/football/texas-is-well-represented-on-ap-all-american-teams",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-14T23:23:29.000Z",
-    "snippet": "The Texas Longhorns have multiple All-American players.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4513,h_2538,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9tytxbpm2n17qmk70.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "80dde9c6379e7537"
   },
   {
     "id": "14ea12af018b36b0",

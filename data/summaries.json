@@ -3383,15 +3383,6 @@
     ],
     "summary": "Coaches are reacting to the Protect College Sports Act, passed Sunday, Dec. 20, which limits players to one transfer between four-year schools without lost eligibility. Nebraska coach Matt Rhule expects a big portal year, while Texas coach Steve Sarkisian says the rule will force more pause before players leave. President Donald Trump could sign the bill on Jan. 1, 2027."
   },
-  "80dde9c6379e7537": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "7ccf0d13634ed9c4",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "8139236d39d89edd": {
     "createdAt": "2026-12-24T14:14:27.422Z",
     "inputHash": "bc6d6f99d2a38daf",
@@ -3624,13 +3615,14 @@
     "summary": "Texas has key roster decisions at every position in its 2027 outlook, with Arch Manning and other potential returners shaping the plan."
   },
   "8f4a5d1b8f180342": {
-    "createdAt": "2026-12-28T20:13:25.643Z",
-    "inputHash": "d8fa5ef8ff4a91d8",
+    "createdAt": "2026-12-29T02:28:04.423Z",
+    "inputHash": "db1a5e461704f49a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "On3"
     ],
-    "summary": "ESPN’s Paul Finebaum says Steve Sarkisian is under the most pressure in the College Football Playoff quarterfinals. No. 5 Texas faces No. 4 Wake Forest in the Rose Bowl on January 1st, and Sarkisian has yet to lead the Longhorns to a national championship game. Georgia’s Kirby Smart should feel some heat after two straight one-and-done years, but Finebaum is not concerned about the Bulldogs."
+    "summary": "Paul Finebaum said Steve Sarkisian faces the most pressure for the rest of the College Football Playoff. No. 5 Texas plays No. 4 Wake Forest in the Rose Bowl on January 1st to complete the quarterfinal round, after beating Boise State 44-18 in the first round."
   },
   "904a84b391ddbdfe": {
     "createdAt": "2026-12-28T17:11:50.565Z",
@@ -3715,15 +3707,6 @@
       "Saturday Down South"
     ],
     "summary": "Field Yates says Texas quarterback Arch Manning can improve his NFL Draft stock with a strong College Football Playoff run. He wants Manning to find a way to beat Georgia and make great decisions across multiple games, which could give him a chance to work into the first round."
-  },
-  "92fba1c5f811b87f": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "0f7c9563ed176e37",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "KXAN"
-    ],
-    "summary": "Texas Longhorns head into the College Football Playoff with a week off after nine consecutive games against Southeastern Conference opponents. The break comes before the home game against Boise State."
   },
   "932f98e877b1ebae": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -4289,15 +4272,14 @@
     "summary": "Ryan Wingo caught seven passes for 127 yards and three touchdowns in a 2026 College Football Playoff game against Boise State. His three receiving scores left him with Justin Jefferson and DeVonta Smith as the only college receivers since 2014 to record at least three in one CFP game. Wingo also gained 55 yards after the catch."
   },
   "a7ba7431855bce09": {
-    "createdAt": "2026-12-28T10:41:54.421Z",
-    "inputHash": "8753d0c9f0cc20a9",
+    "createdAt": "2026-12-29T02:28:04.423Z",
+    "inputHash": "f70403d773c5c17c",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Orangebloods",
-      "Longhorns On SI",
-      "Locked On Longhorns"
+      "Longhorns On SI"
     ],
-    "summary": "Texas will face Wake Forest in the Rose Bowl with a new head coach. Wake Forest has surrendered 992 penalty yards in 2026, ranking 135th in the FBS and handing Arch Manning and Texas a major advantage."
+    "summary": "Texas will face Wake Forest in the Rose Bowl with a new head coach. Wake has surrendered 992 penalty yards in 2026, ranking 135th in the FBS and giving Arch Manning and Texas a major advantage."
   },
   "a7c8161970c95268": {
     "createdAt": "2026-12-22T04:17:20.489Z",
