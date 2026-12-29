@@ -1,5 +1,26 @@
 [
   {
+    "id": "c71d53c39f88aa2d",
+    "title": "Texas TE Michael Masunas receives medical waiver for additional season of eligibility",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109596/michael-masunas-medical-waiver-texas-longhorns",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T05:29:49.000Z",
+    "snippet": "The roster-building plans for the Texas Longhorns received a boost on Monday when the news broke that fifth-year tight end Michael Masunas secured a medical…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310422355.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Michael Masunas"
+    ],
+    "clusterId": "c71d53c39f88aa2d"
+  },
+  {
     "id": "38a81b9c60a8256e",
     "title": "Texas DT Josiah Sharma plans to enter the NCAA transfer portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109590/josiah-sharma-ncaa-transfer-portal-texas-longhorns",
@@ -109,6 +130,27 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "c5eff6bfa21e581e"
+  },
+  {
+    "id": "fbafdac5414ab0ee",
+    "title": "NCAA Community in Mourning After Texas' All-Time Leading Scorer Annette Smith-Knight Passes Away at 64",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/ncaa-community-mourning-texas-time-030537262.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-womens-basketball/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T03:05:37.000Z",
+    "snippet": "Some records become part of a program’s identity, and Annette Smith-Knight’s place in Texas women’s basketball history is one of them.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/c6f19070f2e45e194d6e5623fce58dd0.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yahoo-ncaaw",
+    "athletes": [
+      "Annette Smith"
+    ],
+    "clusterId": "fbafdac5414ab0ee"
   },
   {
     "id": "55aad46e9ba7ba0d",
@@ -465,7 +507,7 @@
   },
   {
     "id": "f54b4c98d7ab306f",
-    "title": "Steve Sarkisian believes changing transfer rules will lead to more ‘rational’ instead of ‘emotional’ decisions",
+    "title": "Steve Sarkisian believes altered transfer rules will lead to more ‘rational’ instead of ‘emotional’ decisions",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109545/steve-sarkisian-pcsa-transfer-rule-changes",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -21256,43 +21298,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "87b9bc05606ec0db"
-  },
-  {
-    "id": "12b5c68125fcd8bf",
-    "title": "Tyler Horka: Texas' CFP Path, Offensive Line Changes & Why the Bye Week Was Crucial",
-    "url": "https://www.spreaker.com/episode/tyler-horka-texas-cfp-path-offensive-line-changes-why-the-bye-week-was-crucial--77076233",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T15:18:30.000Z",
-    "snippet": "Was the time off exactly what Texas needed before its College Football Playoff run?",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "clusterId": "12b5c68125fcd8bf"
-  },
-  {
-    "id": "1ab700c37a0d12bc",
-    "title": "Kevin Durant Apologizes for Shooting Woes, Reveals Rockets' Reaction in New Video After Knicks Loss",
-    "url": "https://bleacherreport.com/articles/25545556-kevin-durant-apologizes-shooting-woes-reveals-rockets-reaction-new-video-after-knicks-loss",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-15T15:16:23.000Z",
-    "snippet": "Kevin Durant has apologized to Houston Rockets fans and teammates after his difficult shooting night played a major role in Monday's defeat to the New York…",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2309979727_large_cropped.jpg"
-    },
-    "topics": [],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Kevin Durant"
-    ],
-    "clusterId": "1ab700c37a0d12bc"
   },
   {
     "id": "14ea12af018b36b0",

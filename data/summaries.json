@@ -742,15 +742,6 @@
     ],
     "summary": null
   },
-  "1ab700c37a0d12bc": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "59a9d1bf3d4114e8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report"
-    ],
-    "summary": "Kevin Durant apologized to Houston Rockets fans and teammates after a difficult shooting night played a major role in Monday's loss to the New York Knicks."
-  },
   "1b53913c506b963d": {
     "createdAt": "2026-12-19T19:36:38.730Z",
     "inputHash": "ec28c34c1e6369b8",
@@ -4809,6 +4800,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 in its College Football Playoff opener. Arch Manning said he did not feel hampered by any injury during the first-round win. The debate over Manning's NFL draft stock remained unsettled after an inconsistent regular season."
   },
+  "c71d53c39f88aa2d": {
+    "createdAt": "2026-12-29T05:43:20.917Z",
+    "inputHash": "afc1f824d62920f5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas tight end Michael Masunas received a medical waiver for a sixth season of eligibility, giving the Longhorns another year with their fifth-year player. The waiver follows a season-ending injury that limited Masunas to four games in 2024. Masunas transferred from Michigan State last offseason and became the team's primary in-line tight end."
+  },
   "c7402865b2bfe5e9": {
     "createdAt": "2026-12-28T18:38:18.278Z",
     "inputHash": "da4ff84664cea9e0",
@@ -5876,14 +5876,14 @@
     "summary": "Some Rose Bowl traditions have ended for Texas as the expanded College Football Playoff shortens bowl week. Coach Steve Sarkisian joked that his players can take their own Disneyland trips, and the Longhorns play Wake Forest in a quarterfinal on New Year’s Day. He expects the game itself to feel like the Rose Bowl despite losing events such as the Beef Bowl."
   },
   "f54b4c98d7ab306f": {
-    "createdAt": "2026-12-28T23:11:13.805Z",
-    "inputHash": "d7ace788c9e64d67",
+    "createdAt": "2026-12-29T05:43:20.917Z",
+    "inputHash": "99992774909a52cd",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Burnt Orange Nation",
       "SB Nation"
     ],
-    "summary": "Texas coach Steve Sarkisian says the new one-time transfer rule should make players pause and lead to more rational, fewer emotional decisions. The Protect College Sports Act allows one transfer without penalty, and a later transfer makes a player ineligible for the next season unless an exception applies, including graduating or having their head coach leave."
+    "summary": "The Protect College Sports Act will limit college athletes to one transfer without penalty, ending unlimited transfers. A subsequent transfer would make a player ineligible for the next season at the new school unless an exception applies, such as graduation or a head coach leaving the program. Texas coach Steve Sarkisian said the rule should make players pause before entering the portal and favor rational over emotional decisions."
   },
   "f5565a5fd6a087a9": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -6002,6 +6002,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "fbafdac5414ab0ee": {
+    "createdAt": "2026-12-29T05:43:20.917Z",
+    "inputHash": "2026968fd2982c7d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Annette Smith-Knight, the former Texas star who remained the team’s all-time leading scorer, has died at 64. She scored a program-record 2,523 points, helped Texas win its first championship in 1986 and later returned as an assistant coach and director of women’s basketball operations. Texas retired her #15 jersey in 2022 and held a moment of silence before its December 28 game against Harvard."
   },
   "fbb03a2ee7367154": {
     "createdAt": "2026-12-27T17:10:50.829Z",
