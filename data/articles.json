@@ -1,5 +1,67 @@
 [
   {
+    "id": "211aec712eb30dfb",
+    "title": "Texas men's basketball vs. East Texas A&M: How to watch, prediction, and more",
+    "url": "https://hookemheadlines.com/texas-longhorns-mens-basketball-vs-east-texas-am-how-to-watch-prediction-more",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T12:00:03.000Z",
+    "snippet": "The Texas Longhorns men's basketball team has returned to the Moody Center, and they're taking on a team that has already defeated one SEC foe this season.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6336,h_3564,x_0,y_198/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mazjr36v01f5snaj8q.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "hookem-headlines",
+    "clusterId": "211aec712eb30dfb"
+  },
+  {
+    "id": "ef8e73027ee08740",
+    "title": "Steve Sarkisian Can't Overlook Raleek Brown in the Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-cant-overlook-raleek-brown-in-the-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-29T12:00:02.000Z",
+    "snippet": "Derrek Cooper has earned his increased workload, but Raleek Brown's receiving ability could prove valuable against Wake Forest.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6759,h_3801,x_0,y_532/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mazdvabezd8t7t4262.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian",
+      "Raleek Brown",
+      "Derrek Cooper",
+      "Wake Forest"
+    ],
+    "clusterId": "ef8e73027ee08740"
+  },
+  {
+    "id": "94ed65e7080b1e66",
+    "title": "How Wisconsin beat Nebraska, Texas, Penn State for Ksenia Rakhmanchik",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/wisconsin-beat-nebraska-texas-penn-113046685.html",
+    "source": "Badgers Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T11:30:46.000Z",
+    "snippet": "Prior to Christmas, the Wisconsin Badgers won big in the transfer portal with Ksenia Rakhmanchik.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/3742ce9f1f9a47e7ab4152e9e54791a636a5045d88934d5d3f38d801c1a8898e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbadgers_wire_usa_today_articles_739%2F28e9e47b8f07d040170382352bad35bd.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "94ed65e7080b1e66"
+  },
+  {
     "id": "e6797700100301a9",
     "title": "Gio Lopez outduels Arch Manning, Wake advances in oddly specific CFP quarterfinal predictions",
     "url": "https://www.nytimes.com/athletic/7894908/2026/12/29/college-football-predictions-playoff-wake-forest-texas/",
@@ -20577,7 +20639,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "c9ff8ccf716eed94"
+    "clusterId": "6198ce50ddc8d333"
   },
   {
     "id": "cc2bb20c8ae01acd",
@@ -21237,69 +21299,6 @@
       "Torrey Stafford"
     ],
     "clusterId": "49f995c915c12e7f"
-  },
-  {
-    "id": "1f371a3dc698848e",
-    "title": "Bucky & BK - 12/15/26 - Hour 2 - Chris Phillips Talks SEC Football, Arch Manning Says He's Healthy, BK Needs Advice",
-    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/9e1963d8-19da-4e98-abde-1f3b1737646d/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=9e1963d8-19da-4e98-abde-1f3b1737646d&feed=geZ_6X0f",
-    "source": "Bucky & BK",
-    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T16:46:24.000Z",
-    "snippet": "Hour #2 begins with a lengthy conversation with Chris Phillps of SEC Unfiltered.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-bucky-and-bk",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "1f371a3dc698848e"
-  },
-  {
-    "id": "06e93fdac7b49d50",
-    "title": "Boise State Quarterback Maddux Madsen Hasn't Measured Up Against Power Four Competition",
-    "url": "https://on3.com/teams/texas-longhorns/news/boise-state-quarterback-maddux-madsen-hasnt-measured-up-against-power-four-competition/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T16:42:22.000Z",
-    "snippet": "Not measuring up is a mean thing to say about a 5'10\" quarterback, but I'm strictly referring to Madsen's play against Power Four competition.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2024/08/18175507/MadsenMaddux_230909_001_LosnessBrian_USAT.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "06e93fdac7b49d50"
-  },
-  {
-    "id": "c9ff8ccf716eed94",
-    "title": "Bucky & BK - 12/15/26 - Hour 1 - Bucky Talks His Talk, Steve Sarkisian Talks Texas-Boise State, Changes Coming to the Longhorn Offense?",
-    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/f6624517-7435-4b11-a04c-25c7d15ce790/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=f6624517-7435-4b11-a04c-25c7d15ce790&feed=geZ_6X0f",
-    "source": "Bucky & BK",
-    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T16:38:11.000Z",
-    "snippet": "The Buck is ON ONE to start a Tuesday show!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-bucky-and-bk",
-    "entities": [
-      "Steve Sarkisian",
-      "Boise State"
-    ],
-    "clusterId": "c9ff8ccf716eed94"
   },
   {
     "id": "14ea12af018b36b0",
