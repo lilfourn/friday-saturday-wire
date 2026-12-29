@@ -308,6 +308,21 @@
     "clusterId": "7a9a6d3becd0fa9e"
   },
   {
+    "id": "f37380ff485c691b",
+    "title": "\"Kevin Durant, you're the one who's insecure about your career\": Emmanuel Acho sides with Iman Shumpert taking shots at Houston Rockets star",
+    "url": "https://www.sportskeeda.com/nfl/news-kevin-durant-one-insecure-career-emmanuel-acho-sides-iman-shumpert-taking-shots-houston-rockets-star",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-29T15:31:40.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "f37380ff485c691b"
+  },
+  {
     "id": "773f2086b6a335c4",
     "title": "Texas' Rose Bowl Blueprint: Arch Manning, Defensive Dominance & Playoff X-Factors",
     "url": "https://www.spreaker.com/episode/texas-rose-bowl-blueprint-arch-manning-defensive-dominance-playoff-x-factors--77297708",
@@ -21283,29 +21298,6 @@
       "Boise State"
     ],
     "clusterId": "e67eb266783ec964"
-  },
-  {
-    "id": "1c3323fbc3224dab",
-    "title": "Will Muschamp Has Texas Playing Championship-Caliber Defense in 2026",
-    "url": "https://on3.com/teams/texas-longhorns/news/will-muschamp-has-texas-playing-championship-caliber-defense-in-2026/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T22:51:26.000Z",
-    "snippet": "After returning to Texas, Will Muschamp has the Longhorns defense performing at a championship level.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/18105038/musch.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Will Muschamp"
-    ],
-    "clusterId": "1c3323fbc3224dab"
   },
   {
     "id": "14ea12af018b36b0",

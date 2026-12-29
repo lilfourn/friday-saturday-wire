@@ -20986,7 +20986,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        186,
         185
       ],
       "completed": [
@@ -21039,7 +21038,8 @@
         190,
         189,
         188,
-        187
+        187,
+        186
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21288,7 +21288,15 @@
         "Cathy Self": "Jourdanton HS",
         "Linda Andrews": "",
         "Nancy Olson": "",
-        "Sharon Andrews": ""
+        "Sharon Andrews": "",
+        "Debbie Turnbough": "",
+        "Jan Davis": "",
+        "Julia Campbell": "",
+        "Karen Bourland": "",
+        "Lorene McClellan": "",
+        "Marieta Hildebrandt": "",
+        "Rita Egger": "",
+        "Sheila Blume": ""
       },
       "indexed": 550
     },

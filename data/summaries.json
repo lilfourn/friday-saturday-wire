@@ -752,15 +752,6 @@
     ],
     "summary": "Atlanta Falcons running back Bijan Robinson is day-to-day after injuring his knee in Sunday's 22-21 win over the Washington Commanders. Coach Kevin Stefanski said Monday the knee sustained no structural damage, but it remains stiff and swollen, and Stefanski will see how it responds over the next couple days."
   },
-  "1c3323fbc3224dab": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "b8cb97bb89fea4b5",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
-  },
   "1c9f24da6b1e8bb4": {
     "createdAt": "2026-12-29T14:14:00.934Z",
     "inputHash": "dc764f6099b6e3d2",
