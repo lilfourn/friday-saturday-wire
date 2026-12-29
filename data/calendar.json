@@ -18468,7 +18468,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        526,
         527,
         528,
         529,
@@ -18533,7 +18532,8 @@
         522,
         523,
         524,
-        525
+        525,
+        526
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19296,7 +19296,26 @@
         "Mike Trent": "",
         "Roger Clemens": "",
         "Walter De La Rosa": "",
-        "Wayne McDonald": ""
+        "Wayne McDonald": "",
+        "Bobby Hinson": "",
+        "Brad Jones": "",
+        "Brett Reynolds": "",
+        "Darryl Menard": "",
+        "H.T. Langford": "",
+        "Harlan Robertson": "",
+        "Larry Molini": "",
+        "Mark Reynolds": "",
+        "Mike Konderla": "",
+        "Mike Livermore": "",
+        "Mike Marak": "",
+        "Milo Choate": "",
+        "Randy Day": "",
+        "Randy Richards": "",
+        "Rich Thompson": "",
+        "Rusty Uresti": "",
+        "Spike Owen": "",
+        "Tim Reynolds": "",
+        "Tracy Dophied": ""
       },
       "indexed": 551
     },

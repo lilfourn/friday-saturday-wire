@@ -4560,13 +4560,14 @@
     "summary": "Miami moved to No. 5 in the reseeded College Football Playoff bracket, bumping Texas out of that spot entering the quarterfinals. Georgia holds the No. 1 seed, while four teams with first-round byes look to reverse a 1-7 quarterfinal record."
   },
   "b9e63cf4e6e7682c": {
-    "createdAt": "2026-12-28T22:13:40.717Z",
-    "inputHash": "c4f7e332da503a66",
+    "createdAt": "2026-12-29T05:18:32.611Z",
+    "inputHash": "d2a77e881e48afd0",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "Burnt Orange Nation"
     ],
-    "summary": "Josiah Sharma has decided to transfer from Texas and enter the NCAA transfer portal. The defensive lineman played in six games in 2026, logging two tackles against Texas State, and three games as a freshman. He spent two seasons at Texas after arriving as a four-star recruit in the 2025 signing class."
+    "summary": "Texas defensive lineman Josiah Sharma is entering the NCAA transfer portal after two seasons with the Longhorns. The 6-foot-4.5, 340-pounder played in six games in 2026 and three as a freshman. The official transfer portal window runs from Jan. 3 through Feb. 8."
   },
   "ba19dff1736baf21": {
     "createdAt": "2026-12-26T18:13:53.169Z",
@@ -4767,15 +4768,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Saturday Down South"
-    ],
-    "summary": null
-  },
-  "c50ff478d7c2ea04": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "eedb103dd7e22916",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
     ],
     "summary": null
   },

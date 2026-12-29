@@ -1,5 +1,30 @@
 [
   {
+    "id": "38a81b9c60a8256e",
+    "title": "Texas DT Josiah Sharma plans to enter the NCAA transfer portal",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109590/josiah-sharma-ncaa-transfer-portal-texas-longhorns",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T05:04:09.000Z",
+    "snippet": "The Texas Longhorns could suffer the first consequential departure to the NCAA transfer portal when the window opens in January with the Monday news that…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310422321.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Josiah Sharma",
+      "Alex January"
+    ],
+    "athletes": [
+      "Josiah Sharma"
+    ],
+    "clusterId": "b9e63cf4e6e7682c"
+  },
+  {
     "id": "fc14551c3e7d5954",
     "title": "Texas Basketball Schedule 2026-2027",
     "url": "https://www.orangebloods.com/2026/12/28/texas-basketball-schedule-2026-2027/",
@@ -21268,24 +21293,6 @@
       "Kevin Durant"
     ],
     "clusterId": "1ab700c37a0d12bc"
-  },
-  {
-    "id": "c50ff478d7c2ea04",
-    "title": "Texas and LSU Stand Alone in College Basketball for One Remarkable Reason",
-    "url": "https://www.si.com/college/texas/basketball/texas-and-lsu-stand-alone-in-college-basketball-for-one-remarkable-reason",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-15T14:30:00.000Z",
-    "snippet": "Texas and LSU share one shining similarity though a couple weeks of the season.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6708,h_3773,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9v3gx0z9yz5rznngy.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "c50ff478d7c2ea04"
   },
   {
     "id": "14ea12af018b36b0",
