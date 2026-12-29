@@ -20902,7 +20902,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        133,
         190,
         189,
         188,
@@ -20955,7 +20954,8 @@
         140,
         139,
         137,
-        135
+        135,
+        133
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21175,7 +21175,12 @@
         "Nancy Walling": "Canyon HS",
         "Debra Rankin": "Phillips HS",
         "Lesa Jones": "Hudson HS",
-        "Melissa Scott": "Harlingen HS"
+        "Melissa Scott": "Harlingen HS",
+        "Denise Babicki": "Georgetown HS",
+        "DeRenda Durr": "Sanford-Fritch HS",
+        "Jackie Swaim": "Azle HS",
+        "Lee Ann Penick": "Austin HS",
+        "Nell Fortner": "New Braunfels HS"
       },
       "indexed": 550
     },

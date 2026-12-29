@@ -1,5 +1,23 @@
 [
   {
+    "id": "86f5b275d8f96b6c",
+    "title": "Annette Smith-Knight, Texas Basketball’s All-Time Leading Scorer, Dies at 64",
+    "url": "https://www.yardbarker.com/college_basketball_w/articles/annette_smith_knight_texas_basketballs_all_time_leading_scorer_dies_at_64/s1_17668_44772435",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-29T07:41:49.000Z",
+    "snippet": "Annette Smith-Knight, the leading scorer in the history of Texas basketball, died Sunday.",
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yardbarker-texas",
+    "athletes": [
+      "Annette Smith"
+    ],
+    "clusterId": "9fc742cf41b16ff3"
+  },
+  {
     "id": "203001c4ab160a9e",
     "title": "December 29, 2026 - Texas set to take on Wake Forest at the Rose Bowl",
     "url": "https://podcasters.spotify.com/pod/show/longhorn-republic/episodes/December-29--2026---Texas-set-to-take-on-Wake-Forest-at-the-Rose-Bowl-e3va48q",
@@ -21275,29 +21293,6 @@
       "Boise State"
     ],
     "clusterId": "7257a650b03f844b"
-  },
-  {
-    "id": "a2e5728f509c49df",
-    "title": "Sarkisian on Dickert's Wake Forest Departure and a Flawed CFP Calendar: 'I hate it'",
-    "url": "https://on3.com/teams/texas-longhorns/news/sarkisian-on-dickerts-wake-forest-departure-and-a-flawed-cfp-calendar-i-hate-it/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T15:21:52.000Z",
-    "snippet": "Texas' coach weighs in on Dickert's move to Michigan, the transfer portal and a 24-team playoff, with Wake Forest potentially next in the Rose Bowl.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/03134539/On3-SARK-CFP-hookly.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "a2e5728f509c49df"
   },
   {
     "id": "14ea12af018b36b0",
