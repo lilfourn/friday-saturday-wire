@@ -3926,15 +3926,6 @@
     ],
     "summary": "Wake Forest is expected to hire Fresno State defensive coordinator Nick Benedetto as its next defensive coordinator ahead of its College Football Playoff debut. The move would reunite Benedetto with Matt Entz, whom Wake Forest hired Saturday to replace Jake Dickert. Wake Forest, which finished 12-1, will face Texas at 8 p.m. ET on Friday, January 1, at Rose Bowl Stadium."
   },
-  "9ba4f528eb8ec8bd": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "a1e6b67c7b3bbe5c",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports"
-    ],
-    "summary": null
-  },
   "9be832c2df17b888": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "085c68961a4335b7",
@@ -5533,6 +5524,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines"
+    ],
+    "summary": null
+  },
+  "e6797700100301a9": {
+    "createdAt": "2026-12-29T11:38:19.283Z",
+    "inputHash": "dba3b7b6ce6689fe",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
     ],
     "summary": null
   },

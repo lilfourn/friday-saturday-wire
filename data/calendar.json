@@ -18460,7 +18460,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        529,
         530,
         531,
         532,
@@ -18525,7 +18524,8 @@
         525,
         526,
         527,
-        528
+        528,
+        529
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19339,7 +19339,24 @@
         "Mike Moore": "",
         "Quin Lloyd": "",
         "Ricky Nixon": "",
-        "Steve Mueller": ""
+        "Steve Mueller": "",
+        "Andre Robertson": "",
+        "Bert Burrows": "",
+        "Gary Venner": "",
+        "Jerry Gleaton": "",
+        "Jim Tjader": "",
+        "Joe Bruno": "",
+        "Johnny Crocker": "",
+        "Kieth Ferguson": "",
+        "Kieth Walker": "",
+        "Mark Chelette": "",
+        "Richard Salaiz": "",
+        "Ricky White": "",
+        "Ronnie Gardenhire": "",
+        "Ronnie Rothe": "",
+        "Scott Soden": "",
+        "Ted Wendlandt": "",
+        "Terry Salazar": ""
       },
       "indexed": 551
     },
