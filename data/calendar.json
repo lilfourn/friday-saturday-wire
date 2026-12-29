@@ -18448,7 +18448,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        534,
         535,
         537,
         538,
@@ -18513,7 +18512,8 @@
         531,
         532,
         533,
-        536
+        536,
+        534
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19415,7 +19415,21 @@
         "Rick Burley": "",
         "Terry Pyka": "",
         "Tom Ball": "",
-        "Tom Cusick": ""
+        "Tom Cusick": "",
+        "Alan Lowry": "",
+        "Bill Berryhill": "",
+        "Charlie Crenshaw": "",
+        "Gary Peterson": "",
+        "Kenny Pape": "",
+        "Mickey Beard": "",
+        "Ray Matina": "",
+        "Ron Larcher": "",
+        "Ron Roznovsky": "",
+        "Rudy Jaraminllo": "",
+        "Sam Nicholson": "",
+        "Steve Clancy": "",
+        "Steve Mohnke": "",
+        "Zane Grubbs": ""
       },
       "indexed": 551
     },
