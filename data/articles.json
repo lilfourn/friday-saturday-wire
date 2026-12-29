@@ -1,5 +1,26 @@
 [
   {
+    "id": "48cba8924c6a312f",
+    "title": "‘Move It to SoFi,’ ‘Protect the Players’ — CFB Fans Concerned as Severe Rose Bowl Weather Forecast Threatens to Derail Texas-Wake Forest",
+    "url": "https://sports.yahoo.com/college-football/articles/move-sofi-protect-players-cfb-103151482.html",
+    "source": "Pro Football Network",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T10:31:51.000Z",
+    "snippet": "The Rose Bowl released a statement on Monday night, telling fans to plan on football in Pasadena, even with a flood watch set to cover the area through Friday.",
+    "image": {
+      "url": "https://media.zenfs.com/en/pro_football_network_512/9b963dfb3bb0787fe8bf92b3ac294e33.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "48cba8924c6a312f"
+  },
+  {
     "id": "86f5b275d8f96b6c",
     "title": "Annette Smith-Knight, Texas Basketball’s All-Time Leading Scorer, Dies at 64",
     "url": "https://www.yardbarker.com/college_basketball_w/articles/annette_smith_knight_texas_basketballs_all_time_leading_scorer_dies_at_64/s1_17668_44772435",
@@ -83,6 +104,27 @@
       "Josiah Sharma"
     ],
     "clusterId": "b9e63cf4e6e7682c"
+  },
+  {
+    "id": "b91da2a89b92ca8e",
+    "title": "No. 3 Women’s Basketball finishes non-conference play with 76-60 win over Harvard",
+    "url": "https://texaslonghorns.com/news/2026/12/28/womens-basketball-no-3-womens-basketball-finishes-non-conference-play-with-76-60-win-over-harvard",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
+    "kind": "article",
+    "publishedAt": "2026-12-29T04:50:00.000Z",
+    "snippet": "Madison Booker moves into second on the Longhorns all-time career scoring list.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/28/Jayda_Clark__vs_Harvard_JDS2516.JPG"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-wbball",
+    "athletes": [
+      "Madison Booker"
+    ],
+    "clusterId": "b91da2a89b92ca8e"
   },
   {
     "id": "fc14551c3e7d5954",
@@ -21254,45 +21296,6 @@
       "Arch Manning"
     ],
     "clusterId": "2b7521fbd0efcfe7"
-  },
-  {
-    "id": "a43fdeb352bcd1ba",
-    "title": "\"I hate it\": Texas' Steve Sarkisian laments new Michigan HC Jake Dickert's move of leaving Wake Forest before the College Football Playoff",
-    "url": "https://www.sportskeeda.com/college-football/news-i-hate-it-texas-steve-sarkisian-blasts-new-michigan-hc-jake-dickert-s-move-leaving-wake-forest-college-football-playoff",
-    "source": "Sportskeeda",
-    "sourceHomepage": "https://www.sportskeeda.com",
-    "kind": "article",
-    "publishedAt": "2026-12-15T16:09:11.000Z",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sportskeeda-news",
-    "entities": [
-      "Steve Sarkisian",
-      "Wake Forest"
-    ],
-    "clusterId": "a43fdeb352bcd1ba"
-  },
-  {
-    "id": "7257a650b03f844b",
-    "title": "December 15, 2026 - Boise State Preview with SSN Boise State",
-    "url": "https://podcasters.spotify.com/pod/show/longhorn-republic/episodes/December-15--2026---Boise-State-Preview-with-SSN-Boise-State-e3ua4v6",
-    "source": "The Longhorn Republic",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T15:45:11.000Z",
-    "snippet": "We gear up for the opening round of the College Football Playoff as the Longhorns are set to host the Boise State Broncos.",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37075304/37075304-1680013550381-1424c5e9e3236.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-republic",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "7257a650b03f844b"
   },
   {
     "id": "14ea12af018b36b0",

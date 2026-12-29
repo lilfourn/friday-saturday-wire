@@ -1952,6 +1952,15 @@
     ],
     "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the first round of the 2026 College Football Playoff. Ryan Wingo scored three touchdowns, and Derrek Cooper had a career high with 20 carries for 143 yards. Texas is set to return to Pasadena, California, for the 2027 Rose Bowl against ACC champion Wake Forest."
   },
+  "48cba8924c6a312f": {
+    "createdAt": "2026-12-29T11:15:50.434Z",
+    "inputHash": "c4a48dfe7c7daace",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Pro Football Network"
+    ],
+    "summary": "Texas and Wake Forest are still set to play their College Football Playoff quarterfinal in Pasadena on New Year’s Day despite a severe storm forecast. A flood watch is set to cover the area through Friday, and organizers are watching for lightning and severe wind. They have ruled out moving the game or postponing it, and the winner advances to face either Georgia or BYU."
+  },
   "490d8165e67f794b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "561729c4e3c91568",
@@ -4521,6 +4530,15 @@
       "Orangebloods"
     ],
     "summary": null
+  },
+  "b91da2a89b92ca8e": {
+    "createdAt": "2026-12-29T11:15:50.434Z",
+    "inputHash": "0cb95b08cc4c3612",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Texas women's basketball finished non-conference play with a 76-60 win over Harvard. Madison Booker moved into second on the Longhorns' all-time career scoring list."
   },
   "b9b611ae60679411": {
     "createdAt": "2026-12-21T16:14:45.293Z",
