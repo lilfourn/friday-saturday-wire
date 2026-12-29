@@ -4589,13 +4589,14 @@
     "summary": null
   },
   "bd37d0a82e93ec23": {
-    "createdAt": "2026-12-29T00:35:06.873Z",
-    "inputHash": "6b2841998bbdecb2",
+    "createdAt": "2026-12-29T06:45:47.066Z",
+    "inputHash": "7132e3e816978f22",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "Our Austin"
     ],
-    "summary": "Texas tight end Michael Masunas has been granted a sixth year of eligibility and will return to the Longhorns. He petitioned after a 2024 injury limited him to four games. Fellow tight end Spencer Shannon also has another year of eligibility, giving Texas two returning blockers for its 12 personnel sets."
+    "summary": "Texas tight end Michael Masunas will return for a sixth year of eligibility after being injured in 2024 and playing in only four games. He caught eight passes for 79 yards from 13 targets last season and will give Texas another experienced blocker in Steve Sarkisian's offense. Fellow tight end Spencer Shannon also has another year of eligibility."
   },
   "bd93953a524727b4": {
     "createdAt": "2026-12-20T23:13:13.447Z",
