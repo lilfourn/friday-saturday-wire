@@ -4787,6 +4787,15 @@
     ],
     "summary": null
   },
+  "c472be2cff484aa9": {
+    "createdAt": "2026-12-29T21:11:31.673Z",
+    "inputHash": "bc269bc9858bd6bb",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas sees a chance to contain Wake Forest quarterback Gio Lopez by attacking the Deacs' offensive line. Carlos Hernandez has 86 catches, 1,347 yards and nine touchdowns, and freshman Jack Foley has 35 catches, 742 yards and six touchdowns. Wake Forest has faced few quality defenses, and its offensive line has major holes."
+  },
   "c5239deed2cf58f9": {
     "createdAt": "2026-12-22T18:16:02.893Z",
     "inputHash": "948558c07042d5fb",
@@ -5885,15 +5894,6 @@
       "Sporting News"
     ],
     "summary": "Boise State will face Texas in the 2026 College Football Playoff first round, with the Broncos among the lowest NIL spenders and the Longhorns among the highest. Texas has a $50M roster."
-  },
-  "f2ea4f844a4d6227": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "a65bc87ddf44b699",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Texas safety Jelani McDonald can no longer earn unanimous All-America status after the Football Writers Association of America omitted him from its first and second teams. He won the Jim Thorpe Award last week and already has first-team selections from the AP and Walter Camp, but needs another first-team nod for consensus honors. Texas teammates Colin Simmons and Rasheem Biles have first-team selections from three major voters."
   },
   "f408c24defa4e871": {
     "createdAt": "2026-12-24T02:19:16.593Z",

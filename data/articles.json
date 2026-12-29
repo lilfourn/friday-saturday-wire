@@ -1,5 +1,28 @@
 [
   {
+    "id": "c472be2cff484aa9",
+    "title": "It Starts Up Front: How The Texas Defense Can Shut Down Wake Forest QB Gio Lopez",
+    "url": "https://on3.com/teams/texas-longhorns/news/it-starts-up-front-how-the-texas-defense-can-shut-down-wake-forest-qb-gio-lopez/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T21:00:30.000Z",
+    "snippet": "The Deacs are well coordinated, have above average running backs, wide receiver Carlos Hernandez (86-1347-9 touchdowns) is outstanding, and freshman wide…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/02082329/biles-1.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "c472be2cff484aa9"
+  },
+  {
     "id": "79198c866d365362",
     "title": "Texas football reveals special helmet details for Rose Bowl",
     "url": "https://sports.yahoo.com/college-football/articles/texas-football-reveals-special-helmet-200916523.html",
@@ -21294,32 +21317,6 @@
     ],
     "feedId": "pod-on-texas-football",
     "clusterId": "e23a0043566e8722"
-  },
-  {
-    "id": "f2ea4f844a4d6227",
-    "title": "Texas safety Jelani McDonald loses unanimous All-America consideration with FWAA snub",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-safety-jelani-mcdonald-loses-unanimous-all-america-consideration-fwaa-snub/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T23:55:16.000Z",
-    "snippet": "Jelani McDonald will forever be a Thorpe Award winner but he will never be a unanimous All-American after he was snubbed by the FWAA.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/20221050/texas_vs_utsa-5560_mcdonald.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Jelani McDonald"
-    ],
-    "clusterId": "f2ea4f844a4d6227"
   },
   {
     "id": "14ea12af018b36b0",
