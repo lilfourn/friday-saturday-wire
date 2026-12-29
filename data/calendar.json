@@ -20876,7 +20876,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        137,
         135,
         133,
         190,
@@ -20929,7 +20928,8 @@
         141,
         132,
         140,
-        139
+        139,
+        137
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21141,7 +21141,12 @@
         "Lisa Lukefahr": "Hanna HS",
         "Shell Bollin": "McKinney HS",
         "Sherryl Hauglum": "Victoria HS",
-        "Terri Mackey": "Sapulpa HS"
+        "Terri Mackey": "Sapulpa HS",
+        "Cathy McDonald": "Victoria HS",
+        "Cheryl Hartman": "Nazareth HS",
+        "Esoleta Whaley": "Slaton HS",
+        "Joy Williams": "Richfield HS",
+        "Nancy Walling": "Canyon HS"
       },
       "indexed": 550
     },

@@ -1,5 +1,30 @@
 [
   {
+    "id": "a3375641622f6e65",
+    "title": "Texas Tight End Michael Masunas Reportedly Granted Extra Year of Eligibility",
+    "url": "https://ouraustin.org/news/2026/12/29/masunas-extra-eligibility-texas-football",
+    "source": "Our Austin",
+    "sourceHomepage": "https://ouraustin.org",
+    "kind": "article",
+    "publishedAt": "2026-12-29T04:14:11.113Z",
+    "snippet": "Defensive tackle Josiah Sharma will also enter the transfer portal, with the window open Jan. 4 through Feb. 8.",
+    "image": {
+      "url": "https://images.highwise.com/media/sports_football.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "ouraustin-news",
+    "entities": [
+      "Michael Masunas",
+      "Josiah Sharma"
+    ],
+    "athletes": [
+      "Josiah Sharma"
+    ],
+    "clusterId": "bd37d0a82e93ec23"
+  },
+  {
     "id": "c32804416996c503",
     "title": "Madison Booker Picks Up Another Accolade As Texas Women's Basketball Stays Perfect",
     "url": "https://on3.com/teams/texas-longhorns/news/madison-booker-picks-up-another-accolade-as-texas-womens-basketball-stays-perfect/",
@@ -21255,30 +21280,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "f2a751f254582d77"
-  },
-  {
-    "id": "5a909ce80e359a99",
-    "title": "Arch Manning goes turnover-free, Utah one-and-done? 10 bold College Football Playoff predictions",
-    "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-bold-predictions-first-round/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T14:17:19.000Z",
-    "snippet": "From record-breaking performances to major upsets and a surprise national title contender, here's what could unfold during the CFP",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/14/1beb7745-c453-40fc-83b8-2e70ba570967/arch.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "5a909ce80e359a99"
   },
   {
     "id": "14ea12af018b36b0",
