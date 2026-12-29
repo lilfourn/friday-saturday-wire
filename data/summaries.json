@@ -4798,6 +4798,15 @@
     ],
     "summary": "Yaxel Lendeborg said in a new video that he disliked the Golden State Warriors when Kevin Durant left the Oklahoma City Thunder to join them ahead of the 2016-17 season."
   },
+  "c5eff6bfa21e581e": {
+    "createdAt": "2026-12-29T03:19:24.698Z",
+    "inputHash": "89e28f47c06e315b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas women's basketball beat Harvard to level the series and enter SEC play with a 16-0 record. The Longhorns are currently No. 3 in the country."
+  },
   "c6d8466cddc2d027": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "4d0950eee54e2969",
@@ -5604,15 +5613,6 @@
     ],
     "summary": "Cleveland center Jarrett Allen wore high-top Converse Chuck Taylors against the Washington Wizards on Sunday. Allen recorded 16 points and 10 rebounds in Cleveland's 123-104 win. The victory was Cleveland's second over Washington in four days and gave the Cavs four straight wins."
   },
-  "e8ba59ff8934d54c": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "1d601af48b56f966",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas has more first-team selections than any other program after the Associated Press named Rasheem Biles, Jelani McDonald and Colin Simmons first-team All-Americans on Monday. The three also earned Walter Camp first-team recognition late last week, while offensive tackle Trevor Goosby earned third-team AP honors."
-  },
   "e8d90107a41b0c96": {
     "createdAt": "2026-12-19T05:11:20.931Z",
     "inputHash": "8b34becefda61ea3",
@@ -6106,15 +6106,6 @@
       "HEAVY"
     ],
     "summary": "Texas enters the College Football Playoff as the No. 5 seed after finishing 10-3 and losing the SEC Championship Game to Georgia. Quarterback Arch Manning's health and future are questions, and an analyst sees him as a wildcard for Texas' CFP chances."
-  },
-  "fecc661facc915fe": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "b873183654177b84",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": null
   },
   "ff7766bd41f9d4a9": {
     "createdAt": "2026-12-23T20:13:56.342Z",

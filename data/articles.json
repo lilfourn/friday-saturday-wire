@@ -1,5 +1,23 @@
 [
   {
+    "id": "c5eff6bfa21e581e",
+    "title": "3 winners and 1 loser from Texas WBB's win over Harvard after the Horns leveled the Crimson",
+    "url": "https://hookemheadlines.com/3-winners-1-loser-from-texas-wbbs-win-over-harvard-after-longhorns-leveled-crimson",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T03:16:26.000Z",
+    "snippet": "The Texas women's basketball team is heading into SEC play with a 16-0 record and the Longhorns are currently the No. 3 team in the country.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7814,h_4395,x_0,y_602/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mazpr5js6x7z9tn20d.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "hookem-headlines",
+    "clusterId": "c5eff6bfa21e581e"
+  },
+  {
     "id": "55aad46e9ba7ba0d",
     "title": "2027 Texas Longhorns Football Schedule",
     "url": "https://www.orangebloods.com/2026/12/28/2027-texas-longhorns-football-schedule/",
@@ -16,6 +34,27 @@
     ],
     "feedId": "orangebloods",
     "clusterId": "55aad46e9ba7ba0d"
+  },
+  {
+    "id": "a488da7b652dc736",
+    "title": "Rose Bowl releases CFP statement on Texas-Wake Forest ‘atmospheric river’ weather conditions",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-releases-cfp-statement-024248147.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T02:42:48.000Z",
+    "snippet": "The No. 4 Wake Forest Demon Deacons and No. 5 Texas Longhorns are preparing for their College Football Playoff quarterfinal at the Rose Bowl as weather…",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/3f4dcba761706fed09558e5dd2155d56.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "1877fb87aacaf10c",
@@ -21242,49 +21281,6 @@
       "Arch Manning"
     ],
     "clusterId": "1c8721499192e678"
-  },
-  {
-    "id": "e8ba59ff8934d54c",
-    "title": "Longhorns Daily News: Four Texas football players earn AP All-American honors",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108933/texas-longhorns-ap-football-all-americans",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T12:07:00.000Z",
-    "snippet": "The postseason accolades continue piling up for Texas football.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2309127376.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "clusterId": "e8ba59ff8934d54c"
-  },
-  {
-    "id": "fecc661facc915fe",
-    "title": "Arch Manning and Steve Sarkisian shut down any and all CFP concerns about Texas's QB1",
-    "url": "https://hookemheadlines.com/arch-manning-steve-sarkisian-shut-down-any-and-all-cfp-concerns-about-texas-longhorns-qb1",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T11:00:02.000Z",
-    "snippet": "Arch Manning is going to be just fine for the Texas Longhorns in the College Football Playoff, at least according to him and head coach Steve Sarkisian.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5240,h_2947,x_0,y_231/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9v3tgwmefv025m4x6.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Arch Manning",
-      "Steve Sarkisian"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "fecc661facc915fe"
   },
   {
     "id": "14ea12af018b36b0",

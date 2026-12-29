@@ -18468,7 +18468,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        525,
         526,
         527,
         528,
@@ -18533,7 +18532,8 @@
         521,
         522,
         523,
-        524
+        524,
+        525
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19279,7 +19279,24 @@
         "Les Kilday": "",
         "Pat Myers": "",
         "Robert Gauntt": "",
-        "Steve Labay": ""
+        "Steve Labay": "",
+        "Alan Brown": "",
+        "Bryan Burrows": "",
+        "Calvin Schiraldi": "",
+        "Damon White": "",
+        "Dan Allen": "",
+        "Deron Gustafson": "",
+        "Jeff Hearron": "",
+        "Joe Bob Cooper": "",
+        "Johnny Sutton": "",
+        "Jose Tolentino": "",
+        "Kirk Killingsworth": "",
+        "Mike Brumley": "",
+        "Mike Capel": "",
+        "Mike Trent": "",
+        "Roger Clemens": "",
+        "Walter De La Rosa": "",
+        "Wayne McDonald": ""
       },
       "indexed": 551
     },
