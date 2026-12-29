@@ -733,15 +733,6 @@
     ],
     "summary": "The Baltimore Ravens added Devin Duvernay, Adisa Isaac and Rayshawn Jenkins to the active roster Saturday, Dec. 19. Placekicker Tyler Loop was activated from the reserve/injured list, while Trey Hendrickson and Devontez Walker were placed on the list, ending their seasons."
   },
-  "1a4c7d6ffae4316d": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "f9959103ee752c84",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": null
-  },
   "1a6d99336973be3a": {
     "createdAt": "2026-12-29T14:14:00.934Z",
     "inputHash": "d7e978f8a7a6ab8e",
@@ -1032,14 +1023,15 @@
     "summary": null
   },
   "232f37c116c0f99d": {
-    "createdAt": "2026-12-29T04:54:33.530Z",
-    "inputHash": "64d0fc5547eccd3c",
+    "createdAt": "2026-12-29T16:14:58.462Z",
+    "inputHash": "459830531e159ea7",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "HEAVY",
-      "Lindy's Sports"
+      "Lindy's Sports",
+      "The Morning Kick-Off"
     ],
-    "summary": "Questions about Arch Manning’s future continue as Texas prepares to face fourth-seeded Wake Forest in the Rose Bowl on Jan. 1. College writer Ralph Russo raised the possibility that this could be Manning’s final stretch with the Longhorns, but he did not report that Manning intends to enter the transfer portal. Sarkisian said Dec. 21 he was frustrated by the transfer chatter while Manning was leading Texas through the postseason."
+    "summary": "Questions about Arch Manning’s future surround Texas’ College Football Playoff quarterfinal against fourth-seeded Wake Forest in the Rose Bowl on Jan. 1. Writer Ralph Russo raised the possibility that Manning could play his final games in a Texas uniform, but did not report that he intends to enter the transfer portal. Manning threw three touchdown passes in Texas’ 44-18 win over Boise State."
   },
   "234532816fd36668": {
     "createdAt": "2026-12-25T16:13:51.251Z",
@@ -1996,15 +1988,6 @@
       "Inside Texas"
     ],
     "summary": "Missouri is expected to hire Mark Stoops as its defensive coordinator. Stoops spent the past season as a special assistant at Texas after leaving Kentucky following the 2025 campaign. He will replace Corey Batoon, who is set to leave for the defensive coordinator job at Stanford."
-  },
-  "4b658a2ba9246598": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "3bb9886210bdfe34",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
   },
   "4bbc02ea9a515dff": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3221,6 +3204,15 @@
     ],
     "summary": "Arch Manning said ahead of the Rose Bowl against Wake Forest that he has thoroughly enjoyed his time at Texas. He praised the city, fans, teammates and coaches as speculation continued about his future. Steve Sarkisian said the constant questions about where Manning would play were frustrating during the Longhorns' national championship run."
   },
+  "7a9a6d3becd0fa9e": {
+    "createdAt": "2026-12-29T16:14:58.462Z",
+    "inputHash": "f660facc480ad406",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "7ad7bec9038ff777": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "7d09029a01bc8b6e",
@@ -3482,16 +3474,6 @@
       "Sporting News"
     ],
     "summary": "Texas beat Boise State 44-18 in the College Football Playoff first round, advancing to the quarterfinals. The Longhorns led 24-0 at halftime, with Ryan Wingo scoring his third touchdown. Texas will face Wake Forest in the Rose Bowl on January 1."
-  },
-  "86984e98e2933e1b": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "30ab146cfe44543a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas right-hander Brett Crossland will undergo Tommy John surgery after a UCL injury Tuesday, leaving the Longhorns without the sophomore from Arizona for the 2027 season."
   },
   "8722d29212583b5f": {
     "createdAt": "2026-12-27T22:16:07.635Z",
@@ -4466,6 +4448,15 @@
     ],
     "summary": "Bijan Robinson will not be available for the Atlanta Falcons and fantasy football players in Week 16."
   },
+  "b441af02acc5c86b": {
+    "createdAt": "2026-12-29T16:14:58.462Z",
+    "inputHash": "bdaff2a50f399f6d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Texas announced 11 beach volleyball events for 2027, with four of them at home."
+  },
   "b46e6d11bd221df2": {
     "createdAt": "2026-12-20T19:38:11.247Z",
     "inputHash": "145265437a73d1da",
@@ -5186,15 +5177,6 @@
       "HEAVY"
     ],
     "summary": "NFL draft analyst Daniel Jeremiah said Arch Manning would not benefit from returning to Texas for another season and would be better off in the NFL or at another program. He named Notre Dame as a possible transfer fit. Jeremiah pointed to the Fighting Irish offensive line, which allowed five sacks this season, the fewest in the country, after Texas gave up 36."
-  },
-  "d6928059bd18cb9b": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "0fbb73282bcf1946",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": "GRAMMY Award-winning country music act The Band Perry will perform on the LBJ Lawn on December 19 for Longhorn City Limits presented by Hollister. The event comes before Texas Football's College Football Playoff First Round showdown against Boise State."
   },
   "d723574bd941d285": {
     "createdAt": "2026-12-19T23:10:15.460Z",
@@ -5984,6 +5966,15 @@
       "Inside Texas"
     ],
     "summary": "ESPN has set the broadcast teams for the four College Football Playoff quarterfinals. The schedule opens with No. 7 Miami vs. No. 2 Utah on Wednesday, Dec. 30, at 7:30 p.m. ET, followed by three games on New Year’s Day. TNT will air two games, while ABC and ESPN will carry the Peach Bowl."
+  },
+  "f8d49ee8fcd36491": {
+    "createdAt": "2026-12-29T16:14:58.462Z",
+    "inputHash": "851933d8ccc61217",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
   },
   "f91e1d218cb4b035": {
     "createdAt": "2026-12-22T03:17:31.878Z",

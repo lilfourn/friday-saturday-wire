@@ -1,5 +1,70 @@
 [
   {
+    "id": "f8d49ee8fcd36491",
+    "title": "Sean Miller is going head-to-head with a lot of P4 teams to land 5-star PG Tai Bell",
+    "url": "https://hookemheadlines.com/sean-miller-is-going-head-to-head-with-lot-of-p4-teams-to-land-5-star-pg-tai-bell",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T16:00:01.000Z",
+    "snippet": "The Texas Longhorns and head coach Sean Miller are pushing hard to bring blue-chip point guard Tai Bell to the 40 Acres, but so are a lot of other teams.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3654,h_2055,x_0,y_98/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mazndag57tdp1a1wky.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Sean Miller"
+    ],
+    "clusterId": "f8d49ee8fcd36491"
+  },
+  {
+    "id": "7a9a6d3becd0fa9e",
+    "title": "Texas football transfer portal tracker: Who's in, who's out, 2027 roster outlook",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-football-transfer-portal-tracker-whos-in-whos-out-2027-roster-outlook-nfl-draft/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T15:36:42.000Z",
+    "snippet": "Inside Texas has the complete rundown on which players the Longhorns are losing to the transfer portal and NFL, who the Horns are retaining and who they're…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/02103331/sark-3.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "7a9a6d3becd0fa9e"
+  },
+  {
+    "id": "773f2086b6a335c4",
+    "title": "Texas' Rose Bowl Blueprint: Arch Manning, Defensive Dominance & Playoff X-Factors",
+    "url": "https://www.spreaker.com/episode/texas-rose-bowl-blueprint-arch-manning-defensive-dominance-playoff-x-factors--77297708",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T15:22:17.000Z",
+    "snippet": "Is Texas playing its best football at the perfect time?",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "232f37c116c0f99d"
+  },
+  {
     "id": "b2a180c5471c7708",
     "title": "On3's experts predict winners of the College Football Playoff quarterfinal games",
     "url": "https://on3.com/news/on3-experts-predict-winners-of-the-college-football-playoff-quarterfinal-games/",
@@ -1724,6 +1789,24 @@
       "Wake Forest"
     ],
     "clusterId": "9f8488d41dc28176"
+  },
+  {
+    "id": "b441af02acc5c86b",
+    "title": "Beach Volleyball announces 2027 schedule",
+    "url": "https://texaslonghorns.com/news/2026/12/28/beach-volleyball-announces-2027-schedule",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "snippet": "Longhorns coming off historic 2026 season, set for 11-event slate with four home events.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/29/BVB_MPSF_Tournament_Champions.png"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "clusterId": "b441af02acc5c86b"
   },
   {
     "id": "4e4ec4ce48d64e43",
@@ -21221,88 +21304,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "04f783a5359568fe"
-  },
-  {
-    "id": "1a4c7d6ffae4316d",
-    "title": "Video: No. 2/2 Men's Basketball media availability (Dec. 15)",
-    "url": "https://texaslonghorns.com/news/2026/12/15/video-no-2-2-mens-basketball-media-availability-dec-15",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-15T20:13:00.000Z",
-    "snippet": "Junior Elyjah Freeman met with the local media on Tuesday afternoon.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/14/Elyjah_Freeman_Men_s_Basketball_at_the_Texas_Children_s_Hoopfest_BH104.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "athletes": [
-      "Elyjah Freeman"
-    ],
-    "clusterId": "1a4c7d6ffae4316d"
-  },
-  {
-    "id": "4b658a2ba9246598",
-    "title": "The Longhorns' 2027 Offensive Roster Blueprint: Considerations, Needs and X-Factors",
-    "url": "https://on3.com/teams/texas-longhorns/news/the-longhorns-2027-offensive-roster-blueprint-considerations-needs-and-x-factors/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T20:08:06.000Z",
-    "snippet": "Texas’ 2027 roster is in the infant stages of taking shape, with needs at quarterback, running back, receiver, tight end and especially offensive line.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/11140508/wingo-2.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "4b658a2ba9246598"
-  },
-  {
-    "id": "d6928059bd18cb9b",
-    "title": "The Band Perry to headline Longhorn City Limits presented by Hollister on December 19",
-    "url": "https://texaslonghorns.com/news/2026/12/15/longhorn-sports-properties-learfield-the-band-perry-to-headline-longhorn-city-limits-presented-by-hollister-on-december-19",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T20:00:00.000Z",
-    "snippet": "GRAMMY Award-winning country music act will take the stage on the LBJ Lawn before Texas Football's College Football Playoff First Round showdown vs. Boise…",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/15/LCL_12_19_26_TheBandPerry_1920x1080.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-all",
-    "clusterId": "d6928059bd18cb9b"
-  },
-  {
-    "id": "86984e98e2933e1b",
-    "title": "Texas RHP Brett Crossland to miss the 2027 season with Tommy John Surgery",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-rhp-brett-crossland-to-miss-the-2027-season-with-tommy-john-surgery/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T18:27:39.000Z",
-    "snippet": "The Texas Longhorns Baseball suffered a brutal loss this Tuesday, with RHP Brett Crossland suffering a UCL injury that will force him to undergo Tommy John…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/05/04140600/Crossland-IT-11.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "on3-inside-texas",
-    "athletes": [
-      "Brett Crossland"
-    ],
-    "clusterId": "86984e98e2933e1b"
   },
   {
     "id": "14ea12af018b36b0",
