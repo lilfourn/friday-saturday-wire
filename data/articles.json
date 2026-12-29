@@ -1,5 +1,28 @@
 [
   {
+    "id": "e661a31315de00ef",
+    "title": "2026 College Football Playoff Quarterfinal Round Best Bets, Odds, Picks: Miami vs Utah, Texas vs Wake Forest",
+    "url": "https://sports.yahoo.com/betting/articles/2026-college-football-playoff-quarterfinal-213615472.html",
+    "source": "NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T21:36:15.000Z",
+    "snippet": "NBC Sports’ Vaughn Dalzell shares his favorite picks for the Quarterfinal round of the College Football Playoff!",
+    "image": {
+      "url": "https://media.zenfs.com/en/nbcsports.com/d3ab57a1c418a255d95e798ed21bc7f1.jpg",
+      "width": 900,
+      "height": 506
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e661a31315de00ef"
+  },
+  {
     "id": "9685713a1f6190c6",
     "title": "Video: Vic Schaefer media availability (Dec. 29)",
     "url": "https://texaslonghorns.com/news/2026/12/29/womens-basketball-video-vic-schaefer-media-availability-dec-29",
@@ -6729,8 +6752,8 @@
       "Wardell Mack"
     ],
     "athletes": [
-      "Ty'Anthony Smith",
       "Smith Orogbo",
+      "Ty'Anthony Smith",
       "Wardell Mack"
     ],
     "clusterId": "cc70402b0a7641e1"
@@ -19410,7 +19433,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b66d6966d5ac4d3b"
+    "clusterId": "6d5c0d77d5433ca9"
   },
   {
     "id": "b4f4a34d53e2ec6b",
@@ -19817,7 +19840,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bf43d6c20f1138d9"
+    "clusterId": "f8af3bd6ffe1ef91"
   },
   {
     "id": "7f42524bc17b902c",
@@ -20378,7 +20401,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bf43d6c20f1138d9"
+    "clusterId": "6d5c0d77d5433ca9"
   },
   {
     "id": "2ff284bce59d52ff",
@@ -21156,7 +21179,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bf43d6c20f1138d9"
+    "clusterId": "6d5c0d77d5433ca9"
   },
   {
     "id": "4e05ef39d17c01ab",
@@ -21304,24 +21327,6 @@
       "Arch Manning"
     ],
     "clusterId": "8ee5a54befac64af"
-  },
-  {
-    "id": "bf43d6c20f1138d9",
-    "title": "College Football Playoff First Round Preview: Boise State at Texas",
-    "url": "https://www.yardbarker.com/general_sports/articles/college_football_playoff_first_round_preview_boise_state_at_texas/s1_17668_44718161",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-16T00:15:44.000Z",
-    "snippet": "Boise State (11-2) plays at Texas (10-3) on Saturday at 3:30 p.m. ET, and the records are upside down.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "bf43d6c20f1138d9"
   },
   {
     "id": "14ea12af018b36b0",

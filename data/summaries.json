@@ -5569,6 +5569,15 @@
     ],
     "summary": "Texas and Wake Forest are expected to play their College Football Playoff quarterfinal as scheduled despite a flood watch and forecasts of potentially historic rainfall in Southern California."
   },
+  "e661a31315de00ef": {
+    "createdAt": "2026-12-29T22:11:49.047Z",
+    "inputHash": "8f794ad32a29bf49",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NBC Sports"
+    ],
+    "summary": "Vaughn Dalzell shares betting picks for the College Football Playoff quarterfinals. He picks Miami at +1.5 against Utah and predicts Iowa will score no first-quarter points against Notre Dame. He also argues BYU quarterback Bear Bachmeier will need to throw more than usual against Georgia."
+  },
   "e6797700100301a9": {
     "createdAt": "2026-12-29T11:38:19.283Z",
     "inputHash": "dba3b7b6ce6689fe",
