@@ -20952,7 +20952,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        188,
         187,
         186,
         185
@@ -21005,7 +21004,8 @@
         135,
         133,
         190,
-        189
+        189,
+        188
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21242,7 +21242,14 @@
         "Kim Basinger": "",
         "Pam Miller": "",
         "Rene Rochester": "",
-        "Retha Swindell": ""
+        "Retha Swindell": "",
+        "Alisha Nelson": "",
+        "Barbara Anderson": "",
+        "Cathy Burns": "",
+        "Jean Smith": "",
+        "Patricia McKenna": "Comsewogue HS",
+        "Tina Duncan": "",
+        "Trudie Richards": ""
       },
       "indexed": 550
     },

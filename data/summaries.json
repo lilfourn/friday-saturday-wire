@@ -4439,6 +4439,15 @@
     ],
     "summary": "Wake Forest is willing to concede completions underneath, presenting a challenge for Steve Sarkisian’s passing attack. Arch Manning could complete 70% of his passes and still struggle in the Rose Bowl."
   },
+  "b2a180c5471c7708": {
+    "createdAt": "2026-12-29T14:38:27.964Z",
+    "inputHash": "764ef691142559c3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "On3's experts split their College Football Playoff quarterfinal predictions, choosing Utah five times over No. 7 Miami in the Fiesta Bowl and naming different Rose Bowl winners. They unanimously picked Notre Dame over No. 11 Iowa and Georgia over No. 8 BYU. Miami faces No. 2 Utah Wednesday at 7:30 p.m. ET, with the other games on January 1, 2027."
+  },
   "b3004bee74431731": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9c67dd77af492989",
@@ -5265,15 +5274,6 @@
       "TexasLonghorns.com"
     ],
     "summary": "Longhorn players spent time with families in the NICU and postpartum unit at St. David's Medical Center during the holidays."
-  },
-  "dc25b0bfeb76154d": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "82a0188c1ce896de",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": "Sean Miller joined Jon Rothstein on \"Inside College Basketball Now\" on Dec. 15 to discuss the Longhorns' 11-0 start. He also spoke with John Fanta on NBC Sports' \"Fanta in 60\" about the same unbeaten start."
   },
   "dc2861467ca90234": {
     "createdAt": "2026-12-25T20:13:57.529Z",

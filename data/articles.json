@@ -1,5 +1,25 @@
 [
   {
+    "id": "b2a180c5471c7708",
+    "title": "On3's experts predict winners of the College Football Playoff quarterfinal games",
+    "url": "https://on3.com/news/on3-experts-predict-winners-of-the-college-football-playoff-quarterfinal-games/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T14:10:00.000Z",
+    "snippet": "Following the Christmas break, the College Football Playoff is ready to resume with the quarterfinal games at the traditional New Year’s Six locations.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/28103410/CFP-bracket-rd2.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "b2a180c5471c7708"
+  },
+  {
     "id": "1c9f24da6b1e8bb4",
     "title": "Texas Longhorns Football Scholarship Board",
     "url": "https://www.orangebloods.com/2026/12/29/texas-longhorns-football-scholarship-board/",
@@ -41,7 +61,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "clusterId": "947148a50ad089b5"
   },
   {
@@ -21283,27 +21303,6 @@
       "Brett Crossland"
     ],
     "clusterId": "86984e98e2933e1b"
-  },
-  {
-    "id": "dc25b0bfeb76154d",
-    "title": "Video: Sean Miller appears on \"Inside College Basketball Now\" (Dec. 15)",
-    "url": "https://texaslonghorns.com/news/2026/12/15/mens-basketball-video-sean-miller-appears-on-inside-college-basketball-now-dec-15",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-15T18:25:00.000Z",
-    "snippet": "Men's Basketball head coach joins Jon Rothstein to discuss the 11-0 start for the Longhorns.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/10/2/Sean_Miller__Donor_Men_s_Basketball_Practice_SAM58.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "entities": [
-      "Sean Miller"
-    ],
-    "clusterId": "dc25b0bfeb76154d"
   },
   {
     "id": "14ea12af018b36b0",
