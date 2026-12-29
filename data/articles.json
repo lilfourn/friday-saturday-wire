@@ -1,5 +1,29 @@
 [
   {
+    "id": "033d62a021d36d5d",
+    "title": "Texas C Lewis Obiorah showing improvement as frontcourt depth",
+    "url": "https://www.burntorangenation.com/texas-longhorns-basketball/109467/lewis-obiorah-texas-longhorns-basketball",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T12:30:00.000Z",
+    "snippet": "In last week’s 117-55 win over the Prairie View A&M Panthers, Texas Longhorns sophomore center Lewis Obiorah did something head coach Sean Miller said wasn’t…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY303220742131897175.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Sean Miller"
+    ],
+    "athletes": [
+      "Lewis Obiorah"
+    ],
+    "clusterId": "033d62a021d36d5d"
+  },
+  {
     "id": "211aec712eb30dfb",
     "title": "Texas men's basketball vs. East Texas A&M: How to watch, prediction, and more",
     "url": "https://hookemheadlines.com/texas-longhorns-mens-basketball-vs-east-texas-am-how-to-watch-prediction-more",
@@ -21275,30 +21299,6 @@
       "Vic Schaefer"
     ],
     "clusterId": "d84f812705d3859e"
-  },
-  {
-    "id": "49f995c915c12e7f",
-    "title": "No. 15 Volleyball places four on CSC Academic All-District Team",
-    "url": "https://texaslonghorns.com/news/2026/12/15/no-15-volleyball-places-four-on-csc-academic-all-district-team",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
-    "kind": "article",
-    "publishedAt": "2026-12-15T17:00:00.000Z",
-    "snippet": "Nya Bunton, Ramsey Gary, Cari Spears and Torrey Stafford earn academic honors.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/15/Spears__Stafford__Gary__Bunton.png"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wvball",
-    "athletes": [
-      "Nya Bunton",
-      "Ramsey Gary",
-      "Cari Spears",
-      "Torrey Stafford"
-    ],
-    "clusterId": "49f995c915c12e7f"
   },
   {
     "id": "14ea12af018b36b0",

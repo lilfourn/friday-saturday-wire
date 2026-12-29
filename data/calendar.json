@@ -20936,7 +20936,6 @@
       "slug": "womens-basketball",
       "current": 550,
       "pending": [
-        189,
         188,
         187,
         186,
@@ -20989,7 +20988,8 @@
         137,
         135,
         133,
-        190
+        190,
+        189
       ],
       "schools": {
         "Aaliyah Crump": "Minnetonka",
@@ -21219,7 +21219,14 @@
         "Evwella Munn": "",
         "Hattie Browning": "",
         "Laura Harris": "",
-        "Linda Waggoner": ""
+        "Linda Waggoner": "",
+        "Diane Horn": "",
+        "Ellen Lindeman": "",
+        "Janie Denton": "",
+        "Kim Basinger": "",
+        "Pam Miller": "",
+        "Rene Rochester": "",
+        "Retha Swindell": ""
       },
       "indexed": 550
     },

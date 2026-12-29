@@ -70,6 +70,15 @@
     ],
     "summary": "Two Longhorn commits will take the field in UIL state title games in what will be their final high school game."
   },
+  "033d62a021d36d5d": {
+    "createdAt": "2026-12-29T12:40:33.190Z",
+    "inputHash": "e2727a635f20a5cb",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas center Lewis Obiorah scored 10 points on five shot attempts and added four rebounds in last week's 117-55 win over Prairie View A&M. Head coach Sean Miller said Obiorah could not have scored in double figures at any point a year ago and is showing improvement. The 7'1, 255-pound sophomore remains a developmental prospect outside the regular Texas rotation."
+  },
   "033f25bc3465d1ce": {
     "createdAt": "2026-12-24T23:38:04.230Z",
     "inputHash": "9dd16199637d8214",
@@ -1969,15 +1978,6 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas played in college football’s two most-watched games this season. The SEC Championship Game loss to Georgia averaged 15.76 million viewers, while the 24-23 comeback win over Ohio State drew 13.99 million. Six of the season’s 11 most-watched games featured Texas."
-  },
-  "49f995c915c12e7f": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "35e6e845cd8659c5",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": null
   },
   "4aef28a4348f5033": {
     "createdAt": "2026-12-28T01:13:23.180Z",
