@@ -18468,7 +18468,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        524,
         525,
         526,
         527,
@@ -18533,7 +18532,8 @@
         520,
         521,
         522,
-        523
+        523,
+        524
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19264,7 +19264,22 @@
         "Mike Anderson": "",
         "Mike Simon": "",
         "Rick Parker": "",
-        "Scott Vondernkamp": ""
+        "Scott Vondernkamp": "",
+        "Barry Wilkins": "",
+        "Bobby Little": "",
+        "Darren Loy": "",
+        "David Baldwin": "",
+        "David Bethke": "",
+        "David Seitz": "",
+        "Eric Boundreaux": "",
+        "J.R. Davenport": "",
+        "Jamie Doughty": "",
+        "Jeff Dowdy": "",
+        "Jeff Herrington": "",
+        "Les Kilday": "",
+        "Pat Myers": "",
+        "Robert Gauntt": "",
+        "Steve Labay": ""
       },
       "indexed": 551
     },

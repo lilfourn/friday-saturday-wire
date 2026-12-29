@@ -3861,6 +3861,15 @@
     ],
     "summary": "Green Bay's Matthew Golden caught four of five targets for 38 yards against the Miami Dolphins in Week 15. He also rushed for six yards on one carry."
   },
+  "96e637b1e5aa16bb": {
+    "createdAt": "2026-12-29T01:48:31.341Z",
+    "inputHash": "09dbef4df1d1076e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Athlon Sports"
+    ],
+    "summary": "Greg McElroy urged Texas quarterback Arch Manning to keep it simple against Wake Forest, telling him to take what the defense gives him. Manning has thrown 26 touchdowns and 12 interceptions this season, while Wake Forest has turned the ball over seven times, ahead of the College Football Playoff quarterfinal."
+  },
   "982050df620bdd10": {
     "createdAt": "2026-12-23T06:20:28.376Z",
     "inputHash": "642a7c3cb1ce61e2",

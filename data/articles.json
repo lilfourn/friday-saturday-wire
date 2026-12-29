@@ -266,6 +266,33 @@
     "clusterId": "6bea63b479c2e138"
   },
   {
+    "id": "96e637b1e5aa16bb",
+    "title": "Greg McElroy Offers Clear Advice to Arch Manning Ahead of CFP Quarterfinals",
+    "url": "https://sports.yahoo.com/college-football/articles/greg-mcelroy-offers-clear-advice-223634934.html",
+    "source": "Athlon Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-28T22:36:34.000Z",
+    "snippet": "Greg McElroy has clear advice for Arch Manning ahead of the Texas Longhorns' game against the Wake Forest Demon Deacons",
+    "image": {
+      "url": "https://media.zenfs.com/en/athlon_sports_articles_610/e8b4af0091d1acc779f3580d4c530142.jpg",
+      "width": 3840,
+      "height": 2554
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "96e637b1e5aa16bb"
+  },
+  {
     "id": "d659dd862b3a3489",
     "title": "Texas is Losing a Defensive Linemen to the Transfer Portal Before CFP",
     "url": "https://www.si.com/college/texas/football/texas-is-losing-a-defensive-linemen-to-the-transfer-portal-before-cfp",
@@ -21260,27 +21287,6 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "80dde9c6379e7537"
-  },
-  {
-    "id": "ad59d248fdeb7c48",
-    "title": "Texas Basketball Stays Unbeaten, Sark Talks Boise State Prep, Texans on the Brink",
-    "url": "https://www.spreaker.com/episode/texas-basketball-stays-unbeaten-sark-talks-boise-state-prep-texans-on-the-brink--77064350",
-    "source": "The Craig Way Show",
-    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-14T23:20:25.000Z",
-    "snippet": "Craig Way and Jake Herman get you caught up on a busy weekend in Texas sports, including an overtime victory in Houston for Texas MBB, a home win over UTRGV…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "pod-craig-way",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "ad59d248fdeb7c48"
   },
   {
     "id": "14ea12af018b36b0",
