@@ -1,5 +1,110 @@
 [
   {
+    "id": "1c9f24da6b1e8bb4",
+    "title": "Texas Longhorns Football Scholarship Board",
+    "url": "https://www.orangebloods.com/2026/12/29/texas-longhorns-football-scholarship-board/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T14:03:43.000Z",
+    "snippet": "With the announcement of a couple of Texas Longhorns Football players (running back Jett Walker and defensive tackle Josiah Sharma) are headed to the Portal…",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2025/09/03125836/Untitled-design-2.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Jett Walker",
+      "Josiah Sharma"
+    ],
+    "athletes": [
+      "Josiah Sharma"
+    ],
+    "clusterId": "1c9f24da6b1e8bb4"
+  },
+  {
+    "id": "947148a50ad089b5",
+    "title": "How Texas treats player acquisition and retention like the NFL Draft",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109423/texas-longhorns-steve-sarkisian-recruiting-retention",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T14:01:00.000Z",
+    "snippet": "Around Moncrief, Texas Longhorns general manager Brandon Harris is known as the “Grim Reaper.”",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310364248.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "clusterId": "947148a50ad089b5"
+  },
+  {
+    "id": "b6623d65394ec3e1",
+    "title": "How Texas treats player acquisition and retention like the NFL Draft",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-treats-player-acquisition-retention-140100948.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T14:01:00.000Z",
+    "snippet": "Approaching first-year compensation like a signing bonus helps the Horns have tough conversations heading into the second year.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/10f7badf63d9abe3bda3a89399febbcb.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "947148a50ad089b5"
+  },
+  {
+    "id": "1a6d99336973be3a",
+    "title": "Paul Finebaum names the coach with the most to lose in the playoff quarterfinals",
+    "url": "https://sports.yahoo.com/college-football/articles/paul-finebaum-names-coach-most-135430900.html",
+    "source": "Gridiron Heroics",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T13:54:30.000Z",
+    "snippet": "Steve Sarkisian has taken the Texas Longhorns to the College Football Playoff semifinals twice and lost both times, and he needs to beat the Wake Forest Demon…",
+    "image": {
+      "url": "https://media.zenfs.com/en/gridiron_heroics_307/c027f7d8f7aace398ab05b2c0646166e.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "clusterId": "1a6d99336973be3a"
+  },
+  {
+    "id": "d9e11eb27c0c6f90",
+    "title": "Inside 2028 five-star DL Prince Che's decision ahead of Under Armour All-America Game commitment",
+    "url": "https://on3.com/rivals/news/inside-2028-five-star-dl-prince-ches-decision-ahead-of-under-armour-all-america-game-commitment/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T13:44:22.000Z",
+    "snippet": "Five-star defensive lineman Prince Che has made his decision.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/29074204/Prince-Che-4-copy-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "d9e11eb27c0c6f90"
+  },
+  {
     "id": "c98e9f0c9902e7d5",
     "title": "Emaree Winston Gave Arch Manning Something to Build On Before the Rose Bowl",
     "url": "https://www.si.com/college/texas/football/emaree-winston-gave-arch-manning-something-to-build-on-before-the-rose-bowl",
@@ -20731,7 +20836,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2e9a40e9b01c43a0"
+    "clusterId": "cc2bb20c8ae01acd"
   },
   {
     "id": "1635355d2e361b88",
@@ -21177,7 +21282,7 @@
     "athletes": [
       "Brett Crossland"
     ],
-    "clusterId": "e50486b811caf5d8"
+    "clusterId": "86984e98e2933e1b"
   },
   {
     "id": "dc25b0bfeb76154d",
@@ -21199,112 +21304,6 @@
       "Sean Miller"
     ],
     "clusterId": "dc25b0bfeb76154d"
-  },
-  {
-    "id": "669534d8666af30d",
-    "title": "Inside Texas Practice Report: Observations from Texas' Tuesday practice ahead of Boise State",
-    "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-practice-report-observations-from-texas-tuesday-practice-ahead-of-boise-state/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T18:07:53.000Z",
-    "snippet": "Inside Texas had a chance to view a portion Texas' Tuesday practice leading up to the first round of the College Football Playoff, hosting Boise State.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/17094801/2026-10-24T220216Z_849368409_MT1USATODAY30176443_RTRMADP_3_NCAA-FOOTBALL-MISSISSIPPI-AT-TEXAS-1.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "669534d8666af30d"
-  },
-  {
-    "id": "2f40b03440e73240",
-    "title": "Texas Transfer Portal Intel: Potential Targets, Latest Whispers, and a Familiar Name",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-transfer-portal-intel-potential-targets-latest-whispers-and-a-familiar-name/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T18:01:53.000Z",
-    "snippet": "Inside Texas has all things NCAA Transfer Portal during the Texas Longhorns' CFB Playoffs run.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/02/20080459/BJ-Williams.jpeg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "2f40b03440e73240"
-  },
-  {
-    "id": "9c90e166d2b29a34",
-    "title": "4 Boise State players the Texas Longhorns can't afford to overlook in CFP 1st-round matchup",
-    "url": "https://hookemheadlines.com/4-boise-state-players-texas-longhorns-cant-afford-to-overlook-in-cfp-1st-round-matchup",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T18:00:01.000Z",
-    "snippet": "The Texas Longhorns can't afford to ignore their first-round CFP matchup against the Boise State Broncos, especially with these stars coming to town.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1668,h_938,x_0,y_139/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01m9tnzwqkgaxtwkknm5.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "9c90e166d2b29a34"
-  },
-  {
-    "id": "e50486b811caf5d8",
-    "title": "Texas RHP Brett Crossland to miss 2027 season after Tommy John surgery",
-    "url": "https://www.burntorangenation.com/texas-longhorns-baseball/108952/brett-crossland-tommy-john-surgery-texas-longhorns",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T17:46:16.000Z",
-    "snippet": "The Texas Longhorns will be without sophomore right-hander Brett Crossland in a 2027 season with high expectations after the Arizona product suffered a UCL…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2271679566.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "bon-all",
-    "athletes": [
-      "Brett Crossland"
-    ],
-    "clusterId": "e50486b811caf5d8"
-  },
-  {
-    "id": "2e9a40e9b01c43a0",
-    "title": "Breaking Down the Boise State Broncos | IT Live",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/eb1703f1-9b1a-47ce-b825-18029b8296b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=eb1703f1-9b1a-47ce-b825-18029b8296b5&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T17:26:18.000Z",
-    "snippet": "Let's scout the Boise State Broncos.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/167cae13-7d3a-46dd-bb37-ddeebc74668b/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "2e9a40e9b01c43a0"
   },
   {
     "id": "14ea12af018b36b0",
