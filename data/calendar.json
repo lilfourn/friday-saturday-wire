@@ -18460,7 +18460,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        533,
         536,
         534,
         535,
@@ -18525,7 +18524,8 @@
         529,
         530,
         531,
-        532
+        532,
+        533
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19406,7 +19406,19 @@
         "Mike Stein": "",
         "Richard Wortham": "",
         "Rob Stramp": "",
-        "Ronnie Jacobs": ""
+        "Ronnie Jacobs": "",
+        "Blair Stouffer": "",
+        "Danny Dinges": "",
+        "David Womble": "",
+        "Frosty Moore": "",
+        "Jim Gideon": "",
+        "John Neff": "",
+        "Kieth Moreland": "",
+        "Lane Holmstrom": "",
+        "Martin Flores": "",
+        "Rick Bradley": "",
+        "Rusty Pounds": "",
+        "Terry Ray": ""
       },
       "indexed": 551
     },
@@ -21394,8 +21406,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,

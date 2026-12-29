@@ -1825,6 +1825,15 @@
     ],
     "summary": "Texas quarterback Arch Manning told reporters he does not want to dwell on transfer portal speculation about his future. He said \"start with not looking at it\" and focus on improving and enjoying his time with teammates. Manning faces No. 4 Wake Forest in the Rose Bowl on New Year’s Day after Texas beat Boise State in the playoff's first round."
   },
+  "4481681bacae4954": {
+    "createdAt": "2026-12-29T19:38:10.937Z",
+    "inputHash": "20fb46eb2f524467",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NBC Sports"
+    ],
+    "summary": "The NFL injury report covers fantasy-relevant players going into Week 17. Miami's De’Von Achane and Malik Washington have torn ACLs that will end their seasons, and quarterback Malik Willis will undergo season-ending surgery. Kyle McCord is expected to start the Dolphins' final two regular-season games."
+  },
   "45d4c45814ad85eb": {
     "createdAt": "2026-12-24T00:48:10.133Z",
     "inputHash": "6736c2842325f37e",
@@ -5542,19 +5551,6 @@
     ],
     "summary": null
   },
-  "e67eb266783ec964": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "212588b39ca1d319",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI",
-      "Inside Texas Football",
-      "Yardbarker",
-      "The Longhorn Republic",
-      "College Football News"
-    ],
-    "summary": "Texas and Boise State are approaching finances, recruiting and talent retention differently as they prepare for a College Football Playoff game. Boise State visits Texas on Saturday at 3:30 p.m. ET in the first round. The Broncos are 11-2, while the Longhorns are 10-3."
-  },
   "e6ae952f9122a3bd": {
     "createdAt": "2026-12-27T15:11:02.160Z",
     "inputHash": "dec9a025be44cfd5",
@@ -5752,6 +5748,15 @@
     ],
     "summary": "Westlake ended its season in the state semifinals after C.E. King rallied from 27-14 behind at halftime. The Chaparrals were held scoreless in the second half for the first time this season."
   },
+  "ed4e1ddcabb7af65": {
+    "createdAt": "2026-12-29T19:38:10.937Z",
+    "inputHash": "e929bf290b71e5b2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas is losing a freshman running back and another defensive player to the transfer portal, with several players entering ahead of the next round of the College Football Playoff."
+  },
   "ee4193d2326a074b": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "0e470a077def0b0e",
@@ -5888,6 +5893,15 @@
       "Inside Texas"
     ],
     "summary": "Texas is set to lose Jelani McDonald, and three players from its defensive back room have entered the transfer portal."
+  },
+  "f4707167c5b85f35": {
+    "createdAt": "2026-12-29T19:38:10.937Z",
+    "inputHash": "01d8f5c35fb7a104",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas faces several roster decisions as the transfer portal opens, with KJ Lacey's quarterback future among the biggest questions. Lacey could sit another year behind Arch Manning if Manning returns, or face competition from Dia Bell if he leaves. Josiah Sharma's departure from the defensive tackle room also raises retention questions for Justus Terry and Myron Charles."
   },
   "f4b1f3556cbdeafe": {
     "createdAt": "2026-12-28T16:14:53.235Z",
