@@ -1,5 +1,65 @@
 [
   {
+    "id": "77fa69f802973787",
+    "title": "Why Texas isn’t making retention announcements",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109501/texas-longhorns-football-retention-announcements",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T18:03:00.000Z",
+    "snippet": "On November 11, news broke that the Mississippi State Bulldogs were finalizing a deal for injured breakout star quarterback Kamario Taylor to return to…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310052858.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Mississippi State"
+    ],
+    "clusterId": "77fa69f802973787"
+  },
+  {
+    "id": "e700aa1005dfffe9",
+    "title": "Texas bowl game schedule: How to watch Houston, Baylor, SMU and UT",
+    "url": "https://www.fox7austin.com/sports/texas-college-football-bowl-schedule-tv-streaming",
+    "source": "FOX 7 Austin",
+    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
+    "kind": "article",
+    "publishedAt": "2026-12-29T17:55:09.000Z",
+    "snippet": "Four Texas college football teams have bowl games to play this week, including the Texas Longhorns, who will face Wake Forecast in the College Football…",
+    "image": {
+      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/12/bowl-games.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "fox7-longhorns-football",
+    "clusterId": "e700aa1005dfffe9"
+  },
+  {
+    "id": "41aa20623a699d01",
+    "title": "Breaking Down the Wake Forest Demon Deacons | IT Live",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/6f80e8de-7c73-47b5-8c9d-be0ed0ba54c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=6f80e8de-7c73-47b5-8c9d-be0ed0ba54c0&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T17:34:01.000Z",
+    "snippet": "Let's scout the Wake Forest Demon Deacons.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/ae6ca40a-9831-4fd8-b8fd-69166a991525/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "41aa20623a699d01"
+  },
+  {
     "id": "4fbd9b90748f2e30",
     "title": "PFF reveals new 2027 NFL Mock Draft featuring six QBs in first round",
     "url": "https://on3.com/pro/news/pff-reveals-new-2027-nfl-mock-draft-featuring-six-qbs-in-first-round/",
@@ -18,6 +78,24 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "4fbd9b90748f2e30"
+  },
+  {
+    "id": "f8b5eb50177b95ac",
+    "title": "Texas on Wrong Side of Telling CFP Trend",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-wrong-side-telling-cfp-170450733.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T17:04:50.000Z",
+    "snippet": "The Texas Longhorns will head to Pasadena, California, as the only betting favorite in the College Football Playoff quarterfinals facing a statistical…",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/10dc47b6e15f09ca1671f781b44bc581.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "f8b5eb50177b95ac"
   },
   {
     "id": "e554257d5af906bb",
@@ -124,6 +202,26 @@
       "Wake Forest"
     ],
     "clusterId": "e648a912462f3979"
+  },
+  {
+    "id": "20b9d2f4dd05da70",
+    "title": "Bucky & BK - 12/29/26 - Hour 1 - Can Texas Win a Rainy Rose Bowl, Tyler Horka Joins the Show, Will Muschamp Talks Defensive Cleanup After Boise State",
+    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/cfa842b9-1d59-4058-b97f-45ef52f14cdf/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=cfa842b9-1d59-4058-b97f-45ef52f14cdf&feed=geZ_6X0f",
+    "source": "Bucky & BK",
+    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T16:27:44.000Z",
+    "snippet": "Bucky has officially forecasted rain for this Friday's Rose Bowl between Texas & Wake Forest.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-bucky-and-bk",
+    "entities": [
+      "Will Muschamp",
+      "Boise State",
+      "Wake Forest"
+    ],
+    "clusterId": "20b9d2f4dd05da70"
   },
   {
     "id": "c123b87a9c2a0917",
@@ -18576,7 +18674,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f62b5c31d1f8ff73"
+    "clusterId": "a6bbc8de947da187"
   },
   {
     "id": "66939b640a164ec6",
@@ -20031,7 +20129,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "184338fdce1e3498"
+    "clusterId": "e67eb266783ec964"
   },
   {
     "id": "2ff284bce59d52ff",
@@ -20246,7 +20344,7 @@
       "Wardell Mack",
       "Mack Brown"
     ],
-    "clusterId": "184338fdce1e3498"
+    "clusterId": "a6bbc8de947da187"
   },
   {
     "id": "bc3ab08a7e70b1ba",
@@ -20449,7 +20547,7 @@
     "athletes": [
       "Graceson Littleton"
     ],
-    "clusterId": "41c52fa4eaef5075"
+    "clusterId": "4292b7f625fd4b62"
   },
   {
     "id": "6d08f92cf77d34d0",
@@ -20809,7 +20907,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "184338fdce1e3498"
+    "clusterId": "e67eb266783ec964"
   },
   {
     "id": "4e05ef39d17c01ab",
@@ -20974,7 +21072,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "184338fdce1e3498"
+    "clusterId": "e67eb266783ec964"
   },
   {
     "id": "e23a0043566e8722",
@@ -21037,7 +21135,7 @@
       "Will Muschamp",
       "Boise State"
     ],
-    "clusterId": "184338fdce1e3498"
+    "clusterId": "e67eb266783ec964"
   },
   {
     "id": "cdc2cc5780f20115",
@@ -21087,7 +21185,7 @@
     "athletes": [
       "Colin Simmons"
     ],
-    "clusterId": "41c52fa4eaef5075"
+    "clusterId": "4292b7f625fd4b62"
   },
   {
     "id": "6198ce50ddc8d333",
@@ -21184,7 +21282,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "184338fdce1e3498"
+    "clusterId": "e67eb266783ec964"
   },
   {
     "id": "1c3323fbc3224dab",
@@ -21208,101 +21306,6 @@
       "Will Muschamp"
     ],
     "clusterId": "1c3323fbc3224dab"
-  },
-  {
-    "id": "41c52fa4eaef5075",
-    "title": "Will Muschamp has a message for Texas fans",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108962/will-muschamp-message-texas-longhorns-fans",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T22:45:46.000Z",
-    "snippet": "It wasn’t halftime, there wasn’t a whiteboard around, and it certainly isn’t 2009 any more, but the trademark intensity of Texas Longhorns defensive…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2307878477.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Will Muschamp"
-    ],
-    "clusterId": "41c52fa4eaef5075"
-  },
-  {
-    "id": "184338fdce1e3498",
-    "title": "Breaking Down Texas vs Boise State & the CFP Field With Geoff Collins",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL2462407921.mp3",
-    "source": "The Stampede",
-    "sourceHomepage": "https://cbsaustin.com/sports",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T22:33:00.000Z",
-    "snippet": "Geoff Collins joins Mack Brown and Bob Ballou to preview Texas vs Boise State, break down the rest of the College Football Playoff field and discuss his…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-the-stampede",
-    "entities": [
-      "Boise State",
-      "Wardell Mack",
-      "Mack Brown"
-    ],
-    "clusterId": "184338fdce1e3498"
-  },
-  {
-    "id": "152c8ec37786b3ec",
-    "title": "South Carolina QB LaNorris Sellers to stay in NCAA, skip 2027 NFL Draft",
-    "url": "https://www.yardbarker.com/college_football/articles/south_carolina_qb_lanorris_sellers_to_stay_in_ncaa_skip_2027_nfl_draft/s1_14819_44717770",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-15T22:32:44.000Z",
-    "snippet": "South Carolina quarterback LaNorris Sellers is the latest top college passer to opt for another year in the NCAA instead of declaring for the 2027 NFL Draft.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "clusterId": "152c8ec37786b3ec"
-  },
-  {
-    "id": "e56f99fe6dfb87bc",
-    "title": "Deep Dive Film Room: Boise State’s Plan to Take Down Texas",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/32c7ea58-b2e6-476e-ac26-697ac8faf31a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=32c7ea58-b2e6-476e-ac26-697ac8faf31a&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-15T22:30:00.000Z",
-    "snippet": "Let's scout Boise State to see how they will attack Texas.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/588098f6-566b-4be0-987a-4be2e068e82f/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "e56f99fe6dfb87bc"
-  },
-  {
-    "id": "07598bec3cf43f7c",
-    "title": "‘They haven’t been held under 20 points all season’ – ESPN’s Greg McElroy predicts the final score of Texas vs Boise State",
-    "url": "https://www.yardbarker.com/general_sports/articles/they_havent_been_held_under_20_points_all_season_espns_greg_mcelroy_predicts_the_final_score_of_texas_vs_boise_state/s1_17313_44717691",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-15T22:15:43.000Z",
-    "snippet": "The Texas Longhorns will host Boise State in a first-round College Football Playoff game on Saturday afternoon.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "07598bec3cf43f7c"
   },
   {
     "id": "14ea12af018b36b0",

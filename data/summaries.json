@@ -193,15 +193,6 @@
     ],
     "summary": "Texas enters its College Football Playoff opener against Boise State as a heavy favorite. The Longhorns have all five secondary starters available but could shuffle their offensive line. No. 5 Texas hosts No. 12 Boise State in the first round on Saturday."
   },
-  "07598bec3cf43f7c": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "c1662afe91ad1f06",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": "Texas hosts Boise State Saturday afternoon in a first-round College Football Playoff game. ESPN's Greg McElroy predicts the final score and notes that Texas has not been held under 20 points all season."
-  },
   "075d4b4241ae357c": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "0485979985329000",
@@ -633,15 +624,6 @@
       "HEAVY"
     ],
     "summary": "Fifth-seeded Texas beat Boise State 44-18 in the College Football Playoff opening round on Dec. 19. Quarterback Arch Manning completed 22 of 31 passes for 248 yards and three touchdowns after questions about his health following Texas' 34-17 loss to Georgia in the SEC championship. Coach Steve Sarkisian initially wasn't sure Manning would play but said he had never coached anyone tougher."
-  },
-  "152c8ec37786b3ec": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "79b82daf8ff9f0a5",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": null
   },
   "158817f6f6da7025": {
     "createdAt": "2026-12-27T23:11:16.958Z",
@@ -1815,17 +1797,6 @@
       "SEC Country"
     ],
     "summary": "Social media debate over Group of Six playoff places intensified as No. 5 Texas built a 21-0 first-half lead over No. 12 Boise State. Boise State won the Pac-12 championship and went 11-2, but missed the selection committee’s final top 25 before earning a No. 12 seed through the group’s automatic qualifying berth."
-  },
-  "41c52fa4eaef5075": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "72f5a6dc2a7ce0c0",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation",
-      "Orangebloods",
-      "Inside Texas"
-    ],
-    "summary": "Texas defensive coordinator Will Muschamp urged fans to make DKR loud ahead of Saturday’s College Football Playoff game against Boise State in Austin. He said Boise State does a lot at the line of scrimmage and Texas needs a loud environment, telling fans to do their job."
   },
   "431acc719ca53cf9": {
     "createdAt": "2026-12-26T23:37:51.221Z",
@@ -3173,6 +3144,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "77fa69f802973787": {
+    "createdAt": "2026-12-29T18:16:15.116Z",
+    "inputHash": "9e531bcb38335d2f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas is keeping its re-signings quiet as it prepares for a College Football Playoff quarterfinal, while teams outside the playoffs use retention announcements to inspire their fans. Coach Steve Sarkisian says plenty of players have re-signed and the focus should stay on play on the field. General manager Brandon Harris is leading roster work behind the scenes."
   },
   "78126b0294455b72": {
     "createdAt": "2026-12-21T22:13:53.789Z",
@@ -5593,6 +5573,15 @@
     ],
     "summary": "On3's latest bracketology looks ahead to conference play as the NCAA Tournament field expands from 68 teams to 76 this season. Illinois remains the No. 1 overall seed, while Duke returns to the 2-seed line after beating Texas Tech in its final nonconference matchup."
   },
+  "e700aa1005dfffe9": {
+    "createdAt": "2026-12-29T18:16:15.116Z",
+    "inputHash": "fc7f7797e399ea90",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "FOX 7 Austin"
+    ],
+    "summary": "Texas, Houston, Baylor and SMU have bowl games this week. Texas will face Wake Forecast in the College Football Playoffs quarterfinals."
+  },
   "e835841b59e1a27b": {
     "createdAt": "2026-12-22T23:11:16.470Z",
     "inputHash": "2cc666d9a2636869",
@@ -5992,6 +5981,15 @@
       "Inside Texas"
     ],
     "summary": "ESPN has set the broadcast teams for the four College Football Playoff quarterfinals. The schedule opens with No. 7 Miami vs. No. 2 Utah on Wednesday, Dec. 30, at 7:30 p.m. ET, followed by three games on New Year’s Day. TNT will air two games, while ABC and ESPN will carry the Peach Bowl."
+  },
+  "f8b5eb50177b95ac": {
+    "createdAt": "2026-12-29T18:16:15.116Z",
+    "inputHash": "5069a112b4e0a5d3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": null
   },
   "f8d49ee8fcd36491": {
     "createdAt": "2026-12-29T16:14:58.462Z",
