@@ -1,5 +1,26 @@
 [
   {
+    "id": "203001c4ab160a9e",
+    "title": "December 29, 2026 - Texas set to take on Wake Forest at the Rose Bowl",
+    "url": "https://podcasters.spotify.com/pod/show/longhorn-republic/episodes/December-29--2026---Texas-set-to-take-on-Wake-Forest-at-the-Rose-Bowl-e3va48q",
+    "source": "The Longhorn Republic",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T06:00:00.000Z",
+    "snippet": "The Texas Longhorns return to the Rose Bowl for the first time since 2010, taking on the Wake Forest Demon Deacons in the College Football Playoffs.",
+    "image": {
+      "url": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37075304/37075304-1680013550381-1424c5e9e3236.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-longhorn-republic",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "9f8488d41dc28176"
+  },
+  {
     "id": "c71d53c39f88aa2d",
     "title": "Texas TE Michael Masunas receives medical waiver for additional season of eligibility",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109596/michael-masunas-medical-waiver-texas-longhorns",
@@ -1737,7 +1758,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bd1de8bf5bc194ce"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "bd1de8bf5bc194ce",
@@ -1755,7 +1776,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bd1de8bf5bc194ce"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "8b38156f175f983f",
@@ -18385,7 +18406,7 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
-    "clusterId": "2ff284bce59d52ff"
+    "clusterId": "6d08f92cf77d34d0"
   },
   {
     "id": "b66d6966d5ac4d3b",
@@ -19394,7 +19415,7 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
-    "clusterId": "2ff284bce59d52ff"
+    "clusterId": "1db0d764b180aaf7"
   },
   {
     "id": "ea5f1912ebff8119",
@@ -20508,7 +20529,7 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
-    "clusterId": "4a5fa241c30926cd"
+    "clusterId": "1db0d764b180aaf7"
   },
   {
     "id": "e67eb266783ec964",
@@ -21277,24 +21298,6 @@
       "Wake Forest"
     ],
     "clusterId": "a2e5728f509c49df"
-  },
-  {
-    "id": "4a5fa241c30926cd",
-    "title": "No. 3 Women’s Basketball preview: Little Rock",
-    "url": "https://texaslonghorns.com/news/2026/12/15/womens-basketball-no-3-womens-basketball-preview-little-rock",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-15T15:21:00.000Z",
-    "snippet": "Texas will host Little Rock on Wednesday.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/11/_Women_s_Basketball_vs_Arkansas_State_12-10-26_AOL048.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wbball",
-    "clusterId": "4a5fa241c30926cd"
   },
   {
     "id": "14ea12af018b36b0",
