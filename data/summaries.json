@@ -1014,14 +1014,14 @@
     "summary": null
   },
   "232f37c116c0f99d": {
-    "createdAt": "2026-12-28T17:11:50.565Z",
-    "inputHash": "51e7d50c5b842f0f",
+    "createdAt": "2026-12-29T04:54:33.530Z",
+    "inputHash": "64d0fc5547eccd3c",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "HEAVY",
-      "Bleacher Report"
+      "Lindy's Sports"
     ],
-    "summary": "Arch Manning's future with Texas remains uncertain as the Longhorns prepare for a College Football Playoff quarterfinal against fourth-seeded Wake Forest on Jan. 1. Ralph Russo raised the possibility that this could be his final games in a Texas uniform, but did not report that Manning intends to enter the transfer portal. Manning threw three touchdown passes in Texas' 44-18 win over Boise State in the opening round."
+    "summary": "Questions about Arch Manning’s future continue as Texas prepares to face fourth-seeded Wake Forest in the Rose Bowl on Jan. 1. College writer Ralph Russo raised the possibility that this could be Manning’s final stretch with the Longhorns, but he did not report that Manning intends to enter the transfer portal. Sarkisian said Dec. 21 he was frustrated by the transfer chatter while Manning was leading Texas through the postseason."
   },
   "234532816fd36668": {
     "createdAt": "2026-12-25T16:13:51.251Z",
@@ -2957,13 +2957,14 @@
     "summary": "No. 5 Texas finished with four penalties for 26 yards against Boise State last Saturday after three flags in the first quarter, one of its least-penalized games this season. The early penalties included a false start and a kick-catch interference call on Kohen Brown. Texas heads into its College Football Playoff contest against No. 4 Wake Forest after averaging 6.21 penalties per game, down from 8.3 last season."
   },
   "6e44aa0523adb4d8": {
-    "createdAt": "2026-12-28T22:42:52.906Z",
-    "inputHash": "a0c9eaf1730d8f8c",
+    "createdAt": "2026-12-29T04:54:33.530Z",
+    "inputHash": "1d981b0e8c6d88be",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "TexasLonghorns.com"
+      "TexasLonghorns.com",
+      "KXAN"
     ],
-    "summary": "The Texas women's basketball program is mourning former All-American Annette Smith-Knight, who died Sunday at age 64."
+    "summary": "Texas women’s basketball is mourning Annette Smith-Knight, who died Sunday at age 64. She was Texas basketball’s all-time leading scorer, a former All-American and a member of the Longhorns’ undefeated 1986 national championship team."
   },
   "6e5e280dc6c7e62b": {
     "createdAt": "2026-12-23T12:17:30.531Z",
@@ -5375,15 +5376,6 @@
     ],
     "summary": "Texas defensive coordinator Will Muschamp criticized the Longhorns' performance against Boise State after the game. He said the Broncos dropped two easy touchdowns and called third down \"embarrassing for the entire game.\""
   },
-  "df67edca7377b8f7": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "6edfa68ee5d4da87",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods"
-    ],
-    "summary": "Colin Simmons has prompted a debate over who ranks as the greatest defensive player in Texas Longhorns football history. Derrick Johnson has stood atop the mountain for the last two decades, and Earl Thomas is probably the only player who has come close to making Simmons question that."
-  },
   "df8b41e484e31436": {
     "createdAt": "2026-12-23T22:12:31.239Z",
     "inputHash": "1a2c8c870d91ac65",
@@ -5818,15 +5810,6 @@
     ],
     "summary": "Former Florida State quarterback Danny Kanell ranked the 12 College Football Playoff head coaches, placing interim Wake Forest coach Justin Kramer 12th. Jake Dickert was excluded after accepting the Michigan job and won’t coach Wake Forest in the playoff."
   },
-  "f2a751f254582d77": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "261909747160532c",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas head coach Steve Sarkisian said his staff spent last week evaluating the offense ahead of Saturday’s College Football Playoff opener against Boise State. The Longhorns are 10-3 and averaging 29.2 points and just 122.3 rushing yards per game. The winner will play fourth-seeded Wake Forest in the Rose Bowl on Jan. 1."
-  },
   "f2af67fc3366829f": {
     "createdAt": "2026-12-21T22:38:27.706Z",
     "inputHash": "a620f369861df883",
@@ -6054,6 +6037,15 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "fc14551c3e7d5954": {
+    "createdAt": "2026-12-29T04:54:33.530Z",
+    "inputHash": "9a73567ddf0cabc6",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": "Texas turns to SEC play Saturday, Jan. 2, when Florida visits Moody Center. The Longhorns are undefeated at 13-0."
   },
   "fdfb4d4b2ff5e189": {
     "createdAt": "2026-12-18T17:47:21.824Z",

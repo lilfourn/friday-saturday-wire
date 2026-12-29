@@ -1,5 +1,25 @@
 [
   {
+    "id": "fc14551c3e7d5954",
+    "title": "Texas Basketball Schedule 2026-2027",
+    "url": "https://www.orangebloods.com/2026/12/28/texas-basketball-schedule-2026-2027/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T04:22:08.000Z",
+    "snippet": "The Texas basketball schedule turns to SEC play on Saturday, Jan. 2, when Florida visits Moody Center.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2025/10/30133220/Sean-Miller-3.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "55aad46e9ba7ba0d"
+  },
+  {
     "id": "a3375641622f6e65",
     "title": "Texas Tight End Michael Masunas Reportedly Granted Extra Year of Eligibility",
     "url": "https://ouraustin.org/news/2026/12/29/masunas-extra-eligibility-texas-football",
@@ -172,6 +192,33 @@
       "Wake Forest"
     ],
     "clusterId": "9f8488d41dc28176"
+  },
+  {
+    "id": "ebfdf7de43f25aac",
+    "title": "Former NFL QB analyzes Arch Manning ahead of Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/former-nfl-qb-analyzes-arch-013700951.html",
+    "source": "Lindy's Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T01:37:00.000Z",
+    "snippet": "Texas will play Wake Forest in the Rose Bowl on Jan. 1.",
+    "image": {
+      "url": "https://media.zenfs.com/en/lindy_s_sports_articles_490/df7986fba44e5b07ea47e817d61afc40.jpg",
+      "width": 3840,
+      "height": 2563
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "232f37c116c0f99d"
   },
   {
     "id": "3e5bd524d4e44c04",
@@ -1186,7 +1233,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "083989b7bc09de48"
+    "clusterId": "232f37c116c0f99d"
   },
   {
     "id": "475b4ad13d44f995",
@@ -21239,47 +21286,6 @@
     ],
     "feedId": "si-longhorns",
     "clusterId": "c50ff478d7c2ea04"
-  },
-  {
-    "id": "df67edca7377b8f7",
-    "title": "Texas Longhorns Football: GOAT Battle",
-    "url": "https://www.orangebloods.com/2026/12/15/texas-longhorns-football-goat-battle/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T14:28:13.000Z",
-    "snippet": "It's time to have a big Texas Longhorns Football discussion.",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2025/08/20165718/Untitled-design-4.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "orangebloods",
-    "clusterId": "df67edca7377b8f7"
-  },
-  {
-    "id": "f2a751f254582d77",
-    "title": "Texas’ Steve Sarkisian searches for offensive answers ahead of College Football Playoff",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108935/steve-sarkisian-texas-longhorns-offense-cfp",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-15T14:26:00.000Z",
-    "snippet": "Texas football has a defense potentially capable of winning a national championship.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308445268.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "f2a751f254582d77"
   },
   {
     "id": "14ea12af018b36b0",
