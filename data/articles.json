@@ -1,5 +1,74 @@
 [
   {
+    "id": "e939114bed82489c",
+    "title": "Sarkisian emphasizes ball security with heavy rain in Rose Bowl forecast",
+    "url": "https://www.kxan.com/sports-general/horns-report/sarkisian-emphasizes-ball-security-with-heavy-rain-in-rose-bowl-forecast/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T00:19:38.000Z",
+    "snippet": "With heavy rain in the forecast for Friday's Rose Bowl, Texas head coach Steve Sarkisian stressed the importance of ball security and discipline against Wake…",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP100106032541.jpg?w=900"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "kxan-horns-report",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "e939114bed82489c"
+  },
+  {
+    "id": "bd37d0a82e93ec23",
+    "title": "Michael Masunas Granted Sixth Year of Eligibility",
+    "url": "https://on3.com/teams/texas-longhorns/news/michael-masunas-granted-sixth-year-of-eligibility/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T00:07:19.000Z",
+    "snippet": "Texas tight end Michael Masunas will return to the Longhorns for a sixth-year of eligibility.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/08/06111857/masunas.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Michael Masunas"
+    ],
+    "clusterId": "bd37d0a82e93ec23"
+  },
+  {
+    "id": "fe5ed098baae1af9",
+    "title": "Why Arch Manning Doesn't Need 300 Yards to Take Texas Past Wake Forest",
+    "url": "https://www.si.com/college/texas/football/why-arch-manning-doesnt-need-300-yards-to-take-texas-past-wake-forest",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-28T23:45:00.000Z",
+    "snippet": "Arch Manning hasn't thrown for 300 yards since the season opener, but Texas' College Football Playoff hopes against Wake Forest depend more on efficiency…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2970,h_1670,x_0,y_309/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01maz5gmqfxhzmdjfwj9.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "fe5ed098baae1af9"
+  },
+  {
     "id": "a6b537b6a7acd1c8",
     "title": "Previewing Texas vs. Wake Forest in the Rose Bowl",
     "url": "https://cbsaustin.com/sports/the-stampede/previewing-texas-vs-wake-forest-in-the-rose-bowl",
@@ -87,6 +156,30 @@
       "Annette Smith"
     ],
     "clusterId": "6e44aa0523adb4d8"
+  },
+  {
+    "id": "0c73a329a0cb6f66",
+    "title": "Texas vs Wake Forest Preview: What Are the Keys to Winning the Rose Bowl?",
+    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/SINCL7805936756.mp3",
+    "source": "The Stampede",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "podcast",
+    "publishedAt": "2026-12-28T22:40:00.000Z",
+    "snippet": "Mack Brown, Vince Young and Bob Ballou preview Texas' College Football Playoff quarterfinal matchup against Wake Forest.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-the-stampede",
+    "entities": [
+      "Wake Forest",
+      "Wardell Mack",
+      "Mack Brown",
+      "Vince Young"
+    ],
+    "athletes": [
+      "Vince Young"
+    ],
+    "clusterId": "a7ba7431855bce09"
   },
   {
     "id": "486e7613c0f51f7c",
@@ -1296,7 +1389,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bd1de8bf5bc194ce"
+    "clusterId": "a7ba7431855bce09"
   },
   {
     "id": "bd1de8bf5bc194ce",
@@ -1314,7 +1407,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bd1de8bf5bc194ce"
+    "clusterId": "a7ba7431855bce09"
   },
   {
     "id": "8b38156f175f983f",
@@ -20416,7 +20509,7 @@
     "athletes": [
       "Elyjah Freeman"
     ],
-    "clusterId": "07b10d6c8905b437"
+    "clusterId": "1a4c7d6ffae4316d"
   },
   {
     "id": "4b658a2ba9246598",
@@ -21188,86 +21281,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "ad59d248fdeb7c48"
-  },
-  {
-    "id": "f41f4bb9efe12965",
-    "title": "Sark on Arch’s Texas Future, Poor Offensive Communication & Injury Status",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/7cc8ef00-dd5f-4406-aacd-eea983bd1280/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=7cc8ef00-dd5f-4406-aacd-eea983bd1280&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-14T22:30:00.000Z",
-    "snippet": "Here's the important things Sark said prior to CFP Round 1.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/57d56337-536c-4c45-8496-3c7f1188087b/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "f41f4bb9efe12965"
-  },
-  {
-    "id": "821e7d04da1be4ff",
-    "title": "It meant everything for Longhorn Nation to see Jonathon Brooks score his first NFL TD",
-    "url": "https://hookemheadlines.com/it-meant-everything-for-longhorn-nation-to-see-jonathon-brooks-score-his-first-nfl-td",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-14T22:00:00.000Z",
-    "snippet": "Former Texas running back Jonathon Brooks may be one of the most deserving players in the league and continues to cement his legacy as a Longhorn Legend.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2601,h_1463,x_290,y_644/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9tvabrp9y522w92xs.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Jonathon Brooks"
-    ],
-    "athletes": [
-      "Jonathon Brooks"
-    ],
-    "clusterId": "821e7d04da1be4ff"
-  },
-  {
-    "id": "07b10d6c8905b437",
-    "title": "No. 2/2 Men's Basketball preview: Memphis",
-    "url": "https://texaslonghorns.com/news/2026/12/14/no-2-2-mens-basketball-preview-memphis",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-14T21:59:00.000Z",
-    "snippet": "The Longhorns host the Tigers on Wednesday (8 p.m. CT/ESPN2) in Moody Center.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/14/David_Punch_Men_s_Basketball_at_the_Texas_Children_s_Hoopfest_BH3388.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "clusterId": "07b10d6c8905b437"
-  },
-  {
-    "id": "537b54fd24a51246",
-    "title": "Video: No. 5 Football player media availability (Dec. 14)",
-    "url": "https://texaslonghorns.com/news/2026/12/14/video-football-player-media-availability-dec-14",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/football",
-    "kind": "article",
-    "publishedAt": "2026-12-14T21:26:00.000Z",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/14/Screenshot_2026-12-14_at_3.26.20_PM.png"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-football",
-    "clusterId": "537b54fd24a51246"
   },
   {
     "id": "14ea12af018b36b0",

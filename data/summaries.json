@@ -249,16 +249,6 @@
     ],
     "summary": "Nike abruptly ended its business relationship with Kevin Durant on Monday, making him no longer a Nike athlete effective immediately. The Houston Rockets star had been with the brand for nearly 20 years and signed a lifetime contract in 2023. His investment in the competing Futures Basketball League was a major factor in the split."
   },
-  "07b10d6c8905b437": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "f7cd087a4d2ecd95",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com",
-      "Hook 'Em Headlines"
-    ],
-    "summary": "Texas hosts Memphis in men's basketball Wednesday at 8 p.m. CT on ESPN2 at Moody Center."
-  },
   "07d5262126d9253a": {
     "createdAt": "2026-12-22T21:11:13.831Z",
     "inputHash": "a084fd9911ad7c9e",
@@ -1705,13 +1695,14 @@
     "summary": "Scottie Scheffler ended 2026 with a bigger lead at No. 1 in the world, despite not winning a major for the first time since 2023. He lost nearly twice as many ranking points as anyone earned under the Official World Golf Ranking formula, yet his lead over Rory McIlroy will reach 7.65 points when the final rankings are published next week. Cameron Young is at No. 3."
   },
   "3b7194fa5d55276b": {
-    "createdAt": "2026-12-28T17:38:26.317Z",
-    "inputHash": "499de1330f221f6e",
+    "createdAt": "2026-12-29T00:35:06.873Z",
+    "inputHash": "cafde81e93712019",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "Orangebloods"
     ],
-    "summary": "The NCAA has extended the 2027 transfer portal window by two weeks, closing it Feb. 8 instead of Jan. 13. The window will run Jan. 4 to Feb. 8, giving players five full weeks to enter the transfer market, in compliance with the Protect College Sports Act."
+    "summary": "The NCAA has extended its 2027 transfer portal window by two weeks, through Feb. 8. The portal will run from Jan. 4 to Feb. 8, giving players five full weeks to enter the transfer market. The change complies with the Protect College Sports Act, which requires each sport's portal to extend two weeks after the postseason."
   },
   "3c079e3f07e1bf15": {
     "createdAt": "2026-12-28T17:38:26.317Z",
@@ -3430,15 +3421,6 @@
     ],
     "summary": "Bijan Robinson missed the final part of the Atlanta Falcons' 22-21 win over the Washington Commanders in Week 15. His status is in question for Sunday's game against the Tampa Bay Buccaneers."
   },
-  "821e7d04da1be4ff": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "6137934d693b4098",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": null
-  },
   "8227a65ec21fdbc8": {
     "createdAt": "2026-12-23T03:38:58.106Z",
     "inputHash": "d4db899c82be5fbd",
@@ -4624,6 +4606,15 @@
     ],
     "summary": null
   },
+  "bd37d0a82e93ec23": {
+    "createdAt": "2026-12-29T00:35:06.873Z",
+    "inputHash": "6b2841998bbdecb2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas tight end Michael Masunas has been granted a sixth year of eligibility and will return to the Longhorns. He petitioned after a 2024 injury limited him to four games. Fellow tight end Spencer Shannon also has another year of eligibility, giving Texas two returning blockers for its 12 personnel sets."
+  },
   "bd93953a524727b4": {
     "createdAt": "2026-12-20T23:13:13.447Z",
     "inputHash": "cca20d3caa802199",
@@ -5640,6 +5631,15 @@
     ],
     "summary": null
   },
+  "e939114bed82489c": {
+    "createdAt": "2026-12-29T00:35:06.873Z",
+    "inputHash": "a34cce9a7b3e7b7c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "KXAN"
+    ],
+    "summary": "Texas coach Steve Sarkisian emphasized ball security and discipline against Wake Forest. Heavy rain is forecast for Friday's Rose Bowl."
+  },
   "e968a987e137bb8c": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "1af8a4d56688c253",
@@ -6075,6 +6075,15 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "fe5ed098baae1af9": {
+    "createdAt": "2026-12-29T00:35:06.873Z",
+    "inputHash": "ce5177952372163c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas' College Football Playoff hopes against Wake Forest depend on efficiency, explosive plays and ball security, and Arch Manning has not thrown for 300 yards since the season opener."
   },
   "fe6dfc26f7a90d4f": {
     "createdAt": "2026-12-18T17:47:21.824Z",
