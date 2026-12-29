@@ -788,15 +788,6 @@
     ],
     "summary": null
   },
-  "1c8721499192e678": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "4ea64c9ff187e8c4",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": "Texas needs a more balanced offense to keep its CFP championship hopes alive. Its inconsistent rushing attack has left Arch Manning carrying too much of the offensive burden, and Steve Sarkisian cannot give up on the run game."
-  },
   "1ca4ca18f31629b1": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "7aa2c73d768d7893",
@@ -3134,13 +3125,20 @@
     "summary": null
   },
   "771a3f0d68d1e784": {
-    "createdAt": "2026-12-28T21:38:10.042Z",
-    "inputHash": "af665f03d7e3f754",
+    "createdAt": "2026-12-29T03:50:10.094Z",
+    "inputHash": "5a627d75f5e34e61",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "USA TODAY Sports",
+      "The Stampede",
+      "Bleacher Report",
+      "CBS Austin",
+      "SEC Country",
+      "Awful Announcing",
+      "The Comeback"
     ],
-    "summary": "Texas beat Boise State by 26 points in its first College Football Playoff game of the postseason. Four aspects of that performance are expected to shape the Rose Bowl matchup with Wake Forest."
+    "summary": "Texas will face Wake Forest in Friday's Rose Bowl College Football Playoff quarterfinal after beating Boise State by 26 points in its first College Football Playoff game of the postseason. Kickoff is set for 8:10 p.m. ET. Heavy rain and possible thunderstorms are in the forecast, but Rose Bowl officials say the game will not be moved despite a flood watch."
   },
   "7791b9904dd90149": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -4752,6 +4750,15 @@
       "Inside Texas"
     ],
     "summary": "Texas beat Boise State in a big win, with Arch Manning at the center of it. Manning has often played a central role during his two-year career as UT's QB1."
+  },
+  "c32804416996c503": {
+    "createdAt": "2026-12-29T03:50:10.094Z",
+    "inputHash": "5d43add6a3425344",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "No. 3 Texas stayed perfect, beating Harvard 76-60 Monday at Moody Center to finish 16-0 and close out its nonconference schedule. Madison Booker moved to second on the program's all-time scoring list with a late first-quarter 3-pointer and led the Longhorns with 18 points. Texas opens its Southeastern Conference slate against Georgia at 1 p.m. CT on New Year's Eve in Athens, Georgia."
   },
   "c3b0e1ee0e52b2b5": {
     "createdAt": "2026-12-22T03:17:31.878Z",
