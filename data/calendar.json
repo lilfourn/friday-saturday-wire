@@ -18440,7 +18440,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        540,
         541,
         542,
         543,
@@ -18505,7 +18504,8 @@
         535,
         537,
         538,
-        539
+        539,
+        540
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19462,7 +19462,20 @@
         "Fred Steinmark": "",
         "Gene Salmon": "",
         "Larry Horton": "",
-        "Pat Brown": ""
+        "Pat Brown": "",
+        "Bob Snoddy": "",
+        "Darrell Peal": "",
+        "Dennis Enderlin": "",
+        "George Nauert": "",
+        "George Thurman": "",
+        "Jimmy Hunt": "",
+        "Kelly Scott": "",
+        "Kent Roberts": "",
+        "Mike Peebles": "",
+        "Nick Heintz": "",
+        "Randy Leach": "",
+        "Ricky Peters": "",
+        "Steve Warren": ""
       },
       "indexed": 551
     },

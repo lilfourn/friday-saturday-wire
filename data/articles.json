@@ -23,6 +23,29 @@
     "clusterId": "0423fc08b563ff74"
   },
   {
+    "id": "410aa08501c483de",
+    "title": "Texas vs Wake Forest Rose Bowl Prediction: College Football Playoff",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-rose-073220637.html",
+    "source": "College Football News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T07:32:20.000Z",
+    "snippet": "The weather is the story, and Wake Forest and Texas have to fight through it in a wet CFP Quarterfinal.",
+    "image": {
+      "url": "https://media.zenfs.com/en/college_football_news_725/80af21b45e9534fbc1cc22e07f433fff.jpg",
+      "width": 1536,
+      "height": 1024
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0423fc08b563ff74"
+  },
+  {
     "id": "c50002a3b4a92570",
     "title": "No. 2/2 Men's Basketball runs past East Texas A&M, 97-66",
     "url": "https://texaslonghorns.com/news/2026/12/29/no-2-2-mens-basketball-runs-past-east-texas-am-97-66",
@@ -21306,28 +21329,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "5e97cda191566074"
-  },
-  {
-    "id": "1d6267ec94bb18df",
-    "title": "What Steve Sarkisian learned about Will Muschamp this year",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108978/will-muschamp-steve-sarksian-texas-longhorns",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T14:15:00.000Z",
-    "snippet": "Pilates.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2301852080.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Steve Sarkisian",
-      "Will Muschamp"
-    ],
-    "clusterId": "1d6267ec94bb18df"
   },
   {
     "id": "14ea12af018b36b0",
