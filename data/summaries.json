@@ -2522,16 +2522,6 @@
     ],
     "summary": "Dan Orlovsky said Texas must reach the College Football Playoffs semifinals to avoid a disappointment. He predicted the Longhorns will beat Boise State in the first round and play Wake Forest next. Orlovsky said quarterback Arch Manning should play by reacting rather than overthinking, with help from the offensive line and two receivers."
   },
-  "611bac7dc8693e40": {
-    "createdAt": "2026-12-19T19:58:53.619Z",
-    "inputHash": "1da055c3915ff48c",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report",
-      "CBS Sports"
-    ],
-    "summary": "Scottie Scheffler was named PGA Tour Player of the Year for a fifth consecutive season, an award also known as the Jack Nicklaus Award. His five straight honors tie Tiger Woods for the longest streak in the award's history. The announcement came on the Pat McAfee Show."
-  },
   "613ad9f0e875c281": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "2196cb33a6b1a521",
@@ -4780,6 +4770,16 @@
       "Inside Texas"
     ],
     "summary": "Texas sees a chance to contain Wake Forest quarterback Gio Lopez by attacking the Deacs' offensive line. Carlos Hernandez has 86 catches, 1,347 yards and nine touchdowns, and freshman Jack Foley has 35 catches, 742 yards and six touchdowns. Wake Forest has faced few quality defenses, and its offensive line has major holes."
+  },
+  "c50002a3b4a92570": {
+    "createdAt": "2026-12-30T05:38:26.316Z",
+    "inputHash": "34e13c1f083693d0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com",
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas men's basketball defeated East Texas A&M 97-66 on Tuesday. Vokietaitis scored a game-high 22 points, and six Longhorns finished in double figures. Texas returned to the Moody Center for the game, and East Texas A&M had already beaten one SEC opponent this season."
   },
   "c5239deed2cf58f9": {
     "createdAt": "2026-12-22T18:16:02.893Z",

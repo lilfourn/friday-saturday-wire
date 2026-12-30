@@ -1,5 +1,23 @@
 [
   {
+    "id": "c50002a3b4a92570",
+    "title": "No. 2/2 Men's Basketball runs past East Texas A&M, 97-66",
+    "url": "https://texaslonghorns.com/news/2026/12/29/no-2-2-mens-basketball-runs-past-east-texas-am-97-66",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T05:15:00.000Z",
+    "snippet": "Vokietaitis posts a game-high 22 points to lead six Longhorns in double-figure scoring on Tuesday.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/29/SAM03482.JPG"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "clusterId": "211aec712eb30dfb"
+  },
+  {
     "id": "db0186f7418a6c3f",
     "title": "Rose Bowl Confirms Texas Longhorns vs. Wake Forest Status Amid Flood Watch",
     "url": "https://www.si.com/college/texas/football/rose-bowl-confirms-texas-longhorns-vs-wake-forest-status-amid-flood-watch",
@@ -21308,26 +21326,7 @@
     "athletes": [
       "Scottie Scheffler"
     ],
-    "clusterId": "611bac7dc8693e40"
-  },
-  {
-    "id": "611bac7dc8693e40",
-    "title": "Scottie Scheffler Ties Tiger Woods' Record With Historic 2026 PGA Tour Player of the Year Award",
-    "url": "https://bleacherreport.com/articles/25545831-scottie-scheffler-ties-tiger-woods-record-historic-2026-pga-tour-player-year-award",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-16T13:33:56.000Z",
-    "snippet": "Scottie Scheffler has been named the PGA Tour Player of the Year (the Jack Nicklaus Award) for the fifth consecutive season, as announced by the Pat McAfee…",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2308593774_large_cropped.jpg"
-    },
-    "topics": [],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Scottie Scheffler"
-    ],
-    "clusterId": "611bac7dc8693e40"
+    "clusterId": "3146d3f2188de0d9"
   },
   {
     "id": "14ea12af018b36b0",
