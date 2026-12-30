@@ -1,5 +1,40 @@
 [
   {
+    "id": "96083ee2c3a36358",
+    "title": "Steelers Add Former Texas Longhorns Cornerback To Practice Squad",
+    "url": "https://www.yardbarker.com/nfl/articles/steelers_add_former_texas_longhorns_cornerback_to_practice_squad/s1_17810_44779345",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-30T20:18:05.000Z",
+    "snippet": "PITTSBURGH — The Pittsburgh Steelers signed defensive back Sebastian Castro to their practice squad Wednesday, two days after waiving him from the active…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "clusterId": "96083ee2c3a36358"
+  },
+  {
+    "id": "b6158594a6197227",
+    "title": "Does The ACC Just Stink!?",
+    "url": "https://on3.com/teams/texas-longhorns/news/does-the-acc-just-stink/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T20:15:55.000Z",
+    "snippet": "I've argued since the great reordering of college football that there are really only two power conferences (the Conferences That Matter) - the SEC and the Big…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/06/10080007/acc-conference-smoke.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "b6158594a6197227"
+  },
+  {
     "id": "8eaf9fd2227cdd64",
     "title": "Mikey Lewis may remain as a game-time decision for even longer than expected",
     "url": "https://hookemheadlines.com/mikey-lewis-may-remain-as-game-time-decision-for-even-longer-than-expected",
@@ -19944,7 +19979,7 @@
       "texas-football"
     ],
     "feedId": "si-longhorns",
-    "clusterId": "179f65d42ced97e7"
+    "clusterId": "dd2882541c13961b"
   },
   {
     "id": "29321e04832671ff",
@@ -20053,7 +20088,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "e3bcf1eda9cde274"
+    "clusterId": "7bbb7ca8bf661186"
   },
   {
     "id": "b3004bee74431731",
@@ -20196,7 +20231,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "e3bcf1eda9cde274"
+    "clusterId": "7bbb7ca8bf661186"
   },
   {
     "id": "47e8cfb6c2e74f90",
@@ -20598,7 +20633,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "e3bcf1eda9cde274"
+    "clusterId": "7bbb7ca8bf661186"
   },
   {
     "id": "10ed659e5d30d47e",
@@ -20637,7 +20672,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "e3bcf1eda9cde274"
+    "clusterId": "7bbb7ca8bf661186"
   },
   {
     "id": "fdfb4d4b2ff5e189",
@@ -21055,7 +21090,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "e3bcf1eda9cde274"
+    "clusterId": "7bbb7ca8bf661186"
   },
   {
     "id": "3575020e3010c82e",
@@ -21104,7 +21139,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "e3bcf1eda9cde274"
+    "clusterId": "7bbb7ca8bf661186"
   },
   {
     "id": "c1edafe9a791f317",
@@ -21125,7 +21160,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "e3bcf1eda9cde274"
+    "clusterId": "7bbb7ca8bf661186"
   },
   {
     "id": "2ed3221f6ab6bdaf",
@@ -21167,7 +21202,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "e3bcf1eda9cde274"
+    "clusterId": "7bbb7ca8bf661186"
   },
   {
     "id": "e24ae1fc161bf967",
@@ -21255,48 +21290,6 @@
       "Arch Manning"
     ],
     "clusterId": "d7ebfe9b01903feb"
-  },
-  {
-    "id": "179f65d42ced97e7",
-    "title": "Full 2027 Texas football schedule released",
-    "url": "https://www.kxan.com/sports-general/horns-report/full-2027-texas-football-schedule-released/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T23:54:18.000Z",
-    "snippet": "The full 2027 regular season schedule has now been unveiled for teams in the Southeastern Conference.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/sark.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "clusterId": "179f65d42ced97e7"
-  },
-  {
-    "id": "e3bcf1eda9cde274",
-    "title": "WATCH: Everything Steve Sarkisian said before Boise State vs. Texas in CFP",
-    "url": "https://on3.com/teams/texas-longhorns/news/watch-everything-steve-sarkisian-said-before-boise-state-texas-cfp-playoff/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T23:42:55.000Z",
-    "snippet": "Inside Texas has everything Steve Sarkisian said before Boise State at Texas in video and written form.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/17151323/texas-3.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Steve Sarkisian",
-      "Boise State"
-    ],
-    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "14ea12af018b36b0",

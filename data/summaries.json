@@ -2188,20 +2188,14 @@
     "summary": null
   },
   "537c26b85ac91711": {
-    "createdAt": "2026-12-30T14:14:42.653Z",
-    "inputHash": "a3683b7c9cdcf853",
+    "createdAt": "2026-12-30T20:39:08.977Z",
+    "inputHash": "a04f64d7ea3fcf8b",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Orangebloods",
-      "Saturday Down South",
-      "Inside Texas",
-      "Burnt Orange Nation",
-      "Bleacher Report",
-      "Longhorns On SI",
-      "Texas Longhorns On SI videos",
-      "3rd & Longhorn"
+      "Bleacher Report"
     ],
-    "summary": "Wake Forest is not concerned about the weather forecast before its Rose Bowl quarterfinal against Texas on Friday. Rain and possible thunderstorms are expected at the Rose Bowl. Tournament of Roses officials confirmed Tuesday night that the game will kick off Friday during a flood watch."
+    "summary": "Rain and possible thunderstorms are forecast for Friday's College Football Playoff quarterfinal between Texas and Wake Forest at the Rose Bowl. The weather has affected ticket prices, while Wake Forest remains unfazed."
   },
   "53ada8bc42df3b1f": {
     "createdAt": "2026-12-22T13:38:53.225Z",
@@ -3768,6 +3762,15 @@
     ],
     "summary": "Texas faces Boise State Saturday, with its defensive front needing a strong performance against the Broncos' offense. Edge rusher Colin Simmons has one of his biggest challenges of the season, while quarterback Arch Manning will draw considerable attention."
   },
+  "96083ee2c3a36358": {
+    "createdAt": "2026-12-30T20:39:08.977Z",
+    "inputHash": "9fb8498ca0a47541",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": "Pittsburgh signed defensive back Sebastian Castro to its practice squad Wednesday, two days after waiving him from the active roster. Castro played cornerback for Texas."
+  },
   "9654b029d39a4786": {
     "createdAt": "2026-12-20T22:42:16.468Z",
     "inputHash": "56cac3461bda2842",
@@ -4435,6 +4438,15 @@
       "EssentiallySports"
     ],
     "summary": "Several college football players are leaving or exploring the transfer portal before the January 4 window opens. Texas linebacker Ty’Anthony Smith is leaving after an indefinite season suspension. Syracuse All-ACC defensive back Davien Kerr and Penn State guard Cooper Cousins are also reportedly exploring new opportunities."
+  },
+  "b6158594a6197227": {
+    "createdAt": "2026-12-30T20:39:08.977Z",
+    "inputHash": "3d85175cb1aad180",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
   },
   "b6623d65394ec3e1": {
     "createdAt": "2026-12-29T14:14:00.934Z",
