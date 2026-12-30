@@ -3746,6 +3746,15 @@
     ],
     "summary": null
   },
+  "98fcd19cc5578901": {
+    "createdAt": "2026-12-30T23:11:42.268Z",
+    "inputHash": "28775b82df1a8ebb",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Houston ruled out Kevin Durant for Wednesday's game against the Golden State Warriors for rest. It will be the Rockets' first game since the Draymond Green trade."
+  },
   "9902987b9b2d2816": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "3fb853082da17c21",
@@ -4362,15 +4371,6 @@
       "Yardbarker"
     ],
     "summary": "Texas booked its Rose Bowl trip with a 44-18 rout of Boise State. No program had more AP first-team All-Americans this season than Steve Sarkisian’s team, which plays on New Year’s Day. Shannon Sharpe warned Arch Manning’s team has to be on its best behavior."
-  },
-  "b4f4a34d53e2ec6b": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "511b415ae379a68b",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods"
-    ],
-    "summary": null
   },
   "b5a8e01ccbacc2ab": {
     "createdAt": "2026-12-28T23:38:06.975Z",

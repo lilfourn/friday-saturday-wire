@@ -1,5 +1,24 @@
 [
   {
+    "id": "98fcd19cc5578901",
+    "title": "Kevin Durant Out for Rockets vs. Warriors in 1st Game Since Draymond Green Trade, Details Revealed",
+    "url": "https://bleacherreport.com/articles/25423522-kevin-durant-out-rockets-vs-warriors-1st-game-draymond-green-trade-details-revealed",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-30T22:55:43.000Z",
+    "snippet": "The Houston Rockets ruled out star Kevin Durant for Wednesday's game against the Golden State Warriors for rest.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-04/2270045312_large_cropped.jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "98fcd19cc5578901"
+  },
+  {
     "id": "d5cd123de69d9cb2",
     "title": "Larry Johnson's retirement from gives Horns perfect in to flip 5-star Marcus Fakatou",
     "url": "https://hookemheadlines.com/larry-johnsons-retirement-from-gives-texas-longhorns-perfect-in-to-flip-5-star-marcus-fakatou",
@@ -21258,29 +21277,6 @@
       "Boise State"
     ],
     "clusterId": "b66d6966d5ac4d3b"
-  },
-  {
-    "id": "b4f4a34d53e2ec6b",
-    "title": "Texas Basketball: Mikey Lewis expected to return vs Prairie A&M",
-    "url": "https://www.orangebloods.com/2026/12/16/texas-basketball-mikey-lewis-expected-to-return-vs-prairie-am/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T03:05:00.000Z",
-    "snippet": "Get the latest on Texas Basketball as Mikey Lewis prepares to return for the game against Prairie View A&M. The post Texas Basketball: Mikey Lewis expected to…",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/11/11140633/OB-Headline-picture-template-10.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "orangebloods",
-    "athletes": [
-      "Mikey Lewis"
-    ],
-    "clusterId": "b4f4a34d53e2ec6b"
   },
   {
     "id": "14ea12af018b36b0",
