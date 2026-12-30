@@ -1,5 +1,51 @@
 [
   {
+    "id": "4e76f5ee36770cb8",
+    "title": "Updated Weather Forecast for Texas vs. Wake Forest's CFP Rose Bowl Matchup with Thunderstorms in Mix",
+    "url": "https://bleacherreport.com/articles/25549977-updated-weather-forecast-texas-vs-wake-forests-cfp-rose-bowl-matchup-thunderstorms-mix",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-30T03:29:00.000Z",
+    "snippet": "Rain and possible thunderstorms are in the forecast for Friday's College Football Playoff quarterfinal between Texas and Wake Forest at the Rose Bowl.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2254265358_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0423fc08b563ff74"
+  },
+  {
+    "id": "e5622d7d77ac66c1",
+    "title": "“Idiotic”: Paul Finebaum Blames Wake Forest AD for Handing Arch Manning & Texas a Rose Bowl Advantage",
+    "url": "https://sports.yahoo.com/college-football/articles/idiotic-paul-finebaum-blames-wake-030907556.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T03:09:07.000Z",
+    "snippet": "Picked 13th in the ACC, Wake Forest ripped off 10 straight wins, defeated Miami for the conference title, and crashed the College Football Playoff as the No. 4…",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/978aa9e3c6beebbd9ae302dc3cbffe8f.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "e5622d7d77ac66c1"
+  },
+  {
     "id": "d9cb2a2e9f8c8bee",
     "title": "Initial injury report for Rose Bowl released",
     "url": "https://www.burntorangenation.com/general/109616/initial-injury-report-for-rose-bowl-released",
@@ -61,7 +107,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "537c26b85ac91711"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "9e61b83b9433de53",
@@ -621,7 +667,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "5bca07883667e2eb"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "7e872a171965fada",
@@ -1111,7 +1157,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "5bca07883667e2eb"
+    "clusterId": "48cba8924c6a312f"
   },
   {
     "id": "de66afe41b936994",
@@ -1402,7 +1448,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "5bca07883667e2eb"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "1877fb87aacaf10c",
@@ -1448,7 +1494,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "5bca07883667e2eb"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "820d55d417a0e3b2",
@@ -1471,7 +1517,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "5bca07883667e2eb"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "ebfdf7de43f25aac",
@@ -1610,27 +1656,6 @@
       "Vince Young"
     ],
     "clusterId": "9f8488d41dc28176"
-  },
-  {
-    "id": "4e76f5ee36770cb8",
-    "title": "Updated Weather Forecast for Texas vs. Wake Forest's CFP Rose Bowl Matchup with Thunderstorms in Mix",
-    "url": "https://bleacherreport.com/articles/25549977-updated-weather-forecast-texas-vs-wake-forests-cfp-rose-bowl-matchup-thunderstorms-mix",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-28T23:17:28.000Z",
-    "snippet": "Rain and possible thunderstorms are in the forecast for Friday's College Football Playoff quarterfinal between Texas and Wake Forest at the Rose Bowl.",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2254265358_large_cropped.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "5bca07883667e2eb"
   },
   {
     "id": "2e116fd8b64c9f3e",
@@ -1883,7 +1908,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "5bca07883667e2eb"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "c8012db6fb3c6de1",
@@ -2157,7 +2182,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "5bca07883667e2eb"
+    "clusterId": "9f8488d41dc28176"
   },
   {
     "id": "2100af26851cc0bc",
@@ -21304,29 +21329,6 @@
     ],
     "feedId": "pod-longhorn-huddle",
     "clusterId": "366054e38a7e0de3"
-  },
-  {
-    "id": "4d44df07b9310ceb",
-    "title": "CFP: Texas Longhorns Should DOMINATE Boise State | LSU CHAOS Continues at LSU Under Lane Kiffin",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/1d9767/lockedon.simplecastaudio.com/efd998ec-d4e2-4bd7-9aca-39d585bf38af/episodes/b03c89f7-18a8-4042-a34d-bb647c5f5c1f/audio/128/default.mp3?aid=rss_feed&awCollectionId=efd998ec-d4e2-4bd7-9aca-39d585bf38af&awEpisodeId=b03c89f7-18a8-4042-a34d-bb647c5f5c1f&feed=GHj4UQQY",
-    "source": "Locked On SEC",
-    "sourceHomepage": "https://lockedonpodcasts.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T11:00:00.000Z",
-    "snippet": "The Texas Longhorns enter their playoff clash against Boise State with confidence sky-high, but will Steve Sarkisian’s squad avoid a home upset and assert…",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/c537b543-f863-4d10-8f6c-29648fedcda8/24c56ee7-9eb2-45b3-9799-fe62cd8a5a38/3000x3000/photo_insert_version_logo_right_2026_12_15t164900020.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-sec",
-    "entities": [
-      "Boise State",
-      "LSU",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "4d44df07b9310ceb"
   },
   {
     "id": "14ea12af018b36b0",

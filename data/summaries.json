@@ -1943,19 +1943,13 @@
     "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the first round of the 2026 College Football Playoff. Ryan Wingo scored three touchdowns, and Derrek Cooper had a career high with 20 carries for 143 yards. Texas is set to return to Pasadena, California, for the 2027 Rose Bowl against ACC champion Wake Forest."
   },
   "48cba8924c6a312f": {
-    "createdAt": "2026-12-29T17:41:47.633Z",
-    "inputHash": "1b359f70a7da7fa3",
+    "createdAt": "2026-12-30T03:40:11.120Z",
+    "inputHash": "c4a48dfe7c7daace",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Pro Football Network",
-      "Bleacher Report",
-      "ClutchPoints",
-      "The Comeback",
-      "Awful Announcing",
-      "USA TODAY Sports",
-      "SEC Country"
+      "Pro Football Network"
     ],
-    "summary": "Rose Bowl organizers said Texas and Wake Forest will play their College Football Playoff quarterfinal in Pasadena on New Year’s Day despite a flood watch through Friday. They are watching for lightning and severe wind but have ruled out moving the game to another Los Angeles stadium or pushing it back a day. The winner advances to face Georgia or BYU in the semifinals."
+    "summary": "Texas and Wake Forest will play their College Football Playoff quarterfinal in Pasadena on New Year’s Day as planned, despite a severe weather forecast and flood watch through Friday. Organizers are monitoring lightning and severe wind but have ruled out moving the game or postponing it. The winner advances to face either Georgia or BYU in the semifinals."
   },
   "490d8165e67f794b": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -3085,20 +3079,20 @@
     "summary": null
   },
   "771a3f0d68d1e784": {
-    "createdAt": "2026-12-29T17:11:38.357Z",
-    "inputHash": "1e690d61882d1966",
+    "createdAt": "2026-12-30T03:40:11.120Z",
+    "inputHash": "cbba2ce7f9ad8c61",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
+      "USA TODAY Sports",
       "The Stampede",
       "CBS Austin",
-      "Burnt Orange Nation",
-      "The Longhorn Republic",
-      "Stadium Rant",
-      "Yardbarker",
-      "Locked On Longhorns"
+      "SEC Country",
+      "Awful Announcing",
+      "The Comeback",
+      "ClutchPoints"
     ],
-    "summary": "Texas faces Wake Forest in the Rose Bowl College Football Playoff quarterfinal, with a semifinal spot at stake. Texas won its first College Football Playoff game of the postseason by 26 points."
+    "summary": "Texas faces Wake Forest in Friday's College Football Playoff quarterfinal at the Rose Bowl after a 26-point win over Boise State. Heavy rain is expected in Southern California, but Rose Bowl officials said there was no chance the game would be moved."
   },
   "7791b9904dd90149": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -5532,6 +5526,15 @@
       "Inside Texas"
     ],
     "summary": "Rose Bowl ticket prices dropped 50% in a week as a flood watch and heavy rain threaten Pasadena. Texas and Wake Forest will play for a College Football Playoff semifinal spot on New Year's Day at 8:10 p.m. ET, with Ticketmaster listing admission at $113, down from a $225 minimum last week. Rose Bowl officials said the game will stay in Pasadena and keep its time slot."
+  },
+  "e5622d7d77ac66c1": {
+    "createdAt": "2026-12-30T03:40:11.120Z",
+    "inputHash": "74d8c84789d7845e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Paul Finebaum criticized Wake Forest athletic director John Currie for removing Jake Dickert as coach before its Rose Bowl playoff game. Dickert accepted Michigan’s head coaching job on December 10 and was relieved less than 24 hours later. Finebaum called the decision “idiotic” and said it could give Arch Manning and Texas a competitive advantage."
   },
   "e5bb2ba632e8260e": {
     "createdAt": "2026-12-20T21:39:05.659Z",
