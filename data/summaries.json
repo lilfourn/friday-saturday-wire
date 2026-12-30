@@ -1324,15 +1324,6 @@
     ],
     "summary": "Texas led Boise State 14-0 after Arch Manning's touchdown pass in the first round of the College Football Playoffs. Boise State quarterback Maddux Madsen was ruled out after a hard hit and a sideline medical evaluation. Madsen had thrown for 2,847 yards and 21 touchdowns, and run for 204 yards and five touchdowns this season."
   },
-  "2ed3221f6ab6bdaf": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "59a14e1afe78c2eb",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": null
-  },
   "2effea7a536ef0a9": {
     "createdAt": "2026-12-25T05:13:15.265Z",
     "inputHash": "7b8d7f52459da54f",
@@ -1623,6 +1614,15 @@
       "FanSided"
     ],
     "summary": "Arch Manning asked Texas fans to follow the Longhorns to the Rose Bowl after Texas advanced to the College Football Playoff quarterfinals. No. 5 Texas beat No. 12 Boise State 44-18, with Manning throwing for 248 yards and three touchdowns. Texas will face No. 4 Wake Forest on New Year’s Day."
+  },
+  "39393629b4aaa41d": {
+    "createdAt": "2026-12-30T21:38:02.938Z",
+    "inputHash": "c49004733a51e0be",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Derek Williams will return to Texas for a fifth season in 2027 after withdrawing from the transfer portal. The safety recorded 63 tackles through the first 14 games of the 2026 season after taking on a bigger role when junior Kobe Black dealt with injuries."
   },
   "399ab8a182a720f7": {
     "createdAt": "2026-12-18T20:12:35.285Z",
@@ -3188,20 +3188,6 @@
     ],
     "summary": "Texas quarterback Arch Manning can draw level with Colt McCoy for wins against AP Top 25 opponents with a victory over Wake Forest in Friday's Rose Bowl. Manning is 10-3 against ranked teams, while McCoy has 11, the most by a Texas starting quarterback since 2003. A win would raise Manning's winning percentage against ranked opponents to .786."
   },
-  "7bbb7ca8bf661186": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "c841e08be36b2a43",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods",
-      "Longhorns On SI",
-      "Inside Texas",
-      "Burnt Orange Nation",
-      "Inside Texas Football",
-      "On Texas Football"
-    ],
-    "summary": null
-  },
   "7cbf0eb282dc0431": {
     "createdAt": "2026-12-22T20:14:29.199Z",
     "inputHash": "9de348fd069640c9",
@@ -4764,13 +4750,14 @@
     "summary": "Texas women's basketball beat Harvard to level the series and enter SEC play with a 16-0 record. The Longhorns are currently No. 3 in the country."
   },
   "c6ae54cbf9a6b419": {
-    "createdAt": "2026-12-30T15:12:23.312Z",
-    "inputHash": "58151ce1ac5fbca7",
+    "createdAt": "2026-12-30T21:38:02.938Z",
+    "inputHash": "8747073254c6138f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "Inside Texas Football"
     ],
-    "summary": null
+    "summary": "Texas faces a Wake Forest offense built around dual-threat quarterback Gio Lopez and plays designed by Steve Sarkisian. Lopez is built like a running back and runs early and often, while the Longhorn defense looks to get stops against the Demon Deacons."
   },
   "c6d8466cddc2d027": {
     "createdAt": "2026-12-22T03:08:48.776Z",

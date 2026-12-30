@@ -1,5 +1,53 @@
 [
   {
+    "id": "39393629b4aaa41d",
+    "title": "Texas S Derek Williams to return for 2027 season",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109613/derek-williams-2027-return-texas-longhorns",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T21:24:27.000Z",
+    "snippet": "The decision to return for a fifth season on the Forty Acres paid off big for Jahdae Barron and Texas Longhorns safety Derek Williams hopes to become the next…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308480613.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Derek Williams Jr.",
+      "Jahdae Barron"
+    ],
+    "athletes": [
+      "Jahdae Barron"
+    ],
+    "clusterId": "39393629b4aaa41d"
+  },
+  {
+    "id": "cd32adbe97810070",
+    "title": "How Rose Bowl weather could impact Texas' CFP clash with Wake Forest",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-weather-could-impact-211406710.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T21:14:06.000Z",
+    "snippet": "Rain in Pasadena could play into the strengths of Texas' defense while exposing the Longhorns' offensive vulnerabilities against Wake Forest.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/a885e2140a0544dbdb8eafff20630b3f291d3f132a021d4e208f4bc761eb093c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2Fe3e023415ad691dc6929300efd6f0735.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "58ef7a29d83ece8f"
+  },
+  {
     "id": "114dcd5e182f59cb",
     "title": "\"Falcons stay having closeted dudes... Julio Jones\": Antonio Brown makes shocking allegation after Bijan Robinson gets dragged into NFL controversy",
     "url": "https://www.sportskeeda.com/nfl/news-falcons-stay-closeted-dudes-julio-jones-antonio-brown-makes-shocking-allegation-bijan-robinson-gets-dragged-nfl-controversy",
@@ -220,7 +268,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "de885dc6b58f9f31"
+    "clusterId": "58ef7a29d83ece8f"
   },
   {
     "id": "0d61fceb4d144fd0",
@@ -20161,7 +20209,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7bbb7ca8bf661186"
+    "clusterId": "c1edafe9a791f317"
   },
   {
     "id": "b3004bee74431731",
@@ -20304,7 +20352,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7bbb7ca8bf661186"
+    "clusterId": "c1edafe9a791f317"
   },
   {
     "id": "47e8cfb6c2e74f90",
@@ -20706,7 +20754,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7bbb7ca8bf661186"
+    "clusterId": "c1edafe9a791f317"
   },
   {
     "id": "10ed659e5d30d47e",
@@ -20745,7 +20793,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7bbb7ca8bf661186"
+    "clusterId": "c1edafe9a791f317"
   },
   {
     "id": "fdfb4d4b2ff5e189",
@@ -21163,7 +21211,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7bbb7ca8bf661186"
+    "clusterId": "c1edafe9a791f317"
   },
   {
     "id": "3575020e3010c82e",
@@ -21212,7 +21260,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7bbb7ca8bf661186"
+    "clusterId": "c1edafe9a791f317"
   },
   {
     "id": "c1edafe9a791f317",
@@ -21233,49 +21281,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7bbb7ca8bf661186"
-  },
-  {
-    "id": "2ed3221f6ab6bdaf",
-    "title": "Steve Sarkisian Confirms One Major Change to Texas’ CFP Plans After Learning From Past Mistakes",
-    "url": "https://www.yardbarker.com/college_football/articles/steve_sarkisian_confirms_one_major_change_to_texas_cfp_plans_after_learning_from_past_mistakes/s1_17730_44723895",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-17T01:35:26.000Z",
-    "snippet": "Texas has plenty to fix after its 34-17 defeat to Georgia in the SEC Championship.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Steve Sarkisian",
-      "Georgia"
-    ],
-    "clusterId": "2ed3221f6ab6bdaf"
-  },
-  {
-    "id": "7bbb7ca8bf661186",
-    "title": "Texas Longhorns Football: 6 players out for Boise State",
-    "url": "https://www.orangebloods.com/2026/12/16/texas-longhorns-football-6-players-out-for-boise-state/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T01:31:46.000Z",
-    "snippet": "Texas Longhorns football and Boise State both released the initial injury report of the week leading up top Saturday's opening round game in the playoffs.",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/11/01165326/Hollywood-Smoothers.webp",
-      "width": 1956,
-      "height": 1100
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "orangebloods",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "7bbb7ca8bf661186"
+    "clusterId": "c1edafe9a791f317"
   },
   {
     "id": "14ea12af018b36b0",
