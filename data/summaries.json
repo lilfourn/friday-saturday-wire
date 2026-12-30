@@ -5227,6 +5227,15 @@
     ],
     "summary": "Longhorn players spent time with families in the NICU and postpartum unit at St. David's Medical Center during the holidays."
   },
+  "dc23d477e19bb260": {
+    "createdAt": "2026-12-30T12:17:08.039Z",
+    "inputHash": "f0e088b4864d8623",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "dc2861467ca90234": {
     "createdAt": "2026-12-25T20:13:57.529Z",
     "inputHash": "9129a714f46a4009",
