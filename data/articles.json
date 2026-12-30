@@ -1,5 +1,28 @@
 [
   {
+    "id": "543188094ecf07c6",
+    "title": "It's Time For Steve Sarkisian to Hand Over the Run Game to Derrek Cooper",
+    "url": "https://www.si.com/college/texas/football/it-s-time-for-steve-sarkisian-to-hand-over-the-run-game-to-derrek-cooper",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-30T00:01:44.000Z",
+    "snippet": "Derrek Cooper's breakout performance against Boise State should earn the freshman a larger role in the Longhorns' run game moving forward.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4950,h_2784,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb20sxqvy62yng1w4w.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian",
+      "Derrek Cooper",
+      "Boise State"
+    ],
+    "clusterId": "543188094ecf07c6"
+  },
+  {
     "id": "02399a7171914c62",
     "title": "Deep Dive Film Room: The Dangers and Opportunities Facing Texas in the Rose Bowl",
     "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/be7e7c37-6649-4068-a5af-a2db099b8346/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=be7e7c37-6649-4068-a5af-a2db099b8346&feed=RDJ7SGEI",
@@ -143,6 +166,26 @@
     ],
     "feedId": "pod-inside-texas-football",
     "clusterId": "11ca45875fe5ef9f"
+  },
+  {
+    "id": "e554257d5af906bb",
+    "title": "Rose Bowl ticket prices plummet amid Pasadena flood watch",
+    "url": "https://on3.com/news/rose-bowl-ticket-prices-plummet-amid-pasadena-flood-watch/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-29T20:23:00.000Z",
+    "snippet": "Ticket prices for the Rose Bowl Game (College Football Playoff quarterfinals) plummeted 50% since last week, per David Rumsey of Front Office Sports.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/29110305/2025-01-01T182309Z_1330593180_MT1USATODAY25095162_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-OHIO-STATE-AT-OREGON-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "e554257d5af906bb"
   },
   {
     "id": "79198c866d365362",
@@ -432,26 +475,6 @@
     ],
     "feedId": "yahoo-ncaaf",
     "clusterId": "f8b5eb50177b95ac"
-  },
-  {
-    "id": "e554257d5af906bb",
-    "title": "Rose Bowl ticket prices plummet amid Pasadena flood watch",
-    "url": "https://on3.com/news/rose-bowl-ticket-prices-plummet-amid-pasadena-flood-watch/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-29T17:03:39.000Z",
-    "snippet": "Ticket prices for the Rose Bowl Game (College Football Playoff quarterfinals) plummeted 50% since last week, per David Rumsey of Front Office Sports.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/29110305/2025-01-01T182309Z_1330593180_MT1USATODAY25095162_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-OHIO-STATE-AT-OREGON-1.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "e554257d5af906bb"
   },
   {
     "id": "1a093c0ee0514b21",
@@ -21300,30 +21323,6 @@
       "Boise State"
     ],
     "clusterId": "c74031ab64f0d69e"
-  },
-  {
-    "id": "626180fe0901b297",
-    "title": "Arch Manning donates $100K to Austin nonprofit to help NICU families",
-    "url": "https://www.kvue.com/article/news/community/arch-manning-donates-austin-nonprofit-help-nicu-families/269-d722d654-8860-4465-96c4-c8d4aefc17e4",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-12-16T00:34:36.000Z",
-    "snippet": "Manning's donation builds on his relationship with families and patients at St. David's HealthCare hospitals.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KVUE/images/e516762e-7ce1-4e5c-9f2d-8b1930a27f4f/20261215T214219/e516762e-7ce1-4e5c-9f2d-8b1930a27f4f_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-longhorns",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "626180fe0901b297"
   },
   {
     "id": "14ea12af018b36b0",

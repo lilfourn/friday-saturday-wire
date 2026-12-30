@@ -2191,6 +2191,15 @@
     ],
     "summary": "Justin Thomas says his golf swing differs so much from Jordan Spieth's that he treads lightly when discussing technique with his close friend. Thomas told the No Laying Up Podcast that Spieth often talks for about 25 minutes without answering a simple swing question. Thomas takes a traditional approach, while Spieth keeps experimenting to rediscover his best form."
   },
+  "543188094ecf07c6": {
+    "createdAt": "2026-12-30T00:30:32.298Z",
+    "inputHash": "dc945001bff76559",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Derrek Cooper's breakout performance against Boise State should earn the Longhorns freshman a larger role in the run game moving forward."
+  },
   "548b388e5864139e": {
     "createdAt": "2026-12-19T06:20:12.769Z",
     "inputHash": "c8264a2e84f0ee19",
@@ -2582,15 +2591,6 @@
       "Inside Texas"
     ],
     "summary": null
-  },
-  "626180fe0901b297": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "68ddbb92a1ff07e1",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "KVUE"
-    ],
-    "summary": "Arch Manning gave $100,000 to an Austin nonprofit supporting NICU families. The gift builds on his relationship with families and patients at St. David's HealthCare hospitals."
   },
   "62893a5433dc5a4c": {
     "createdAt": "2026-12-19T01:39:36.221Z",
