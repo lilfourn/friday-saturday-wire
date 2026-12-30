@@ -40,6 +40,29 @@
     "clusterId": "480a94432210001e"
   },
   {
+    "id": "f8796aedd9e715ce",
+    "title": "Coffee and Football: Texas vs Wake Forest | Rose Bowl | Arch Manning | Steve Sarkisian",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/d2345b74-7f48-4f7f-8cdc-c72842edd994/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=d2345b74-7f48-4f7f-8cdc-c72842edd994&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-30T13:39:20.000Z",
+    "snippet": "OTF's Coffee and Football is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "e5622d7d77ac66c1"
+  },
+  {
     "id": "6bea63b479c2e138",
     "title": "Luke Wafle landing spots: Ohio State, Texas among top options for USC star in transfer portal",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/luke-wafle-landing-spots-transfer-portal/0e32749ea4be8ea409b0381b",
@@ -21286,27 +21309,6 @@
       "Jordan Spieth"
     ],
     "clusterId": "964b3bc01d352039"
-  },
-  {
-    "id": "1fbd2fe193b664ec",
-    "title": "No. 15 Volleyball’s Stafford named AVCA All-American",
-    "url": "https://texaslonghorns.com/news/2026/12/16/no-15-volleyballs-stafford-named-avca-all-american",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-volleyball",
-    "kind": "article",
-    "publishedAt": "2026-12-16T16:00:00.000Z",
-    "snippet": "Senior Torrey Stafford earns fourth career AVCA All-America honor, first second-team selection.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/16/Torrey_Stafford.png"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wvball",
-    "athletes": [
-      "Torrey Stafford"
-    ],
-    "clusterId": "1fbd2fe193b664ec"
   },
   {
     "id": "14ea12af018b36b0",

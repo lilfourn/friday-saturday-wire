@@ -843,15 +843,6 @@
     ],
     "summary": "Cleveland Cavaliers coach Kenny Atkinson says Jaylon Tyson will return to the rotation, and his time out of it is not permanent. Tyson has shot 27% from three this season after 44.6% last year, and his defensive energy has also dipped. Craig Porter Jr. and Thomas Bryant have taken some of his minutes."
   },
-  "1fbd2fe193b664ec": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "bc86129a6b714567",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": "Torrey Stafford earned a fourth career AVCA All-America honor, marking a first second-team selection."
-  },
   "1ff8e58d8f1dea25": {
     "createdAt": "2026-12-20T00:50:09.673Z",
     "inputHash": "1068998c42219327",
@@ -5493,13 +5484,14 @@
     "summary": "Rose Bowl ticket prices dropped 50% in a week as a flood watch and heavy rain threaten Pasadena. Texas and Wake Forest will play for a College Football Playoff semifinal spot on New Year's Day at 8:10 p.m. ET, with Ticketmaster listing admission at $113, down from a $225 minimum last week. Rose Bowl officials said the game will stay in Pasadena and keep its time slot."
   },
   "e5622d7d77ac66c1": {
-    "createdAt": "2026-12-30T03:40:11.120Z",
-    "inputHash": "74d8c84789d7845e",
+    "createdAt": "2026-12-30T14:38:35.718Z",
+    "inputHash": "79f23d6d6903a9a7",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "EssentiallySports"
+      "EssentiallySports",
+      "On Texas Football"
     ],
-    "summary": "Paul Finebaum criticized Wake Forest athletic director John Currie for removing Jake Dickert as coach before its Rose Bowl playoff game. Dickert accepted Michigan’s head coaching job on December 10 and was relieved less than 24 hours later. Finebaum called the decision “idiotic” and said it could give Arch Manning and Texas a competitive advantage."
+    "summary": "Wake Forest athletic director John Currie relieved Jake Dickert of his coaching duties less than 24 hours after Dickert accepted Michigan’s head coaching job. Assistant head coach Justin Kramer was named interim coach for the Rose Bowl against Texas and Arch Manning, and ESPN analyst Paul Finebaum said Dickert’s absence could give Manning and Texas a competitive advantage."
   },
   "e5bb2ba632e8260e": {
     "createdAt": "2026-12-20T21:39:05.659Z",

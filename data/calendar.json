@@ -18440,7 +18440,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        544,
         545
       ],
       "completed": [
@@ -18505,7 +18504,8 @@
         540,
         541,
         542,
-        543
+        543,
+        544
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19516,7 +19516,20 @@
         "John Collier": "",
         "Les Palmer": "",
         "Robert Myers": "",
-        "Ward Summers": ""
+        "Ward Summers": "",
+        "Billy Howell": "",
+        "Bob Myer": "",
+        "Bob Raley": "",
+        "Charley Hartenstein": "",
+        "Ed Kasper": "",
+        "Gene Kemp": "",
+        "Harold London": "",
+        "Jim Willingham": "",
+        "Jimmy Clark": "",
+        "Joel Robuck": "",
+        "Larry Franks": "",
+        "Ralph Johnson": "",
+        "Ron Bandy": ""
       },
       "indexed": 551
     },
