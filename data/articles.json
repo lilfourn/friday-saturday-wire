@@ -1,5 +1,51 @@
 [
   {
+    "id": "537c26b85ac91711",
+    "title": "Wake Forest unfazed by Rose Bowl weather forecast",
+    "url": "https://www.orangebloods.com/2026/12/29/texas-longhorn-football-rose-bowl-weather-forecast/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T02:06:53.000Z",
+    "snippet": "Wake Forest remains unfazed by the Rose Bowl weather forecast ahead of Friday's matchup against the Texas Longhorns Football Team.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/29200437/Justin-Kramer.webp",
+      "width": 1200,
+      "height": 800
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "537c26b85ac91711"
+  },
+  {
+    "id": "9e61b83b9433de53",
+    "title": "Six on Texas' Initial Injury Report for CFB Playoff vs Wake Forest",
+    "url": "https://on3.com/teams/texas-longhorns/news/six-on-texas-initial-injury-report-for-cfb-playoff-vs-wake-forest/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T01:41:48.000Z",
+    "snippet": "No. 5 Texas is set to face No. 4 Wake Forest in the Rose Bowl on Friday, and tonight the College Football Playoff released the Initial Availability Report…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/08/01103741/ut_fall_25_day_02-6562_cojoe_d_coleman.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "9e61b83b9433de53"
+  },
+  {
     "id": "543188094ecf07c6",
     "title": "It's Time For Steve Sarkisian to Hand Over the Run Game to Derrek Cooper",
     "url": "https://www.si.com/college/texas/football/it-s-time-for-steve-sarkisian-to-hand-over-the-run-game-to-derrek-cooper",
@@ -19553,7 +19599,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6d5c0d77d5433ca9"
+    "clusterId": "b66d6966d5ac4d3b"
   },
   {
     "id": "b4f4a34d53e2ec6b",
@@ -20521,7 +20567,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "6d5c0d77d5433ca9"
+    "clusterId": "23e19e1fd2cddfe0"
   },
   {
     "id": "2ff284bce59d52ff",
@@ -21282,42 +21328,6 @@
       "Tennessee"
     ],
     "clusterId": "bf5cf65978996fe3"
-  },
-  {
-    "id": "6d5c0d77d5433ca9",
-    "title": "Texas Vs. Boise State: Preview, Kickoff Time And More",
-    "url": "https://www.yardbarker.com/college_football/articles/texas_vs_boise_state_preview_kickoff_time_and_more/s1_17702_44718795",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-16T04:04:45.000Z",
-    "snippet": "The College Football Playoff is officially underway, and the Texas Longhorns are preparing for another postseason opportunity.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "6d5c0d77d5433ca9"
-  },
-  {
-    "id": "4e05ef39d17c01ab",
-    "title": "Texas embraces fresh start after grueling SEC stretch ahead of College Football Playoff",
-    "url": "https://www.kxan.com/sports-general/horns-report/texas-embraces-fresh-start-after-grueling-sec-stretch-ahead-of-college-football-playoff/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T03:22:07.000Z",
-    "snippet": "After nine consecutive games against Southeastern Conference opponents, perhaps the most valuable thing Texas gained heading into the College Football Playoff…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP26327008191539.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "clusterId": "4e05ef39d17c01ab"
   },
   {
     "id": "14ea12af018b36b0",
