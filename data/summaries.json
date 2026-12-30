@@ -181,13 +181,15 @@
     "summary": "Sunday's NFL games bring key absences and stakes in the race for the No. 1 overall pick. The Falcons will be without Bijan Robinson and Drake London against Tampa Bay, which also lacks Bucky Irving. The Chargers and Dolphins face off, and the loser stands to gain ground in the race for the No. 1 pick."
   },
   "06e18ba6e732f381": {
-    "createdAt": "2026-12-30T11:38:22.665Z",
-    "inputHash": "0faf25b4ce056bcc",
+    "createdAt": "2026-12-30T18:14:57.478Z",
+    "inputHash": "f73943368d3a74cc",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Burnt Orange Nation"
+      "Burnt Orange Nation",
+      "Longhorns On SI",
+      "Hook 'Em Headlines"
     ],
-    "summary": "Texas can set a program record for wins over Associated Press Top 25 opponents by beating fourth-seeded Wake Forest in the Rose Bowl on New Year’s Day. The Longhorns tied the 2024 mark with six ranked victories after a 44-18 playoff win over Boise State. Texas is 11-3, while Wake Forest is 12-1."
+    "summary": null
   },
   "072d46c24d2b318a": {
     "createdAt": "2026-12-22T03:08:48.776Z",
@@ -325,15 +327,6 @@
       "ESPN"
     ],
     "summary": "Texas beat Boise State 44-18 on Saturday in the first round of the College Football Playoff. Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score."
-  },
-  "091509d31d615b1a": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "bbf088a8031be4c8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report"
-    ],
-    "summary": null
   },
   "09c876e621278eef": {
     "createdAt": "2026-12-22T03:08:48.776Z",
@@ -606,6 +599,15 @@
     ],
     "summary": "Texas receiver Ryan Wingo caught all seven targets for 105 yards and three touchdowns as the Longhorns beat Boise State 44-18 in the College Football Playoff opener Saturday. Arch Manning threw all three scores, and Wingo became the third player with at least three touchdown catches in a College Football Playoff game. Wingo said he wanted to make up for 2025 after feeling he left Manning out to dry."
   },
+  "13aea4f83c65dd45": {
+    "createdAt": "2026-12-30T18:14:57.478Z",
+    "inputHash": "0d8a0da9a8c4de83",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
+  },
   "1405b909d285f78b": {
     "createdAt": "2026-12-23T22:39:41.101Z",
     "inputHash": "ee7773f47dd65662",
@@ -751,15 +753,6 @@
       "Longhorns On SI"
     ],
     "summary": "Texas edge rusher Colin Simmons faces a test against Boise State’s pass protection Saturday, with the Longhorns’ postseason fate possibly hinging on his performance. Simmons enters the College Football Playoff with 10.5 sacks and first-team All-SEC honors, while Boise State has allowed only 10 sacks. The winner will face Wake Forest in the Rose Bowl."
-  },
-  "1b9e0aed12077174": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "d67f6658c491ab7e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": "Texas safety Jelani McDonald is dealing with an injury ahead of the CFP but has not missed a game this season."
   },
   "1bc4d04264ee01e5": {
     "createdAt": "2026-12-22T01:15:13.516Z",
@@ -1770,6 +1763,22 @@
     ],
     "summary": "Social media debate over Group of Six playoff places intensified as No. 5 Texas built a 21-0 first-half lead over No. 12 Boise State. Boise State won the Pac-12 championship and went 11-2, but missed the selection committee’s final top 25 before earning a No. 12 seed through the group’s automatic qualifying berth."
   },
+  "410aa08501c483de": {
+    "createdAt": "2026-12-30T18:14:57.478Z",
+    "inputHash": "56ad4ac36abdb2ed",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "College Football News",
+      "Texas Longhorns On SI videos",
+      "Longhorns On SI",
+      "Locked On Longhorns",
+      "EssentiallySports",
+      "Burnt Orange Nation",
+      "Saturday Down South",
+      "On Texas Football"
+    ],
+    "summary": "Texas and Wake Forest will meet at the Rose Bowl in Pasadena in a College Football Playoff quarterfinal, with a flood watch among the weather concerns. The winner could face Georgia or BYU in the semifinal. It is Wake Forest's first Rose Bowl appearance."
+  },
   "431acc719ca53cf9": {
     "createdAt": "2026-12-26T23:37:51.221Z",
     "inputHash": "06eef10c97ca3e57",
@@ -2335,6 +2344,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "5b3f666a5b05be03": {
+    "createdAt": "2026-12-30T18:14:57.478Z",
+    "inputHash": "c560ae0122b61133",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "No. 5 Texas (11-3) and No. 4 Wake Forest (12-1) meet in the College Football Playoff quarterfinal round at the Rose Bowl in Pasadena on Friday. The game starts at 7:10 pm (CT), January 1st, 2027, on ESPN. Texas leads their all-time series 1-0 after a 41-0 win in their last meeting in 1973."
   },
   "5ba40564ebc1b10e": {
     "createdAt": "2026-12-24T00:31:07.298Z",
@@ -4355,6 +4373,15 @@
     ],
     "summary": "Bijan Robinson will not be available for the Atlanta Falcons and fantasy football players in Week 16."
   },
+  "b3c31a3dd2ac27b7": {
+    "createdAt": "2026-12-30T18:14:57.478Z",
+    "inputHash": "248bd7e258fede3e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Atlanta Falcons running back Bijan Robinson is on track to return from a knee injury that kept him out of Sunday's loss to the Tampa Bay Buccaneers."
+  },
   "b441af02acc5c86b": {
     "createdAt": "2026-12-29T16:14:58.462Z",
     "inputHash": "bdaff2a50f399f6d",
@@ -4493,6 +4520,15 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "ba24c20da593cb15": {
+    "createdAt": "2026-12-30T18:14:57.478Z",
+    "inputHash": "a237dccbb73da53a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "NFL evaluators have diverging views on Texas quarterback Arch Manning's draft outlook, with one scout citing first- and fourth-round possibilities. Manning has fumbled 12 times this season, up from four in 2025, and thrown 12 interceptions. He has 3,070 passing yards and 26 touchdowns in 14 games before Texas faces fourth-seeded Wake Forest in the Rose Bowl on Jan. 1."
   },
   "bbe71974c68da6fd": {
     "createdAt": "2026-12-24T16:14:41.759Z",
@@ -4634,15 +4670,6 @@
       "Athlon Sports"
     ],
     "summary": "Texas quarterback Arch Manning plans to seek advice from Vince Young before the Rose Bowl. Young capped Texas' 41-38 comeback over USC in the 2006 BCS National Championship with an 8-yard touchdown run and two-point conversion. Texas is three games from a national championship and faces Wake Forest in the quarterfinals."
-  },
-  "c1c6db4650976ce6": {
-    "createdAt": "2026-12-16T21:45:56.352Z",
-    "inputHash": "fb51b9f0637c9287",
-    "model": "anthropic/claude-haiku-5.5",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "The SEC has released the Texas Longhorns' 2027 football schedule, as the team still has the College Football Playoff ahead of it."
   },
   "c1e23c4f3899bc96": {
     "createdAt": "2026-12-24T14:14:27.422Z",
@@ -4890,6 +4917,16 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "cc33b6d021aa8943": {
+    "createdAt": "2026-12-30T18:14:57.478Z",
+    "inputHash": "e183b1d2d0b3c1e4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "SB Nation"
+    ],
+    "summary": "Arch Manning will play his first Rose Bowl on Friday, when Texas meets No. 4 seed Wake Forest in a College Football Playoff quarterfinal at 7:10 p.m. Central on ESPN. Vince Young’s first Rose Bowl is the comparison. On Jan. 1, 2005, Young beat Michigan, 38-37, with 192 rushing yards, four rushing touchdowns, 180 passing yards and another touchdown."
   },
   "cc4cfeb80f463246": {
     "createdAt": "2026-12-22T17:38:31.844Z",
@@ -5922,6 +5959,15 @@
     ],
     "summary": null
   },
+  "f679057bc9bd37f1": {
+    "createdAt": "2026-12-30T18:14:57.478Z",
+    "inputHash": "59e7d37313913c5c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "f76080fb59df773d": {
     "createdAt": "2026-12-22T16:14:45.031Z",
     "inputHash": "a97de79127054e0d",
@@ -6095,16 +6141,6 @@
       "Longhorns On SI"
     ],
     "summary": "Texas' College Football Playoff hopes against Wake Forest depend on efficiency, explosive plays and ball security, and Arch Manning has not thrown for 300 yards since the season opener."
-  },
-  "fe6dfc26f7a90d4f": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "196ac683f0fb5996",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker",
-      "EssentiallySports"
-    ],
-    "summary": "Arch Manning has not taken a 2026 playoff snap for Texas, but people are already arguing over where he will be drafted. ESPN's Jordan Rodgers gave his bluntest answer yet, and it is not the answer Texas fans want to hear."
   },
   "fec0166de1b26580": {
     "createdAt": "2026-12-21T20:14:41.868Z",
