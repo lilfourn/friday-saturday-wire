@@ -1100,6 +1100,15 @@
     ],
     "summary": "Seattle overcame an eight-point deficit to beat the Philadelphia Eagles 25-17 on the road, improving to 9-5. Byron Murphy II recorded two sacks and has nine this season. Sam Darnold went 21-of-28 for 221 yards and two touchdowns in his first game-winning drive of the season."
   },
+  "285d3538a2af391e": {
+    "createdAt": "2026-12-30T20:14:19.537Z",
+    "inputHash": "1bae2defae2cf0e5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Texas is 14-1 when Arch Manning scores a rushing touchdown. That could be one of the most important advantages against Wake Forest."
+  },
   "2883381c44a56bd4": {
     "createdAt": "2026-12-19T20:04:45.300Z",
     "inputHash": "acc9303b1e5473f1",
@@ -1697,6 +1706,15 @@
       "Lindy's Sports"
     ],
     "summary": "Texas has developed a stronger rushing attack ahead of the Rose Bowl. Derek Cooper ran for 143 yards against Boise State and forced the Broncos' safeties into the box. The Longhorns struggled to reach 100 rushing yards consistently during the 2026 regular season and face fourth-seeded Wake Forest in Pasadena on Jan. 1."
+  },
+  "3d61be31e683c6ce": {
+    "createdAt": "2026-12-30T20:14:19.537Z",
+    "inputHash": "1e10eb6990b882a6",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Oregon State consensus All-American Jesse Legree plans to enter the NCAA transfer portal. He led the country with 1,573 receiving yards and finished with 17 touchdown catches and 90 receptions. Texas is tracking other potential portal targets, including Texas A&M tackle Tyree Adams and Penn State guard Cooper Cousins."
   },
   "3da7c2f736d32ef7": {
     "createdAt": "2026-12-22T13:13:27.271Z",
@@ -3529,6 +3547,15 @@
       "Yahoo Sports"
     ],
     "summary": "No. 5 Texas and No. 4 Wake Forest meet in a College Football Playoff quarterfinal at the Rose Bowl, with Texas listed as a 3-point favorite. One betting pick calls for Wake Forest to win outright at +142, citing its 42.6 points per game and the three weeks its players have to respond to Jake Dickert's departure for Michigan."
+  },
+  "8eaf9fd2227cdd64": {
+    "createdAt": "2026-12-30T20:14:19.537Z",
+    "inputHash": "da4e1a702687421d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Sean Miller and the Texas Longhorns still are not ready to label transfer guard Mikey Lewis available, despite him being a game-time decision for the last few weeks."
   },
   "8f0b858d157b9031": {
     "createdAt": "2026-12-23T15:38:16.401Z",
@@ -5365,15 +5392,6 @@
     "sources": [
       "Sporting News",
       "The Sporting News"
-    ],
-    "summary": null
-  },
-  "e1881ed36a98270d": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "9fb364a446a37624",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
     ],
     "summary": null
   },

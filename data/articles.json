@@ -1,5 +1,50 @@
 [
   {
+    "id": "8eaf9fd2227cdd64",
+    "title": "Mikey Lewis may remain as a game-time decision for even longer than expected",
+    "url": "https://hookemheadlines.com/mikey-lewis-may-remain-as-game-time-decision-for-even-longer-than-expected",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T20:00:01.000Z",
+    "snippet": "Sean Miller and the Texas Longhorns still aren't ready to label transfer guard Mikey Lewis as available, despite him being a game-time decision for the last…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5255,h_2955,x_0,y_45/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mb40ekrwwt5nfvccat.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Sean Miller"
+    ],
+    "athletes": [
+      "Mikey Lewis"
+    ],
+    "clusterId": "8eaf9fd2227cdd64"
+  },
+  {
+    "id": "3d61be31e683c6ce",
+    "title": "Tracking potential Texas transfer portal targets: Oregon State star WR Jesse Legree plans to enter the portal",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-jesse-legree",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:45:06.000Z",
+    "snippet": "As the No. 5 Texas Longhorns prepare to face off against the No. 4 Wake Forest Demon Deacons in the College Football Playoff quarterfinals, NCAA transfer…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2300725090.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "3d61be31e683c6ce"
+  },
+  {
     "id": "44720d17a1b1f498",
     "title": "Longtime meteorologist urges Rose Bowl to make ‘timely, decisive choices’",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109647/rose-bowl-postponement-texas-wake-forest",
@@ -16,6 +61,31 @@
     ],
     "feedId": "bon-football",
     "clusterId": "44720d17a1b1f498"
+  },
+  {
+    "id": "285d3538a2af391e",
+    "title": "Texas Is Almost Unbeatable When Arch Manning Does One Thing",
+    "url": "https://www.si.com/college/texas/football/texas-is-almost-unbeatable-when-arch-manning-does-one-thing",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:30:00.000Z",
+    "snippet": "When Arch Manning scores a rushing touchdown, the Longhorns are 14-1 and it could be one of the most important advantages against Wake Forest.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3966,h_2230,x_0,y_209/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb3z52px6v5cdbksxd.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "285d3538a2af391e"
   },
   {
     "id": "de885dc6b58f9f31",
@@ -125,6 +195,25 @@
     "id": "1a0bde839859b234",
     "title": "Bijan Robinson says he'll return from first missed game of his career to face Saints",
     "url": "https://sports.yahoo.com/nfl/breaking-news/article/bijan-robinson-says-hell-return-from-first-missed-game-of-his-career-to-face-saints-190925044.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:09:02.000Z",
+    "snippet": "The 4-11 Falcons have little to play for than pride against the rival Saints, but Robinson doesn't intend to miss the second game of his career.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "1a0bde839859b234"
+  },
+  {
+    "id": "9241c978578b5ccb",
+    "title": "Bijan Robinson says he'll return from first missed game of his career to face Saints — just in time for fantasy title games",
+    "url": "https://sports.yahoo.com/nfl/breaking-news/article/bijan-robinson-says-hell-return-from-first-missed-game-of-his-career-to-face-saints--just-in-time-for-fantasy-title-games-194111213.html",
     "source": "Yahoo Sports",
     "sourceHomepage": "https://sports.yahoo.com/nfl/",
     "kind": "article",
@@ -19964,7 +20053,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7f42524bc17b902c"
+    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "b3004bee74431731",
@@ -20107,7 +20196,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7f42524bc17b902c"
+    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "47e8cfb6c2e74f90",
@@ -20509,7 +20598,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7f42524bc17b902c"
+    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "10ed659e5d30d47e",
@@ -20548,7 +20637,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7f42524bc17b902c"
+    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "fdfb4d4b2ff5e189",
@@ -20966,7 +21055,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7f42524bc17b902c"
+    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "3575020e3010c82e",
@@ -21015,7 +21104,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7f42524bc17b902c"
+    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "c1edafe9a791f317",
@@ -21036,7 +21125,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7f42524bc17b902c"
+    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "2ed3221f6ab6bdaf",
@@ -21078,7 +21167,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "7f42524bc17b902c"
+    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "e24ae1fc161bf967",
@@ -21207,92 +21296,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "7f42524bc17b902c"
-  },
-  {
-    "id": "a07e1a7cbd6f635d",
-    "title": "Michael Shapiro on Texas Basketball Momentum, PCSA Latest, Arch Manning's Future",
-    "url": "https://www.spreaker.com/episode/michael-shapiro-on-texas-basketball-momentum-pcsa-latest-arch-manning-s-future--77105536",
-    "source": "The Craig Way Show",
-    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T23:42:31.000Z",
-    "snippet": "Austin American-Statesman Texas Insider Michael Shapiro joins Jake Herman to discuss Texas Basketball's momentum entering tonight's matchup with Memphis, the…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
-    },
-    "topics": [
-      "texas-football",
-      "texas-athletics"
-    ],
-    "feedId": "pod-craig-way",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "a07e1a7cbd6f635d"
-  },
-  {
-    "id": "f8af3bd6ffe1ef91",
-    "title": "Texas Playoff Preview | Can Anyone Run on This Texas Defense? Boise State's 1,500-Yard Rusher Is Next",
-    "url": "https://www.buzzsprout.com/2270061/episodes/20286113-texas-playoff-preview-can-anyone-run-on-this-texas-defense-boise-state-s-1-500-yard-rusher-is-next.mp3",
-    "source": "3rd & Longhorn",
-    "sourceHomepage": "https://www.buzzsprout.com/2270061",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T23:00:00.000Z",
-    "snippet": "Playoff football is back in Austin.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-3rd-and-longhorn",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "f8af3bd6ffe1ef91"
-  },
-  {
-    "id": "7f42524bc17b902c",
-    "title": "Steve Sarkisian Full Press Conference | CFP First Round | Texas vs. Boise State",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/1b7a39f0-4238-4283-8cb9-9d62029f66ad/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=1b7a39f0-4238-4283-8cb9-9d62029f66ad&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T22:59:30.000Z",
-    "snippet": "Sark spoke to the media on December 16th about the upcoming Boise State matchup.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/101ba8fb-5733-4018-94f8-aa4117b1d0c8/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Steve Sarkisian",
-      "Boise State"
-    ],
-    "clusterId": "7f42524bc17b902c"
-  },
-  {
-    "id": "e1881ed36a98270d",
-    "title": "Early look at several top 2029 prospects out West plus a new commitment prediction",
-    "url": "https://on3.com/rivals/news/early-look-at-several-top-29-prospects-out-west-plus-a-new-commitment-prediction/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T22:50:59.000Z",
-    "snippet": "The 2029 class seems like a long way off, but several players out West have already committed and I put in a new commitment prediction for one of the top…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/16171500/On3-Rivals-Insider-3-images-hookly-3.14.20-PM.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "e1881ed36a98270d"
+    "clusterId": "e3bcf1eda9cde274"
   },
   {
     "id": "14ea12af018b36b0",

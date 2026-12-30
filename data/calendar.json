@@ -722,14 +722,14 @@
       "venue": "Austin, Texas, Weller Tennis Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs Texas A&M",
       "start": "2027-01-29T21:00:00.000Z",
       "date": "2027-01-29",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs Texas A&M",
       "start": "2027-01-29T21:00:00.000Z",
       "date": "2027-01-29",
@@ -743,17 +743,17 @@
       "venue": "Winston-Salem, N.C., Wake Forest Tennis Center"
     },
     {
+      "sport": "Track & Field / Cross Country",
+      "title": "Texas at Bucknam Razorback Invitational",
+      "date": "2027-01-30",
+      "venue": "Fayetteville, Ark., Randal Tyson Track Center"
+    },
+    {
       "sport": "Baseball",
       "title": "Texas vs Alumni Game",
       "date": "2027-01-30",
       "venue": "Austin, Texas, UFCU Disch-Falk Field",
       "tv": "Longhorn Network"
-    },
-    {
-      "sport": "Track & Field / Cross Country",
-      "title": "Texas at Bucknam Razorback Invitational",
-      "date": "2027-01-30",
-      "venue": "Fayetteville, Ark., Randal Tyson Track Center"
     },
     {
       "sport": "Men's Swimming and Diving",
@@ -885,19 +885,19 @@
       "tv": "ESPN "
     },
     {
-      "sport": "Softball",
-      "title": "Texas vs Lamar",
-      "start": "2027-02-12T00:00:00.000Z",
-      "date": "2027-02-11",
-      "venue": "Honolulu, Hawai'i, Rainbow Wahine Softball Stadium"
-    },
-    {
       "sport": "Women's Basketball",
       "title": "Texas at LSU",
       "start": "2027-02-12T00:00:00.000Z",
       "date": "2027-02-11",
       "venue": "Baton Rouge, La., Pete Maravich Assembly Center",
       "tv": "ESPN"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas vs Lamar",
+      "start": "2027-02-12T00:00:00.000Z",
+      "date": "2027-02-11",
+      "venue": "Honolulu, Hawai'i, Rainbow Wahine Softball Stadium"
     },
     {
       "sport": "Softball",
@@ -967,14 +967,14 @@
       "venue": "Palm Desert, Calif."
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-14T18:00:00.000Z",
       "date": "2027-02-14",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-14T18:00:00.000Z",
       "date": "2027-02-14",
@@ -1322,19 +1322,19 @@
       "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
-      "sport": "Women's Tennis",
-      "title": "Texas vs Texas A&M",
-      "start": "2027-02-28T19:00:00.000Z",
-      "date": "2027-02-28",
-      "venue": "Austin, Texas, Texas Tennis Center"
-    },
-    {
       "sport": "Women's Basketball",
       "title": "Texas at Ole Miss",
       "start": "2027-02-28T19:00:00.000Z",
       "date": "2027-02-28",
       "venue": "Oxford, Miss., Pavilion at Ole Miss",
       "tv": "ESPN/ESPN2"
+    },
+    {
+      "sport": "Women's Tennis",
+      "title": "Texas vs Texas A&M",
+      "start": "2027-02-28T19:00:00.000Z",
+      "date": "2027-02-28",
+      "venue": "Austin, Texas, Texas Tennis Center"
     },
     {
       "sport": "Men's Golf",
@@ -2289,16 +2289,16 @@
       "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
-      "sport": "Softball",
-      "title": "Texas vs Mississippi State",
-      "date": "2027-05-02",
-      "venue": "Austin, Texas, Red & Charline McCombs Field"
-    },
-    {
       "sport": "Baseball",
       "title": "Texas vs Vanderbilt",
       "date": "2027-05-02",
       "venue": "Austin, Texas, UFCU Disch-Falk Field"
+    },
+    {
+      "sport": "Softball",
+      "title": "Texas vs Mississippi State",
+      "date": "2027-05-02",
+      "venue": "Austin, Texas, Red & Charline McCombs Field"
     },
     {
       "sport": "Baseball",
@@ -2331,16 +2331,16 @@
       "venue": "Auburn, Ala., Jane B. Moore Field"
     },
     {
+      "sport": "Women's Tennis",
+      "title": "Texas vs NCAA First and Second Rounds",
+      "date": "2027-05-07",
+      "venue": "TBA"
+    },
+    {
       "sport": "Men's Tennis",
       "title": "Texas vs NCAA First and Second Rounds",
       "date": "2027-05-07",
       "endDate": "2027-05-09",
-      "venue": "TBA"
-    },
-    {
-      "sport": "Women's Tennis",
-      "title": "Texas vs NCAA First and Second Rounds",
-      "date": "2027-05-07",
       "venue": "TBA"
     },
     {
@@ -13728,48 +13728,6 @@
       "events": [
         {
           "sport": "NBA",
-          "start": "2026-12-30T00:00:00.000Z",
-          "date": "2026-12-29",
-          "title": "Chicago Bulls at Atlanta Hawks",
-          "athletes": [
-            "Dailyn Swain"
-          ],
-          "venue": "State Farm Arena"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-30T01:00:00.000Z",
-          "date": "2026-12-29",
-          "title": "Milwaukee Bucks at Oklahoma City Thunder",
-          "athletes": [
-            "Jericho Sims",
-            "Myles Turner"
-          ],
-          "venue": "Paycom Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-30T03:00:00.000Z",
-          "date": "2026-12-29",
-          "title": "Brooklyn Nets at Portland Trail Blazers",
-          "athletes": [
-            "Jayson Kent"
-          ],
-          "venue": "Moda Center"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-30T03:30:00.000Z",
-          "date": "2026-12-29",
-          "title": "Houston Rockets at Los Angeles Lakers",
-          "athletes": [
-            "Kevin Durant",
-            "Arthur Kaluma"
-          ],
-          "venue": "Crypto.com Arena"
-        },
-        {
-          "sport": "NBA",
           "start": "2026-12-31T00:30:00.000Z",
           "date": "2026-12-30",
           "title": "Washington Wizards at Toronto Raptors",
@@ -18121,6 +18079,7 @@
           "sport": "NFL",
           "title": "Pittsburgh Steelers at Tennessee Titans",
           "athletes": [
+            "D'Shawn Jamison",
             "DeShon Elliott",
             "Anthony Hill Jr.",
             "Gunnar Helm"
@@ -18198,6 +18157,7 @@
           "sport": "NFL",
           "title": "Pittsburgh Steelers at Baltimore Ravens",
           "athletes": [
+            "D'Shawn Jamison",
             "DeShon Elliott",
             "Devin Duvernay",
             "Ethan Burke"
@@ -21544,8 +21504,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,
