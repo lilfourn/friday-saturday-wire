@@ -818,15 +818,6 @@
     ],
     "summary": "Boise State lost 44-18 to Texas in the first round of the College Football Playoff on Saturday, December 19. Starting quarterback Maddux Madsen left with a head injury after finishing with 100 passing yards and a fumble that led to a Texas field goal. Arch Manning threw two touchdown passes to Ryan Wingo as the Longhorns led 24-0 at halftime."
   },
-  "1e7706c06d62a48a": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "926b93860884ece7",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Daily Texan"
-    ],
-    "summary": "Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday at Darrell K Royal-Texas Memorial Stadium, the first home playoff game in Austin since December 2024. The No. 5 Longhorns and Boise State are meeting for the first time. A win could send Texas to the Rose Bowl for the first time since 2011."
-  },
   "1ef42521d5126e70": {
     "createdAt": "2026-12-22T01:15:13.516Z",
     "inputHash": "2a48f0e289209f3a",
@@ -2106,6 +2097,15 @@
     ],
     "summary": "TaylorMade released its latest December holiday photo shoot featuring Scottie Scheffler, Charley Hull, Rory McIlroy and Collin Morikawa. Fans shared playful jokes and reactions on Instagram as the golfers took part in the offseason tradition. Separately, Centroid Investment Partners said on December 18 it had agreed to sell TaylorMade in a multibillion-dollar deal to a United States-based group."
   },
+  "530a18f9c3c9cb3e": {
+    "createdAt": "2026-12-30T18:39:41.160Z",
+    "inputHash": "9e7a0e6d7e4e6734",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Texas nose tackle Ian Geffrard, a 6'5\", 375-pound space-eater, is being evaluated for the 2027 NFL Draft. He is a two-down contributor who requires multiple offensive linemen to be moved in the running game but offers nothing as a pass-rusher."
+  },
   "53321671ba3d9936": {
     "createdAt": "2026-12-27T14:37:50.799Z",
     "inputHash": "706c39f83136d1bf",
@@ -2564,15 +2564,6 @@
     ],
     "summary": "Former Texas quarterback Quinn Ewers will make his fourth NFL start Sunday as the Jacksonville Jaguars face the Houston Texans. Jacksonville is looking to clinch the AFC South title with a win."
   },
-  "62a97443cac6bb45": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "8c95935472c808fc",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": "No. 3 Texas women's basketball beat Little Rock 99-49, with Preston setting a career high. Preston and Booker combined for 50 points in the victory."
-  },
   "62c8b41cb54871ac": {
     "createdAt": "2026-12-21T16:14:45.293Z",
     "inputHash": "6cd23d09a09cb822",
@@ -2690,17 +2681,6 @@
       "Yardbarker"
     ],
     "summary": "Texas freshman running back Derrek Cooper has made College Football Playoff history after one playoff game and could do it again in the Rose Bowl."
-  },
-  "672eb358329e5ae4": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "f0d4d11fbb10ad76",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com",
-      "Inside Texas",
-      "Burnt Orange Nation"
-    ],
-    "summary": "Trevor Goosby won the 2026 Capital One Orange Bowl-FWAA Courage Award on Wednesday, becoming the first Texas player to receive it. The Longhorns fourth-year left tackle has overcome open-heart surgery as a teenager and multiple other injuries to become a team leader."
   },
   "67355ceaa123237e": {
     "createdAt": "2026-12-18T17:47:21.824Z",
