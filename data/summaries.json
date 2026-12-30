@@ -5175,6 +5175,15 @@
     ],
     "summary": "NFL draft analyst Daniel Jeremiah said Arch Manning would not benefit from returning to Texas for another season and would be better off in the NFL or at another program. He named Notre Dame as a possible transfer fit. Jeremiah pointed to the Fighting Irish offensive line, which allowed five sacks this season, the fewest in the country, after Texas gave up 36."
   },
+  "d69d2916cdd16b4b": {
+    "createdAt": "2026-12-30T03:15:26.868Z",
+    "inputHash": "8a270eb76ac4358f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Andre Cojoe will miss Texas's College Football Playoff quarterfinal against Wake Forest at the Rose Bowl on Friday. Cojoe, who appeared in all but one game in 2026 and started five times, was listed out on Tuesday. A Texas win could set up a rematch of the SEC Championship Game against Georgia, and the Rose Bowl winner will face Georgia or BYU in the Orange Bowl semifinal."
+  },
   "d723574bd941d285": {
     "createdAt": "2026-12-19T23:10:15.460Z",
     "inputHash": "9deecc432a23eb07",
@@ -5216,6 +5225,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas edge Smith Orogbo plans to enter the NCAA transfer portal after two seasons with the Longhorns. He played in five games, recording three tackles, 1.5 tackles for a loss, 1.5 sacks and a forced fumble. Orogbo would be the fifth Longhorn to announce plans to leave when the portal opens January 4."
+  },
+  "d9cb2a2e9f8c8bee": {
+    "createdAt": "2026-12-30T03:15:26.868Z",
+    "inputHash": "d518f61b049d7e35",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "An initial injury report for Texas and Wake Forest was released ahead of Friday's Rose Bowl in Pasadena. Andre Cojoe is out, while Hollywood Smothers, Kobe Black, Trevor Goosby, Nick Townsend and Hero Kanu remain out for the season. Smothers and Kanu could play if Texas gets past Friday."
   },
   "d9e11eb27c0c6f90": {
     "createdAt": "2026-12-29T20:15:02.965Z",

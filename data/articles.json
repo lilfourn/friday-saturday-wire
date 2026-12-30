@@ -1,5 +1,46 @@
 [
   {
+    "id": "d9cb2a2e9f8c8bee",
+    "title": "Initial injury report for Rose Bowl released",
+    "url": "https://www.burntorangenation.com/general/109616/initial-injury-report-for-rose-bowl-released",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T02:44:57.000Z",
+    "snippet": "It’s game week and that means The Grandaddy of Them All is upon us in Pasadena, California.",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758234.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "clusterId": "d9cb2a2e9f8c8bee"
+  },
+  {
+    "id": "d69d2916cdd16b4b",
+    "title": "Key offensive player for Texas out for Rose Bowl Playoff quarterfinal vs. Wake Forest",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/key-offensive-player-for-texas-out-for-rose-bowl-playoff-quarterfinal-vs-wake-forest/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T02:08:55.000Z",
+    "snippet": "One of Texas's offensive veterans will miss the Rose Bowl Playoff quarterfinal in Pasadena against Wake Forest.",
+    "image": {
+      "url": "https://www.saturdaydownsouth.com/app/uploads/2026/12/Screenshot-2026-12-29-at-8.46.59-PM-610x713.png",
+      "width": 610,
+      "height": 713
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "d69d2916cdd16b4b"
+  },
+  {
     "id": "537c26b85ac91711",
     "title": "Wake Forest unfazed by Rose Bowl weather forecast",
     "url": "https://www.orangebloods.com/2026/12/29/texas-longhorn-football-rose-bowl-weather-forecast/",
@@ -21286,48 +21327,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "4d44df07b9310ceb"
-  },
-  {
-    "id": "1c3e47ea1f9c5045",
-    "title": "CONFUSING: Texas Going BACK to STRUGGLING OL Before CFP - Is It a SMOKESCREEN? | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/31d5f2da-012d-42fa-b975-003b0cd5da7c/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=31d5f2da-012d-42fa-b975-003b0cd5da7c&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T10:00:00.000Z",
-    "snippet": "Texas Longhorns eye a statement win as injuries stir lineup questions ahead of their Boise State showdown.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/82035381-57e5-4b78-8650-2d67592ae249/3000x3000/photo_cutout_version_logo_right_2026_12_15t190400056.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "1c3e47ea1f9c5045"
-  },
-  {
-    "id": "bf5cf65978996fe3",
-    "title": "College Football Playoff Picks: Indiana-BYU, Iowa-Tennessee, Texas Tech-Miami & Boise State-Texas",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM9069270442.mp3",
-    "source": "The Joel Klatt Show",
-    "sourceHomepage": "https://www.foxsports.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T10:00:00.000Z",
-    "snippet": "Fox Sports’ lead College Football analyst Joel Klatt makes his picks against the spread for the First Round of the College Football Playoff starting with the…",
-    "image": {
-      "url": "https://megaphone-images.spotifycdn.com/podcasts/bc1e2896-4592-11f1-8a6f-135d69e140fb/image/e0cb6891caef141917d9234109b10d52.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-joel-klatt",
-    "entities": [
-      "Tennessee"
-    ],
-    "clusterId": "bf5cf65978996fe3"
   },
   {
     "id": "14ea12af018b36b0",

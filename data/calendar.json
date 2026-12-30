@@ -18448,7 +18448,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        537,
         538,
         539,
         540,
@@ -18513,7 +18512,8 @@
         533,
         536,
         534,
-        535
+        535,
+        537
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19441,7 +19441,17 @@
         "Lyndon Carter": "",
         "Mike Markl": "",
         "Mike West": "",
-        "Pat Davis": ""
+        "Pat Davis": "",
+        "Bill Grogan": "",
+        "Bobby Compton": "",
+        "Burt Hooton": "",
+        "Donnie Horne": "",
+        "Greg Duffey": "",
+        "Hunt Batjer": "",
+        "Jimmy Crouch": "",
+        "Nati Salazar": "",
+        "Pat Thompson": "",
+        "Walt Rothe": ""
       },
       "indexed": 551
     },
