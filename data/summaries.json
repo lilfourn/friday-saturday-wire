@@ -1295,15 +1295,6 @@
     ],
     "summary": "No. 5 Texas defeated No. 12 Boise State 44-18 Saturday in the College Football Playoff first round and advanced to the Rose Bowl. Arch Manning threw three touchdown passes to Ryan Wingo, powering the Longhorns past the Broncos."
   },
-  "2d65c4d4c1f4c54b": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "453fa61bae7dbd06",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": "Texas coaches say Colin Simmons is nearing his early-season form ahead of Saturday’s College Football Playoff opener against Boise State. The junior edge rusher missed four games after being hurt against Florida on Oct. 17 and did not play at full strength in two others."
-  },
   "2d67b5b4bf21885f": {
     "createdAt": "2026-12-23T18:39:30.962Z",
     "inputHash": "873b2694d0fb59d8",
@@ -2050,15 +2041,6 @@
     ],
     "summary": "Pro Football Focus released a 2027 NFL mock draft with six quarterbacks in the first round. Oklahoma State QB Drew Mestemaker is projected to go first to Miami, while Ohio State WR Jeremiah Smith goes second to Tennessee. The draft is scheduled for April 29th to May 1st in Washington D.C."
   },
-  "4fd8313605cd1236": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "fabd36d3ea96d096",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Texas linebacker Rasheem Biles is among the finalists for the inaugural CFP Community Champion Award. The honor recognizes volunteer work supporting the education and development of K-12 students. Biles launched the Dr3am Foundation in September 2025 to support youth with mental and behavioral health challenges in Columbus and beyond, and he funded a $20,000 grant cycle for greater Austin families."
-  },
   "501ed0b42520a8ea": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "bc5ffc51e29450e2",
@@ -2510,6 +2492,15 @@
     ],
     "summary": null
   },
+  "601caf668c44945d": {
+    "createdAt": "2026-12-30T16:39:22.117Z",
+    "inputHash": "f775d1ac9ab50992",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas coach Steve Sarkisian says Wake Forest’s Rob Ezell has an offense similar to his own, reflecting their time at Alabama. Ezell and former Texas quarterback and coach Major Applewhite served as offensive analysts there in 2019 and 2020, while Sarkisian was offensive coordinator. Wake Forest’s run-first attack, RPOs and pre-snap motion reflect those principles."
+  },
   "6026c925e2816ddf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "74f0a7bfe21d792a",
@@ -2904,17 +2895,6 @@
       "Bleacher Report"
     ],
     "summary": "Nike terminated its lifetime contract with Houston Rockets forward Kevin Durant effective immediately Monday, ending a 20-year partnership. Fans are clamoring for Durant's signature Nike sneakers as sales get a major boost."
-  },
-  "6ee671f9c690602a": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "d1d5ac775a0b7cf8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "Sporting News",
-      "Yardbarker"
-    ],
-    "summary": "ESPN analyst Jordan Rodgers says Texas quarterback Arch Manning should return for another college season. Rodgers does not think Manning's College Football Playoff performance will improve or hurt his NFL Draft stock. He does not see Manning going in the first two rounds of the 2027 draft based on his tape, citing inconsistent play and a SEC-leading 12 interceptions this season."
   },
   "6fe798c843860d10": {
     "createdAt": "2026-12-22T20:38:32.885Z",
@@ -3686,6 +3666,15 @@
     ],
     "summary": "Nike ended its lifetime partnership with Houston Rockets star Kevin Durant on Monday, making the split effective immediately. Attorney Alex Spiro accused Nike of improperly terminating the 19-year relationship, alleging it was using anti-competitive power against a youth league not affiliated with the company. Durant said he was shocked and saddened to learn the termination followed his investment in a youth basketball league."
   },
+  "9485a278be7dc05a": {
+    "createdAt": "2026-12-30T16:39:22.117Z",
+    "inputHash": "dabbf909a1155572",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
   "9489a42f2b94fa41": {
     "createdAt": "2026-12-24T23:12:21.769Z",
     "inputHash": "f47cb20e60164b9d",
@@ -3927,20 +3916,20 @@
     "summary": null
   },
   "9e61b83b9433de53": {
-    "createdAt": "2026-12-30T08:39:30.808Z",
-    "inputHash": "f3868634224b9c6a",
+    "createdAt": "2026-12-30T16:39:22.117Z",
+    "inputHash": "8981538bf8af35df",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Orangebloods",
       "Saturday Down South",
       "Burnt Orange Nation",
+      "EssentiallySports",
       "Bleacher Report",
       "3rd & Longhorn",
-      "Longhorns On SI",
-      "College Football News"
+      "Longhorns On SI"
     ],
-    "summary": "No. 5 Texas and No. 4 Wake Forest meet in the Rose Bowl on Friday. Texas has six players out: Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Andre Cojoe. Wake Forest's RB Ty Clark III, S Rushaun Tongue and CB Devin Cook are out, while LB Isaac Nelson is doubtful."
+    "summary": "Texas has six players listed out on the initial College Football Playoff availability report before its Rose Bowl quarterfinal against Wake Forest. Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Andre Cojoe are out. Wake Forest also has Ty Clark III, Rushaun Tongue and Devin Cook listed out, with Isaac Nelson doubtful."
   },
   "9e68a8e5a0cf0fd2": {
     "createdAt": "2026-12-18T21:37:45.855Z",
@@ -4263,15 +4252,6 @@
       "Saturday Down South"
     ],
     "summary": "Atlanta Falcons running back Bijan Robinson will miss Sunday's game against the Tampa Bay Buccaneers after suffering a knee injury last week against the Commanders. Atlanta has been eliminated from the playoffs, and the Falcons see no reason to risk Robinson's health. Khalil Herbert is expected to get the majority of Atlanta's carries."
-  },
-  "af458f5aea324b42": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "bb9be8408a0d4b94",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "No. 2 Texas hosts Memphis at the Moody Center at 8 p.m. CT Wednesday, looking to remain 11-0 after its overtime win over Miami. The game will air on ESPN2. Mikey Lewis, a St. Mary's transfer, is a game-time decision for his possible Texas debut, but he is not expected to start or play a significant role."
   },
   "af81570ef783ab08": {
     "createdAt": "2026-12-30T15:37:58.598Z",
@@ -4978,15 +4958,6 @@
     ],
     "summary": null
   },
-  "cf451b929cbf5bf7": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "c5f73d73ea31ef22",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "ESPN's updated BPI rankings put South Carolina at the bottom of the SEC after Week 6, despite the Gamecocks' 9-2 record. LSU is outside the conference top 10 despite going 11-0 and beating then-No. 1 Houston 76-63. Oklahoma is projected to finish under .500 even though it won Bedlam 79-75 over Oklahoma State and is 7-4."
-  },
   "cf64703c09a810f7": {
     "createdAt": "2026-12-28T21:11:35.276Z",
     "inputHash": "0f07018c7e64920d",
@@ -5566,13 +5537,13 @@
     "summary": "On3's latest bracketology looks ahead to conference play as the NCAA Tournament field expands from 68 teams to 76 this season. Illinois remains the No. 1 overall seed, while Duke returns to the 2-seed line after beating Texas Tech in its final nonconference matchup."
   },
   "e700aa1005dfffe9": {
-    "createdAt": "2026-12-29T18:16:15.116Z",
-    "inputHash": "fc7f7797e399ea90",
+    "createdAt": "2026-12-30T16:39:22.117Z",
+    "inputHash": "799b8e3e5bb9d987",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "FOX 7 Austin"
     ],
-    "summary": "Texas, Houston, Baylor and SMU have bowl games this week. Texas will face Wake Forecast in the College Football Playoffs quarterfinals."
+    "summary": "Four Texas college football teams have bowl games this week. Texas will face Wake Forecast in the College Football Playoffs quarterfinals."
   },
   "e835841b59e1a27b": {
     "createdAt": "2026-12-22T23:11:16.470Z",

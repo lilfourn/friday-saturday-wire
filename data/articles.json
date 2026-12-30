@@ -1,5 +1,84 @@
 [
   {
+    "id": "1f9926f6147a84b2",
+    "title": "Bucky & BK - 12/30/26 - Hour 1 - Texas/Wake Forest Weather Preview, Texas/Wake Forest Football Preview, Bucky is the New Wolverine?",
+    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/3599803d-995c-4563-8eda-32fecf0c1120/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=3599803d-995c-4563-8eda-32fecf0c1120&feed=geZ_6X0f",
+    "source": "Bucky & BK",
+    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
+    "kind": "podcast",
+    "publishedAt": "2026-12-30T16:35:17.000Z",
+    "snippet": "Plenty of Rose Bowl conversation on a Hump Day progrum!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-bucky-and-bk",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "1f9926f6147a84b2"
+  },
+  {
+    "id": "601caf668c44945d",
+    "title": "How Texas coaches past and present have influenced Rob Ezell’s Wake Forest offense",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109572/rob-ezell-wake-forest-steve-sarkisian-texas",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T16:22:18.000Z",
+    "snippet": "It’s not every day that a head coach preparing to face an opposing offense openly acknowledges how similar their offensive schemes are.",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/image.jpeg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "601caf668c44945d"
+  },
+  {
+    "id": "d497415dafcc393f",
+    "title": "Coffee and Football: Rose Bowl Availability Report | Texas vs Wake Forest | Arch Manning",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/b22e2997-1677-4039-b367-3ef12641a382/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=b22e2997-1677-4039-b367-3ef12641a382&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-30T16:11:53.000Z",
+    "snippet": "OTF's Coffee and Football is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "0423fc08b563ff74"
+  },
+  {
+    "id": "e700aa1005dfffe9",
+    "title": "Texas bowl game schedule: How to watch Baylor, SMU and UT",
+    "url": "https://www.fox7austin.com/sports/texas-college-football-bowl-schedule-tv-streaming",
+    "source": "FOX 7 Austin",
+    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
+    "kind": "article",
+    "publishedAt": "2026-12-30T16:09:58.000Z",
+    "snippet": "Four Texas college football teams have bowl games to play this week, including the Texas Longhorns, who will face Wake Forecast in the College Football…",
+    "image": {
+      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/12/bowl-games.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "fox7-longhorns-football",
+    "clusterId": "e700aa1005dfffe9"
+  },
+  {
     "id": "39f7025348bf63da",
     "title": "Longhorns Daily News: Texas’ Arch Manning could match Colt McCoy milestone in Rose Bowl",
     "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-arch-155349536.html",
@@ -72,6 +151,45 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "2f90b62868601e98"
+  },
+  {
+    "id": "7adc236467dd04ca",
+    "title": "Cory Mose: Rose Bowl Weather Concerns, Wake Forest's Run Defense & Texas' Tougher Schedule",
+    "url": "https://www.spreaker.com/episode/cory-mose-rose-bowl-weather-concerns-wake-forest-s-run-defense-texas-tougher-schedule--77313520",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-30T15:31:46.000Z",
+    "snippet": "How much can we really take away from Wake Forest's defensive numbers heading into the Rose Bowl?",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "7adc236467dd04ca"
+  },
+  {
+    "id": "e85405d05276c680",
+    "title": "Texas Basketball Dominates, CFP Quarterfinal Showdowns & Fiesta Bowl Preview",
+    "url": "https://www.spreaker.com/episode/texas-basketball-dominates-cfp-quarterfinal-showdowns-fiesta-bowl-preview--77313521",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-30T15:29:38.000Z",
+    "snippet": "Texas Basketball closed out its matchup with East Texas A&M in dominant fashion, cruising to a 97-66 victory with Matas, Freeman, Punch, and Johnson all…",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "clusterId": "e85405d05276c680"
   },
   {
     "id": "af81570ef783ab08",
@@ -240,7 +358,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0423fc08b563ff74"
+    "clusterId": "9485a278be7dc05a"
   },
   {
     "id": "480a94432210001e",
@@ -282,7 +400,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "e5622d7d77ac66c1"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "6bea63b479c2e138",
@@ -599,7 +717,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "e5622d7d77ac66c1"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "155dede90ddc37a4",
@@ -1141,24 +1259,6 @@
       "Mississippi State"
     ],
     "clusterId": "77fa69f802973787"
-  },
-  {
-    "id": "e700aa1005dfffe9",
-    "title": "Texas bowl game schedule: How to watch Houston, Baylor, SMU and UT",
-    "url": "https://www.fox7austin.com/sports/texas-college-football-bowl-schedule-tv-streaming",
-    "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-12-29T17:55:09.000Z",
-    "snippet": "Four Texas college football teams have bowl games to play this week, including the Texas Longhorns, who will face Wake Forecast in the College Football…",
-    "image": {
-      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2026/12/bowl-games.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "fox7-longhorns-football",
-    "clusterId": "e700aa1005dfffe9"
   },
   {
     "id": "41aa20623a699d01",
@@ -20156,7 +20256,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "6ee671f9c690602a"
+    "clusterId": "b750c6f296b9e01e"
   },
   {
     "id": "5b3cc2c421a8b46b",
@@ -20694,7 +20794,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "6ee671f9c690602a"
+    "clusterId": "d3d562b8210d9099"
   },
   {
     "id": "632ff7ba6d8886bc",
@@ -21202,121 +21302,6 @@
     ],
     "feedId": "texaslonghorns-football",
     "clusterId": "ea5f1912ebff8119"
-  },
-  {
-    "id": "6ee671f9c690602a",
-    "title": "Jordan Rodgers won't call Arch Manning a first-round NFL Draft pick: 'The lows are too low'",
-    "url": "https://on3.com/news/jordan-rodgers-wont-call-arch-manning-a-first-round-nfl-draft-pick-the-lows-are-too-low/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T18:44:39.000Z",
-    "snippet": "Arch Manning might not be able to better, or worsen, his NFL Draft stock based on the College Football Playoff.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/16124417/2026-12-05T210000Z_1847674316_MT1USATODAY30521669_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-1.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "6ee671f9c690602a"
-  },
-  {
-    "id": "af458f5aea324b42",
-    "title": "Memphis Preview: Texas Basketball Gets Decent Home Game & Potential Mikey Lewis Debut",
-    "url": "https://on3.com/teams/texas-longhorns/news/memphis-preview-texas-basketball-gets-decent-home-game-potential-mikey-lewis-debut/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T18:37:06.000Z",
-    "snippet": "The No. 2 Texas Longhorns will face Penny Hardaway coached Memphis Tigers at the Moody Center in Austin, Texas.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/21083454/Untitled-design-2026-03-21T083447.628.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "on3-inside-texas",
-    "athletes": [
-      "Mikey Lewis"
-    ],
-    "clusterId": "af458f5aea324b42"
-  },
-  {
-    "id": "4fd8313605cd1236",
-    "title": "Texas LB Rasheem Biles among finalists for Inaugural CFP Community Champion Award",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-lb-rasheem-biles-among-finalists-for-inaugural-cfp-community-champion-award/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T18:24:29.000Z",
-    "snippet": "Another potential honor for Texas linebacker Rasheem Biles was announced this week.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/31234405/2026-10-25T023727Z_1086037402_MT1USATODAY30180549_RTRMADP_3_NCAA-FOOTBALL-MISSISSIPPI-AT-TEXAS.jpeg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Rasheem Biles"
-    ],
-    "clusterId": "4fd8313605cd1236"
-  },
-  {
-    "id": "2d65c4d4c1f4c54b",
-    "title": "Longhorns’ Will Muschamp Reveals How Hurt Colin Simmons Played",
-    "url": "https://www.yardbarker.com/college_football/articles/longhorns_will_muschamp_reveals_how_hurt_colin_simmons_played/s1_17810_44721683",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-16T18:09:22.000Z",
-    "snippet": "AUSTIN, Texas — Colin Simmons missed four games after he was hurt against Florida on Oct. 17, and he did not play at full strength in two others.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Will Muschamp",
-      "Colin Simmons",
-      "Florida"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "2d65c4d4c1f4c54b"
-  },
-  {
-    "id": "cf451b929cbf5bf7",
-    "title": "ESPN updates BPI rankings for each SEC basketball team after Week 6",
-    "url": "https://on3.com/news/espn-updates-bpi-rankings-for-each-sec-basketball-team-after-week-6/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T18:06:25.000Z",
-    "snippet": "ESPN updated its B PI rankings for each SEC basketball following Week 6 of the college basketball regular season.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/16120519/SEC-Coaches-AFI.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "cf451b929cbf5bf7"
   },
   {
     "id": "14ea12af018b36b0",
