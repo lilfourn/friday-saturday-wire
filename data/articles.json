@@ -1,5 +1,53 @@
 [
   {
+    "id": "e9f47e0c5a52a8d0",
+    "title": "Golfweek's most-read golf equipment stories of 2026: Scottie Scheffler's 7-wood, Charlie Woods' NIL deal",
+    "url": "https://sports.yahoo.com/golf/articles/golfweeks-most-read-golf-equipment-150426982.html",
+    "source": "USA TODAY Sports - Golfweek",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T15:04:26.000Z",
+    "snippet": "The golf equipment world gave us plenty to talk about in 2026, and Golfweek was there to sort through the new releases, technology and trends.",
+    "image": {
+      "url": "https://media.zenfs.com/en/usa_today_sports_golfweek_articles_635/9d25f0c70ee948aff52adfb05d55f4ed.jpg",
+      "width": 3248,
+      "height": 1787
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "e9f47e0c5a52a8d0"
+  },
+  {
+    "id": "c6ae54cbf9a6b419",
+    "title": "Will Texas force Gio Lopez into hero-ball mode and can the Longhorns stop him?",
+    "url": "https://on3.com/teams/texas-longhorns/news/will-texas-force-gio-lopez-into-hero-ball-mode-and-can-the-longhorns-stop-him/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T14:45:25.000Z",
+    "snippet": "Wake Forest has a very potent offense that combines a lot of Steve Sarkisian's own designs and tactics with a dual-threat quarterback built like a running back…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/11/23123113/ut_vs_arkansas-5092_mcdonald.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "c6ae54cbf9a6b419"
+  },
+  {
     "id": "9485a278be7dc05a",
     "title": "No. 5 Texas vs. No. 4 Wake Forest: How to Watch, Odds, Injuries and More",
     "url": "https://www.si.com/college/texas/football/no-5-texas-vs-no-4-wake-forest-how-to-watch-odds-injuries-and-more",
@@ -21268,47 +21316,6 @@
       "Colin Simmons"
     ],
     "clusterId": "94cf26494c0343f3"
-  },
-  {
-    "id": "cacd7017ed451ed9",
-    "title": "Bucky & BK ft. Patrick Davis - 12/16/26 - Hour 1 - More QB Controversy in Lubbock, Texas-Boise State Keys, Will Muschamp Speaks",
-    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/942d868f-5c4f-4da5-b01a-916e2538413c/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=942d868f-5c4f-4da5-b01a-916e2538413c&feed=geZ_6X0f",
-    "source": "Bucky & BK",
-    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T16:42:59.000Z",
-    "snippet": "It's a load management day for The Buck, so our old buddy Patrick Davis is hanging out with BK!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-bucky-and-bk",
-    "entities": [
-      "Boise State",
-      "Will Muschamp"
-    ],
-    "clusterId": "cacd7017ed451ed9"
-  },
-  {
-    "id": "964b3bc01d352039",
-    "title": "Bryson DeChambeau, Jordan Spieth, Matt Fitzpatrick among superlative winners after wild 2026 season",
-    "url": "https://www.cbssports.com/golf/news/golf-superlatives-2026-bryson-dechambeau-jordan-spieth/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/golf/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T16:40:01.000Z",
-    "snippet": "CBS Sports hands out 10 superlatives that encapsulate the year that was -- inside and outside the ropes -- across professional golf",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/9d8274f3-a7e6-4c1c-8a2f-970a0cde40de/bryson-dechambeau-joking-open-g.jpg"
-    },
-    "topics": [],
-    "feedId": "cbssports-golf",
-    "entities": [
-      "Jordan Spieth"
-    ],
-    "athletes": [
-      "Jordan Spieth"
-    ],
-    "clusterId": "964b3bc01d352039"
   },
   {
     "id": "14ea12af018b36b0",

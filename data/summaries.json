@@ -3754,15 +3754,6 @@
     ],
     "summary": "Texas faces Boise State Saturday, with its defensive front needing a strong performance against the Broncos' offense. Edge rusher Colin Simmons has one of his biggest challenges of the season, while quarterback Arch Manning will draw considerable attention."
   },
-  "964b3bc01d352039": {
-    "createdAt": "2026-12-19T19:58:53.619Z",
-    "inputHash": "cdde05aec23bb140",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports"
-    ],
-    "summary": null
-  },
   "9654b029d39a4786": {
     "createdAt": "2026-12-20T22:42:16.468Z",
     "inputHash": "56cac3461bda2842",
@@ -4764,6 +4755,15 @@
     ],
     "summary": "Texas women's basketball beat Harvard to level the series and enter SEC play with a 16-0 record. The Longhorns are currently No. 3 in the country."
   },
+  "c6ae54cbf9a6b419": {
+    "createdAt": "2026-12-30T15:12:23.312Z",
+    "inputHash": "58151ce1ac5fbca7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "c6d8466cddc2d027": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "4d0950eee54e2969",
@@ -5646,6 +5646,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "e9f47e0c5a52a8d0": {
+    "createdAt": "2026-12-30T15:12:23.312Z",
+    "inputHash": "dad4a205f20fd797",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports - Golfweek"
+    ],
+    "summary": "The most-read golf equipment stories of 2026 were led by Scottie Scheffler’s 7-wood and Charlie Woods’ NIL deal with TaylorMade. Rory McIlroy returned to his TaylorMade RORS Proto irons ahead of the AT&T Pebble Beach Pro-Am, while multiple PGA Tour players questioned the proposed golf ball rollback."
   },
   "ea2906b0910b7280": {
     "createdAt": "2026-12-27T22:38:08.118Z",
