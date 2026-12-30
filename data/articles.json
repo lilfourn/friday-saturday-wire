@@ -1,5 +1,29 @@
 [
   {
+    "id": "298aa8b95e4654f1",
+    "title": "Arch Manning and NFL Draft prospects to watch in the College Football Playoff quarterfinals",
+    "url": "https://www.nytimes.com/athletic/7894416/2026/12/30/nfl-draft-2027-cfp-quarterfinals-prospects/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T10:40:42.000Z",
+    "snippet": "The CFP bucks traditional bowl games, but it gives NFL teams unique, competitive matchups in which they can better evaluate key prospects.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29133647/GettyImages-2311314739-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "298aa8b95e4654f1"
+  },
+  {
     "id": "eb8d69f5ce36c86c",
     "title": "BOLD: Wake Forest EXPERT Picks Texas to TAKE DOWN Wake in Rose Bowl - Here's Why | Texas Football",
     "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/012e730f-e5ce-45da-9a4f-119df6a30ffc/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=012e730f-e5ce-45da-9a4f-119df6a30ffc&feed=S6lYsUlD",
@@ -21295,31 +21319,6 @@
       "Boise State"
     ],
     "clusterId": "09fc9ff4bf995ff0"
-  },
-  {
-    "id": "f7610ab6e1a4e6ed",
-    "title": "Danny Davis: Will Muschamp's Broyles Award Snub, Jelani McDonald & Texas' Defensive Success",
-    "url": "https://www.spreaker.com/episode/danny-davis-will-muschamp-s-broyles-award-snub-jelani-mcdonald-texas-defensive-success--77096294",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T15:14:48.000Z",
-    "snippet": "Did Will Muschamp deserve to be a Broyles Award finalist?",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Will Muschamp",
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Jelani McDonald"
-    ],
-    "clusterId": "f7610ab6e1a4e6ed"
   },
   {
     "id": "14ea12af018b36b0",

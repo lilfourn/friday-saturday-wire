@@ -1176,6 +1176,15 @@
     ],
     "summary": "Jordan Spieth said the 2016 Champions Dinner at The Masters was Arnold Palmer’s last before his death. Guests signed their menus and spent much of the dinner sharing stories about Palmer. Spieth also recalled receiving advice from Palmer and Jack Nicklaus at his first Masters in 2014, and noted that Palmer won seven major titles, four at Augusta National."
   },
+  "298aa8b95e4654f1": {
+    "createdAt": "2026-12-30T11:11:52.897Z",
+    "inputHash": "0d0e37ed08cfb951",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
+    ],
+    "summary": null
+  },
   "2a2090170af6b6d6": {
     "createdAt": "2026-12-19T20:36:37.498Z",
     "inputHash": "9a30608852c7fac0",
