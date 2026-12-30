@@ -18439,9 +18439,7 @@
     "Baseball": {
       "slug": "baseball",
       "current": 551,
-      "pending": [
-        545
-      ],
+      "pending": [],
       "completed": [
         490,
         462,
@@ -18505,7 +18503,8 @@
         541,
         542,
         543,
-        544
+        544,
+        545
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19529,7 +19528,27 @@
         "Joel Robuck": "",
         "Larry Franks": "",
         "Ralph Johnson": "",
-        "Ron Bandy": ""
+        "Ron Bandy": "",
+        "Bill Bethea": "",
+        "Bobby Masterson": "",
+        "Bobby Woehl": "",
+        "Buddy New": "",
+        "Cecil Thompson": "",
+        "Chuck Knutson": "",
+        "David Burleson": "",
+        "Dick Peterson": "",
+        "Folsom Bell": "",
+        "Gary London": "",
+        "Gary Tedford": "",
+        "Jerry Ormand": "",
+        "Joe Howell": "",
+        "John Robert Cone": "",
+        "Mike Lobpries": "",
+        "Mike Thrash": "",
+        "Regis Wrobleski": "",
+        "Russ Poling": "",
+        "Steve Crutchfield": "",
+        "Steve Radcliffe": ""
       },
       "indexed": 551
     },

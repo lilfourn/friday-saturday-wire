@@ -1371,6 +1371,15 @@
     ],
     "summary": null
   },
+  "2f90b62868601e98": {
+    "createdAt": "2026-12-30T16:14:34.331Z",
+    "inputHash": "422cc14ae5b9982e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "The 24K Retreat brought elite prospects from across the country to Orlando this week. Interviews with 16 prospects covered school moves, upcoming junior day visits, commitment timelines and which programs are beginning to separate."
+  },
   "2feb9d6a6fc65ca4": {
     "createdAt": "2026-12-26T22:11:36.039Z",
     "inputHash": "33e3d42997ffb099",
@@ -2618,16 +2627,6 @@
     ],
     "summary": "Texas edge Colin Simmons says it is 'a little hard' to ignore NFL Draft talk as he prepares for the Rose Bowl. Simmons, who won the Lombardi Award and Nagurski Trophy in December, said his focus is on Wake Forest and what his team needs now."
   },
-  "6371f29ecbd54680": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "3997439a7f67df03",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Austin",
-      "The Stampede"
-    ],
-    "summary": null
-  },
   "63bf77bf2e49338a": {
     "createdAt": "2026-12-29T20:15:02.965Z",
     "inputHash": "66a235722d0df963",
@@ -3197,6 +3196,16 @@
       "Bleacher Report"
     ],
     "summary": "NFL Network draft analyst Daniel Jeremiah suggested Notre Dame as a potential landing spot for Arch Manning if the quarterback waits another year to declare for the NFL draft."
+  },
+  "7afce945546bdd7c": {
+    "createdAt": "2026-12-30T16:14:34.331Z",
+    "inputHash": "d8e7cfd07f385b09",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "SB Nation"
+    ],
+    "summary": "Texas quarterback Arch Manning can draw level with Colt McCoy for wins against AP Top 25 opponents with a victory over Wake Forest in Friday's Rose Bowl. Manning is 10-3 against ranked teams, while McCoy has 11, the most by a Texas starting quarterback since 2003. A win would raise Manning's winning percentage against ranked opponents to .786."
   },
   "7bbb7ca8bf661186": {
     "createdAt": "2026-12-22T03:08:48.776Z",
@@ -3770,15 +3779,6 @@
     "sources": [
       "Orangebloods",
       "Burnt Orange Nation"
-    ],
-    "summary": null
-  },
-  "98bc65ffa92b6824": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "b6f80012e9f81990",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
     ],
     "summary": null
   },
