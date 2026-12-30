@@ -1,5 +1,45 @@
 [
   {
+    "id": "9485a278be7dc05a",
+    "title": "No. 5 Texas vs. No. 4 Wake Forest: How to Watch, Odds, Injuries and More",
+    "url": "https://www.si.com/college/texas/football/no-5-texas-vs-no-4-wake-forest-how-to-watch-odds-injuries-and-more",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-30T14:03:47.000Z",
+    "snippet": "A College Football Playoff quarterfinals matchup between the No. 5-seeded Texas Longhorns and the No. 4-seeded Wake Forest Demon Deacons is ready to get…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1632,h_918,x_0,y_80/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb1h20f9dmk0qkxysk.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0423fc08b563ff74"
+  },
+  {
+    "id": "480a94432210001e",
+    "title": "Braves News: Bryce Elder, community prospect list, and more",
+    "url": "https://sports.yahoo.com/mlb/articles/braves-news-bryce-elder-community-135029191.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/mlb/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T13:50:29.000Z",
+    "snippet": "Atlanta Braves news and notes from Tuesday.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/ccdb3839e6a0ab7591026a04d993bad2.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-mlb",
+    "athletes": [
+      "Bryce Elder"
+    ],
+    "clusterId": "480a94432210001e"
+  },
+  {
     "id": "6bea63b479c2e138",
     "title": "Luke Wafle landing spots: Ohio State, Texas among top options for USC star in transfer portal",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/luke-wafle-landing-spots-transfer-portal/0e32749ea4be8ea409b0381b",
@@ -15,6 +55,27 @@
       "texas-football"
     ],
     "feedId": "sporting-news",
+    "entities": [
+      "Ohio State"
+    ],
+    "clusterId": "6bea63b479c2e138"
+  },
+  {
+    "id": "8283a5a50debef4c",
+    "title": "Luke Wafle landing spots: Ohio State, Texas among top options for USC star in transfer portal",
+    "url": "https://sports.yahoo.com/college-football/articles/luke-wafle-landing-spots-ohio-223741883.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T13:06:00.000Z",
+    "snippet": "USC's standout freshman was reportedly looking to move on after one year with the Trojans before changing course.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/03c18b63f40358f0a1a052b95e813d3f"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
     "entities": [
       "Ohio State"
     ],
@@ -2049,27 +2110,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "486e7613c0f51f7c"
-  },
-  {
-    "id": "8283a5a50debef4c",
-    "title": "Luke Wafle landing spots: Ohio State, Texas among top options for USC star in transfer portal",
-    "url": "https://sports.yahoo.com/college-football/articles/luke-wafle-landing-spots-ohio-223741883.html",
-    "source": "The Sporting News",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-28T22:37:41.000Z",
-    "snippet": "USC's standout freshman is looking to move on after one year with the Trojans.",
-    "image": {
-      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/03c18b63f40358f0a1a052b95e813d3f"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Ohio State"
-    ],
-    "clusterId": "8283a5a50debef4c"
   },
   {
     "id": "96e637b1e5aa16bb",
@@ -21267,56 +21307,6 @@
       "Torrey Stafford"
     ],
     "clusterId": "1fbd2fe193b664ec"
-  },
-  {
-    "id": "92ce7deea554de78",
-    "title": "Field Yates evaluates Arch Manning, explains how Texas QB can improve draft stock",
-    "url": "https://www.saturdaydownsouth.com/news/college-football/field-yates-evaluates-arch-manning-explains-how-texas-qb-can-improve-draft-stock/",
-    "source": "Saturday Down South",
-    "sourceHomepage": "https://www.saturdaydownsouth.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T15:51:29.000Z",
-    "snippet": "The Longhorn passer could rewrite some narratives around his NFL Draft profile with a strong run in the College Football Playoff.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-down-south",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "92ce7deea554de78"
-  },
-  {
-    "id": "ac68d5771aeb7b4f",
-    "title": "Three Longhorns who have been vital to Texas' defense, according to Will Muschamp",
-    "url": "https://on3.com/teams/texas-longhorns/news/three-longhorns-who-have-been-vital-to-texas-defense-according-to-will-muschamp/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T15:31:27.000Z",
-    "snippet": "Texas LBs Rasheem Biles and Justin Cryer, as well as DB Graceson Littleton, received heady praise from their defensive coordinator as Texas prepares for the…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/06060058/arch-7.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Will Muschamp",
-      "Rasheem Biles",
-      "Justin Cryer",
-      "Graceson Littleton"
-    ],
-    "athletes": [
-      "Graceson Littleton"
-    ],
-    "clusterId": "ac68d5771aeb7b4f"
   },
   {
     "id": "14ea12af018b36b0",

@@ -1935,6 +1935,15 @@
     ],
     "summary": "Boise State plays Texas on Saturday in Austin in its second College Football Playoff appearance. Blalock argues the 12-team bracket is the right size because both Boise State and Texas went 10-2 before conference championships and would have been left out of a four-team field. The author also says the 24-team format starting next season would dilute the value of regular-season games."
   },
+  "480a94432210001e": {
+    "createdAt": "2026-12-30T14:14:42.653Z",
+    "inputHash": "9e4767caa04cb2e7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": null
+  },
   "48902dd24935385e": {
     "createdAt": "2026-12-22T09:14:08.480Z",
     "inputHash": "e98f7bed7345712e",
@@ -2143,13 +2152,20 @@
     "summary": null
   },
   "537c26b85ac91711": {
-    "createdAt": "2026-12-30T02:19:05.778Z",
-    "inputHash": "1eab195552ec90a3",
+    "createdAt": "2026-12-30T14:14:42.653Z",
+    "inputHash": "a3683b7c9cdcf853",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Orangebloods"
+      "Orangebloods",
+      "Saturday Down South",
+      "Inside Texas",
+      "Burnt Orange Nation",
+      "Bleacher Report",
+      "Longhorns On SI",
+      "Texas Longhorns On SI videos",
+      "3rd & Longhorn"
     ],
-    "summary": "Wake Forest will play the Texas Longhorns Football Team in Friday's Rose Bowl despite the weather forecast."
+    "summary": "Wake Forest is not concerned about the weather forecast before its Rose Bowl quarterfinal against Texas on Friday. Rain and possible thunderstorms are expected at the Rose Bowl. Tournament of Roses officials confirmed Tuesday night that the game will kick off Friday during a flood watch."
   },
   "53ada8bc42df3b1f": {
     "createdAt": "2026-12-22T13:38:53.225Z",
@@ -3620,15 +3636,6 @@
     ],
     "summary": "An ESPN analyst has made the case for Arch Manning to return to Texas in 2027. People in the NFL have dreamed of Manning joining the league for several years."
   },
-  "92ce7deea554de78": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "c152df0be4f6cec4",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Saturday Down South"
-    ],
-    "summary": "Field Yates says Texas quarterback Arch Manning can improve his NFL Draft stock with a strong College Football Playoff run. He wants Manning to find a way to beat Georgia and make great decisions across multiple games, which could give him a chance to work into the first round."
-  },
   "932f98e877b1ebae": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "739819a6f93d5405",
@@ -4227,17 +4234,6 @@
       "Longhorns On SI"
     ],
     "summary": null
-  },
-  "ac68d5771aeb7b4f": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "e3b5af39e745a316",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "Orangebloods",
-      "Burnt Orange Nation"
-    ],
-    "summary": "Will Muschamp gave heady praise to Texas LBs Rasheem Biles and Justin Cryer and DB Graceson Littleton."
   },
   "acc4d87eb980972b": {
     "createdAt": "2026-12-23T17:38:05.251Z",
