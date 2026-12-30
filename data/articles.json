@@ -1,5 +1,25 @@
 [
   {
+    "id": "68738a65a799fcbd",
+    "title": "Could Rose Bowl flood before Texas CFP game? It's happened before",
+    "url": "https://sports.yahoo.com/college-football/articles/could-rose-bowl-flood-texas-171012346.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T17:10:12.000Z",
+    "snippet": "Could the Rose Bowl stadium flood?",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/1a143c4bb405bb5663d30a24f0b6249454d0d856ba955f4ce20eace1d44ec6ea/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2F794968d81e71320c00f7a7ad1e40f2b7.png",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "68738a65a799fcbd"
+  },
+  {
     "id": "e2faec3bd6b5186b",
     "title": "Arch Manning Gets 4th-Round Grade from Scout for 2027 NFL Draft in New Rumors Before Texas CFP Game",
     "url": "https://bleacherreport.com/articles/25550511-arch-manning-gets-4th-round-grade-scout-2027-nfl-draft-new-rumors-texas-cfp-game",
@@ -21286,29 +21306,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "3a879ab15b1636a4"
-  },
-  {
-    "id": "23e19e1fd2cddfe0",
-    "title": "Longhorns-Broncos Game Preview, Flipping The College Football Playoff Battlefield: How Boise State Can Beat Texas",
-    "url": "https://on3.com/teams/texas-longhorns/news/longhorns-broncos-game-preview-flipping-the-college-football-playoff-battlefield-how-boise-state-can-beat-texas/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T19:08:28.000Z",
-    "snippet": "Boise State is nearly a three touchdown underdog this Saturday.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/08145725/simmons-2.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "23e19e1fd2cddfe0"
   },
   {
     "id": "14ea12af018b36b0",

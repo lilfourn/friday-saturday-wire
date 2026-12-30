@@ -1006,15 +1006,6 @@
     ],
     "summary": null
   },
-  "23e19e1fd2cddfe0": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "47687a454aa44b44",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Boise State faces Texas on Saturday as a nearly three-touchdown underdog."
-  },
   "2420519c4ea7a9be": {
     "createdAt": "2026-12-28T15:38:21.698Z",
     "inputHash": "7cc30c1fce4699c8",
@@ -2737,6 +2728,15 @@
       "Saturday Down South"
     ],
     "summary": "Wake Forest unveiled the helmet design it plans to wear for its College Football Playoff quarterfinal against Texas. The No. 4 Demon Deacons, 12-1 after beating Miami in the ACC Championship Game, will face No. 5 Texas, 11-3, at the Rose Bowl on New Year’s Day. The winner advances to the Playoff semifinals."
+  },
+  "68738a65a799fcbd": {
+    "createdAt": "2026-12-30T17:38:34.492Z",
+    "inputHash": "6140a83360d75a61",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns Wire"
+    ],
+    "summary": "Texas and Wake Forest are set to play Friday’s Rose Bowl quarterfinal while Southern California faces heavy rain and possible flooding. Kickoff is scheduled for 7 p.m. CT on New Year’s Day, and Rose Bowl officials are monitoring the forecast but still expect the game to go on. Floodwaters submerged the stadium’s first four rows in March 1938."
   },
   "68b07bddeb5748f7": {
     "createdAt": "2026-12-28T15:38:21.698Z",
@@ -5886,14 +5886,14 @@
     "summary": "Some Rose Bowl traditions have ended for Texas as the expanded College Football Playoff shortens bowl week. Coach Steve Sarkisian joked that his players can take their own Disneyland trips, and the Longhorns play Wake Forest in a quarterfinal on New Year’s Day. He expects the game itself to feel like the Rose Bowl despite losing events such as the Beef Bowl."
   },
   "f54b4c98d7ab306f": {
-    "createdAt": "2026-12-30T11:38:22.665Z",
-    "inputHash": "d7ace788c9e64d67",
+    "createdAt": "2026-12-30T17:38:34.492Z",
+    "inputHash": "99992774909a52cd",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Burnt Orange Nation",
       "SB Nation"
     ],
-    "summary": "Texas coach Steve Sarkisian said the Protect College Sports Act’s one-time transfer rule will make players think twice before entering the portal. He believes the added pause will lead to more rational decisions and fewer emotional transfers. Players who transfer again would be ineligible for the next season at their new school unless one of four exceptions applies, including graduating or having their head coach leave."
+    "summary": "College sports will shift to a one-time transfer rule under the Protect College Sports Act, which President Donald Trump will soon sign into law. A second transfer would make a player ineligible for the next season at the new school unless an exception applies, such as graduating or having a head coach leave. Texas coach Steve Sarkisian expects the change to produce more rational rather than emotional transfer decisions."
   },
   "f5956bf5b609b2bf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
