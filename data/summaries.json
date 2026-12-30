@@ -827,6 +827,15 @@
     ],
     "summary": "Cleveland Cavaliers coach Kenny Atkinson says Jaylon Tyson will return to the rotation, and his time out of it is not permanent. Tyson has shot 27% from three this season after 44.6% last year, and his defensive energy has also dipped. Craig Porter Jr. and Thomas Bryant have taken some of his minutes."
   },
+  "1f7da50fbf89579f": {
+    "createdAt": "2026-12-30T19:14:43.607Z",
+    "inputHash": "b97cf7d4c57d4bf7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Kenneth Clark is urging the Rose Bowl to postpone Friday’s College Football Playoff quarterfinal between Texas and Wake Forest because of severe weather. Clark, who was at AccuWeather for more than three decades, cited forecasts for torrential rain, flooding, mudslides and dangerous winds. The game is slated for Friday night at 8 ET."
+  },
   "1ff8e58d8f1dea25": {
     "createdAt": "2026-12-20T00:50:09.673Z",
     "inputHash": "1068998c42219327",
@@ -1899,15 +1908,6 @@
     ],
     "summary": null
   },
-  "4802604336151144": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "3c7dfeae917d0ca2",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Daily Texan"
-    ],
-    "summary": "Boise State plays Texas on Saturday in Austin in its second College Football Playoff appearance. Blalock argues the 12-team bracket is the right size because both Boise State and Texas went 10-2 before conference championships and would have been left out of a four-team field. The author also says the 24-team format starting next season would dilute the value of regular-season games."
-  },
   "480a94432210001e": {
     "createdAt": "2026-12-30T14:14:42.653Z",
     "inputHash": "9e4767caa04cb2e7",
@@ -2434,15 +2434,6 @@
       "Athlon Sports"
     ],
     "summary": "Arch Manning has a decision to make after the 2026 season as speculation continues about a possible move from Texas to Indiana. He has one year of eligibility left and could return to Texas, transfer or declare for the 2027 NFL Draft."
-  },
-  "5e1b8896a479505a": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "00cf6f133297ae5d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
   },
   "5e7ceba37589f66c": {
     "createdAt": "2026-12-23T20:39:45.393Z",
@@ -3358,13 +3349,14 @@
     "summary": "Texas hosts Prairie View A&M at the Moody Center on Monday, December 21, 2026. The game starts at 7 p.m. CT and airs on SEC Network+."
   },
   "8283a5a50debef4c": {
-    "createdAt": "2026-12-30T13:12:36.881Z",
-    "inputHash": "bd7bcec85d55a136",
+    "createdAt": "2026-12-30T19:14:43.607Z",
+    "inputHash": "08cc9fd618c8ce25",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "The Sporting News"
+      "The Sporting News",
+      "Sporting News"
     ],
-    "summary": "USC freshman pass-rusher Luke Wafle is reportedly entering the transfer portal after one season, despite a deal meant to last multiple years. Ohio State, Miami, Texas, Indiana and Florida are possible destinations. The Buckeyes were heavily involved in his recruiting before he chose USC, and Florida was a finalist."
+    "summary": "Luke Wafle, a USC freshman pass-rusher, was reportedly set to enter the transfer portal but is now expected to return to the school in 2027. The former five-star recruit had considered leaving despite a deal with USC that was supposed to last multiple years. If he leaves, Ohio State and Texas are among the top landing spots, with Miami, Indiana and Florida also potential options."
   },
   "8362574369e46998": {
     "createdAt": "2026-12-26T21:37:43.523Z",
@@ -5163,6 +5155,15 @@
       "CBS Sports"
     ],
     "summary": "Texas opens SEC play 14-0 and remains No. 1 in Wednesday's Top 25 And 1 rankings. The Longhorns face Florida on Saturday."
+  },
+  "d97efc9a26458231": {
+    "createdAt": "2026-12-30T19:14:43.607Z",
+    "inputHash": "a1fae16502a940f7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Longhorns women's basketball opens SEC play at Georgia on Thursday."
   },
   "d9cb2a2e9f8c8bee": {
     "createdAt": "2026-12-30T03:15:26.868Z",

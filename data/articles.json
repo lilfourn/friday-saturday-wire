@@ -1,5 +1,28 @@
 [
   {
+    "id": "1f7da50fbf89579f",
+    "title": "Longtime meteorologist calls on Rose Bowl to postpone game amid Pasadena severe weather threat",
+    "url": "https://on3.com/news/longtime-meteorologist-calls-on-rose-bowl-to-postpone-game-amid-pasadena-severe-weather-threat/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T18:51:31.000Z",
+    "snippet": "A former longtime meteorologist is urging the Rose Bowl to postpone Friday’s College Football Playoff quarterfinal matchup between Texas and Wake Forest.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/27094530/rose.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "1f7da50fbf89579f"
+  },
+  {
     "id": "ddc23968472f6ef7",
     "title": "State of the Program: Should Texas Should Be Rooting for Rain in the Rose Bowl?",
     "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/302bb302-bcc0-47cf-b32e-0b5d266aaf63/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=302bb302-bcc0-47cf-b32e-0b5d266aaf63&feed=oflDcJp_",
@@ -97,6 +120,24 @@
       "Wake Forest"
     ],
     "clusterId": "06e18ba6e732f381"
+  },
+  {
+    "id": "d97efc9a26458231",
+    "title": "No. 3 Women’s Basketball preview: Georgia",
+    "url": "https://texaslonghorns.com/news/2026/12/30/womens-basketball-no-3-womens-basketball-preview-georgia",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
+    "kind": "article",
+    "publishedAt": "2026-12-30T17:58:00.000Z",
+    "snippet": "Longhorns open SEC play at Georgia on Thursday.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/17/Team_Women_s_Basketball_vs_Little_Rock_SAM166.JPG"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-wbball",
+    "clusterId": "d97efc9a26458231"
   },
   {
     "id": "b3c31a3dd2ac27b7",
@@ -21272,55 +21313,6 @@
     ],
     "feedId": "daily-texan-football",
     "clusterId": "9911ec614dff2f08"
-  },
-  {
-    "id": "4802604336151144",
-    "title": "Blalock: Boise State proves 12-team bracket is CFP sweet spot",
-    "url": "https://thedailytexan.com/2026/12/16/blalock-boise-state-proves-12-team-bracket-is-cfp-sweet-spot/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T20:45:41.000Z",
-    "snippet": "Boise State is set to face Texas in its second-ever College Football Playoff appearance this Saturday in Austin.",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/IMG_8425.jpeg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "4802604336151144"
-  },
-  {
-    "id": "5e1b8896a479505a",
-    "title": "The CFB QB dominoes are falling: What does it mean for Arch Manning?",
-    "url": "https://on3.com/teams/texas-longhorns/news/the-cfb-qb-dominoes-are-falling-what-does-it-mean-for-arch-manning/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T20:45:03.000Z",
-    "snippet": "With several top quarterbacks already deciding their futures, all eyes are on Arch Manning.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/02122807/2025-11-16T054623Z_8127974_MT1USATODAY27602543_RTRMADP_3_NCAA-FOOTBALL-TEXAS-AT-GEORGIA.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "5e1b8896a479505a"
   },
   {
     "id": "14ea12af018b36b0",
