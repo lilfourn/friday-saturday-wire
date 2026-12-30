@@ -1,5 +1,71 @@
 [
   {
+    "id": "d5cd123de69d9cb2",
+    "title": "Larry Johnson's retirement from gives Horns perfect in to flip 5-star Marcus Fakatou",
+    "url": "https://hookemheadlines.com/larry-johnsons-retirement-from-gives-texas-longhorns-perfect-in-to-flip-5-star-marcus-fakatou",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T22:30:00.000Z",
+    "snippet": "The Texas Longhorns, Kenny Baker, Will Muschamp, and Steve Sarkisian should work their magic on Marcus Fakatou with the door slightly open once again.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4000,h_2250,x_0,y_104/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mb483cg0rjr5gdvvxx.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Kenny Baker",
+      "Will Muschamp",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "d5cd123de69d9cb2"
+  },
+  {
+    "id": "d4e3d071354a4a8f",
+    "title": "Texas Longhorns Football: A Chance At History",
+    "url": "https://www.orangebloods.com/2026/12/30/texas-longhorns-football-a-chance-at-history/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T22:22:48.000Z",
+    "snippet": "As Texas Longhorns Football gets ready for the Rose Bowl on Friday, a truth about UT athletics in 2026-27 is emerging - Chris Del Conte's department has a…",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/28203731/steve-sarkisian-texas-vs-boise-state-cfp-edited.jpg",
+      "width": 1440,
+      "height": 810
+    },
+    "topics": [
+      "texas-football",
+      "texas-athletics"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Chris Del Conte"
+    ],
+    "clusterId": "d4e3d071354a4a8f"
+  },
+  {
+    "id": "aebc5b5b1af527c5",
+    "title": "2027 NFL Draft prospects to watch in the CFP quarterfinals: Arch Manning, CJ Carr, Darian Mensah lead the way",
+    "url": "https://sports.yahoo.com/nfl/article/2027-nfl-draft-prospects-to-watch-in-the-cfp-quarterfinals-arch-manning-cj-carr-darian-mensah-lead-the-way-221619169.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T22:16:19.000Z",
+    "snippet": "Let's highlight prospects who can impact their huge matchups, with the added bonus of helping their stock in the months to come as we enter the silly season.",
+    "image": {
+      "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/6eea5659-4a46-43df-a6e7-7da18fe64625"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Arch Manning"
+    ],
+    "clusterId": "298aa8b95e4654f1"
+  },
+  {
     "id": "bfa3f088653ef778",
     "title": "ESPN updates BPI rankings for each SEC basketball team after Week 8",
     "url": "https://on3.com/news/espn-updates-bpi-rankings-for-each-sec-basketball-team-after-week-8/",
@@ -18,6 +84,28 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "bfa3f088653ef778"
+  },
+  {
+    "id": "6cf8cfa908a368e2",
+    "title": "Chiefs-Chargers Week 17 Wednesday injury report: Xavier Worthy misses practice again",
+    "url": "https://sports.yahoo.com/nfl/articles/chiefs-chargers-week-17-wednesday-220000788.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T22:00:00.000Z",
+    "snippet": "The latest injury news for the Week 17 game between Kansas City and Los Angeles.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/1a89984169227f6d4a27535f6cbefd2e.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Xavier Worthy"
+    ],
+    "athletes": [
+      "Xavier Worthy"
+    ],
+    "clusterId": "ebbd51ffc8524593"
   },
   {
     "id": "ebbd51ffc8524593",
@@ -1340,6 +1428,26 @@
       "Arch Manning"
     ],
     "clusterId": "298aa8b95e4654f1"
+  },
+  {
+    "id": "b7d04b2bd5f172db",
+    "title": "Texas Longhorns Football: NFL Stars",
+    "url": "https://www.orangebloods.com/2026/12/30/texas-longhorns-football-nfl-stars/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T10:01:00.000Z",
+    "snippet": "Each week, Orangebloods takes a look around the NFL for the standout Texas Longhorns Football performers.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/22211612/ewrers.jpeg",
+      "width": 612,
+      "height": 408
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "b7d04b2bd5f172db"
   },
   {
     "id": "eb8d69f5ce36c86c",
@@ -20230,7 +20338,7 @@
       "Steve Sarkisian",
       "Cam Coleman"
     ],
-    "clusterId": "7960ca05da585262"
+    "clusterId": "e499e61a92df2c07"
   },
   {
     "id": "c52cdfe253b5d472",
@@ -20270,7 +20378,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2412f01ed4515514"
+    "clusterId": "eaba479695389695"
   },
   {
     "id": "b3004bee74431731",
@@ -20413,7 +20521,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2412f01ed4515514"
+    "clusterId": "eaba479695389695"
   },
   {
     "id": "47e8cfb6c2e74f90",
@@ -20774,7 +20882,7 @@
       "Cam Coleman",
       "Steve Sarkisian"
     ],
-    "clusterId": "7960ca05da585262"
+    "clusterId": "e499e61a92df2c07"
   },
   {
     "id": "463847c95104f98c",
@@ -20815,7 +20923,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2412f01ed4515514"
+    "clusterId": "eaba479695389695"
   },
   {
     "id": "10ed659e5d30d47e",
@@ -21173,106 +21281,6 @@
       "Mikey Lewis"
     ],
     "clusterId": "b4f4a34d53e2ec6b"
-  },
-  {
-    "id": "3a0a9e5ac4fdb911",
-    "title": "Arch Manning Makes $100K Donation to Support Families Facing Difficult Fight",
-    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_makes_100k_donation_to_support_families_facing_difficult_fight/s1_17730_44724318",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-17T02:49:00.000Z",
-    "snippet": "Arch Manning has a big game coming up.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "3a0a9e5ac4fdb911"
-  },
-  {
-    "id": "d25a9f035bd7b862",
-    "title": "Greg McElroy predicts the final score of Texas-Boise State CFP game",
-    "url": "https://www.saturdaydownsouth.com/news/college-football/greg-mcelroy-predicts-the-final-score-of-texas-boise-state-cfp-game/",
-    "source": "Saturday Down South",
-    "sourceHomepage": "https://www.saturdaydownsouth.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T02:36:33.000Z",
-    "snippet": "With the Longhorns set to welcome a 12-seed to Austin for the second time in three years, Greg McElroy laid down his pick for the game.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-down-south",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "d25a9f035bd7b862"
-  },
-  {
-    "id": "0ff13a1ad88e8225",
-    "title": "OTF Clubhouse: Latest Texas Football News | CFP Countdown! | Arch Manning",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/f6664511-d225-4696-a39f-9e983d4b243c/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=f6664511-d225-4696-a39f-9e983d4b243c&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T02:10:39.000Z",
-    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "0ff13a1ad88e8225"
-  },
-  {
-    "id": "7960ca05da585262",
-    "title": "\"THE DAM IS ABOUT TO BREAK\" | Steve Sarkisian on Cam Coleman, Protecting Arch, Portal & More!",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/0798edea-39db-4f7b-8400-1fd6ba15fe71/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=0798edea-39db-4f7b-8400-1fd6ba15fe71&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T02:06:10.000Z",
-    "snippet": "\"THE DAM IS ABOUT TO BREAK\" | Steve Sarkisian on Cam Coleman, Protecting Arch, Portal & More!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Steve Sarkisian",
-      "Cam Coleman"
-    ],
-    "clusterId": "7960ca05da585262"
-  },
-  {
-    "id": "2412f01ed4515514",
-    "title": "Texas releases initial injury report for Boise State game",
-    "url": "https://www.burntorangenation.com/general/109050/texas-longhorns-injury-report-boise-state-broncos",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T01:56:44.000Z",
-    "snippet": "It’s College Football Playoff time and that means it is time to see who will be in and who will be out for Saturday’s matchup between the Texas Longhorns and…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2307842034.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "2412f01ed4515514"
   },
   {
     "id": "14ea12af018b36b0",
