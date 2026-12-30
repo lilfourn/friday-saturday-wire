@@ -180,6 +180,15 @@
     ],
     "summary": "Sunday's NFL games bring key absences and stakes in the race for the No. 1 overall pick. The Falcons will be without Bijan Robinson and Drake London against Tampa Bay, which also lacks Bucky Irving. The Chargers and Dolphins face off, and the loser stands to gain ground in the race for the No. 1 pick."
   },
+  "06e18ba6e732f381": {
+    "createdAt": "2026-12-30T11:38:22.665Z",
+    "inputHash": "0faf25b4ce056bcc",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas can set a program record for wins over Associated Press Top 25 opponents by beating fourth-seeded Wake Forest in the Rose Bowl on New Year’s Day. The Longhorns tied the 2024 mark with six ranked victories after a 44-18 playoff win over Boise State. Texas is 11-3, while Wake Forest is 12-1."
+  },
   "072d46c24d2b318a": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "d8f5077871fd3df4",
@@ -5888,14 +5897,14 @@
     "summary": "Some Rose Bowl traditions have ended for Texas as the expanded College Football Playoff shortens bowl week. Coach Steve Sarkisian joked that his players can take their own Disneyland trips, and the Longhorns play Wake Forest in a quarterfinal on New Year’s Day. He expects the game itself to feel like the Rose Bowl despite losing events such as the Beef Bowl."
   },
   "f54b4c98d7ab306f": {
-    "createdAt": "2026-12-30T05:13:18.879Z",
-    "inputHash": "99992774909a52cd",
+    "createdAt": "2026-12-30T11:38:22.665Z",
+    "inputHash": "d7ace788c9e64d67",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Burnt Orange Nation",
       "SB Nation"
     ],
-    "summary": "The Protect College Sports Act will limit college athletes to one penalty-free transfer, with later moves making them ineligible for the next season unless they qualify for an exception. Texas coach Steve Sarkisian says the rule will make players pause before transferring and lead to more rational decisions."
+    "summary": "Texas coach Steve Sarkisian said the Protect College Sports Act’s one-time transfer rule will make players think twice before entering the portal. He believes the added pause will lead to more rational decisions and fewer emotional transfers. Players who transfer again would be ineligible for the next season at their new school unless one of four exceptions applies, including graduating or having their head coach leave."
   },
   "f5956bf5b609b2bf": {
     "createdAt": "2026-12-18T17:47:21.824Z",

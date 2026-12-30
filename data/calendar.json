@@ -18440,7 +18440,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        542,
         543,
         544,
         545
@@ -18505,7 +18504,8 @@
         538,
         539,
         540,
-        541
+        541,
+        542
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19491,7 +19491,21 @@
         "Minton White": "",
         "Robert Oliver": "",
         "Roy Bechtol": "",
-        "Tommy Moore": ""
+        "Tommy Moore": "",
+        "Bill Smartt": "",
+        "Buddy Young": "",
+        "Dick Summers": "",
+        "Doug Coryell": "",
+        "Forrest Boyd": "",
+        "Frank Filtsch": "",
+        "Gary Moore": "",
+        "Jack Ridley": "",
+        "Joe Gideon": "",
+        "Ken Klein": "",
+        "Mike Smith": "",
+        "Ray Dulak": "",
+        "Robert Wells": "",
+        "Scotty Brown": ""
       },
       "indexed": 551
     },

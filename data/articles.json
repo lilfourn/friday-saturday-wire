@@ -1,5 +1,27 @@
 [
   {
+    "id": "06e18ba6e732f381",
+    "title": "Texas can set new program record with win over Wake Forest in CFP quarterfinals",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109571/texas-longhorns-football-record-ap-top-25-wins",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T11:32:00.000Z",
+    "snippet": "For all the criticism Texas head coach Steve Sarkisian and his team’s players have been forced to endure throughout the 2026 college football season, his…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2311316849.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-all",
+    "entities": [
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "06e18ba6e732f381"
+  },
+  {
     "id": "298aa8b95e4654f1",
     "title": "Arch Manning and NFL Draft prospects to watch in the College Football Playoff quarterfinals",
     "url": "https://www.nytimes.com/athletic/7894416/2026/12/30/nfl-draft-2027-cfp-quarterfinals-prospects/",
@@ -1970,7 +1992,7 @@
   },
   {
     "id": "f54b4c98d7ab306f",
-    "title": "Steve Sarkisian believes altered transfer rules will lead to more ‘rational’ instead of ‘emotional’ decisions",
+    "title": "Steve Sarkisian believes changing transfer rules will lead to more ‘rational’ instead of ‘emotional’ decisions",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109545/steve-sarkisian-pcsa-transfer-rule-changes",
     "source": "Burnt Orange Nation",
     "sourceHomepage": "https://www.burntorangenation.com/",
@@ -21298,27 +21320,6 @@
       "Sean Miller"
     ],
     "clusterId": "6d08f92cf77d34d0"
-  },
-  {
-    "id": "09fc9ff4bf995ff0",
-    "title": "Texas' CFP Run Begins, Boise State Prepares for Battle & College Football Controversy",
-    "url": "https://www.spreaker.com/episode/texas-cfp-run-begins-boise-state-prepares-for-battle-college-football-controversy--77096524",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T15:17:54.000Z",
-    "snippet": "The Road to the National Championship is almost here!",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "09fc9ff4bf995ff0"
   },
   {
     "id": "14ea12af018b36b0",
