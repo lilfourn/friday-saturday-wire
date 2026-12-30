@@ -1044,17 +1044,6 @@
     ],
     "summary": "Arch Manning has a chance to lead Texas to a national championship during the College Football Playoff. Texas beat Boise State 44-18 in the first round, and head coach Steve Sarkisian believes the Longhorns have the talent to compete with anyone in the country."
   },
-  "255b219495bc4b6b": {
-    "createdAt": "2026-12-20T09:38:20.654Z",
-    "inputHash": "534f5a4f2acbc185",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "Burnt Orange Nation",
-      "Inside Texas Football"
-    ],
-    "summary": "No. 5 Texas hosts No. 12 Boise State in Saturday's College Football Playoff opener. The Longhorns listed six players on their initial injury report, with all five secondary starters available and a potential offensive line shuffle."
-  },
   "2590b673f84c0327": {
     "createdAt": "2026-12-22T04:17:20.489Z",
     "inputHash": "8d102874acd2b3b0",
@@ -1548,17 +1537,6 @@
       "FOX 7 Austin"
     ],
     "summary": "Texas beat Boise State 44-18 on Saturday in the opening round of the 2026 College Football Playoff. The Longhorns moved one step closer to a national championship with the win."
-  },
-  "3575020e3010c82e": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "74be9287f612a259",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "TexasLonghorns.com",
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas senior offensive lineman Trevor Goosby won the 2026 Capital One Orange Bowl-FWAA Courage Award. The fourth-year left tackle overcame open-heart surgery as a teenager and multiple other injuries, and became the first Texas player to win the award."
   },
   "36a6515ab4f2a109": {
     "createdAt": "2026-12-28T14:38:02.867Z",
@@ -4035,6 +4013,21 @@
     ],
     "summary": "The Protect College Sports Act is headed to Trump's desk. Its transfer rules, $49 million cap and coaching limits could affect Texas football and college athletics."
   },
+  "a28978fb5a1fdaf2": {
+    "createdAt": "2026-12-30T22:12:11.296Z",
+    "inputHash": "32b9d03c89d6918f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports",
+      "Longhorns Wire",
+      "HEAVY",
+      "Bleacher Report",
+      "SEC Country",
+      "On Texas Football",
+      "The Morning Kick-Off"
+    ],
+    "summary": "Texas will face Wake Forest in the Rose Bowl, with a spot in the College Football Playoff semifinals on the line. Weather in Pasadena could affect the game, and the Rose Bowl has issued an official statement on a potential change to the kickoff time."
+  },
   "a2b006ac04f35b83": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "9fdffb48534f580b",
@@ -4610,6 +4603,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas beat Boise State 44-18 on Saturday in the opening round of the College Football Playoff, limiting the Broncos' ground attack. Texas held Boise State to 51 rushing yards on 18 carries, with a long run of seven yards. The Longhorns allowed just three rushing yards in the first half."
+  },
+  "bfa3f088653ef778": {
+    "createdAt": "2026-12-30T22:12:11.296Z",
+    "inputHash": "3be98b47a91ed0a3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "ESPN's updated BPI rankings bring shakeups to the SEC after Week 8. LSU is 14-0 and No. 4 in the AP Poll but ranks 10th in the SEC BPI, with a 13.8 score and a projected 21-10 finish. Texas A&M, at 13-1, is projected to win 22 games."
   },
   "bff35de7a4c456f1": {
     "createdAt": "2026-12-19T17:08:54.878Z",
@@ -5743,6 +5745,15 @@
       "HEAVY"
     ],
     "summary": null
+  },
+  "ebbd51ffc8524593": {
+    "createdAt": "2026-12-30T22:12:11.296Z",
+    "inputHash": "d79884f7bfb8c546",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ProFootball Talk on NBC Sports"
+    ],
+    "summary": "The Chiefs practiced without wide receiver Xavier Worthy again Wednesday. He injured his shoulder in last Sunday's win over the 49ers and has also dealt with an injury to his other shoulder for most of the season, without missing any games. Felix Anudike-Uzomah and Jadon Canady also remained out ahead of Saturday's game against the Chargers."
   },
   "ed12d3c7e1b8522a": {
     "createdAt": "2026-12-22T03:17:31.878Z",

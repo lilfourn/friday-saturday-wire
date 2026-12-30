@@ -1,5 +1,66 @@
 [
   {
+    "id": "bfa3f088653ef778",
+    "title": "ESPN updates BPI rankings for each SEC basketball team after Week 8",
+    "url": "https://on3.com/news/espn-updates-bpi-rankings-for-each-sec-basketball-team-after-week-8/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T22:00:12.000Z",
+    "snippet": "ESPN updated its BPI rankings for each SEC basketball following Week 8 of the college basketball regular season.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/30155715/sec-coaches-afi-1.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "bfa3f088653ef778"
+  },
+  {
+    "id": "ebbd51ffc8524593",
+    "title": "Xavier Worthy remains out of Chiefs practice on Wednesday",
+    "url": "https://sports.yahoo.com/nfl/articles/xavier-worthy-remains-chiefs-practice-215009122.html",
+    "source": "ProFootball Talk on NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T21:50:09.000Z",
+    "snippet": "The Chiefs practiced without wide receiver Xavier Worthy again on Wednesday.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Xavier Worthy"
+    ],
+    "athletes": [
+      "Xavier Worthy"
+    ],
+    "clusterId": "ebbd51ffc8524593"
+  },
+  {
+    "id": "e4e5ae4fcbd0b645",
+    "title": "Wake Forest HC Addresses Wild Rose Bowl Storm vs. Steve Sarkisian’s Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/wake-forest-hc-addresses-wild-213450647.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T21:34:50.000Z",
+    "snippet": "Wake Forest's interim HC Justin Kramer breaks down how bad things are looking for the Demon Deacons before the stormy Rose Bowl vs. Texas.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/0321c10c98105e7c585d6b473c3e4216.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "58ef7a29d83ece8f"
+  },
+  {
     "id": "39393629b4aaa41d",
     "title": "Texas S Derek Williams to return for 2027 season",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109613/derek-williams-2027-return-texas-longhorns",
@@ -14,7 +75,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "bon-all",
+    "feedId": "bon-football",
     "entities": [
       "Derek Williams Jr.",
       "Jahdae Barron"
@@ -469,7 +530,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "70a331f518a3ceb8"
+    "clusterId": "06e18ba6e732f381"
   },
   {
     "id": "befad1b3fb2a4039",
@@ -1130,7 +1191,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "06e18ba6e732f381"
   },
   {
     "id": "480a94432210001e",
@@ -20209,7 +20270,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "c1edafe9a791f317"
+    "clusterId": "2412f01ed4515514"
   },
   {
     "id": "b3004bee74431731",
@@ -20352,7 +20413,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "c1edafe9a791f317"
+    "clusterId": "2412f01ed4515514"
   },
   {
     "id": "47e8cfb6c2e74f90",
@@ -20754,7 +20815,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "c1edafe9a791f317"
+    "clusterId": "2412f01ed4515514"
   },
   {
     "id": "10ed659e5d30d47e",
@@ -20793,7 +20854,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "c1edafe9a791f317"
+    "clusterId": "2c271922451b0b71"
   },
   {
     "id": "fdfb4d4b2ff5e189",
@@ -20835,7 +20896,7 @@
     "athletes": [
       "Trevor Goosby"
     ],
-    "clusterId": "3575020e3010c82e"
+    "clusterId": "90d074cc7ab8cd60"
   },
   {
     "id": "e968a987e137bb8c",
@@ -21211,77 +21272,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "c1edafe9a791f317"
-  },
-  {
-    "id": "3575020e3010c82e",
-    "title": "Texas' Trevor Goosby wins 2026 Capital One Orange Bowl-FWAA Courage Award",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-trevor-goosby-wins-2026-capital-one-orange-bowl-fwaa-courage-award/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T01:43:41.000Z",
-    "snippet": "No. 5 Texas Football senior offensive lineman Trevor Goosby has been named the recipient of the 2026 Capital One Orange Bowl-FWAA Courage Award, the Football…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/27103300/texas-6.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Trevor Goosby"
-    ],
-    "athletes": [
-      "Trevor Goosby"
-    ],
-    "clusterId": "3575020e3010c82e"
-  },
-  {
-    "id": "255b219495bc4b6b",
-    "title": "Texas lists six on CFB Playoff's Initial Injury Report vs Boise State",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-lists-six-on-cfb-playoffs-initial-injury-report/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T01:38:52.000Z",
-    "snippet": "The Texas Longhorns are gearing up for the Boise State Broncos in the College Football Playoff's Firat Round matchup on Saturday.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/10/26130732/Untitled-design-67-3.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "c1edafe9a791f317"
-  },
-  {
-    "id": "c1edafe9a791f317",
-    "title": "6 Texas Players Ruled Out for CFP First Round vs. Boise State",
-    "url": "https://www.si.com/college/texas/football/6-texas-players-ruled-out-for-cfp-first-round-vs-boise-state",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-17T01:36:45.000Z",
-    "snippet": "The Texas Longhorns are dealing with multiple injuries before the first round of the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3245,h_1825,x_412,y_194/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma0sn3ksr5kxxf2wpk.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "c1edafe9a791f317"
+    "clusterId": "2412f01ed4515514"
   },
   {
     "id": "14ea12af018b36b0",
