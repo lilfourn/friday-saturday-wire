@@ -1380,15 +1380,6 @@
     ],
     "summary": null
   },
-  "2ff284bce59d52ff": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "758bb213d49cbf4d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": "No. 3 Texas women's basketball beat the Little Rock Trojans for its 13th win of the season, but the victory was far from flawless."
-  },
   "30ab72d699679db7": {
     "createdAt": "2026-12-25T16:13:51.251Z",
     "inputHash": "37f02f24a3830247",
@@ -3450,6 +3441,15 @@
     ],
     "summary": "No. 5 Texas opens as a 3.5-point favorite over No. 4 Wake Forest after beating Boise State on Saturday."
   },
+  "87b4b1b1948bb932": {
+    "createdAt": "2026-12-30T17:11:36.967Z",
+    "inputHash": "964b02b57d2462a1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NBC Sports BayArea"
+    ],
+    "summary": "Golden State Warriors reportedly traded Draymond Green to the Washington Wizards for Anthony Davis. Kevin Durant answered “No reaction” when asked about the deal after Houston’s loss to the Los Angeles Lakers on Tuesday."
+  },
   "87bd11a8ffa870c1": {
     "createdAt": "2026-12-20T04:16:14.669Z",
     "inputHash": "8edc3570ca546bd7",
@@ -5407,6 +5407,15 @@
     ],
     "summary": "Texas women’s basketball beat UCLA 63-52 Sunday in the final game of the Players Era Showcase in Las Vegas, remaining undefeated. Zya Vann forced nine steals in 36 minutes, and the Longhorns scored 31 points off 28 Bruins turnovers. Texas returns to the Moody Center for a nonconference game against Harvard on Dec. 28 at 7 p.m."
   },
+  "e2faec3bd6b5186b": {
+    "createdAt": "2026-12-30T17:11:36.967Z",
+    "inputHash": "9adc4adbbb5a13d8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": null
+  },
   "e3d9fae011be688b": {
     "createdAt": "2026-12-20T12:39:19.937Z",
     "inputHash": "a0fa66aa343eeb12",
@@ -5653,20 +5662,6 @@
       "Longhorns On SI"
     ],
     "summary": null
-  },
-  "ea5f1912ebff8119": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "3ca9b35604c048fd",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com",
-      "Inside Texas",
-      "Orangebloods",
-      "Burnt Orange Nation",
-      "On Texas Football",
-      "KXAN"
-    ],
-    "summary": "The Southeastern Conference released Texas' 2027 conference schedule Wednesday, completing the Longhorns' full slate. The schedule includes home games against Michigan, Georgia and Texas A&M."
   },
   "eab222f841b428aa": {
     "createdAt": "2026-12-26T03:38:32.769Z",

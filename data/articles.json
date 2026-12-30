@@ -1,5 +1,29 @@
 [
   {
+    "id": "e2faec3bd6b5186b",
+    "title": "Arch Manning Gets 4th-Round Grade from Scout for 2027 NFL Draft in New Rumors Before Texas CFP Game",
+    "url": "https://bleacherreport.com/articles/25550511-arch-manning-gets-4th-round-grade-scout-2027-nfl-draft-new-rumors-texas-cfp-game",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-30T17:00:04.000Z",
+    "snippet": "Texas quarterback Arch Manning continues to receive polarizing evaluations ahead of the 2027 NFL draft.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311316410_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "e2faec3bd6b5186b"
+  },
+  {
     "id": "1f9926f6147a84b2",
     "title": "Bucky & BK - 12/30/26 - Hour 1 - Texas/Wake Forest Weather Preview, Texas/Wake Forest Football Preview, Bucky is the New Wolverine?",
     "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/3599803d-995c-4563-8eda-32fecf0c1120/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=3599803d-995c-4563-8eda-32fecf0c1120&feed=geZ_6X0f",
@@ -543,6 +567,25 @@
     ],
     "feedId": "pod-on-texas-football",
     "clusterId": "4c264e9b5bc63cf4"
+  },
+  {
+    "id": "87b4b1b1948bb932",
+    "title": "Kevin Durant has mum two-word reaction to Warriors trading Draymond Green",
+    "url": "https://sports.yahoo.com/nba/articles/kevin-durant-mum-two-word-082936047.html",
+    "source": "NBC Sports BayArea",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T08:29:36.000Z",
+    "snippet": "Kevin Durant did not have much to say when asked about the Golden State Warriors trading Draymond Green for Anthony Davis.",
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "87b4b1b1948bb932"
   },
   {
     "id": "11f3d9504b4143ad",
@@ -20274,7 +20317,7 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
-    "clusterId": "2ff284bce59d52ff"
+    "clusterId": "5b3cc2c421a8b46b"
   },
   {
     "id": "b66d6966d5ac4d3b",
@@ -20637,7 +20680,7 @@
       "texas-football"
     ],
     "feedId": "kxan-horns-report",
-    "clusterId": "ea5f1912ebff8119"
+    "clusterId": "3a879ab15b1636a4"
   },
   {
     "id": "e3bcf1eda9cde274",
@@ -21099,7 +21142,7 @@
       "texas-football"
     ],
     "feedId": "on3-inside-texas",
-    "clusterId": "ea5f1912ebff8119"
+    "clusterId": "3a879ab15b1636a4"
   },
   {
     "id": "9e75a442cca952df",
@@ -21114,7 +21157,7 @@
       "texas-football"
     ],
     "feedId": "pod-on-texas-football",
-    "clusterId": "ea5f1912ebff8119"
+    "clusterId": "3a879ab15b1636a4"
   },
   {
     "id": "c1c6db4650976ce6",
@@ -21132,7 +21175,7 @@
       "texas-football"
     ],
     "feedId": "bon-football",
-    "clusterId": "ea5f1912ebff8119"
+    "clusterId": "3a879ab15b1636a4"
   },
   {
     "id": "f7071ff8e825a884",
@@ -21156,7 +21199,7 @@
       "Georgia",
       "Texas A&M"
     ],
-    "clusterId": "ea5f1912ebff8119"
+    "clusterId": "3a879ab15b1636a4"
   },
   {
     "id": "65ba6674c35d8134",
@@ -21176,7 +21219,7 @@
       "texas-football"
     ],
     "feedId": "on3-inside-texas",
-    "clusterId": "ea5f1912ebff8119"
+    "clusterId": "65ba6674c35d8134"
   },
   {
     "id": "091509d31d615b1a",
@@ -21242,7 +21285,7 @@
       "texas-football"
     ],
     "feedId": "on3-inside-texas",
-    "clusterId": "ea5f1912ebff8119"
+    "clusterId": "3a879ab15b1636a4"
   },
   {
     "id": "23e19e1fd2cddfe0",
@@ -21266,42 +21309,6 @@
       "Boise State"
     ],
     "clusterId": "23e19e1fd2cddfe0"
-  },
-  {
-    "id": "2ff284bce59d52ff",
-    "title": "2 winners and 2 losers from Texas women's basketball's ugly win over Little Rock",
-    "url": "https://hookemheadlines.com/2-winners-and-2-losers-from-texas-women-s-basketballs-ugly-win-over-little-rock",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T19:05:35.000Z",
-    "snippet": "The No. 3 Longhorns defeated the Little Rock Trojans for their 13th win of the season, but it was far from a flawless victory for the Texas women.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5201,h_2925,x_814,y_21/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma014g67wz6vmtk8wa.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "2ff284bce59d52ff"
-  },
-  {
-    "id": "ea5f1912ebff8119",
-    "title": "Football’s 2027 schedule announced",
-    "url": "https://texaslonghorns.com/news/2026/12/16/footballs-2027-schedule-announced",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/football",
-    "kind": "article",
-    "publishedAt": "2026-12-16T19:00:00.000Z",
-    "snippet": "Texas Football's 2027 conference slate was revealed by the Southeastern Conference on Wednesday to round out the Longhorns' full schedule for next season.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/16/260912_fb_vs_osu_drone_show-209726.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-football",
-    "clusterId": "ea5f1912ebff8119"
   },
   {
     "id": "14ea12af018b36b0",
