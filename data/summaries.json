@@ -365,15 +365,6 @@
     ],
     "summary": null
   },
-  "0c026a1f97a52de8": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "45c3db3916c0fa3e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "0c1e612e4fbb9896": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "4e15f87cc20b9da5",
@@ -437,6 +428,15 @@
       "Inside Texas"
     ],
     "summary": "The AP women's basketball Top 25 was released Monday after Week 7, with South Carolina staying No. 1 and Michigan holding No. 2. South Carolina beat UCLA and Notre Dame in Las Vegas, winning 114-81 on Sunday and improving to 15-0. Texas also went 15-0 with wins over Duke and UCLA, while LSU beat UConn 83-73 to move to No. 6."
+  },
+  "0d61fceb4d144fd0": {
+    "createdAt": "2026-12-30T19:38:23.837Z",
+    "inputHash": "26f9af85d4f9b68f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ProFootball Talk on NBC Sports"
+    ],
+    "summary": "Running back Bijan Robinson plans to play for the Falcons against the Saints in this Sunday's home game. He did not play in last Sunday's loss to the Buccaneers because of a knee injury suffered in the team's Week 15 win over the Commanders. That was the first missed game of Robinson's career."
   },
   "0e0981df5d20d031": {
     "createdAt": "2026-12-20T06:41:02.251Z",
@@ -734,6 +734,15 @@
       "USA TODAY Sports - Golfweek"
     ],
     "summary": "Farah O'Keefe was named Golfweek's Female Amateur of the Year for 2026. The world's No. 1 amateur won three times in the spring, finished runner-up at the SEC Championship and captured the NCAA Women's Golf Championship. She also led the U.S. with a 5-0 record to a Curtis Cup victory and made the semifinals of the Women's British Amateur."
+  },
+  "1a0bde839859b234": {
+    "createdAt": "2026-12-30T19:38:23.837Z",
+    "inputHash": "aabf3ccdeac12454",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yahoo Sports"
+    ],
+    "summary": "Bijan Robinson expects to play for the Falcons against the New Orleans Saints in Week 17 after missing Sunday's loss to Tampa Bay. He sat out with a bursa sac injury, not a knee sprain, marking his first missed game in a four-season NFL career. Atlanta was 4-11 and last in the NFC South before facing the Saints."
   },
   "1a6d99336973be3a": {
     "createdAt": "2026-12-29T14:14:00.934Z",
@@ -1779,6 +1788,15 @@
     ],
     "summary": "Texas and Wake Forest will meet at the Rose Bowl in Pasadena in a College Football Playoff quarterfinal, with a flood watch among the weather concerns. The winner could face Georgia or BYU in the semifinal. It is Wake Forest's first Rose Bowl appearance."
   },
+  "42f8a532761a198a": {
+    "createdAt": "2026-12-30T19:38:23.837Z",
+    "inputHash": "161235a8f53a268b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Tre Johnson is missing shots as his minutes and role with the Washington Wizards shrink. He is shooting 32 percent from 3-point range, and his impact on the game is limited largely to scoring and shooting gravity. Johnson needs to make more of his long-range attempts and find other ways to help the team win."
+  },
   "431acc719ca53cf9": {
     "createdAt": "2026-12-26T23:37:51.221Z",
     "inputHash": "06eef10c97ca3e57",
@@ -1787,6 +1805,15 @@
       "Longhorns On SI"
     ],
     "summary": "Texas will travel to California for its College Football Playoff quarterfinal against Wake Forest with Bevo, one of college football's most recognizable live mascots. The Longhorns will bring the mascot to the Rose Bowl in Pasadena."
+  },
+  "43738b5cfbdc4932": {
+    "createdAt": "2026-12-30T19:38:23.837Z",
+    "inputHash": "71bc3713677efce8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": "NFL scouts are divided over Arch Manning's professional outlook before the College Football Playoff quarterfinal at the Rose Bowl. Manning must soon decide whether to remain in college or declare for the pros."
   },
   "4419b9499311c72d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -1814,6 +1841,15 @@
       "HEAVY"
     ],
     "summary": "Texas quarterback Arch Manning told reporters he does not want to dwell on transfer portal speculation about his future. He said \"start with not looking at it\" and focus on improving and enjoying his time with teammates. Manning faces No. 4 Wake Forest in the Rose Bowl on New Year’s Day after Texas beat Boise State in the playoff's first round."
+  },
+  "44720d17a1b1f498": {
+    "createdAt": "2026-12-30T19:38:23.837Z",
+    "inputHash": "6cd8aad175633180",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Former meteorologist Ken Clark urged officials to make timely decisions on the Rose Parade and Rose Bowl game after the National Weather Service issued a rare high-risk flooding designation for the Los Angeles area. He said public safety should take priority over tradition and logistics, and Wednesday was the time to act. The Rose Bowl said Friday’s 7 p.m. Central kickoff remains set."
   },
   "4481681bacae4954": {
     "createdAt": "2026-12-29T19:38:10.937Z",
@@ -1885,6 +1921,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": "Texas hosts Prairie View A&M on Monday, December 21, 2026, at 7 p.m. CT in Moody Center. The game will air on SEC Network+."
+  },
+  "47858c5a7c91f374": {
+    "createdAt": "2026-12-30T19:38:23.837Z",
+    "inputHash": "c6e84aee28c9db9d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NY Post Sports"
+    ],
+    "summary": "The Warriors traded Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick to the Wizards for Anthony Davis on Tuesday. Kevin Durant's response was just two words: \"No reaction.\" Durant scored 16 points in Houston's 131-113 loss to the Lakers."
   },
   "47b5e554ea61d181": {
     "createdAt": "2026-12-22T16:14:45.031Z",
@@ -2318,15 +2363,6 @@
     ],
     "summary": "Texas will play fourth-seeded Wake Forest in the Rose Bowl for a chance to become the only program to reach three College Football Playoff semifinals over the past four seasons. The 11-3 Longhorns and 12-1 Demon Deacons kick off at 7 p.m. Central on New Year’s Day on ESPN. A win would give coach Steve Sarkisian his 60th victory at Texas."
   },
-  "5a5533a6dd99b292": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "0768359425b50a9a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": "Former Texas golfer Scottie Scheffler has tied another one of Tiger Woods' records on the PGA Tour."
-  },
   "5afe16e60cc15b12": {
     "createdAt": "2026-12-24T05:38:38.540Z",
     "inputHash": "057b014573f8f2ee",
@@ -2570,15 +2606,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Longhorns On SI"
-    ],
-    "summary": null
-  },
-  "632ff7ba6d8886bc": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "a66645af3899beb7",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
     ],
     "summary": null
   },
@@ -2904,15 +2931,6 @@
     "sources": [
       "Inside Texas",
       "On Texas Football"
-    ],
-    "summary": null
-  },
-  "70dcc5d9c0b347ca": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "97235fdca446e510",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
     ],
     "summary": null
   },
@@ -3713,16 +3731,6 @@
     ],
     "summary": "Nike ended Kevin Durant's lifetime partnership on Monday after he backed the 18-and-under Futures Basketball League, an invitation-only venture set to launch in April and compete with Nike's Elite Youth Basketball League. Durant, 38, said he was shocked and saddened by the split, while Nike said he is no longer a Nike athlete."
   },
-  "959440728ee5fabf": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "035b7ea575dec3f4",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SEC Country",
-      "The Longhorn Huddle"
-    ],
-    "summary": "No. 5 Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday, December 19, 2026. The game kicks off at 3:30 p.m. ET at Darrell K Royal-Texas Memorial Stadium, and the winner will face No. 4 Wake Forest in the Rose Bowl on New Year’s Day. Texas enters at 10-3, and the teams will meet for the first time."
-  },
   "95cc83dae5106072": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "2ee3338b52e3439e",
@@ -3769,15 +3777,6 @@
       "The Featherduster"
     ],
     "summary": "Chaparral beat Dripping Springs on Friday night in Austin to reach a state semifinal. Patton Jones rushed for 106 yards on 14 carries and threw a 35-yard touchdown pass to Nash Chapman, while CJ Jones carried 18 times for 168 yards. The Chaps will face CE King next Friday at Legacy Stadium in Katy for a state championship berth."
-  },
-  "9911ec614dff2f08": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "fda11c6cc55633c7",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Daily Texan"
-    ],
-    "summary": "Texas has a path to a College Football Playoff championship, but Sandoval argues the Longhorns’ biggest obstacle is their own consistency. The Longhorns open at home against Boise State, with Wake Forest, without its head coach, next in the quarterfinals if they win. Sandoval says Steve Sarkisian’s team must improve offensive-line protection and run-game consistency while keeping its defense at its best."
   },
   "9912e9c7f05fb32e": {
     "createdAt": "2026-12-22T12:17:43.651Z",
@@ -5323,6 +5322,15 @@
     ],
     "summary": "Texas beat Boise State 44-18 on Saturday to reach the College Football Playoff quarterfinals. The Longhorns will face No. 4 Wake Forest in the Rose Bowl on New Year's Day, with Arch Manning throwing for 248 yards and three touchdowns in the win. A Rose Bowl victory would put Texas two wins from the national title, followed by the Orange Bowl on Jan. 14 against the Peach Bowl winner."
   },
+  "de885dc6b58f9f31": {
+    "createdAt": "2026-12-30T19:38:23.837Z",
+    "inputHash": "ad42b19e47c0dcbd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": null
+  },
   "dec7e57f603bee6d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "dad340e94297136a",
@@ -5820,15 +5828,6 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas football has three consensus All-Americans, all on defense, for the first time in program history. The American Football Coaches Association's Thursday selections made Rasheem Biles and Colin Simmons the program's 26th and 27th unanimous All-Americans. Jim Thorpe Award-winning safety Jelani McDonald earned consensus honors after receiving first-team recognition from four of five NCAA-recognized selectors, with the Football Writers Association of America the only exception."
-  },
-  "f2461c650964adb1": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "cc2c10f7e4fc0a49",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Former Florida State quarterback Danny Kanell ranked the 12 College Football Playoff head coaches, placing interim Wake Forest coach Justin Kramer 12th. Jake Dickert was excluded after accepting the Michigan job and won’t coach Wake Forest in the playoff."
   },
   "f2af67fc3366829f": {
     "createdAt": "2026-12-21T22:38:27.706Z",

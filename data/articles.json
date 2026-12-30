@@ -1,5 +1,146 @@
 [
   {
+    "id": "44720d17a1b1f498",
+    "title": "Longtime meteorologist urges Rose Bowl to make ‘timely, decisive choices’",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109647/rose-bowl-postponement-texas-wake-forest",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:33:18.000Z",
+    "snippet": "On Wednesday, the National Weather Service issued an unusual high-risk designation for the Los Angeles area for life-threatening flash and urban flooding on…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2254263149.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "clusterId": "44720d17a1b1f498"
+  },
+  {
+    "id": "de885dc6b58f9f31",
+    "title": "Rose Bowl Drops 1st-Look Photo of Field for Texas vs. Wake Forest Ahead of CFP Quarterfinal",
+    "url": "https://bleacherreport.com/articles/25550602-rose-bowl-drops-1st-look-photo-field-texas-vs-wake-forest-ahead-cfp-quarterfinal",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:29:14.000Z",
+    "snippet": "Take a look at the Rose Bowl's pristine turf while you still can.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311233371_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "de885dc6b58f9f31"
+  },
+  {
+    "id": "0d61fceb4d144fd0",
+    "title": "Bijan Robinson says he will play this weekend",
+    "url": "https://sports.yahoo.com/nfl/articles/bijan-robinson-says-play-weekend-192302231.html",
+    "source": "ProFootball Talk on NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:23:02.000Z",
+    "snippet": "The Falcons aren't playing for anything the rest of the way, but that isn't going to keep running back Bijan Robinson from getting back on the field.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "0d61fceb4d144fd0"
+  },
+  {
+    "id": "c7bb5a3620cf0a7f",
+    "title": "Texas vs. Wake Forest Preview: Longhorns Face Tough Test in Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-preview-191617655.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:16:17.000Z",
+    "snippet": "Texas football is one win away from returning to the College Football Playoff semifinals, but the Longhorns will have a difficult challenge waiting for them on…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/7fe54e16e1114060ae53a4ee4f2da132.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "58ef7a29d83ece8f"
+  },
+  {
+    "id": "43738b5cfbdc4932",
+    "title": "'I've heard first-round; I've heard fourth-round': NFL scouts split on Arch Manning ahead of College Football Playoff quarterfinal at Rose Bowl",
+    "url": "https://www.yardbarker.com/college_football/articles/ive_heard_first_round_ive_heard_fourth_round_nfl_scouts_split_on_arch_manning_ahead_of_college_football_playoff_quarterfinal_at_rose_bowl/s1_13132_44778499",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:13:15.000Z",
+    "snippet": "Manning must soon decide whether he'll stay in college or declare for the pros.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "43738b5cfbdc4932"
+  },
+  {
+    "id": "47858c5a7c91f374",
+    "title": "Kevin Durant has blunt two-word response to Warriors’ blockbuster trade",
+    "url": "https://sports.yahoo.com/nba/articles/kevin-durant-blunt-two-word-191222216.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:12:22.000Z",
+    "snippet": "The biggest trade of the NBA season happened Tuesday when the Warriors dealt Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032…",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/de7230288444b30d2adb91eb37e523c6.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "47858c5a7c91f374"
+  },
+  {
+    "id": "1a0bde839859b234",
+    "title": "Bijan Robinson says he'll return from first missed game of his career to face Saints",
+    "url": "https://sports.yahoo.com/nfl/breaking-news/article/bijan-robinson-says-hell-return-from-first-missed-game-of-his-career-to-face-saints-190925044.html",
+    "source": "Yahoo Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:09:02.000Z",
+    "snippet": "The 4-11 Falcons have little to play for than pride against the rival Saints, but Robinson doesn't intend to miss the second game of his career.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "1a0bde839859b234"
+  },
+  {
     "id": "1f7da50fbf89579f",
     "title": "Longtime meteorologist calls on Rose Bowl to postpone game amid Pasadena severe weather threat",
     "url": "https://on3.com/news/longtime-meteorologist-calls-on-rose-bowl-to-postpone-game-amid-pasadena-severe-weather-threat/",
@@ -383,6 +524,25 @@
       "Arch Manning"
     ],
     "clusterId": "e2faec3bd6b5186b"
+  },
+  {
+    "id": "42f8a532761a198a",
+    "title": "Tre Johnson is a shooter who isn’t making shots",
+    "url": "https://sports.yahoo.com/nba/articles/tre-johnson-shooter-isn-t-170000563.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T17:00:00.000Z",
+    "snippet": "When Tre Johnson shot and missed an ambitious three-pointer against Cleveland on Sunday, the Cavaliers’ local broadcast could not contain their laughter.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/4a04177ea819b91114ef328267673c1e.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "athletes": [
+      "Tre Johnson"
+    ],
+    "clusterId": "42f8a532761a198a"
   },
   {
     "id": "1f9926f6147a84b2",
@@ -21133,186 +21293,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "e1881ed36a98270d"
-  },
-  {
-    "id": "70dcc5d9c0b347ca",
-    "title": "Texas QB Arch Manning Made a Big Donation to an Austin Nonprofit",
-    "url": "https://www.si.com/college/texas/football/texas-qb-arch-manning-made-a-big-donation-to-austin-nonprofit",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-16T22:50:44.000Z",
-    "snippet": "Arch Manning is doing big things off the field.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7727,h_4346,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma0dfp6sm0z6xmp6yp.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "70dcc5d9c0b347ca"
-  },
-  {
-    "id": "d3d562b8210d9099",
-    "title": "ESPN analyst refuses to call Arch Manning an NFL first rounder: 'The lows are too low'",
-    "url": "https://www.sportingnews.com/us/ncaa-football/texas/news/espn-analyst-refuses-call-arch-manning-nfl-first-rounder-lows-are-too-low/8ba3e0add0c7f536d651feb9",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-16T22:50:22.000Z",
-    "snippet": "The next generation might have to wait for the Mannings.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2025-12/USATSI_27695963.jpg?itok=9wSPFwJq"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "d3d562b8210d9099"
-  },
-  {
-    "id": "632ff7ba6d8886bc",
-    "title": "Inside Texas Community Q&A: Replacing Defensive Playmakers, Arch Manning, More",
-    "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-community-qa-replacing-defensive-playmakers-arch-manning-more/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T22:48:50.000Z",
-    "snippet": "It's December, so the weekly Q&A focused on the playoffs, portal, and potential NFL decisions, specifically Arch Manning's. There's also some coaching…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01174946/ut_vs_texas_am-0869_sark.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "632ff7ba6d8886bc"
-  },
-  {
-    "id": "f2461c650964adb1",
-    "title": "Danny Kanell ranks all 12 head coaches in College Football Playoff",
-    "url": "https://on3.com/news/danny-kanell-ranks-all-12-head-coaches-in-college-football-playoff/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T22:10:25.000Z",
-    "snippet": "Former Florida State quarterback Danny Kanell ranked all 12 coaches in the College Football Playoff this year and how they stack up going into the dance.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/16155940/CFP-coaches-afi.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "f2461c650964adb1"
-  },
-  {
-    "id": "0c026a1f97a52de8",
-    "title": "Everything Texas Fans Need to Know Before Saturday’s College Football Playoff Game",
-    "url": "https://www.si.com/college/texas/football/everything-texas-fans-need-to-know-before-saturday-s-college-football-playoff-game",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-16T21:26:41.000Z",
-    "snippet": "Texas fans, here's a full, comprehensive game day guide for when the Texas Longhorns play the Boise State Broncos.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2871,h_1614,x_1067,y_437/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma0a36qt89mw9bxgas.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "0c026a1f97a52de8"
-  },
-  {
-    "id": "5a5533a6dd99b292",
-    "title": "Longhorn Legend Scottie Scheffler continues to be the crown jewel of professional golf",
-    "url": "https://hookemheadlines.com/longhorn-legend-scottie-scheffler-continues-to-be-crown-jewel-of-professional-golf",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T21:00:00.000Z",
-    "snippet": "Former Texas Longhorns golfer Scottie Scheffler continues to leave his mark on the PGA Tour, tying yet another one of legend Tiger Woods' records.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5237,h_2945,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma05abkmpzhzkvgsb9.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Scottie Scheffler"
-    ],
-    "athletes": [
-      "Scottie Scheffler"
-    ],
-    "clusterId": "5a5533a6dd99b292"
-  },
-  {
-    "id": "959440728ee5fabf",
-    "title": "Texas Football: How to Watch the Longhorns in the First Round of the CFP",
-    "url": "https://sports.yahoo.com/college-football/articles/texas-football-watch-longhorns-first-205930393.html",
-    "source": "SEC Country",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T20:59:30.000Z",
-    "snippet": "Texas football is getting another opportunity to compete for a national championship, as the Longhorns prepare to host Boise State in the first round of the…",
-    "image": {
-      "url": "https://media.zenfs.com/en/sec_country_157/8ae886382b3fbfe08138eeb21f2f93b8.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "959440728ee5fabf"
-  },
-  {
-    "id": "9911ec614dff2f08",
-    "title": "Sandoval: Texas can win a championship, but the Longhorns’ biggest obstacle might be itself",
-    "url": "https://thedailytexan.com/2026/12/16/sandoval-texas-can-win-a-championship-but-the-longhorns-biggest-obstacle-might-be-itself/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T20:48:02.000Z",
-    "snippet": "Ask most people, and Texas has a favorable path in the College Football Playoff.",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/12-12-26_NattyContenders_YsaMendoza.jpg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "clusterId": "9911ec614dff2f08"
   },
   {
     "id": "14ea12af018b36b0",
