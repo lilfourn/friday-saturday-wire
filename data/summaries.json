@@ -3956,13 +3956,20 @@
     "summary": null
   },
   "9e61b83b9433de53": {
-    "createdAt": "2026-12-30T02:19:05.778Z",
-    "inputHash": "acbf61983f5a958f",
+    "createdAt": "2026-12-30T08:39:30.808Z",
+    "inputHash": "f3868634224b9c6a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "Orangebloods",
+      "Saturday Down South",
+      "Burnt Orange Nation",
+      "Bleacher Report",
+      "3rd & Longhorn",
+      "Longhorns On SI",
+      "College Football News"
     ],
-    "summary": "No. 5 Texas has six players out ahead of Friday's Rose Bowl quarterfinal against No. 4 Wake Forest. Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Andre Cojoe are out for Texas, while Wake Forest's Ty Clark III, Rushaun Tongue and Devin Cook are out and Isaac Nelson is doubtful."
+    "summary": "No. 5 Texas and No. 4 Wake Forest meet in the Rose Bowl on Friday. Texas has six players out: Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Andre Cojoe. Wake Forest's RB Ty Clark III, S Rushaun Tongue and CB Devin Cook are out, while LB Isaac Nelson is doubtful."
   },
   "9e68a8e5a0cf0fd2": {
     "createdAt": "2026-12-18T21:37:45.855Z",
