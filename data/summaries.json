@@ -1689,15 +1689,6 @@
     ],
     "summary": null
   },
-  "3c830b3192dd0bdb": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "88083a8e00fe6dfc",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas has four players who have announced their intent to enter the NCAA transfer portal during the College Football Playoff. Sophomore safety Zelus Hicks is the only one planning to enter in January who is still practicing, while Paris Patterson, Wardell Mack and Heyward Howard Jr. are no longer participating in practice."
-  },
   "3cd88f5f22a13150": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "e3d0feba5cec6b87",
@@ -5160,15 +5151,6 @@
     ],
     "summary": "No. 5 Texas hosts Boise State in the first round of the College Football Playoff on December 19 at Darrell K. Royal-Texas Memorial Stadium."
   },
-  "d7ebfe9b01903feb": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "060b09f9e490af71",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": "Texas Longhorns quarterback Arch Manning is giving back during his busiest time of the season ahead of his first-ever College Football Playoff start."
-  },
   "d8414a61fadeb98c": {
     "createdAt": "2026-12-21T15:38:51.390Z",
     "inputHash": "bf484383cd642e48",
@@ -5387,6 +5369,15 @@
       "Inside Texas"
     ],
     "summary": "Texas defensive coordinator Will Muschamp criticized the Longhorns' performance against Boise State after the game. He said the Broncos dropped two easy touchdowns and called third down \"embarrassing for the entire game.\""
+  },
+  "df6283252b293975": {
+    "createdAt": "2026-12-30T21:11:58.009Z",
+    "inputHash": "ef6b1e45460264bd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Dave Toub said the soft field at Arrowhead Stadium did not cause Justin Tucker’s missed 34-yard field goal late in Kansas City’s 20-9 win over San Francisco. Toub said Tucker’s foot planted. Tucker has made nine of 12 field goal attempts since taking over in Week 13, while Harrison Butker remains a healthy scratch for the last four games."
   },
   "df8b41e484e31436": {
     "createdAt": "2026-12-23T22:12:31.239Z",

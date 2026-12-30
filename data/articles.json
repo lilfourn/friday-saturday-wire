@@ -1,5 +1,84 @@
 [
   {
+    "id": "114dcd5e182f59cb",
+    "title": "\"Falcons stay having closeted dudes... Julio Jones\": Antonio Brown makes shocking allegation after Bijan Robinson gets dragged into NFL controversy",
+    "url": "https://www.sportskeeda.com/nfl/news-falcons-stay-closeted-dudes-julio-jones-antonio-brown-makes-shocking-allegation-bijan-robinson-gets-dragged-nfl-controversy",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-30T21:07:35.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "114dcd5e182f59cb"
+  },
+  {
+    "id": "a28978fb5a1fdaf2",
+    "title": "Texas vs. Wake Forest prediction, pick, odds, spread: Longhorns take on Demon Deacons in Rose Bowl",
+    "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-prediction-picks-odds-rose-bowl-cfp-quarterfinal-2026/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T21:06:57.000Z",
+    "snippet": "Texas returns to the Grandaddy of Them All for a showdown with high-flying Wake Forest, with a spot in the College Football Playoff semifinals on the line",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/30/5f5cd7b4-a077-40c6-a9fd-7acb3c410070/arch-scores-1.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "58ef7a29d83ece8f"
+  },
+  {
+    "id": "43738b5cfbdc4932",
+    "title": "'I've heard first-round; I've heard fourth-round': NFL scouts split on Arch Manning ahead of College Football Playoff quarterfinal at Rose Bowl",
+    "url": "https://www.yardbarker.com/college_football/articles/ive_heard_first_round_ive_heard_fourth_round_nfl_scouts_split_on_arch_manning_ahead_of_college_football_playoff_quarterfinal_at_rose_bowl/s1_13132_44778499",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-30T20:54:41.000Z",
+    "snippet": "Manning must soon decide whether he'll stay in college or declare for the pros.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "43738b5cfbdc4932"
+  },
+  {
+    "id": "df6283252b293975",
+    "title": "Dave Toub says poor field not to blame for Justin Tucker’s 34-yard miss",
+    "url": "https://sports.yahoo.com/nfl/articles/dave-toub-says-poor-field-203000129.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T20:30:00.000Z",
+    "snippet": "Kansas City’s kicking woes continued in Week 16.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/0bda66663d720e62861be88aba7b99a1.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Justin Tucker"
+    ],
+    "athletes": [
+      "Justin Tucker"
+    ],
+    "clusterId": "df6283252b293975"
+  },
+  {
     "id": "96083ee2c3a36358",
     "title": "Steelers Add Former Texas Longhorns Cornerback To Practice Squad",
     "url": "https://www.yardbarker.com/nfl/articles/steelers_add_former_texas_longhorns_cornerback_to_practice_squad/s1_17810_44779345",
@@ -184,27 +263,6 @@
     "clusterId": "58ef7a29d83ece8f"
   },
   {
-    "id": "43738b5cfbdc4932",
-    "title": "'I've heard first-round; I've heard fourth-round': NFL scouts split on Arch Manning ahead of College Football Playoff quarterfinal at Rose Bowl",
-    "url": "https://www.yardbarker.com/college_football/articles/ive_heard_first_round_ive_heard_fourth_round_nfl_scouts_split_on_arch_manning_ahead_of_college_football_playoff_quarterfinal_at_rose_bowl/s1_13132_44778499",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-30T19:13:15.000Z",
-    "snippet": "Manning must soon decide whether he'll stay in college or declare for the pros.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "43738b5cfbdc4932"
-  },
-  {
     "id": "47858c5a7c91f374",
     "title": "Kevin Durant has blunt two-word response to Warriors’ blockbuster trade",
     "url": "https://sports.yahoo.com/nba/articles/kevin-durant-blunt-two-word-191222216.html",
@@ -214,7 +272,7 @@
     "publishedAt": "2026-12-30T19:12:22.000Z",
     "snippet": "The biggest trade of the NBA season happened Tuesday when the Warriors dealt Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032…",
     "image": {
-      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/de7230288444b30d2adb91eb37e523c6.jpg"
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/ac68b1ced7160db1b57d4b92dd960265.jpg"
     },
     "topics": [],
     "feedId": "yahoo-nba",
@@ -272,7 +330,7 @@
     "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
     "kind": "article",
     "publishedAt": "2026-12-30T18:51:31.000Z",
-    "snippet": "A former longtime meteorologist is urging the Rose Bowl to postpone Friday’s College Football Playoff quarterfinal matchup between Texas and Wake Forest.",
+    "snippet": "A longtime meteorologist is urging the Rose Bowl to postpone Friday’s College Football Playoff quarterfinal matchup between Texas and Wake Forest.",
     "image": {
       "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/27094530/rose.png",
       "width": 1200,
@@ -363,7 +421,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "06e18ba6e732f381"
+    "clusterId": "70a331f518a3ceb8"
   },
   {
     "id": "befad1b3fb2a4039",
@@ -559,6 +617,21 @@
       "Wake Forest"
     ],
     "clusterId": "c6ae54cbf9a6b419"
+  },
+  {
+    "id": "1ca1fb48faedd798",
+    "title": "\"He Ain't No F***ing Role Player\": Stephen A. Smith Defends Kevin Durant After Iman Shumpert's Brutal Dig",
+    "url": "https://www.sportskeeda.com/basketball/news-he-ain-t-no-f-ing-role-player-stephen-a-smith-defends-kevin-durant-after-iman-shumpert-s-brutal-dig",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-30T17:18:26.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "1ca1fb48faedd798"
   },
   {
     "id": "54accab5fd4db803",
@@ -1009,7 +1082,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "06e18ba6e732f381"
+    "clusterId": "58ef7a29d83ece8f"
   },
   {
     "id": "480a94432210001e",
@@ -21203,93 +21276,6 @@
       "Boise State"
     ],
     "clusterId": "7bbb7ca8bf661186"
-  },
-  {
-    "id": "e24ae1fc161bf967",
-    "title": "Video: Steve Sarkisian media availability (Dec. 16)",
-    "url": "https://texaslonghorns.com/news/2026/12/16/football-video-steve-sarkisian-media-availability-dec-16",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/football",
-    "kind": "article",
-    "publishedAt": "2026-12-17T01:31:00.000Z",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/16/Screenshot_2026-12-16_at_7.26.59_PM.png"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "texaslonghorns-football",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "e24ae1fc161bf967"
-  },
-  {
-    "id": "3c830b3192dd0bdb",
-    "title": "Which soon-to-be transfer is still practicing with Texas",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109042/texas-longhorns-transfers-practice-zelus-hicks",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T01:21:13.000Z",
-    "snippet": "AUSTIN — As the No. 5 Texas Longhorns prepare to host the Boise State Broncos on Saturday in the first round of the College Football Playoff, four current…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2237778764.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "3c830b3192dd0bdb"
-  },
-  {
-    "id": "3a43b1a2c98adcdc",
-    "title": "Sark Breaks Down Texas’ Pass Protection, Cam Coleman’s Production & ‘Elite’ Playcalling",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/4e08945b-7d5a-4107-9125-672de00adc77/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=4e08945b-7d5a-4107-9125-672de00adc77&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T00:00:48.000Z",
-    "snippet": "Here's the important things Sark said during his recent press conference.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/4651e7df-7183-4661-a732-958353d5b08d/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Cam Coleman",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "3a43b1a2c98adcdc"
-  },
-  {
-    "id": "d7ebfe9b01903feb",
-    "title": "Arch Manning is making sure to give back during his busiest time of the season",
-    "url": "https://hookemheadlines.com/arch-manning-is-making-sure-to-give-back-during-his-busiest-time-of-season",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T00:00:00.000Z",
-    "snippet": "The Texas Longhorns' quarterback Arch Manning is taking the season of giving literally ahead of his first-ever start in the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6139,h_3453,x_0,y_178/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9zsaksb27zb2sxqjd.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "d7ebfe9b01903feb"
   },
   {
     "id": "14ea12af018b36b0",
