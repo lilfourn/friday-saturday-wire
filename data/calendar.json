@@ -18440,7 +18440,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        543,
         544,
         545
       ],
@@ -18505,7 +18504,8 @@
         539,
         540,
         541,
-        542
+        542,
+        543
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19505,7 +19505,18 @@
         "Mike Smith": "",
         "Ray Dulak": "",
         "Robert Wells": "",
-        "Scotty Brown": ""
+        "Scotty Brown": "",
+        "Bill Hackleman": "",
+        "Bill Slaughter": "",
+        "Bobby Collier": "",
+        "Butch Thompson": "",
+        "Ed Denman": "",
+        "Gene Ross": "",
+        "Joe Hauge": "",
+        "John Collier": "",
+        "Les Palmer": "",
+        "Robert Myers": "",
+        "Ward Summers": ""
       },
       "indexed": 551
     },
@@ -21501,8 +21512,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,

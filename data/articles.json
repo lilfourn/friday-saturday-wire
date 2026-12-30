@@ -1,5 +1,26 @@
 [
   {
+    "id": "6bea63b479c2e138",
+    "title": "Luke Wafle landing spots: Ohio State, Texas among top options for USC star in transfer portal",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/luke-wafle-landing-spots-transfer-portal/0e32749ea4be8ea409b0381b",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-30T13:06:00.000Z",
+    "snippet": "USC's standout freshman was reportedly looking to move on after one year with the Trojans before changing course.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/2026-11-28T204449Z_402468359_MT1USATODAY30467149_RTRMADP_3_NCAA-FOOTBALL-SOUTHERN-CALIFORNIA-AT-UCLA.JPG?itok=5U2Wd7-2"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Ohio State"
+    ],
+    "clusterId": "6bea63b479c2e138"
+  },
+  {
     "id": "dc23d477e19bb260",
     "title": "How the NCAA’s Transfer Portal Extension Changes Texas’ Playoff Offseason",
     "url": "https://www.si.com/college/texas/football/how-the-ncaa-transfer-portal-extension-changes-texas-playoff-offseason",
@@ -2030,27 +2051,6 @@
     "clusterId": "486e7613c0f51f7c"
   },
   {
-    "id": "6bea63b479c2e138",
-    "title": "Luke Wafle landing spots: Ohio State, Texas among top options for USC star in transfer portal",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/luke-wafle-landing-spots-transfer-portal/0e32749ea4be8ea409b0381b",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-28T22:37:41.000Z",
-    "snippet": "USC's standout freshman is looking to move on after one year with the Trojans.",
-    "image": {
-      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/2026-11-28T204449Z_402468359_MT1USATODAY30467149_RTRMADP_3_NCAA-FOOTBALL-SOUTHERN-CALIFORNIA-AT-UCLA.JPG?itok=5U2Wd7-2"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Ohio State"
-    ],
-    "clusterId": "6bea63b479c2e138"
-  },
-  {
     "id": "8283a5a50debef4c",
     "title": "Luke Wafle landing spots: Ohio State, Texas among top options for USC star in transfer portal",
     "url": "https://sports.yahoo.com/college-football/articles/luke-wafle-landing-spots-ohio-223741883.html",
@@ -2069,7 +2069,7 @@
     "entities": [
       "Ohio State"
     ],
-    "clusterId": "6bea63b479c2e138"
+    "clusterId": "8283a5a50debef4c"
   },
   {
     "id": "96e637b1e5aa16bb",
