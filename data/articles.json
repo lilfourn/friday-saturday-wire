@@ -19,6 +19,27 @@
     "clusterId": "98fcd19cc5578901"
   },
   {
+    "id": "da4c1a766e5044e0",
+    "title": "Texas Dealt Unfortunate Injury News Before Rose Bowl Game",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-dealt-unfortunate-injury-news-225249478.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T22:52:49.000Z",
+    "snippet": "The Texas Longhorns are preparing for a major College Football Playoff test against the Wake Forest Demon Deacons.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/f68de478b2e2fe198c80d5e8ced61f30.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "da4c1a766e5044e0"
+  },
+  {
     "id": "d5cd123de69d9cb2",
     "title": "Larry Johnson's retirement from gives Horns perfect in to flip 5-star Marcus Fakatou",
     "url": "https://hookemheadlines.com/larry-johnsons-retirement-from-gives-texas-longhorns-perfect-in-to-flip-5-star-marcus-fakatou",
@@ -103,6 +124,27 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "bfa3f088653ef778"
+  },
+  {
+    "id": "4d97dc57da8ac316",
+    "title": "Texas’ Counterpunch to Wake Forest’s Explosive Offense",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/d4103ef5-f802-4cb0-9f22-fb65d9c5439c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=d4103ef5-f802-4cb0-9f22-fb65d9c5439c&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-30T22:00:00.000Z",
+    "snippet": "How will Wake Forest attack Texas?",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/6a2dd2de-1a92-44b7-9d8b-b17701293e99/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "06e18ba6e732f381"
   },
   {
     "id": "6cf8cfa908a368e2",
@@ -21236,47 +21278,6 @@
       "Arch Manning"
     ],
     "clusterId": "b750c6f296b9e01e"
-  },
-  {
-    "id": "5b3cc2c421a8b46b",
-    "title": "3 winners and 2 losers from Texas men's basketball slugfest win over Memphis",
-    "url": "https://hookemheadlines.com/3-winners-and-2-losers-from-texas-mens-basketball-slugfest-win-over-memphis",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T04:30:00.000Z",
-    "snippet": "The No. 2 Longhorns just beat the Memphis Tigers, but it was one of the most physical games that Texas has seen all season and it was far from perfect.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5442,h_3061,x_0,y_553/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/245/01ma12fc1btfqpsnvvry.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "5b3cc2c421a8b46b"
-  },
-  {
-    "id": "b66d6966d5ac4d3b",
-    "title": "Texas-Boise State Playoff Game Ticket Prices Drop to $99 Ahead of Dec. 26 Kickoff",
-    "url": "https://ouraustin.org/news/2026/12/17/texas-boise-state-playoff-ticket-prices",
-    "source": "Our Austin",
-    "sourceHomepage": "https://ouraustin.org",
-    "kind": "article",
-    "publishedAt": "2026-12-17T03:11:07.138Z",
-    "snippet": "TicketIQ's get-in price fell 56 percent in a week, and Visit Austin hopes the cheaper seats bring visitors to hotels and restaurants during a slow December.",
-    "image": {
-      "url": "https://images.highwise.com/stories/573969-1797477400702.jpg",
-      "width": 1280,
-      "height": 704
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "ouraustin-news",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "b66d6966d5ac4d3b"
   },
   {
     "id": "14ea12af018b36b0",

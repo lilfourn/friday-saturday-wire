@@ -2345,15 +2345,6 @@
     ],
     "summary": "Kevin Durant's first NBA game as a non-Nike athlete came Wednesday, when Houston beat Philadelphia 124-97. The Rockets star wore Nike shoes against the 76ers after the company terminated his lifetime contract, and reportedly wore slippers to the morning shootaround. He also gave game-worn Nike shoes to a fan."
   },
-  "5b3cc2c421a8b46b": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "0ccb59cec9bc557e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": null
-  },
   "5b3f666a5b05be03": {
     "createdAt": "2026-12-30T18:14:57.478Z",
     "inputHash": "c560ae0122b61133",
@@ -4420,15 +4411,6 @@
     ],
     "summary": "Texas is comparing players' first-year compensation to a signing bonus on top of base salary as part of its acquisition and retention approach. Coach Steve Sarkisian and general manager Brandon Harris will assess whether players are ascending or descending as compensation becomes production-based after the first year."
   },
-  "b66d6966d5ac4d3b": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "8748230952d32d55",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Our Austin"
-    ],
-    "summary": "Tickets for a Texas-Boise State playoff game dropped to $99 ahead of the Dec. 26 kickoff. TicketIQ's get-in price fell 56 percent in a week, and Visit Austin hopes cheaper seats bring visitors to hotels and restaurants during a slow December."
-  },
   "b6af617ae81c4bb9": {
     "createdAt": "2026-12-29T13:38:21.219Z",
     "inputHash": "f824eb61e640ec3b",
@@ -5220,6 +5202,15 @@
       "USA TODAY Sports"
     ],
     "summary": "Kevin Durant took aim at former Cavaliers J.R. Smith, Kevin Love, Iman Shumpert and Richard Jefferson in an X post Thursday, saying his 'life's mission' was to 'piss on their parade.' He also teased Smith over his on-court blunder in Game 1 of the 2018 NBA Finals, writing, 'That was my championship.'"
+  },
+  "da4c1a766e5044e0": {
+    "createdAt": "2026-12-30T23:37:58.283Z",
+    "inputHash": "7590310526e709c7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Texas has six players listed as out for its Rose Bowl quarterfinal against Wake Forest. The initial College Football Playoff availability report names running back Hollywood Smothers, offensive tackles Trevor Goosby and Andre Cojoe, tight end Nick Townsend, defensive tackle Hero Kanu and defensive back Kobe Black. The No. 5 Longhorns and No. 4 Demon Deacons play Friday, January 1."
   },
   "dbd3bd07230b6ff9": {
     "createdAt": "2026-12-27T20:13:41.378Z",
