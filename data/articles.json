@@ -1,5 +1,87 @@
 [
   {
+    "id": "af81570ef783ab08",
+    "title": "Inside Texas Football: Rose Bowl Game Prep, Roster Intel and Transfer Portal Developments",
+    "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-football-rose-bowl-game-prep-roster-intel-and-transfer-portal-developments/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T15:28:54.000Z",
+    "snippet": "Texas faces pivotal playoff games and offseason roster decisions, with Arch Manning’s performance influencing quarterback plans.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01174946/ut_vs_texas_am-0869_sark.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "af81570ef783ab08"
+  },
+  {
+    "id": "36a6515ab4f2a109",
+    "title": "5 biggest Texas sports moments of 2026",
+    "url": "https://www.fox4news.com/news/texas-sports-moments-2026",
+    "source": "FOX 4 Dallas-Fort Worth",
+    "sourceHomepage": "https://www.fox4news.com/tag/college-sports",
+    "kind": "article",
+    "publishedAt": "2026-12-30T15:25:01.000Z",
+    "snippet": "From Lionel Messi making history in Arlington to a record-setting night on the baseball diamond in Houston, relive five of the biggest sports moments in Texas…",
+    "image": {
+      "url": "https://static.fox4news.com/www.fox4news.com/content/uploads/2026/12/gettyimages-2278993133.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "fox4-college-sports",
+    "clusterId": "36a6515ab4f2a109"
+  },
+  {
+    "id": "9d78339d945ca634",
+    "title": "5 biggest Texas sports moments of 2026",
+    "url": "https://www.fox7austin.com/news/texas-sports-moments-2026",
+    "source": "FOX 7 Austin",
+    "sourceHomepage": "https://www.fox7austin.com/sports",
+    "kind": "article",
+    "publishedAt": "2026-12-30T15:25:01.000Z",
+    "snippet": "From Lionel Messi making history in Arlington to a record-setting night on the baseball diamond in Houston, relive five of the biggest sports moments in Texas…",
+    "image": {
+      "url": "https://static.fox4news.com/www.fox4news.com/content/uploads/2026/12/gettyimages-2278993133.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "fox7-sports",
+    "clusterId": "36a6515ab4f2a109"
+  },
+  {
+    "id": "ee3e2662c6d5e284",
+    "title": "Rose Bowl Game still on as scheduled despite 'risk of life threatening flooding'",
+    "url": "https://on3.com/teams/texas-longhorns/news/rose-bowl-game-still-on-as-scheduled-despite-risk-of-life-threatening-flooding-rain/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T15:18:50.000Z",
+    "snippet": "The Rose Bowl could be a washout this week with torrential rain expected in Southern California.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/30091312/rose-3.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "ee3e2662c6d5e284"
+  },
+  {
     "id": "e9f47e0c5a52a8d0",
     "title": "Golfweek's most-read golf equipment stories of 2026: Scottie Scheffler's 7-wood, Charlie Woods' NIL deal",
     "url": "https://sports.yahoo.com/golf/articles/golfweeks-most-read-golf-equipment-150426982.html",
@@ -22,6 +104,24 @@
       "Scottie Scheffler"
     ],
     "clusterId": "e9f47e0c5a52a8d0"
+  },
+  {
+    "id": "d89ab754add5b881",
+    "title": "College basketball rankings: Texas enters SEC play undefeated at 14-0 ahead of Saturday's showdown vs. Florida",
+    "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-texas-undefeated-florida/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-basketball/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T14:52:54.000Z",
+    "snippet": "The Longhorns maintain their No. 1 spot in Wednesday's Top 25 And 1 rankings",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/30/5fad3a2f-b45e-4dae-94b1-b026da6c2faf/texas-hoops-t251.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "cbssports-cbb",
+    "clusterId": "d89ab754add5b881"
   },
   {
     "id": "c6ae54cbf9a6b419",
@@ -3265,24 +3365,6 @@
       "Anthony Hill Jr."
     ],
     "clusterId": "1704c0a6e09bdbe5"
-  },
-  {
-    "id": "36a6515ab4f2a109",
-    "title": "5 biggest Texas sports moments of 2026",
-    "url": "https://www.fox4news.com/news/texas-sports-moments-2026",
-    "source": "FOX 4 Dallas-Fort Worth",
-    "sourceHomepage": "https://www.fox4news.com/tag/college-sports",
-    "kind": "article",
-    "publishedAt": "2026-12-28T14:00:04.000Z",
-    "snippet": "From Lionel Messi making history in Arlington to a record-setting night on the baseball diamond in Houston, relive five of the biggest sports moments in Texas…",
-    "image": {
-      "url": "https://static.fox4news.com/www.fox4news.com/content/uploads/2026/12/gettyimages-2278993133.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "fox4-college-sports",
-    "clusterId": "36a6515ab4f2a109"
   },
   {
     "id": "77c3ba805d2aa0f3",
@@ -17735,7 +17817,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "f08806895a7fecec"
   },
   {
     "id": "46231507538fce1a",
@@ -17756,7 +17838,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "f08806895a7fecec"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -18814,7 +18896,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "f08806895a7fecec"
   },
   {
     "id": "f845c0a2041d39e2",
@@ -18981,7 +19063,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "f08806895a7fecec"
   },
   {
     "id": "4b31b8458561d2b1",
@@ -19162,7 +19244,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "eaba479695389695"
+    "clusterId": "f08806895a7fecec"
   },
   {
     "id": "b3004bee74431731",
@@ -19305,7 +19387,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "eaba479695389695"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "47e8cfb6c2e74f90",
@@ -19513,7 +19595,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bc3ab08a7e70b1ba"
+    "clusterId": "b71f6b2718460c1e"
   },
   {
     "id": "3260f4d5933239dd",
@@ -19554,7 +19636,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "f62b5c31d1f8ff73"
   },
   {
     "id": "66939b640a164ec6",
@@ -19707,7 +19789,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "eaba479695389695"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "10ed659e5d30d47e",
@@ -19746,7 +19828,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "fdfb4d4b2ff5e189",
@@ -20164,7 +20246,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "3575020e3010c82e",
@@ -20213,7 +20295,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "c1edafe9a791f317",
@@ -20234,7 +20316,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "2ed3221f6ab6bdaf",
@@ -20276,7 +20358,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "e24ae1fc161bf967",
@@ -20405,7 +20487,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "a07e1a7cbd6f635d",
@@ -20470,7 +20552,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "e1881ed36a98270d",
@@ -21181,7 +21263,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a6bbc8de947da187"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "98bc65ffa92b6824",
@@ -21224,98 +21306,7 @@
       "Wardell Mack",
       "Mack Brown"
     ],
-    "clusterId": "a6bbc8de947da187"
-  },
-  {
-    "id": "bc3ab08a7e70b1ba",
-    "title": "No. 5 Texas vs No. 12 Boise State opponent preview: Balanced Broncos offense looks to upset Longhorns in CFP",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108969/texas-longhorns-boise-state-broncos-preview",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T17:23:43.000Z",
-    "snippet": "The path to the national championship begins this week, but continues a season long mantra — survive and advance.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/reuters-tagreuters.com2025newsml_MT1USATODAY25093802421680613.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "bc3ab08a7e70b1ba"
-  },
-  {
-    "id": "573936fb09694d86",
-    "title": "Texas vs. Boise State Matchups That Matter Most | IT Live",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/3d147d5a-f4e7-47ef-ba63-f71deee80a0e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=3d147d5a-f4e7-47ef-ba63-f71deee80a0e&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T17:21:17.000Z",
-    "snippet": "Let's check out the major factors in the Texas vs. Boise State game.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/4889893e-bfea-4a4f-a580-f2168a709418/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a6bbc8de947da187"
-  },
-  {
-    "id": "a6bbc8de947da187",
-    "title": "Coffee & Football: Boise State @ Texas | CFP | Practice Notes | Arch Manning | Steve Sarkisian",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/29abc6ae-37e0-42b0-ab3d-d16ebcb0ca69/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=29abc6ae-37e0-42b0-ab3d-d16ebcb0ca69&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-16T17:12:20.000Z",
-    "snippet": "Good morning everyone!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Boise State",
-      "Arch Manning",
-      "Steve Sarkisian"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "a6bbc8de947da187"
-  },
-  {
-    "id": "94cf26494c0343f3",
-    "title": "Colin Simmons is closing in on 100%. Look out, College Football Playoff.",
-    "url": "https://on3.com/teams/texas-longhorns/news/colin-simmons-is-closing-in-on-100-look-out-college-football-playoff/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T17:10:16.000Z",
-    "snippet": "Colin Simmons played through a high-ankle sprain down the stretch, but Texas' star edge rusher is trending toward full strength.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/26154854/Colin-Simmons.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "94cf26494c0343f3"
+    "clusterId": "6371f29ecbd54680"
   },
   {
     "id": "14ea12af018b36b0",
