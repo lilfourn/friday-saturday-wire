@@ -64,6 +64,28 @@
     "clusterId": "211aec712eb30dfb"
   },
   {
+    "id": "c334810938a1f7ac",
+    "title": "Rose Bowl Confirms Texas Longhorns vs. Wake Forest Status Amid Flood Watch",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-confirms-texas-longhorns-050945523.html",
+    "source": "Texas Longhorns On SI videos",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T05:09:45.000Z",
+    "snippet": "Tournament of Roses officials confirmed Tuesday night that the Texas Longhorns vs. Wake Forest CFP Quarterfinal will kick off Friday amid a flood watch.",
+    "image": {
+      "url": "https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/6cba5e5b40c0803217e987a4654ee97a.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest",
+      "Kyle Flood"
+    ],
+    "clusterId": "0423fc08b563ff74"
+  },
+  {
     "id": "db0186f7418a6c3f",
     "title": "Rose Bowl Confirms Texas Longhorns vs. Wake Forest Status Amid Flood Watch",
     "url": "https://www.si.com/college/texas/football/rose-bowl-confirms-texas-longhorns-vs-wake-forest-status-amid-flood-watch",
@@ -21309,26 +21331,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "6b0e14fab669b1bd"
-  },
-  {
-    "id": "5e97cda191566074",
-    "title": "2027 NFL Draft: ESPN releases mock 1.0 after end of college regular season",
-    "url": "https://on3.com/pro/news/2027-nfl-draft-espn-releases-mock-1-0-after-end-of-college-regular-season/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T14:17:39.000Z",
-    "snippet": "College football’s regular season is over, and the page is turning to the College Football Playoff.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/16073525/On3-2027-NFL-mock-draft-hookly-1.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "5e97cda191566074"
   },
   {
     "id": "14ea12af018b36b0",
