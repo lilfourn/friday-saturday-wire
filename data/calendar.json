@@ -18440,7 +18440,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        541,
         542,
         543,
         544,
@@ -18505,7 +18504,8 @@
         537,
         538,
         539,
-        540
+        540,
+        541
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19475,7 +19475,23 @@
         "Nick Heintz": "",
         "Randy Leach": "",
         "Ricky Peters": "",
-        "Steve Warren": ""
+        "Steve Warren": "",
+        "Al Clements": "",
+        "Andy Bracht": "",
+        "Bill Bradley": "",
+        "Bill Vick": "",
+        "Don Johnson": "",
+        "Eddie Vaughan": "",
+        "Gary Gressett": "",
+        "James Scheschuk": "",
+        "Jimmy Raup": "",
+        "Joe Robertson": "",
+        "John McBride": "",
+        "Johnny Brock": "",
+        "Minton White": "",
+        "Robert Oliver": "",
+        "Roy Bechtol": "",
+        "Tommy Moore": ""
       },
       "indexed": 551
     },

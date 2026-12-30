@@ -1941,15 +1941,6 @@
     ],
     "summary": "Texas and Wake Forest will play their College Football Playoff quarterfinal in Pasadena on New Year’s Day as planned, despite a severe weather forecast and flood watch through Friday. Organizers are monitoring lightning and severe wind but have ruled out moving the game or postponing it. The winner advances to face either Georgia or BYU in the semifinals."
   },
-  "490d8165e67f794b": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "561729c4e3c91568",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas played in college football’s two most-watched games this season. The SEC Championship Game loss to Georgia averaged 15.76 million viewers, while the 24-23 comeback win over Ohio State drew 13.99 million. Six of the season’s 11 most-watched games featured Texas."
-  },
   "4aef28a4348f5033": {
     "createdAt": "2026-12-28T01:13:23.180Z",
     "inputHash": "597f8499c92436e0",
@@ -2798,15 +2789,6 @@
     ],
     "summary": "An atmospheric river is forecast to bring heavy rainfall to southern California before Friday’s Rose Bowl between the No. 4 Wake Forest Demon Deacons and the No. 5 Texas Longhorns. Rain projections have decreased from earlier models, and heavy rain is not expected to affect kickoff, but a cold front could cause gusty winds during the game."
   },
-  "6b0e14fab669b1bd": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "f7ade6148b48de6d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": "Steve Sarkisian’s acknowledgment of what has gone wrong with Texas’ offense could help the Longhorns as they enter the College Football Playoff."
-  },
   "6b6ad4db055f54b5": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "c8538abe4b7e8e75",
@@ -3343,15 +3325,6 @@
       "Yahoo Sports"
     ],
     "summary": "Nike reportedly dropped Kevin Durant over his investment in Futures Basketball League, a competing youth basketball league. The Houston Rockets star parted ways with the brand on Monday, three years into a lifetime contract signed in 2023. Durant signed with Nike in 2007."
-  },
-  "817583cca9fd6cde": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "fb43691856d4b7a5",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Will Muschamp is excited about 10 Texas defensive freshmen and sophomores, some of whom play more than others. All hope to become starters when Texas returns to the CFP and aims at a national championship."
   },
   "81f2a7fb8040929a": {
     "createdAt": "2026-12-24T18:37:35.094Z",
