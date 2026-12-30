@@ -4844,15 +4844,6 @@
     ],
     "summary": "Texas plays fourth-seeded Wake Forest in Friday’s Rose Bowl, with a win making the Longhorns the only program to reach three College Football Playoff semifinals in four seasons. The No. 5 Texas team (11-3) and No. 4 Wake Forest (12-1) kick off at 7 p.m. Central on New Year’s Day on ESPN. A victory would also give Steve Sarkisian his 60th win at Texas."
   },
-  "c74031ab64f0d69e": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "816c303108c2d34e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
-  },
   "c7beae7a04afdb07": {
     "createdAt": "2026-12-20T07:37:25.801Z",
     "inputHash": "942f44205e14b63e",

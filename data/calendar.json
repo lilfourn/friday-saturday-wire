@@ -18448,7 +18448,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        535,
         537,
         538,
         539,
@@ -18513,7 +18512,8 @@
         532,
         533,
         536,
-        534
+        534,
+        535
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19429,7 +19429,19 @@
         "Sam Nicholson": "",
         "Steve Clancy": "",
         "Steve Mohnke": "",
-        "Zane Grubbs": ""
+        "Zane Grubbs": "",
+        "Amador Tijerina": "",
+        "Chris Kane": "",
+        "David Chalk": "",
+        "Dennis Magro": "",
+        "Dennis Worley": "",
+        "Gary Erskine": "",
+        "Jim McCutchin": "",
+        "John Langerhans": "",
+        "Lyndon Carter": "",
+        "Mike Markl": "",
+        "Mike West": "",
+        "Pat Davis": ""
       },
       "indexed": 551
     },

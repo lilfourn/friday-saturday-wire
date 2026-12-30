@@ -23,6 +23,24 @@
     "clusterId": "543188094ecf07c6"
   },
   {
+    "id": "58ef7a29d83ece8f",
+    "title": "Can Texas Stop Gio Lopez & the No. 1 Scoring Offense? | Texas vs. Wake Forest Rose Bowl CFP Preview",
+    "url": "https://www.buzzsprout.com/2270061/episodes/20340138-can-texas-stop-gio-lopez-the-no-1-scoring-offense-texas-vs-wake-forest-rose-bowl-cfp-preview.mp3",
+    "source": "3rd & Longhorn",
+    "sourceHomepage": "https://www.buzzsprout.com/2270061",
+    "kind": "podcast",
+    "publishedAt": "2026-12-29T23:00:00.000Z",
+    "snippet": "No. 5 Texas meets No. 4 Wake Forest in the Rose Bowl on New Year's Day, with a trip to the Orange Bowl and the CFP semifinals on the line.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-3rd-and-longhorn",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "58ef7a29d83ece8f"
+  },
+  {
     "id": "02399a7171914c62",
     "title": "Deep Dive Film Room: The Dangers and Opportunities Facing Texas in the Rose Bowl",
     "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/be7e7c37-6649-4068-a5af-a2db099b8346/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=be7e7c37-6649-4068-a5af-a2db099b8346&feed=RDJ7SGEI",
@@ -21300,29 +21318,6 @@
     ],
     "feedId": "kxan-horns-report",
     "clusterId": "4e05ef39d17c01ab"
-  },
-  {
-    "id": "c74031ab64f0d69e",
-    "title": "Tuesday Night Texas Intel as the Horns Prepare for Playoff Opener",
-    "url": "https://on3.com/teams/texas-longhorns/news/tuesday-night-texas-intel-as-the-horns-prepare-for-playoff-opener/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T03:00:12.000Z",
-    "snippet": "Inside Texas shares the absolute latest from the practice field ahead of Texas' opening playoff game against Boise State this Saturday in DKR.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/04/20111146/ut_spring_game_26-1479_robertson.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "c74031ab64f0d69e"
   },
   {
     "id": "14ea12af018b36b0",
