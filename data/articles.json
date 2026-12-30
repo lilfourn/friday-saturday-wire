@@ -1,5 +1,28 @@
 [
   {
+    "id": "11f3d9504b4143ad",
+    "title": "Texas vs Wake Forest Rose Bowl Prediction: College Football Playoff",
+    "url": "https://collegefootballnews.com/college-football/texas-vs-wake-forest-rose-bowl-prediction-college-football-playoff-2027",
+    "source": "College Football News",
+    "sourceHomepage": "https://collegefootballnews.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T07:32:20.000Z",
+    "snippet": "The weather is the story, and Wake Forest and Texas have to fight through it in a wet CFP Quarterfinal.",
+    "image": {
+      "url": "https://collegefootballnews.com/.image/NjE6MDAwMDAwMDAwMDUwNDAw/ncaa-football-acc-championship-wake-forest-at-miami.jpg?profile=rss&x=51&y=39",
+      "width": 1010,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "college-football-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0423fc08b563ff74"
+  },
+  {
     "id": "c50002a3b4a92570",
     "title": "No. 2/2 Men's Basketball runs past East Texas A&M, 97-66",
     "url": "https://texaslonghorns.com/news/2026/12/29/no-2-2-mens-basketball-runs-past-east-texas-am-97-66",
@@ -37,7 +60,7 @@
       "Wake Forest",
       "Kyle Flood"
     ],
-    "clusterId": "9e61b83b9433de53"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "27918a2725d03139",
@@ -125,7 +148,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "9e61b83b9433de53"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "d9cb2a2e9f8c8bee",
@@ -143,7 +166,7 @@
       "texas-football"
     ],
     "feedId": "bon-football",
-    "clusterId": "9e61b83b9433de53"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "d69d2916cdd16b4b",
@@ -166,7 +189,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "9e61b83b9433de53"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "537c26b85ac91711",
@@ -212,7 +235,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "9e61b83b9433de53"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "543188094ecf07c6",
@@ -253,7 +276,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "0423fc08b563ff74"
   },
   {
     "id": "02399a7171914c62",
@@ -21305,28 +21328,6 @@
       "Will Muschamp"
     ],
     "clusterId": "1d6267ec94bb18df"
-  },
-  {
-    "id": "3146d3f2188de0d9",
-    "title": "Scottie Scheffler joins Tiger Woods with fifth straight PGA Tour Player of the Year award",
-    "url": "https://www.cbssports.com/golf/news/scottie-scheffler-tiger-woods-pga-tour-player-of-the-year/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/golf/",
-    "kind": "article",
-    "publishedAt": "2026-12-16T13:34:33.000Z",
-    "snippet": "Scheffler's five consecutive honors ties Woods for the longest streak all time",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/665be7ce-2dc0-4925-9f02-7832836e948b/scottie-schefflers-hands-back-g.jpg"
-    },
-    "topics": [],
-    "feedId": "cbssports-golf",
-    "entities": [
-      "Scottie Scheffler"
-    ],
-    "athletes": [
-      "Scottie Scheffler"
-    ],
-    "clusterId": "3146d3f2188de0d9"
   },
   {
     "id": "14ea12af018b36b0",

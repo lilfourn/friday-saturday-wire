@@ -1416,16 +1416,6 @@
     ],
     "summary": "Florida and Vanderbilt now top the updated Polymarket odds for the 2026-27 SEC basketball championship after Week 7. Texas, LSU and Alabama are also in the running, while South Carolina, Mississippi State and Georgia are listed at 1% each."
   },
-  "3146d3f2188de0d9": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "12c912f9066c66a2",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports",
-      "Bleacher Report"
-    ],
-    "summary": "Scottie Scheffler has been named PGA Tour Player of the Year, also known as the Jack Nicklaus Award, for a fifth consecutive season. His five straight honors tie Tiger Woods for the longest streak in the award's history."
-  },
   "31947649c2faef44": {
     "createdAt": "2026-12-25T00:51:02.816Z",
     "inputHash": "7be9bef489e9fbdb",
