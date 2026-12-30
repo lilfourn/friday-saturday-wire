@@ -2348,15 +2348,6 @@
     ],
     "summary": "Former Texas golfer Scottie Scheffler has tied another one of Tiger Woods' records on the PGA Tour."
   },
-  "5a9b9384f3f5809e": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "b7d182e181cb3155",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "5afe16e60cc15b12": {
     "createdAt": "2026-12-24T05:38:38.540Z",
     "inputHash": "057b014573f8f2ee",
@@ -5936,14 +5927,14 @@
     "summary": "Some Rose Bowl traditions have ended for Texas as the expanded College Football Playoff shortens bowl week. Coach Steve Sarkisian joked that his players can take their own Disneyland trips, and the Longhorns play Wake Forest in a quarterfinal on New Year’s Day. He expects the game itself to feel like the Rose Bowl despite losing events such as the Beef Bowl."
   },
   "f54b4c98d7ab306f": {
-    "createdAt": "2026-12-29T22:38:38.962Z",
-    "inputHash": "d7ace788c9e64d67",
+    "createdAt": "2026-12-30T05:13:18.879Z",
+    "inputHash": "99992774909a52cd",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Burnt Orange Nation",
       "SB Nation"
     ],
-    "summary": "Texas coach Steve Sarkisian expects the new college transfer rules to make players think longer before entering the portal. The Protect College Sports Act, which President Donald Trump will soon sign, limits players to one transfer without penalty. Sarkisian says that restraint could lead to fewer emotional decisions about transferring."
+    "summary": "The Protect College Sports Act will limit college athletes to one penalty-free transfer, with later moves making them ineligible for the next season unless they qualify for an exception. Texas coach Steve Sarkisian says the rule will make players pause before transferring and lead to more rational decisions."
   },
   "f5956bf5b609b2bf": {
     "createdAt": "2026-12-18T17:47:21.824Z",

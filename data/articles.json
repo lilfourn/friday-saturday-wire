@@ -1,5 +1,27 @@
 [
   {
+    "id": "db0186f7418a6c3f",
+    "title": "Rose Bowl Confirms Texas Longhorns vs. Wake Forest Status Amid Flood Watch",
+    "url": "https://www.si.com/college/texas/football/rose-bowl-confirms-texas-longhorns-vs-wake-forest-status-amid-flood-watch",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-30T05:09:44.000Z",
+    "snippet": "Tournament of Roses officials confirmed Tuesday night that the Texas Longhorns vs. Wake Forest CFP Quarterfinal will kick off Friday amid a flood watch.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7928,h_4459,x_0,y_197/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb2jc6asp2gxase5vc.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Wake Forest",
+      "Kyle Flood"
+    ],
+    "clusterId": "9e61b83b9433de53"
+  },
+  {
     "id": "27918a2725d03139",
     "title": "Longhorns Daily News: Women’s basketball’s Madison Booker climbs to second on Texas’ all-time scoring list",
     "url": "https://www.burntorangenation.com/texas-longhorns-basketball/109599/madison-booker-texas-longhorns-scoring-record",
@@ -21306,32 +21328,6 @@
       "Scottie Scheffler"
     ],
     "clusterId": "611bac7dc8693e40"
-  },
-  {
-    "id": "5a9b9384f3f5809e",
-    "title": "The Plays That Won 2 Texas Longhorns Their Awards",
-    "url": "https://www.si.com/college/texas/football/the-plays-that-won-2-texas-longhorns-their-awards",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-16T13:00:00.000Z",
-    "snippet": "Why Colin Simmons and Jelani McDonald won their awards",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5392,h_3033,x_0,y_371/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9xtmn59c9r5txgf20.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Colin Simmons",
-      "Jelani McDonald"
-    ],
-    "athletes": [
-      "Colin Simmons",
-      "Jelani McDonald"
-    ],
-    "clusterId": "5a9b9384f3f5809e"
   },
   {
     "id": "14ea12af018b36b0",
