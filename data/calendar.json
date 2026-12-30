@@ -465,7 +465,7 @@
       "start": "2027-01-06T02:00:00.000Z",
       "date": "2027-01-05",
       "venue": "Athens, Georgia",
-      "tv": "ESPN or ESPNU"
+      "tv": "ESPNU"
     },
     {
       "sport": "Women's Basketball",
@@ -18448,7 +18448,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        538,
         539,
         540,
         541,
@@ -18513,7 +18512,8 @@
         536,
         534,
         535,
-        537
+        537,
+        538
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19451,7 +19451,19 @@
         "Jimmy Crouch": "",
         "Nati Salazar": "",
         "Pat Thompson": "",
-        "Walt Rothe": ""
+        "Walt Rothe": "",
+        "David Hall": "",
+        "Dickie Jones": "",
+        "Hal Richmond": "",
+        "Jack Miller": "",
+        "James Street": "",
+        "Larry Berkman": "",
+        "Larry Hardy": "",
+        "Lou Bagwell": "",
+        "Pat Amos": "",
+        "Randy Peschel": "",
+        "Steve Prater": "",
+        "Tommy Harmon": ""
       },
       "indexed": 551
     },
