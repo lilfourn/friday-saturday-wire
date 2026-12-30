@@ -18440,7 +18440,6 @@
       "slug": "baseball",
       "current": 551,
       "pending": [
-        539,
         540,
         541,
         542,
@@ -18505,7 +18504,8 @@
         534,
         535,
         537,
-        538
+        538,
+        539
       ],
       "schools": {
         "Adrian Rodriguez": "Flower Mound",
@@ -19455,7 +19455,14 @@
         "Pat Amos": "",
         "Randy Peschel": "",
         "Steve Prater": "",
-        "Tommy Harmon": ""
+        "Tommy Harmon": "",
+        "Dennis Kasper": "",
+        "Doug Fell": "",
+        "Ed Mims": "",
+        "Fred Steinmark": "",
+        "Gene Salmon": "",
+        "Larry Horton": "",
+        "Pat Brown": ""
       },
       "indexed": 551
     },
