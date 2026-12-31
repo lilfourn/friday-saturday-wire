@@ -177,7 +177,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31001705/KS8jFBp.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31021214/i6UmynK.jpg"
     },
     "topics": [
       "texas-football"
@@ -749,6 +749,28 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "b6158594a6197227"
+  },
+  {
+    "id": "2feac67b23190491",
+    "title": "‘My Goal Is to Be World No. 1’: DP World Tour Champ Targets Scottie Scheffler's Spot Ahead of 2027 PGA Tour Move",
+    "url": "https://sports.yahoo.com/golf/articles/goal-world-no-1-dp-200716101.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T20:07:16.000Z",
+    "snippet": "Two years ago, Eugenio Chacarra was out of LIV Golf and searching for places to play.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/32af6b4eb80f879d4356d0391058bc45.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "2feac67b23190491"
   },
   {
     "id": "8eaf9fd2227cdd64",
@@ -21174,26 +21196,6 @@
       "Boise State"
     ],
     "clusterId": "b71f6b2718460c1e"
-  },
-  {
-    "id": "3260f4d5933239dd",
-    "title": "Texas Longhorns' 2027 Defensive Roster Blueprint: Considerations, Needs and X-Factors",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-longhorns-2027-defensive-roster-blueprint-considerations-needs-and-x-factors/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T16:16:50.000Z",
-    "snippet": "Inside Texas takes a thorough look at the 2027 Texas roster and what it may need based on a number of factors, including portal and NFL departures, as well as…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/18105038/musch.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "3260f4d5933239dd"
   },
   {
     "id": "21dee9a7b90a216e",

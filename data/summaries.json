@@ -1349,6 +1349,15 @@
     ],
     "summary": "Organizers have postponed the Rose Parade in Pasadena for the first time in its history. The parade was scheduled for New Year's Day. Organizers say the Rose Bowl game between Wake Forest and Texas will be played as scheduled, keeping the CFP quarterfinal on."
   },
+  "2feac67b23190491": {
+    "createdAt": "2026-12-31T07:38:23.743Z",
+    "inputHash": "c8b0f16cc0f15247",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Eugenio Chacarra has rebuilt his career with three DP World Tour titles and a PGA Tour card after leaving LIV Golf. He rose from 134th to 39th in the world rankings and leads the Ryder Cup list, though he still needs half the points to qualify. Chacarra says his goal is world No. 1, with Scottie Scheffler in his sights ahead of a 2027 PGA Tour move."
+  },
   "2feb9d6a6fc65ca4": {
     "createdAt": "2026-12-26T22:11:36.039Z",
     "inputHash": "33e3d42997ffb099",
@@ -1397,15 +1406,6 @@
   "3227814ca729300a": {
     "createdAt": "2026-12-27T19:10:04.184Z",
     "inputHash": "0f833e16e6c91ee7",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
-  },
-  "3260f4d5933239dd": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "03a45818db30b4e8",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
