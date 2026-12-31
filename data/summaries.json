@@ -791,13 +791,15 @@
     "summary": "Texas and Miami won first-round matchups Saturday and are favored in the CFP quarterfinals, along with Georgia and Notre Dame."
   },
   "1dd6954a065b117b": {
-    "createdAt": "2026-12-31T03:39:12.881Z",
-    "inputHash": "aeeddd31459445b7",
+    "createdAt": "2026-12-31T14:38:54.577Z",
+    "inputHash": "f3a0026b4e35adb2",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Inside Texas"
+      "Inside Texas",
+      "HEAVY",
+      "ClutchPoints"
     ],
-    "summary": "Texas coach Steve Sarkisian said his team is preparing for rain at Friday's Rose Bowl with wet-ball drills, cleat options and work on footing and ball handling. Sarkisian said Texas will plan for heavy rain and strong winds, then adjust its approach as conditions become clear."
+    "summary": "Texas coach Steve Sarkisian said the team is preparing for rainy conditions at the Rose Bowl with wet-ball work, ball-handling drills and different cleats. He said the plan accounts for heavy rain, wind and poor field conditions, with adjustments made as the game unfolds. The game against Wake Forest is set for New Year’s Day."
   },
   "1def633253971478": {
     "createdAt": "2026-12-20T02:18:22.876Z",
@@ -1880,15 +1882,6 @@
     ],
     "summary": "Nike ended its partnership with Houston Rockets star Kevin Durant, effective immediately, after a 19-year relationship. Durant, who signed with Nike in 2007 and agreed to a lifetime deal in 2023, reportedly was dropped over his investment in the competing Futures Basketball League. He said he was \"shocked and saddened\" by the move."
   },
-  "47e8cfb6c2e74f90": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "9b9a3307b3e93c3a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
-  },
   "480a94432210001e": {
     "createdAt": "2026-12-30T14:14:42.653Z",
     "inputHash": "9e4767caa04cb2e7",
@@ -2970,15 +2963,6 @@
     ],
     "summary": "The next AP Poll is scheduled for Monday after Week 8 of the college basketball season. Utah State is projected to fall from 17th to 25th after losing to George Washington, while Texas Tech drops from 16th to 19th after a neutral-site loss to Duke."
   },
-  "77a365354db2365d": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "405303cc1faa1a2f",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas is tracking several players planning to enter the NCAA transfer portal before facing Boise State in the College Football Playoff’s first round. Pitt safety Cruce Brookins, a two-time All-ACC selection with 172 career tackles, four interceptions and nine pass breakups, is one of them. North Texas receiver Justin Stevenson and Oklahoma running back Tory Blaylock also plan to enter."
-  },
   "77c3ba805d2aa0f3": {
     "createdAt": "2026-12-28T12:19:26.557Z",
     "inputHash": "4c8a87cacb315a15",
@@ -3163,6 +3147,15 @@
       "Longhorns On SI"
     ],
     "summary": "Mack Brown, Vince Young and Bob Ballou discussed Texas' win over Boise State in the first round of the College Football Playoff on \"THE STAMPEDE: A Podcast on the Texas Longhorns.\" Texas advanced to the Rose Bowl. Will Muschamp was not pleased with the Longhorns' defense after the win."
+  },
+  "7e30f970da093211": {
+    "createdAt": "2026-12-31T14:38:54.577Z",
+    "inputHash": "aa39c33e82e3541a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
   },
   "7e4061697a010f6d": {
     "createdAt": "2026-12-18T18:17:35.678Z",
@@ -3983,20 +3976,21 @@
     "summary": "The Protect College Sports Act is headed to Trump's desk. Its transfer rules, $49 million cap and coaching limits could affect Texas football and college athletics."
   },
   "a28978fb5a1fdaf2": {
-    "createdAt": "2026-12-31T04:16:41.799Z",
-    "inputHash": "350f4d2b5e5f8784",
+    "createdAt": "2026-12-31T14:38:54.577Z",
+    "inputHash": "face58dfd8e4a893",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Sports",
       "Longhorns Wire",
-      "HEAVY",
       "Bleacher Report",
       "SEC Country",
       "EssentiallySports",
+      "HEAVY",
       "ClutchPoints",
-      "On Texas Football"
+      "On Texas Football",
+      "The Morning Kick-Off"
     ],
-    "summary": "Texas returns to the Rose Bowl for a game against Wake Forest Friday with a College Football Playoff semifinal berth on the line. Weather concerns have shifted attention to conditions in Pasadena and a possible kickoff time change. The Rose Parade ahead of the matchup has been postponed for the first time in its history."
+    "summary": "Texas faces Wake Forest in the Rose Bowl on Friday for a spot in the College Football Playoff semifinals. Rain in Pasadena could help Texas' defense and expose its offensive vulnerabilities against Wake Forest. The Rose Parade before the game has been postponed for the first time in its history because of severe weather."
   },
   "a2b006ac04f35b83": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -5277,6 +5271,15 @@
     ],
     "summary": "Texas set up a Rose Bowl meeting with No. 4/4/4 Wake Forest by beating Boise State 44-18 in the College Football Playoff opening round. The game is on Jan. 1."
   },
+  "dcf86507ca633b99": {
+    "createdAt": "2026-12-31T14:38:54.577Z",
+    "inputHash": "b7543e9bfe22da67",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": null
+  },
   "dd27d6e189227d44": {
     "createdAt": "2026-12-28T21:11:35.276Z",
     "inputHash": "b90ea17c2b1c74e0",
@@ -5827,15 +5830,6 @@
     ],
     "summary": "Texas football has three consensus All-Americans, all on defense, for the first time in program history. The American Football Coaches Association's Thursday selections made Rasheem Biles and Colin Simmons the program's 26th and 27th unanimous All-Americans. Jim Thorpe Award-winning safety Jelani McDonald earned consensus honors after receiving first-team recognition from four of five NCAA-recognized selectors, with the Football Writers Association of America the only exception."
   },
-  "f2af67fc3366829f": {
-    "createdAt": "2026-12-21T22:38:27.706Z",
-    "inputHash": "a620f369861df883",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": "Boise State’s success on fourth down has helped the Broncos dominate time of possession this season. That could influence Steve Sarkisian’s approach to Saturday’s College Football Playoff matchup."
-  },
   "f2afb3339a32e187": {
     "createdAt": "2026-12-24T20:14:04.230Z",
     "inputHash": "bc9f310fbfce363e",
@@ -5855,13 +5849,14 @@
     "summary": "Texas coach Steve Sarkisian shared a private message to players and staff after consecutive losses to Oklahoma and Florida, warning against whining and urging unity. Texas responded with six straight wins, entered the playoff as the No. 5 seed and beat Boise State 44-18 on Dec. 19. The Longhorns (11-3) face fourth-seeded Wake Forest (12-1) on Jan. 1 in the Rose Bowl."
   },
   "f2bb6caee378263c": {
-    "createdAt": "2026-12-31T08:38:12.158Z",
-    "inputHash": "b7fd52d34b708d7a",
+    "createdAt": "2026-12-31T14:38:54.577Z",
+    "inputHash": "50cef1509072a712",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "ClutchPoints"
+      "ClutchPoints",
+      "Bleacher Report"
     ],
-    "summary": "No. 5 Texas and No. 4 Wake Forest are still scheduled to play the Rose Bowl on Friday in Pasadena in heavy rain, with the game possibly moving to Saturday. Texas has the size and talent to dominate Wake Forest’s running game if rain makes the Demon Deacons’ passing game difficult, while Wake Forest’s offense is led by Heisman finalist Gio Lopez."
+    "summary": "No. 5 Texas is set to play No. 4 Wake Forest in Friday's Rose Bowl, one of four College Football Playoff quarterfinals. Heavy rain is expected in California throughout Thursday and Friday, prompting talks about potentially moving the game to Saturday. The Rose Bowl Parade was moved to Saturday, but the game remains scheduled for Friday in the rain."
   },
   "f2dc3013e7e38fb9": {
     "createdAt": "2026-12-19T09:11:00.388Z",
@@ -5910,14 +5905,14 @@
     "summary": "Some Rose Bowl traditions have ended for Texas as the expanded College Football Playoff shortens bowl week. Coach Steve Sarkisian joked that his players can take their own Disneyland trips, and the Longhorns play Wake Forest in a quarterfinal on New Year’s Day. He expects the game itself to feel like the Rose Bowl despite losing events such as the Beef Bowl."
   },
   "f54b4c98d7ab306f": {
-    "createdAt": "2026-12-30T17:38:34.492Z",
-    "inputHash": "99992774909a52cd",
+    "createdAt": "2026-12-31T14:38:54.577Z",
+    "inputHash": "d7ace788c9e64d67",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Burnt Orange Nation",
       "SB Nation"
     ],
-    "summary": "College sports will shift to a one-time transfer rule under the Protect College Sports Act, which President Donald Trump will soon sign into law. A second transfer would make a player ineligible for the next season at the new school unless an exception applies, such as graduating or having a head coach leave. Texas coach Steve Sarkisian expects the change to produce more rational rather than emotional transfer decisions."
+    "summary": "Texas coach Steve Sarkisian said the new one-time transfer rule will make college athletes pause before moving and make more rational decisions. The Protect College Sports Act, which President Donald Trump will soon sign into law, limits players to one transfer without penalty, while a later move makes them ineligible for the next season unless an exception applies."
   },
   "f5956bf5b609b2bf": {
     "createdAt": "2026-12-18T17:47:21.824Z",
