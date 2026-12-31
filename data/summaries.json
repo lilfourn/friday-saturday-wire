@@ -581,6 +581,15 @@
     ],
     "summary": "Texas defensive coordinator Will Muschamp recalled Texas' loss to Alabama in the 2009-10 national championship as he prepares for the Rose Bowl on New Year's Day. The No. 5 seed Longhorns face No. 4 seed Wake Forest, with a College Football Playoff semifinal berth on the line. Muschamp praised Gio Lopez and credited Rob Ezell with tailoring Wake Forest's offense to the player's strengths."
   },
+  "14ae5ba9c284caf6": {
+    "createdAt": "2026-12-31T19:10:35.682Z",
+    "inputHash": "31ef69bd3b19a906",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "LA Times"
+    ],
+    "summary": "Texas coach Steve Sarkisian and Wake Forest interim coach Justin Kramer say their teams are ready to play Friday's Rose Bowl in wet conditions instead of delaying the College Football Playoff quarterfinal. Sarkisian said Texas has practiced in wet conditions, while organizers said the game is expected to fall outside the severe weather window that postponed the Rose Parade."
+  },
   "14ea12af018b36b0": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "b8b652181a3979be",
@@ -1790,6 +1799,15 @@
       "NBC Sports"
     ],
     "summary": "The NFL injury report ahead of fantasy championship week includes two season-ending ACL injuries in Miami. De’Von Achane and Malik Washington will miss the rest of the season, while Drake Maye is reportedly out for at least six weeks and will not practice before Week 17."
+  },
+  "452bf25434c40703": {
+    "createdAt": "2026-12-31T19:10:35.682Z",
+    "inputHash": "99ac3b26ffff8eb9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Saturday Down South"
+    ],
+    "summary": "Arch Manning said he has not decided whether to enter the NFL Draft, use the transfer portal or stay with Texas for another season. He is focused on winning the Rose Bowl against Wake Forest and hopes to decide after the national championship. The transfer portal will be open Jan. 4 through Feb. 8."
   },
   "45d4c45814ad85eb": {
     "createdAt": "2026-12-24T00:48:10.133Z",
@@ -4198,15 +4216,6 @@
     ],
     "summary": "Texas beat Boise State 44-18 Saturday to reach the College Football Playoff national quarterfinals. Arch Manning completed 22 of 31 passes for 248 yards and three touchdowns, while freshman running back Derrek Cooper rushed for 143 yards and a touchdown on 20 carries. The Longhorns (11-3) will face No. 4 Wake Forest in the Rose Bowl on New Year's Day."
   },
-  "adf58059763cc047": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "e7f472644d4af5d8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods"
-    ],
-    "summary": null
-  },
   "af1b512d59d73b59": {
     "createdAt": "2026-12-25T22:12:03.356Z",
     "inputHash": "4d0a05b12e76fb27",
@@ -4224,15 +4233,6 @@
       "Inside Texas"
     ],
     "summary": null
-  },
-  "af908bb1b2a36fa2": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "489087d84aab25ab",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "On3's experts picked Indiana, Tennessee and Texas to win their College Football Playoff first-round games. The panel leaned toward Indiana in a 5-4 split, picked Tennessee 7-2 over Iowa and Texas 9-0 over Boise State. No. 9 Indiana opens the playoff Friday night at No. 8 BYU, and the winner will face No. 1 Georgia in the Peach Bowl."
   },
   "af99aace6cec3d82": {
     "createdAt": "2026-12-26T22:11:36.039Z",
@@ -5807,6 +5807,16 @@
     ],
     "summary": "Texas football has three consensus All-Americans, all on defense, for the first time in program history. The American Football Coaches Association's Thursday selections made Rasheem Biles and Colin Simmons the program's 26th and 27th unanimous All-Americans. Jim Thorpe Award-winning safety Jelani McDonald earned consensus honors after receiving first-team recognition from four of five NCAA-recognized selectors, with the Football Writers Association of America the only exception."
   },
+  "f1ea7579ce6bc231": {
+    "createdAt": "2026-12-31T19:10:35.682Z",
+    "inputHash": "9b753ddde59891f3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Clemson receiver Bryant Wesco Jr. plans to enter the NCAA transfer portal and could interest Texas. Wesco was Clemson’s leading receiver this season and has two seasons of eligibility remaining. Oregon State receiver Jesse Legree also plans to enter the portal after leading the country with 1,573 receiving yards, while Texas A&M tackle Tyree Adams is set to enter next month."
+  },
   "f2afb3339a32e187": {
     "createdAt": "2026-12-24T20:14:04.230Z",
     "inputHash": "bc9f310fbfce363e",
@@ -6045,15 +6055,6 @@
       "Bleacher Report"
     ],
     "summary": "Nike cut ties with Houston Rockets star Kevin Durant on Monday over his support of the Futures Basketball League, a direct competitor to Nike's long-running AAU circuit."
-  },
-  "fc0307cdfaffae0f": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "e11ef86a8285d1d2",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "fc14551c3e7d5954": {
     "createdAt": "2026-12-29T04:54:33.530Z",

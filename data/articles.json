@@ -1,5 +1,68 @@
 [
   {
+    "id": "766781d5eda8738e",
+    "title": "Tracking potential Texas transfer portal targets: Clemson WR Bryant Wesco Jr. plans to enter portal",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-bryant-wesco",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T18:55:05.000Z",
+    "snippet": "As the No. 5 Texas Longhorns prepare to face off against the No. 4 Wake Forest Demon Deacons in the College Football Playoff quarterfinals, NCAA transfer…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310241154.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "3d61be31e683c6ce"
+  },
+  {
+    "id": "f1ea7579ce6bc231",
+    "title": "Tracking potential Texas transfer portal targets: Clemson WR Bryant Wesco Jr. plans to enter portal",
+    "url": "https://sports.yahoo.com/college-football/articles/tracking-potential-transfer-portal-targets-171058900.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T18:55:05.000Z",
+    "snippet": "Portal players the Longhorns could have interest in.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/391cd2baca2a1b866fc0332c7652d534.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "3d61be31e683c6ce"
+  },
+  {
+    "id": "b304c7adc1dec165",
+    "title": "Arch Manning plays coy on NCAA transfer portal talk ahead of Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-plays-coy-ncaa-183646225.html",
+    "source": "The Big Lead",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T18:36:46.000Z",
+    "snippet": "Texas quarterback Arch Manning declined to discuss the transfer portal before the Rose Bowl.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_big_lead_articles_114/5aff63ecf186e653ba7a285cd3d11aad.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "ebc82591e6d35240"
+  },
+  {
     "id": "1cd0269581b1c624",
     "title": "What's the difference between Arch Manning in 2025 and in 2026? Sarkisian and players give their thoughts",
     "url": "https://on3.com/teams/texas-longhorns/news/whats-the-difference-between-arch-manning-in-2025-and-in-2026-sarkisian-and-players-give-their-thoughts/",
@@ -24,6 +87,53 @@
       "Arch Manning"
     ],
     "clusterId": "1cd0269581b1c624"
+  },
+  {
+    "id": "b9a56b7f0b8e4424",
+    "title": "Arch Manning Reveals Grandfather Archie’s Advise as Steve Sarkisian Shares Update on QB’s Texas Future",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-reveals-grandfather-archie-183008217.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T18:30:08.000Z",
+    "snippet": "With a place in the CFP semifinals on the line, Arch Manning has advice to lean on before Texas takes on Wake Forest.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/c2c543634cc73616586205c868b5e19f.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "26514a751b7e4bf5"
+  },
+  {
+    "id": "452bf25434c40703",
+    "title": "Arch Manning sets timeline for 2027 decision",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/arch-manning-sets-timeline-for-2027-decision/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T18:29:39.000Z",
+    "snippet": "Arch Manning has provided an update on when he'll make a decision on where he'll be playing football next year.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "452bf25434c40703"
   },
   {
     "id": "c47034091174c940",
@@ -64,6 +174,29 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "dfb943ee66f63dbe"
+  },
+  {
+    "id": "14ae5ba9c284caf6",
+    "title": "Texas, Wake Forest coaches don't want Rose Bowl postponed: 'We've been waiting long enough'",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-wake-forest-coaches-dont-181826724.html",
+    "source": "LA Times",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T18:18:26.000Z",
+    "snippet": "Texas and Wake Forest coaches say their teams are ready to play in wet conditions Friday at the Rose Bowl for their College Football Playoff quarterfinal game.",
+    "image": {
+      "url": "https://media.zenfs.com/en/la_times_articles_853/7c1b8504ad7520676197e9d56ffcd236.jpg",
+      "width": 840,
+      "height": 554
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "14ae5ba9c284caf6"
   },
   {
     "id": "ffc09bb4ae378aef",
@@ -19499,7 +19632,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "972b249bc684e1ee"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "2c4c918dc8b8a67c",
@@ -20047,7 +20180,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "972b249bc684e1ee"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "5055664256b86edf",
@@ -20196,7 +20329,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "972b249bc684e1ee"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -20240,7 +20373,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "972b249bc684e1ee"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "46231507538fce1a",
@@ -20261,7 +20394,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "972b249bc684e1ee"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -20284,7 +20417,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "972b249bc684e1ee"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "9266b3b1b837d805",
@@ -20626,7 +20759,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "972b249bc684e1ee"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "c179b4af0fde5326",
@@ -20889,7 +21022,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "972b249bc684e1ee"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "0c1e612e4fbb9896",
@@ -21095,7 +21228,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "972b249bc684e1ee"
+    "clusterId": "04fcafc99df7877e"
   },
   {
     "id": "d2ba3123282e17ab",
@@ -21122,140 +21255,6 @@
       "Arch Manning"
     ],
     "clusterId": "d2ba3123282e17ab"
-  },
-  {
-    "id": "af908bb1b2a36fa2",
-    "title": "On3's experts predict winners of the College Football Playoff First Round games",
-    "url": "https://on3.com/news/on3-experts-predict-winners-of-the-college-football-playoff-first-round-games/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T02:29:00.000Z",
-    "snippet": "After a long and winding season, the 2026-27 College Football Playoff has finally arrived.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/17142205/Bracket-AFI.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "af908bb1b2a36fa2"
-  },
-  {
-    "id": "adf58059763cc047",
-    "title": "Texas Longhorns Football: All quiet on the Injury Report",
-    "url": "https://www.orangebloods.com/2026/12/17/texas-longhorns-football-all-quiet-on-the-injury-report/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T02:27:22.000Z",
-    "snippet": "Texas Longhorns football and Boise State both released identical Intel from the night before on the updated initial injury reports leading up top Saturday's…",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/09/29180259/Texas-vs-Tennessee-2.jpg",
-      "width": 701,
-      "height": 467
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "orangebloods",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "adf58059763cc047"
-  },
-  {
-    "id": "4695c580fd83863f",
-    "title": "Texas Longhorns Football: Tri Earn Consensus All-America Honors",
-    "url": "https://www.orangebloods.com/2026/12/17/texas-longhorns-football-tri-earn-consensus-all-america-honors/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T02:18:24.000Z",
-    "snippet": "Texas Longhorns Football senior linebacker Rasheem Biles, senior defensive back Jelani McDonald and junior EDGE Colin Simmons garnered All-American honors from…",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/11/15174721/rasheem-biles.jpeg",
-      "width": 2048,
-      "height": 1366
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "orangebloods",
-    "entities": [
-      "Rasheem Biles",
-      "Jelani McDonald",
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Jelani McDonald",
-      "Colin Simmons"
-    ],
-    "clusterId": "4695c580fd83863f"
-  },
-  {
-    "id": "8109fe27b82dd007",
-    "title": "What You Gotta Know About Texas vs. Boise State | IT NITE LIVE",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/2acdf7cd-4096-45fc-9f84-8182021fad6b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=2acdf7cd-4096-45fc-9f84-8182021fad6b&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T02:00:00.000Z",
-    "snippet": "It's time for Round 1 of the CFP vs. Boise State.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/8bcbae64-bc5d-4418-b8e9-e70421867b11/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "972b249bc684e1ee"
-  },
-  {
-    "id": "fc0307cdfaffae0f",
-    "title": "Texas Football Adds New Non-Conference Game to 2030 Schedule",
-    "url": "https://www.si.com/college/texas/football/texas-football-adds-new-non-conference-game-to-2030-schedule",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-18T01:21:00.000Z",
-    "snippet": "The Texas Longhorns are doing some early work to address their future non-conference slate.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2381,h_1339,x_516,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma0hw5med0b6zzmft3.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "fc0307cdfaffae0f"
-  },
-  {
-    "id": "972b249bc684e1ee",
-    "title": "No changes for Texas on CFB Playoff's Thursday Injury Report vs Boise State",
-    "url": "https://on3.com/teams/texas-longhorns/news/no-changes-for-texas-on-cfb-playoffs-thursday-injury-report-vs-boise-state/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T01:20:40.000Z",
-    "snippet": "The Texas Longhorns are gearing up for the Boise State Broncos in the College Football Playoff’s Firat Round matchup on Saturday.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/25181100/Hollywood-Smothers.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "972b249bc684e1ee"
   },
   {
     "id": "21dee9a7b90a216e",
