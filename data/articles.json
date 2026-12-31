@@ -1,5 +1,28 @@
 [
   {
+    "id": "1dd6954a065b117b",
+    "title": "'Lets kick it off': What Texas coach Steve Sarkisian said about Rose Bowl rain",
+    "url": "https://on3.com/teams/texas-longhorns/news/lets-kick-it-off-what-texas-head-coach-steve-sarkisian-said-rose-bowl-rain/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T03:26:23.000Z",
+    "snippet": "Texas head coach Steve Sarkisian is just like any of the rest of us who have vested interest in the Rose Bowl.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/12141930/sark-17.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "1dd6954a065b117b"
+  },
+  {
     "id": "c1693b48be44b47d",
     "title": "No changes for Texas' CFP Quarterfinal, but Wake Forest injury movement on Thursday's Availability Report",
     "url": "https://on3.com/teams/texas-longhorns/news/no-changes-for-texas-cfp-quarterfinal-but-wake-forest-injury-movement-on-thursdays-availability-report/",
@@ -20669,7 +20692,7 @@
       "Steve Sarkisian",
       "Cam Coleman"
     ],
-    "clusterId": "e499e61a92df2c07"
+    "clusterId": "b656c2ecf1aa764f"
   },
   {
     "id": "c52cdfe253b5d472",
@@ -21190,30 +21213,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "1f7d26c8e16ac6d4"
-  },
-  {
-    "id": "e499e61a92df2c07",
-    "title": "Sarkisian: \"The dam's about to break\" with Cam Coleman",
-    "url": "https://on3.com/teams/texas-longhorns/news/sarkisian-the-dams-about-to-break-with-cam-coleman/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T14:50:07.000Z",
-    "snippet": "Texas' big-name WR Cam Coleman hasn't lived up to the billing of the top player in the transfer portal, but Texas head coach Steve Sarkisian still believes…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/08091738/coleman-2.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Cam Coleman",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "e499e61a92df2c07"
   },
   {
     "id": "21dee9a7b90a216e",

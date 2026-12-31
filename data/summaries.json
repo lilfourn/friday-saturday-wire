@@ -810,6 +810,15 @@
     ],
     "summary": "Texas and Miami won first-round matchups Saturday and are favored in the CFP quarterfinals, along with Georgia and Notre Dame."
   },
+  "1dd6954a065b117b": {
+    "createdAt": "2026-12-31T03:39:12.881Z",
+    "inputHash": "aeeddd31459445b7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas coach Steve Sarkisian said his team is preparing for rain at Friday's Rose Bowl with wet-ball drills, cleat options and work on footing and ball handling. Sarkisian said Texas will plan for heavy rain and strong winds, then adjust its approach as conditions become clear."
+  },
   "1def633253971478": {
     "createdAt": "2026-12-20T02:18:22.876Z",
     "inputHash": "a2d5efd2876d07b7",
@@ -5487,17 +5496,6 @@
       "Sporting News"
     ],
     "summary": null
-  },
-  "e499e61a92df2c07": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "8f7cb0f0017b394c",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "Burnt Orange Nation",
-      "On Texas Football"
-    ],
-    "summary": "Steve Sarkisian still believes he can better use Texas wide receiver Cam Coleman's skills after 13 games, despite Coleman not living up to his billing as the top player in the transfer portal."
   },
   "e4de7e41fb83f2db": {
     "createdAt": "2026-12-19T00:25:42.556Z",
