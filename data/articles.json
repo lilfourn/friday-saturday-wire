@@ -1,5 +1,62 @@
 [
   {
+    "id": "9d84bf389e3f14de",
+    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/rose-bowl-weather-updates-news-forecast-rainfall-2027-cfp/1dcbf63f644e0dc0b716be3e",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-31T00:14:01.000Z",
+    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2024-12/Rose%20Bowl.jpg?itok=gLfnvmar"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "clusterId": "9d84bf389e3f14de"
+  },
+  {
+    "id": "768875c203413cdc",
+    "title": "Video: Texas Rising, Episode 3",
+    "url": "https://texaslonghorns.com/news/2026/12/30/mens-basketball-video-texas-rising-episode-3",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T23:50:00.000Z",
+    "snippet": "Texas Rising presented by St. David's HealthCare is a four-part docuseries offering an all-access look at the Men's Basketball program.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/9/22/TEXAS-RISING_16x9.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "clusterId": "768875c203413cdc"
+  },
+  {
+    "id": "0970debee119caf3",
+    "title": "Rose Bowl Officials Asked to Take Urgent Action as Expert Forecasts \"Dangerous\" Conditions for Texas vs. Wake Forest Game",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-officials-asked-urgent-231922714.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T23:19:22.000Z",
+    "snippet": "Texas and Wake Forest have a place in the College Football Playoff semifinals to fight for on Friday, but attention has shifted to the weather.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/59d12f6f5ae8d09840ab8426d9ec5dfd.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "d69d2916cdd16b4b"
+  },
+  {
     "id": "98fcd19cc5578901",
     "title": "Kevin Durant Out for Rockets vs. Warriors in 1st Game Since Draymond Green Trade, Details Revealed",
     "url": "https://bleacherreport.com/articles/25423522-kevin-durant-out-rockets-vs-warriors-1st-game-draymond-green-trade-details-revealed",
@@ -207,7 +264,7 @@
       "Wake Forest",
       "Steve Sarkisian"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "39393629b4aaa41d",
@@ -255,7 +312,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "114dcd5e182f59cb",
@@ -291,7 +348,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "43738b5cfbdc4932",
@@ -478,7 +535,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "0d61fceb4d144fd0",
@@ -518,7 +575,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "47858c5a7c91f374",
@@ -910,7 +967,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "68738a65a799fcbd",
@@ -1058,7 +1115,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "e700aa1005dfffe9",
@@ -1171,7 +1228,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "e85405d05276c680",
@@ -1382,7 +1439,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "6bea63b479c2e138",
@@ -1529,7 +1586,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "4c264e9b5bc63cf4",
@@ -1586,7 +1643,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "410aa08501c483de",
@@ -1609,7 +1666,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "c50002a3b4a92570",
@@ -1649,7 +1706,7 @@
       "Wake Forest",
       "Kyle Flood"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "db0186f7418a6c3f",
@@ -1671,7 +1728,7 @@
       "Wake Forest",
       "Kyle Flood"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "27918a2725d03139",
@@ -1738,7 +1795,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "155dede90ddc37a4",
@@ -1759,7 +1816,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "d9cb2a2e9f8c8bee",
@@ -1777,7 +1834,7 @@
       "texas-football"
     ],
     "feedId": "bon-football",
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "d69d2916cdd16b4b",
@@ -1800,7 +1857,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "58ef7a29d83ece8f"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "537c26b85ac91711",
@@ -21216,68 +21273,6 @@
     ],
     "feedId": "featherduster-sports",
     "clusterId": "9902987b9b2d2816"
-  },
-  {
-    "id": "6b6ad4db055f54b5",
-    "title": "Longhorns' 2027 football schedule: Michigan, Georgia, A&M at DKR",
-    "url": "https://www.audacy.com/talk1370/sports/longhorns-2027-football-schedule-michigan-georgia-am-at-dkr",
-    "source": "Talk 1370",
-    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-17T06:03:43.000Z",
-    "snippet": "The Southeastern Conference finalized Texas Football’s 2027 schedule on Wednesday afternoon, setting up a home-heavy slate with eight games inside the…",
-    "image": {
-      "url": "https://www.audacy.com/media-library/image.jpg?id=68945272&width=1245&height=700&coordinates=0%2C261%2C0%2C262",
-      "width": 1245,
-      "height": 700
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "audacy-talk1370-sports",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "6b6ad4db055f54b5"
-  },
-  {
-    "id": "5e2c3040aff0d213",
-    "title": "REACTION: Texas Improves to PERFECT 12-0 with NICE Win over Memphis | Texas Basketball Postgame",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/fbd00c16-c742-41ac-b395-775bf9ee781a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=fbd00c16-c742-41ac-b395-775bf9ee781a&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T05:00:39.000Z",
-    "snippet": "Texas Longhorns stay perfect at 12-0 after an 88-76 statement win over the Memphis Tigers.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/1d0422cb-9f18-4a1f-abd5-dab179a95776/3000x3000/photo_cutout_version_logo_right_7.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "clusterId": "5e2c3040aff0d213"
-  },
-  {
-    "id": "b750c6f296b9e01e",
-    "title": "Jordan Rodgers says Arch Manning’s ‘lows were too low’ for a first-round pick",
-    "url": "https://www.yardbarker.com/college_football/articles/jordan_rodgers_says_arch_mannings_lows_were_too_low_for_a_first_round_pick/s1_17668_44724295",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-17T04:37:21.000Z",
-    "snippet": "Texas opens the College Football Playoff at home on Saturday, and the argument over what the next few weeks are worth to Arch Manning started before kickoff.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "b750c6f296b9e01e"
   },
   {
     "id": "14ea12af018b36b0",

@@ -181,15 +181,16 @@
     "summary": "Sunday's NFL games bring key absences and stakes in the race for the No. 1 overall pick. The Falcons will be without Bijan Robinson and Drake London against Tampa Bay, which also lacks Bucky Irving. The Chargers and Dolphins face off, and the loser stands to gain ground in the race for the No. 1 pick."
   },
   "06e18ba6e732f381": {
-    "createdAt": "2026-12-30T18:14:57.478Z",
-    "inputHash": "f73943368d3a74cc",
+    "createdAt": "2026-12-31T00:30:15.121Z",
+    "inputHash": "fc83b88d41cca4bd",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Burnt Orange Nation",
       "Longhorns On SI",
+      "Inside Texas Football",
       "Hook 'Em Headlines"
     ],
-    "summary": null
+    "summary": "Texas faces Wake Forest in the Rose Bowl with a chance to set a new program record for wins over opponents ranked in the Associated Press Top 25. The 11-3 Longhorns beat Boise State 44-18 to reach the College Football Playoff quarterfinal, tying their 2024 mark with six ranked victories this season. The game is set for New Year’s Day at 7 p.m. Central on ESPN."
   },
   "072d46c24d2b318a": {
     "createdAt": "2026-12-22T03:08:48.776Z",
@@ -2775,15 +2776,6 @@
     ],
     "summary": "An atmospheric river is forecast to bring heavy rainfall to southern California before Friday’s Rose Bowl between the No. 4 Wake Forest Demon Deacons and the No. 5 Texas Longhorns. Rain projections have decreased from earlier models, and heavy rain is not expected to affect kickoff, but a cold front could cause gusty winds during the game."
   },
-  "6b6ad4db055f54b5": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "c8538abe4b7e8e75",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Talk 1370"
-    ],
-    "summary": "Texas finalized its 2027 football schedule Wednesday, with seven games at Darrell K Royal-Texas Memorial Stadium, the Oklahoma matchup in Dallas, four road games and two byes. The Longhorns open Aug. 28 against New Mexico State and host Michigan in Austin Sept. 4. They close the regular season Friday, Nov. 26, against Texas A&M in the Lone Star Showdown."
-  },
   "6b6dd506cf82b454": {
     "createdAt": "2026-12-24T17:38:07.468Z",
     "inputHash": "1159627db3b8f704",
@@ -2969,6 +2961,15 @@
       "SB Nation"
     ],
     "summary": "The Lakers have holes in their 15-man rotation that may not get filled until early February, prompting consideration of two-way players Arthur Kaluma and Chris Mañon. JJ Redick has mostly favored Jarred Vanderbilt and Adou Thiero in small-ball looks. Kaluma averaged 18.9 points, 6.1 rebounds and 2.4 assists in 16 Coachella Valley games, while Mañon posted 2.1 steals and 0.9 blocks per game."
+  },
+  "768875c203413cdc": {
+    "createdAt": "2026-12-31T00:30:15.121Z",
+    "inputHash": "0b41a7a848bbfc50",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "Texas Rising, presented by St. David's HealthCare, is a four-part docuseries offering an all-access look at the men's basketball program."
   },
   "76b77137ceef4001": {
     "createdAt": "2026-12-18T21:09:28.655Z",
@@ -3860,6 +3861,15 @@
     "sources": [
       "FOX 7 Austin",
       "FOX 4 Dallas-Fort Worth"
+    ],
+    "summary": null
+  },
+  "9d84bf389e3f14de": {
+    "createdAt": "2026-12-31T00:30:15.121Z",
+    "inputHash": "fb4661da49debcae",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
     ],
     "summary": null
   },
