@@ -1027,6 +1027,15 @@
     ],
     "summary": null
   },
+  "26514a751b7e4bf5": {
+    "createdAt": "2026-12-31T18:15:22.778Z",
+    "inputHash": "fc251cc428ceca18",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Texas coach Steve Sarkisian said a day before the Rose Bowl that he did not know whether quarterback Arch Manning would return next season."
+  },
   "26a75deffb9d3343": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "211782865a2340dc",
@@ -2726,6 +2735,16 @@
     ],
     "summary": "Arch Manning could play in the final game of his college football career when Texas faces Wake Forest in the Rose Bowl."
   },
+  "6bcbf481223c1818": {
+    "createdAt": "2026-12-31T18:15:22.778Z",
+    "inputHash": "b91270851a33b3c9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "On Texas Football"
+    ],
+    "summary": "Texas quarterback Arch Manning said he has not decided his future after the season. He hopes to wait until the national championship game to make his decision. Ahead of Texas' Rose Bowl game against Wake Forest on Friday, Manning said he is focused on winning and has three options: return to Austin, enter the NFL Draft or join the Transfer Portal."
+  },
   "6bea63b479c2e138": {
     "createdAt": "2026-12-28T23:11:13.805Z",
     "inputHash": "fcd9980c041af1de",
@@ -2752,6 +2771,16 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "6d4f7175f52d690f": {
+    "createdAt": "2026-12-31T18:15:22.778Z",
+    "inputHash": "9e7e3d61aaca0a20",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints",
+      "Inside Texas Football"
+    ],
+    "summary": "In College Football 27's simulation, Texas defeats Wake Forest 27-24 and advances to the Orange Bowl. Arch Manning's 9-yard touchdown pass to Cam Coleman with 22 seconds left decided the game, with Texas to face Georgia or BYU next."
   },
   "6dbb4046792c4f87": {
     "createdAt": "2026-12-20T11:37:29.077Z",
@@ -3577,13 +3606,19 @@
     "summary": "Nike ended its lifetime partnership with Houston Rockets star Kevin Durant on Monday, making the split effective immediately. Attorney Alex Spiro accused Nike of improperly terminating the 19-year relationship, alleging it was using anti-competitive power against a youth league not affiliated with the company. Durant said he was shocked and saddened to learn the termination followed his investment in a youth basketball league."
   },
   "9485a278be7dc05a": {
-    "createdAt": "2026-12-30T16:39:22.117Z",
-    "inputHash": "dabbf909a1155572",
+    "createdAt": "2026-12-31T18:15:22.778Z",
+    "inputHash": "b15245ab48dfc701",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Longhorns On SI"
+      "Longhorns On SI",
+      "On Texas Football",
+      "Locked On Longhorns",
+      "SEC Country",
+      "College Football News",
+      "CBS Sports",
+      "Texas Longhorns On SI videos"
     ],
-    "summary": null
+    "summary": "Tournament of Roses officials confirmed Tuesday night that No. 5 Texas and No. 4 Wake Forest will play a College Football Playoff quarterfinal Friday in the Rose Bowl, with a semifinal berth on the line. A flood watch is in effect, and wet conditions are expected for the game."
   },
   "9489a42f2b94fa41": {
     "createdAt": "2026-12-24T23:12:21.769Z",
@@ -3992,15 +4027,6 @@
       "The Morning Kick-Off"
     ],
     "summary": "Texas faces Wake Forest in the Rose Bowl on Friday for a spot in the College Football Playoff semifinals. Rain in Pasadena could help Texas' defense and expose its offensive vulnerabilities against Wake Forest. The Rose Parade before the game has been postponed for the first time in its history because of severe weather."
-  },
-  "a2b006ac04f35b83": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "9fdffb48534f580b",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": null
   },
   "a2e1151e55ef54f6": {
     "createdAt": "2026-12-20T01:39:49.505Z",
@@ -4647,18 +4673,16 @@
     "summary": "Texas quarterback Arch Manning plans to seek advice from Vince Young before the Rose Bowl. Young capped Texas' 41-38 comeback over USC in the 2006 BCS National Championship with an 8-yard touchdown run and two-point conversion. Texas is three games from a national championship and faces Wake Forest in the quarterfinals."
   },
   "c1693b48be44b47d": {
-    "createdAt": "2026-12-31T01:41:08.399Z",
-    "inputHash": "c88b5912c6a33b19",
+    "createdAt": "2026-12-31T18:15:22.778Z",
+    "inputHash": "8c02c79073a026d5",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "The Athletic",
-      "Inside Texas Football",
       "Hook 'Em Headlines",
-      "Longhorns On SI",
       "Burnt Orange Nation"
     ],
-    "summary": "Texas made no availability changes, while Wake Forest moved linebacker Isaac Nelson from doubtful to OUT for its College Football Playoff quarterfinal. Texas has six players listed as OUT, though Hero Kanu and Hollywood Smothers are making progress and are likely to be available in the semifinal if the Horns win. Wake Forest also has running back Ty Clark III, safety Rushaun Tongue and cornerback Devin Cook OUT."
+    "summary": "No. 5 Texas made no changes to its availability report, while No. 4 Wake Forest moved linebacker Isaac Nelson from doubtful to out. Texas has six players out, with Hero Kanu and Hollywood Smothers making progress and likely available for the semifinal if Texas wins. Wake Forest also has Ty Clark III, Rushaun Tongue and Devin Cook out."
   },
   "c1e23c4f3899bc96": {
     "createdAt": "2026-12-24T14:14:27.422Z",
@@ -5132,23 +5156,6 @@
     ],
     "summary": "Andre Cojoe will miss Texas's College Football Playoff quarterfinal against Wake Forest at the Rose Bowl on Friday. Cojoe, who appeared in all but one game in 2026 and started five times, was listed out on Tuesday. A Texas win could set up a rematch of the SEC Championship Game against Georgia, and the Rose Bowl winner will face Georgia or BYU in the Orange Bowl semifinal."
   },
-  "d723574bd941d285": {
-    "createdAt": "2026-12-19T23:10:15.460Z",
-    "inputHash": "9deecc432a23eb07",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Athletic",
-      "Inside Texas",
-      "SB Nation",
-      "Burnt Orange Nation",
-      "The Sporting News",
-      "Sporting News",
-      "AZCentral | The Arizona Republic",
-      "Yahoo Sports",
-      "CBS Sports"
-    ],
-    "summary": "No. 5 Texas hosts Boise State in the first round of the College Football Playoff on December 19 at Darrell K. Royal-Texas Memorial Stadium."
-  },
   "d8414a61fadeb98c": {
     "createdAt": "2026-12-21T15:38:51.390Z",
     "inputHash": "bf484383cd642e48",
@@ -5327,15 +5334,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "TexasLonghorns.com"
-    ],
-    "summary": null
-  },
-  "de1e82fc5d64de7c": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "f112deaca37b7445",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
     ],
     "summary": null
   },

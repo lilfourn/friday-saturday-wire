@@ -1,5 +1,100 @@
 [
   {
+    "id": "ac3b40194bd400d7",
+    "title": "Steve Sarkisian and Texas aren't ducking any smoke (or rain) at the Rose Bowl",
+    "url": "https://hookemheadlines.com/steve-sarkisian-texas-longhorns-arent-ducking-any-smoke-or-rain-at-rose-bowl",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T18:00:00.000Z",
+    "snippet": "The Texas Longhorns and head coach Steve Sarkisian are ready to spot the ball against the Wake Forest Demon Deacons and just play in the quarterfinal matchup.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5695,h_3203,x_0,y_327/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mb69w5ew65f2c43z98.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "clusterId": "1dd6954a065b117b"
+  },
+  {
+    "id": "6bcbf481223c1818",
+    "title": "Texas QB Arch Manning addresses future ahead of Rose Bowl",
+    "url": "https://on3.com/news/texas-qb-arch-manning-addresses-future-ahead-of-rose-bowl/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T17:46:10.000Z",
+    "snippet": "Ahead of Texas‘ Rose Bowl clash against Wake Forest on Friday, quarterback Arch Manning was asked about his next steps following the season.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31115249/On3-afi-hookly-2.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "ebc82591e6d35240"
+  },
+  {
+    "id": "6d4f7175f52d690f",
+    "title": "Texas vs. Wake Forest results according to College Football 27",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-results-174432341.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T17:44:32.000Z",
+    "snippet": "We’ve got the Texas vs. Wake Forest Rose Bowl results according to College Football 27 .",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/08c12a69c971bae1e43b61e348925fd2.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "70a331f518a3ceb8"
+  },
+  {
+    "id": "26514a751b7e4bf5",
+    "title": "Arch Manning, Steve Sarkisian Address QB's Texas Future amid 2027 NFL Draft Buzz",
+    "url": "https://bleacherreport.com/articles/25550899-arch-manning-steve-sarkisian-address-qbs-texas-future-amid-2027-nfl-draft-buzz",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-31T17:21:30.000Z",
+    "snippet": "Texas head coach Steve Sarkisian says that, as of the day before the Rose Bowl, he doesn't know if quarterback Arch Manning plans to return next season.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311316410_0_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Arch Manning",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "26514a751b7e4bf5"
+  },
+  {
     "id": "7e221e11f58380be",
     "title": "Arch Manning's Texas Future Addressed by Steve Sarkisian amid 2027 NFL Draft Rumors",
     "url": "https://bleacherreport.com/articles/25550899-arch-mannings-texas-future-addressed-steve-sarkisian-amid-2027-nfl-draft-rumors",
@@ -22,7 +117,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "7e221e11f58380be"
+    "clusterId": "26514a751b7e4bf5"
   },
   {
     "id": "ebc82591e6d35240",
@@ -43,7 +138,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "41281fc8fc1dd79d"
+    "clusterId": "ebc82591e6d35240"
   },
   {
     "id": "503bf26a4b9866c6",
@@ -1083,7 +1178,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "06e18ba6e732f381"
+    "clusterId": "70a331f518a3ceb8"
   },
   {
     "id": "6cf8cfa908a368e2",
@@ -1663,7 +1758,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "06e18ba6e732f381"
+    "clusterId": "70a331f518a3ceb8"
   },
   {
     "id": "befad1b3fb2a4039",
@@ -2324,7 +2419,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "06e18ba6e732f381"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "480a94432210001e",
@@ -19977,7 +20072,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "46231507538fce1a",
@@ -19998,7 +20093,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -21056,7 +21151,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "2a2090170af6b6d6"
   },
   {
     "id": "f845c0a2041d39e2",
@@ -21146,84 +21241,6 @@
       "Sean Miller"
     ],
     "clusterId": "6426889c1644cb24"
-  },
-  {
-    "id": "672bb032fb29d729",
-    "title": "Ex-Texas RB Tre Wisner to enter transfer portal, per report",
-    "url": "https://www.saturdaydownsouth.com/news/college-football/ex-texas-rb-tre-wisner-to-enter-transfer-portal-per-report/",
-    "source": "Saturday Down South",
-    "sourceHomepage": "https://www.saturdaydownsouth.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T21:43:18.000Z",
-    "snippet": "Ex-Texas star running back Tre Wisner is reportedly heading to the transfer portal yet again after spending just 1 season at Florida State.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-down-south",
-    "clusterId": "672bb032fb29d729"
-  },
-  {
-    "id": "a2b006ac04f35b83",
-    "title": "Walter Payton and 9 more of the greatest HBCU football players of all time",
-    "url": "https://hookemheadlines.com/walter-payton-and-9-more-of-the-greatest-hbcu-football-players-of-all-time",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T21:32:35.000Z",
-    "snippet": "These are 10 of the greatest players in the history of HBCU football.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3900,h_2193,x_0,y_193/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/194/01m0b6dd2cx1tfqaef7q.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "a2b006ac04f35b83"
-  },
-  {
-    "id": "de1e82fc5d64de7c",
-    "title": "Cody Campbell comparing Cole Hutson to Thomas Castellanos completely misses the mark",
-    "url": "https://hookemheadlines.com/cody-campbell-comparing-cole-hutson-to-thomas-castellanos-completely-misses-mark",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T21:15:00.000Z",
-    "snippet": "The Texas Tech Red Raiders are completely missing the mark on what the Thomas Castellanos situation actually is, and Cole Hutson is catching uncalled for…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5043,h_2836,x_0,y_343/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma2nq9dgg8bqgjnt89.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Cole Hutson"
-    ],
-    "athletes": [
-      "Cole Hutson"
-    ],
-    "clusterId": "de1e82fc5d64de7c"
-  },
-  {
-    "id": "d723574bd941d285",
-    "title": "How to watch CFP First Round No. 21 Boise State at No. 5 Texas: TV channel and streaming options for December 19",
-    "url": "https://www.nytimes.com/athletic/7871190/2026/12/17/boise-state-vs-texas-stream-how-to-watch-dec-19/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T21:10:26.000Z",
-    "snippet": "Find out how to watch the Boise State Broncos play the Texas Longhorns, with time, TV channel and streaming information.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19141056/a1HrA94.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "d723574bd941d285"
   },
   {
     "id": "21dee9a7b90a216e",
