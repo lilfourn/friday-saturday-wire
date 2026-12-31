@@ -1,5 +1,26 @@
 [
   {
+    "id": "b9d0356f76148fee",
+    "title": "Steve Sarkisian Has Lost Just One Rose Bowl, and Texas Fans Remember It Well",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-has-lost-just-one-rose-bowl-and-texas-fans-remember-it-well",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-31T15:38:19.000Z",
+    "snippet": "Texas Longhorns fans have an attachment to the 2006 Rose Bowl for Steve Sarkisian; it's a bit different.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2433,h_1368,x_830,y_20/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb5ed90mnkvv6rgn6c.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "e4e5ae4fcbd0b645"
+  },
+  {
     "id": "d19ef13a2e53082d",
     "title": "Texas vs. Wake Forest NIL money breakdown: How Deamon Deacons compare to $50M Longhorns roster",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-wake-forest-nil-money-longhorns-demon-deacons-roster/c40fec192b2c498487865261",
@@ -17010,9 +17031,9 @@
     "publishedAt": "2026-12-20T00:22:43.000Z",
     "snippet": "AUSTIN, Texas (AP) — Two weeks ago, Arch Manning wore a sling on his throwing arm after taking a beating in a loss in the Southeastern Conference title game.",
     "image": {
-      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -18790,9 +18811,9 @@
     "publishedAt": "2026-12-19T05:25:30.000Z",
     "snippet": "AUSTIN, Texas — Fifth-seeded Texas is preparing to host No. 12 Boise State in the first round of the College Football Playoff , with the Longhorns heavily…",
     "image": {
-      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -21180,29 +21201,6 @@
     ],
     "feedId": "pod-inside-texas-football",
     "clusterId": "582a37df2c863e46"
-  },
-  {
-    "id": "844fcbca4dfe9005",
-    "title": "Steve Sarkisian says Texas' pass protection is improving. Can Texas prove it in the CFP?",
-    "url": "https://on3.com/teams/texas-longhorns/news/steve-sarkisian-says-texas-pass-protection-is-improving-can-texas-prove-it-in-the-cfp/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T17:59:22.000Z",
-    "snippet": "Texas ranks 117th nationally in sacks allowed per game.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/05183605/arch-5.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "844fcbca4dfe9005"
   },
   {
     "id": "21dee9a7b90a216e",

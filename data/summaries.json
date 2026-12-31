@@ -3286,15 +3286,6 @@
     ],
     "summary": null
   },
-  "844fcbca4dfe9005": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "f1c76f399a4f78ea",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Texas coach Steve Sarkisian says the Longhorns' pass protection has improved since the SEC championship game. Texas ranks 117th nationally in sacks allowed per game, and Saturday will test that claim in the College Football Playoff."
-  },
   "858e25103f793f1a": {
     "createdAt": "2026-12-28T16:14:53.235Z",
     "inputHash": "8faa50e4479facc6",
@@ -4454,6 +4445,18 @@
       "CBS Sports"
     ],
     "summary": "Miami moved to No. 5 in the reseeded College Football Playoff bracket, bumping Texas out of that spot entering the quarterfinals. Georgia holds the No. 1 seed, while four teams with first-round byes look to reverse a 1-7 quarterfinal record."
+  },
+  "b9d0356f76148fee": {
+    "createdAt": "2026-12-31T16:14:32.485Z",
+    "inputHash": "06c056d7bc649fb0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI",
+      "ClutchPoints",
+      "Inside Texas",
+      "HEAVY"
+    ],
+    "summary": null
   },
   "b9e63cf4e6e7682c": {
     "createdAt": "2026-12-29T05:18:32.611Z",
