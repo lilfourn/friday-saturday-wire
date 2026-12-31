@@ -1,5 +1,26 @@
 [
   {
+    "id": "f2bb6caee378263c",
+    "title": "Texas vs. Wake Forest Rose Bowl is going to be played in the rain. Who has the advantage in the weather?",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-rose-080853440.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T08:08:53.000Z",
+    "snippet": "Arguably the most intriguing of the four College Football Playoff quarterfinals on the slate is the last one, when No. 5 Texas heads out to Pasadena to take on…",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/3f98231e56c913f23343b38addb01417.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "f2bb6caee378263c"
+  },
+  {
     "id": "2f92e51d496a20e4",
     "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
     "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
@@ -21175,27 +21196,6 @@
       "Colin Simmons"
     ],
     "clusterId": "024693edff99b7c0"
-  },
-  {
-    "id": "b71f6b2718460c1e",
-    "title": "Should Texas be on upset alert and the latest on the Longhorns' injuries heading into the CFP | Boise State vs Texas preview | Hoorns247 Podcast",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/serve.castfire.com/audio/9224107/9224107_2026-12-17-161107.192.mp3?rssID=6016",
-    "source": "Horns247 Podcast",
-    "sourceHomepage": "https://247sports.com/college/texas/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T16:18:10.000Z",
-    "snippet": "Horns247's Eric Henry and David Eckert are joined by B.J. Rains of Bronco Nation News to preview Texas' CFP matchup with Boise State, the latest on the…",
-    "image": {
-      "url": "https://images.castfire.com/image/661/0/0/0/0-8382533.tmb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-horns247",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "b71f6b2718460c1e"
   },
   {
     "id": "21dee9a7b90a216e",

@@ -5874,6 +5874,15 @@
     ],
     "summary": "Texas coach Steve Sarkisian shared a private message to players and staff after consecutive losses to Oklahoma and Florida, warning against whining and urging unity. Texas responded with six straight wins, entered the playoff as the No. 5 seed and beat Boise State 44-18 on Dec. 19. The Longhorns (11-3) face fourth-seeded Wake Forest (12-1) on Jan. 1 in the Rose Bowl."
   },
+  "f2bb6caee378263c": {
+    "createdAt": "2026-12-31T08:38:12.158Z",
+    "inputHash": "b7fd52d34b708d7a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "No. 5 Texas and No. 4 Wake Forest are still scheduled to play the Rose Bowl on Friday in Pasadena in heavy rain, with the game possibly moving to Saturday. Texas has the size and talent to dominate Wake Forest’s running game if rain makes the Demon Deacons’ passing game difficult, while Wake Forest’s offense is led by Heisman finalist Gio Lopez."
+  },
   "f2dc3013e7e38fb9": {
     "createdAt": "2026-12-19T09:11:00.388Z",
     "inputHash": "e068453fefb88071",
