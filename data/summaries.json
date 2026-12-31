@@ -545,15 +545,6 @@
     ],
     "summary": "Texas coach Steve Sarkisian faces Wake Forest in the College Football Playoff quarterfinals, with a win sending the Longhorns to the semifinals. The game plan will have to revolve around stopping Wake Forest's elite wide receiver."
   },
-  "10ed659e5d30d47e": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "82fafb24cf1e84f2",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas and Nebraska met again in the NCAA Tournament three years after the Longhorns swept the Cornhuskers for a second consecutive national championship. Nebraska entered Friday's regional semifinal undefeated, while Texas lost in four sets and finished its season at 17-10. The defeat ended Texas's run at the Sweet 16 and marked its most losses in a season since 2003."
-  },
   "113a2afb9ed6befd": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "aebfeab12a31aaa0",
@@ -737,13 +728,13 @@
     "summary": "Farah O'Keefe was named Golfweek's Female Amateur of the Year for 2026. The world's No. 1 amateur won three times in the spring, finished runner-up at the SEC Championship and captured the NCAA Women's Golf Championship. She also led the U.S. with a 5-0 record to a Curtis Cup victory and made the semifinals of the Women's British Amateur."
   },
   "1a0bde839859b234": {
-    "createdAt": "2026-12-30T19:38:23.837Z",
-    "inputHash": "aabf3ccdeac12454",
+    "createdAt": "2026-12-31T01:41:08.399Z",
+    "inputHash": "fdde2c297a3ce7ec",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Yahoo Sports"
     ],
-    "summary": "Bijan Robinson expects to play for the Falcons against the New Orleans Saints in Week 17 after missing Sunday's loss to Tampa Bay. He sat out with a bursa sac injury, not a knee sprain, marking his first missed game in a four-season NFL career. Atlanta was 4-11 and last in the NFC South before facing the Saints."
+    "summary": "Bijan Robinson plans to return for Atlanta's Week 17 game against the New Orleans Saints after missing Sunday's loss to Tampa Bay, his first absence in his four-season NFL career. He told reporters he was ready to play, saying the issue was a bursa sac injury rather than a knee sprain. The 4-11 Falcons enter the game last in the NFC South."
   },
   "1a6d99336973be3a": {
     "createdAt": "2026-12-29T14:14:00.934Z",
@@ -1238,21 +1229,6 @@
       "Burnt Orange Nation"
     ],
     "summary": "Penn State offensive lineman Cooper Cousins is entering the NCAA transfer portal, and Texas is tracking other potential targets. Cousins earned honorable mention All-Big Ten honors this year, made 12 starts and has two years remaining. The list also includes Auburn linebacker Xavier Atkins, who led the Tigers with 9.0 sacks last season, Pitt safety Cruce Brookins and North Texas receiver Justin Stevenson."
-  },
-  "2c271922451b0b71": {
-    "createdAt": "2026-12-19T17:37:33.118Z",
-    "inputHash": "3f21279cb935b09f",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines",
-      "Horns247 Podcast",
-      "The Morning Kick-Off",
-      "Inside Texas",
-      "SEC Country",
-      "FOX 7 Austin",
-      "Talk 1370"
-    ],
-    "summary": "Fifth-seeded Texas will host No. 12 Boise State in the opening round of the 2026 College Football Playoff on Saturday. The Longhorns will play at Darrell K Royal-Texas Memorial Stadium."
   },
   "2c4c918dc8b8a67c": {
     "createdAt": "2026-12-19T21:10:08.344Z",
@@ -1841,13 +1817,13 @@
     "summary": "Former meteorologist Ken Clark urged officials to make timely decisions on the Rose Parade and Rose Bowl game after the National Weather Service issued a rare high-risk flooding designation for the Los Angeles area. He said public safety should take priority over tradition and logistics, and Wednesday was the time to act. The Rose Bowl said Friday’s 7 p.m. Central kickoff remains set."
   },
   "4481681bacae4954": {
-    "createdAt": "2026-12-29T19:38:10.937Z",
-    "inputHash": "20fb46eb2f524467",
+    "createdAt": "2026-12-31T01:41:08.399Z",
+    "inputHash": "7dd182a66567affa",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "NBC Sports"
     ],
-    "summary": "The NFL injury report covers fantasy-relevant players going into Week 17. Miami's De’Von Achane and Malik Washington have torn ACLs that will end their seasons, and quarterback Malik Willis will undergo season-ending surgery. Kyle McCord is expected to start the Dolphins' final two regular-season games."
+    "summary": "The NFL injury report ahead of fantasy championship week includes two season-ending ACL injuries in Miami. De’Von Achane and Malik Washington will miss the rest of the season, while Drake Maye is reportedly out for at least six weeks and will not practice before Week 17."
   },
   "45d4c45814ad85eb": {
     "createdAt": "2026-12-24T00:48:10.133Z",
@@ -1876,15 +1852,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines"
-    ],
-    "summary": null
-  },
-  "463847c95104f98c": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "9f9788e07d5090ae",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
     ],
     "summary": null
   },
@@ -4179,6 +4146,15 @@
     ],
     "summary": "The Longhorns are back in the Rose Bowl after another impressive campaign under head coach Steve Sarkisian."
   },
+  "a83cab483192415b": {
+    "createdAt": "2026-12-31T01:41:08.399Z",
+    "inputHash": "008bce3a062ac70f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": "The storm has postponed the Tournament of Roses Parade. A longtime meteorologist wants Friday's Rose Bowl between No. 4 Wake Forest and No. 5 Texas postponed too."
+  },
   "a906d45d0bfb3076": {
     "createdAt": "2026-12-24T19:38:06.911Z",
     "inputHash": "5bffc938e21a245c",
@@ -4670,6 +4646,20 @@
       "Athlon Sports"
     ],
     "summary": "Texas quarterback Arch Manning plans to seek advice from Vince Young before the Rose Bowl. Young capped Texas' 41-38 comeback over USC in the 2006 BCS National Championship with an 8-yard touchdown run and two-point conversion. Texas is three games from a national championship and faces Wake Forest in the quarterfinals."
+  },
+  "c1693b48be44b47d": {
+    "createdAt": "2026-12-31T01:41:08.399Z",
+    "inputHash": "c88b5912c6a33b19",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "The Athletic",
+      "Inside Texas Football",
+      "Hook 'Em Headlines",
+      "Longhorns On SI",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas made no availability changes, while Wake Forest moved linebacker Isaac Nelson from doubtful to OUT for its College Football Playoff quarterfinal. Texas has six players listed as OUT, though Hero Kanu and Hollywood Smothers are making progress and are likely to be available in the semifinal if the Horns win. Wake Forest also has running back Ty Clark III, safety Rushaun Tongue and cornerback Devin Cook OUT."
   },
   "c1e23c4f3899bc96": {
     "createdAt": "2026-12-24T14:14:27.422Z",
@@ -5727,17 +5717,6 @@
     ],
     "summary": "The Chiefs lost 23-20 Monday night after coach Andy Reid chose Justin Tucker's 68-yard field goal attempt over a 50-yard Hail Mary pass by Patrick Mahomes. Tucker missed, and Reid later defended the decision, saying he made a 70-yard field goal in pregame warmups."
   },
-  "eaba479695389695": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "b6fa00f006ef3e04",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "Inside Texas Football",
-      "Longhorns On SI"
-    ],
-    "summary": "No. 5 Texas will host No. 12 Boise State on Saturday at DKR in the opening round of the College Football Playoff. Boise State has a plan to set a trap for Texas, and the Longhorns need a way to avoid it."
-  },
   "eacdedf2b30c9f77": {
     "createdAt": "2026-12-22T21:38:18.763Z",
     "inputHash": "2bd4fecb460afa61",
@@ -6113,16 +6092,6 @@
       "Orangebloods"
     ],
     "summary": "Texas turns to SEC play Saturday, Jan. 2, when Florida visits Moody Center. The Longhorns are undefeated at 13-0."
-  },
-  "fdfb4d4b2ff5e189": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "eaf01fa1606532ba",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI",
-      "Orangebloods"
-    ],
-    "summary": null
   },
   "fe275f2c8e71eff6": {
     "createdAt": "2026-12-26T22:39:13.982Z",

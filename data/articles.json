@@ -1,5 +1,108 @@
 [
   {
+    "id": "c1693b48be44b47d",
+    "title": "No changes for Texas' CFP Quarterfinal, but Wake Forest injury movement on Thursday's Availability Report",
+    "url": "https://on3.com/teams/texas-longhorns/news/no-changes-for-texas-cfp-quarterfinal-but-wake-forest-injury-movement-on-thursdays-availability-report/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T01:16:54.000Z",
+    "snippet": "No. 5 Texas released no changes, but Wake Forest had some injury movement for the 2027 Rose Bowl in Thursday's College Football Playoff Availability Report…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/18085656/kanu.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "06e18ba6e732f381"
+  },
+  {
+    "id": "a83cab483192415b",
+    "title": "Storm postpones Tournament of Roses Parade as longtime meteorologist wants Rose Bowl postponed",
+    "url": "https://www.yardbarker.com/college_football/articles/storm_postpones_tournament_of_roses_parade_as_longtime_meteorologist_wants_rose_bowl_postponed/s1_13132_44780246",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-31T01:16:46.000Z",
+    "snippet": "The biggest story going into Friday's Rose Bowl game isn't No. 4 Wake Forest or No. 5 Texas.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "a83cab483192415b"
+  },
+  {
+    "id": "4481681bacae4954",
+    "title": "NFL Week 17 Injury Report: Updates on Bijan Robinson, Drake London, Davante Adams, Jahmyr Gibbs",
+    "url": "https://sports.yahoo.com/fantasy/articles/nfl-week-17-injury-report-191208315.html",
+    "source": "NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T01:15:00.000Z",
+    "snippet": "Track the injuries to know around the NFL leading into fantasy championship week.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "athletes": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "4481681bacae4954"
+  },
+  {
+    "id": "518359aeae63fca3",
+    "title": "How to watch CFP Quarterfinal No. 5 Texas vs. No. 4 Wake Forest: TV channel and streaming options for January 1",
+    "url": "https://www.nytimes.com/athletic/7899683/2026/12/30/texas-vs-wake-forest-stream-how-to-watch-jan-1/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T01:12:01.000Z",
+    "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30201200/et2YdIA.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Alex January"
+    ],
+    "clusterId": "06e18ba6e732f381"
+  },
+  {
+    "id": "9eef0db30184172c",
+    "title": "Rose Bowl parade postponed before Wake Forest-Texas CFP clash due to ‘atmospheric river’",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-parade-postponed-wake-011142118.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T01:11:42.000Z",
+    "snippet": "The Rose Parade ahead of the Texas vs. Wake Forest College Football Playoff clash has been postponed for the first time in its history due to severe weather in…",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/2fb74418b9e823f67f1195b797a1164b.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "d69d2916cdd16b4b"
+  },
+  {
     "id": "9a74afe48fa8a378",
     "title": "Rose Bowl parade postponement won’t impact game’s schedule, for now",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109665/rose-bowl-game-time-weather-parade",
@@ -108,6 +211,24 @@
     "clusterId": "803671d0fe5dc1f3"
   },
   {
+    "id": "d48398b688e4b999",
+    "title": "Rose Bowl's QB Matchup, Swing Factors, and CFP Quarterfinal Picks with Michael Shapiro",
+    "url": "https://www.spreaker.com/episode/rose-bowl-s-qb-matchup-swing-factors-and-cfp-quarterfinal-picks-with-michael-shapiro--77319109",
+    "source": "The Craig Way Show",
+    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-30T23:53:41.000Z",
+    "snippet": "Austin American-Statesman reporter and Texas Longhorns Insider Michael Shapiro joins Jake Herman to analyze the quarterback matchup at the Rose Bowl and other…",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-craig-way",
+    "clusterId": "d48398b688e4b999"
+  },
+  {
     "id": "768875c203413cdc",
     "title": "Video: Texas Rising, Episode 3",
     "url": "https://texaslonghorns.com/news/2026/12/30/mens-basketball-video-texas-rising-episode-3",
@@ -124,6 +245,27 @@
     ],
     "feedId": "texaslonghorns-mbball",
     "clusterId": "768875c203413cdc"
+  },
+  {
+    "id": "d8d9c03f266bdab6",
+    "title": "Texas MBB's High Ceiling, Joe Sterling's Big Night, and SEC Lookahead with Jalen Brown",
+    "url": "https://www.spreaker.com/episode/texas-mbb-s-high-ceiling-joe-sterling-s-big-night-and-sec-lookahead-with-jalen-brown--77319086",
+    "source": "The Craig Way Show",
+    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-30T23:47:45.000Z",
+    "snippet": "Orangebloods' Jalen Brown joins Jake Herman to talk Texas men's basketball, breaking down Joe Sterling's impact in a victory over East Texas A&M, Matas…",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "pod-craig-way",
+    "athletes": [
+      "Joe Sterling"
+    ],
+    "clusterId": "d8d9c03f266bdab6"
   },
   {
     "id": "0970debee119caf3",
@@ -2332,25 +2474,6 @@
       "AJ Milwee"
     ],
     "clusterId": "81debd7e3e40d2b8"
-  },
-  {
-    "id": "4481681bacae4954",
-    "title": "NFL Week 17 Injury Report: Updates on Bijan Robinson, Drake London, Davante Adams, and Jahmyr Gibbs",
-    "url": "https://sports.yahoo.com/fantasy/articles/nfl-week-17-injury-report-191208315.html",
-    "source": "NBC Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/",
-    "kind": "article",
-    "publishedAt": "2026-12-29T19:12:08.000Z",
-    "snippet": "Track the injuries to know around the NFL, all in one place.",
-    "topics": [],
-    "feedId": "yahoo-nfl",
-    "entities": [
-      "Bijan Robinson"
-    ],
-    "athletes": [
-      "Bijan Robinson"
-    ],
-    "clusterId": "4481681bacae4954"
   },
   {
     "id": "78eaaee0d3a665ac",
@@ -19159,7 +19282,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "b0f3552524407778"
   },
   {
     "id": "46231507538fce1a",
@@ -19180,7 +19303,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "b0f3552524407778"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -20238,7 +20361,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "b0f3552524407778"
   },
   {
     "id": "f845c0a2041d39e2",
@@ -20405,7 +20528,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d723574bd941d285"
+    "clusterId": "b0f3552524407778"
   },
   {
     "id": "4b31b8458561d2b1",
@@ -20586,7 +20709,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "eaba479695389695"
+    "clusterId": "b0f3552524407778"
   },
   {
     "id": "b3004bee74431731",
@@ -20729,7 +20852,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "eaba479695389695"
+    "clusterId": "b0f3552524407778"
   },
   {
     "id": "47e8cfb6c2e74f90",
@@ -20812,7 +20935,7 @@
       "texas-athletics"
     ],
     "feedId": "orangebloods",
-    "clusterId": "fdfb4d4b2ff5e189"
+    "clusterId": "ee4193d2326a074b"
   },
   {
     "id": "088ede0c769b33e6",
@@ -21093,128 +21216,6 @@
     "clusterId": "e499e61a92df2c07"
   },
   {
-    "id": "463847c95104f98c",
-    "title": "The CFP Is Texas’ Chance to Give Its Historically Decorated Defense a Legacy",
-    "url": "https://www.si.com/college/texas/football/the-cfp-is-texas-chance-to-give-its-historically-decorated-defense-a-legacy",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-17T14:30:00.000Z",
-    "snippet": "Texas has a chance to put its defense in all-time conversations, but what would it take?",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6132,h_3449,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma03dqfxjee1h4nrs4.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "463847c95104f98c"
-  },
-  {
-    "id": "eaba479695389695",
-    "title": "How Texas can escape Boise State's trap",
-    "url": "https://on3.com/teams/texas-longhorns/news/how-texas-can-escape-boise-states-trap/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T13:50:55.000Z",
-    "snippet": "The Boise State Broncos have a plan to set a trap for Texas in the playoff game at DKR on Saturday.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/28101521/horns-3.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "eaba479695389695"
-  },
-  {
-    "id": "10ed659e5d30d47e",
-    "title": "Where Texas volleyball stands three years removed from a national championship",
-    "url": "https://www.burntorangenation.com/texas-longhorns-volleyball/108968/texas-longhorns-volleyball-2026-season-recap",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T13:04:00.000Z",
-    "snippet": "Three years after the Texas Longhorns swept the Nebraska Cornhuskers to capture their second consecutive national championship, the two programs met again in…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2297560785.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "bon-all",
-    "clusterId": "10ed659e5d30d47e"
-  },
-  {
-    "id": "2c271922451b0b71",
-    "title": "Texas vs. Boise State: How to watch, weather, announcers, and more for the 1st-round CFP game",
-    "url": "https://hookemheadlines.com/texas-vs-boise-state-how-to-watch-weather-announcers-and-more-for-1st-round-cfp-game",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T13:00:01.000Z",
-    "snippet": "Everything you need to know as the Texas Longhorns and the Boise State Broncos get ready to clash in the first round of the College Football Playoff.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3741,h_2104,x_688,y_100/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01m9zve3cr612eqfxmh6.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "2c271922451b0b71"
-  },
-  {
-    "id": "fdfb4d4b2ff5e189",
-    "title": "Texas Basketball \"Really Close\" to Scheduling Series With Illinois",
-    "url": "https://www.si.com/college/texas/basketball/texas-basketball-really-close-to-scheduling-series-with-illinois",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-17T13:00:01.000Z",
-    "snippet": "The Texas Longhorns have already been getting to work at building their non-conference schedule for next season.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3669,h_2063,x_0,y_1752/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma17rskdbjc213svhb.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "fdfb4d4b2ff5e189"
-  },
-  {
-    "id": "90d074cc7ab8cd60",
-    "title": "Longhorns Daily News: Trevor Goosby becomes first Texas player to win FWAA Courage Award",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109057/trevor-goosby-fwaa-courage-award-texas-longhorns",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T12:25:00.000Z",
-    "snippet": "On Wednesday, Texas Longhorns senior left tackle Trevor Goosby became the first player in program history to win the Capital One Orange Bowl-FWAA Courage…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2305766748.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Trevor Goosby"
-    ],
-    "athletes": [
-      "Trevor Goosby"
-    ],
-    "clusterId": "90d074cc7ab8cd60"
-  },
-  {
     "id": "21dee9a7b90a216e",
     "title": "Offensive line paves way for scoring explosion in 41-22 win over Dripping Springs",
     "url": "https://westlakefeatherduster.com/2026/12/17/offensive-line-paves-way-for-scoring-explosion-in-41-22-win-over-dripping-springs/",
@@ -21306,9 +21307,9 @@
     "publishedAt": "2026-12-11T20:01:01.000Z",
     "snippet": "C.E. King punched its ticket to the state semifinals for a second straight season with a 50-10 rout of district rival Atascocita in the Region III final, the…",
     "image": {
-      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1245&height=700&coordinates=0%2C104%2C0%2C104",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "westlake"
