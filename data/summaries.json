@@ -763,6 +763,15 @@
     ],
     "summary": null
   },
+  "1cd0269581b1c624": {
+    "createdAt": "2026-12-31T18:38:09.086Z",
+    "inputHash": "d3fa7031cefab63b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Arch Manning said Texas would not have to play in the Cheez-It Bowl again after leading the Longhorns to the Rose Bowl against Wake Forest. Texas entered the College Football Playoff as a No. 5 overall seed after winning its final six games. Coach Steve Sarkisian and teammates said Manning’s greatest change is his more visible, relaxed personality, not a major leap as a passer."
+  },
   "1cdee853d6d3479e": {
     "createdAt": "2026-12-27T03:37:53.469Z",
     "inputHash": "d4ae77a8950ab984",
@@ -1150,22 +1159,6 @@
       "Yahoo Sports"
     ],
     "summary": null
-  },
-  "2a2090170af6b6d6": {
-    "createdAt": "2026-12-19T20:36:37.498Z",
-    "inputHash": "9a30608852c7fac0",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "SB Nation",
-      "Burnt Orange Nation",
-      "The Sporting News",
-      "Sporting News",
-      "AZCentral | The Arizona Republic",
-      "Yahoo Sports",
-      "CBS Sports"
-    ],
-    "summary": "No. 5 Texas will host No. 12 Boise State in the first round of the College Football Playoff on Saturday at Darrell K. Royal-Texas Memorial Stadium. Kickoff is set for 2:40 pm (CT) on December 19th, 2026, on TNT and HBO Max. The teams have never met."
   },
   "2a23e92132e5ccfc": {
     "createdAt": "2026-12-24T19:11:27.206Z",
@@ -1761,15 +1754,6 @@
       "Yardbarker"
     ],
     "summary": "NFL scouts are divided over Arch Manning's professional outlook before the College Football Playoff quarterfinal at the Rose Bowl. Manning must soon decide whether to remain in college or declare for the pros."
-  },
-  "4419b9499311c72d": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "7dff5a892eb9b677",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
   },
   "442e9c0c4fa00b0a": {
     "createdAt": "2026-12-21T14:42:56.448Z",
@@ -2576,15 +2560,6 @@
       "TexasLonghorns.com"
     ],
     "summary": "Cristin Cline, a former Oregon and Kansas setter, joins the Longhorns for the 2027 season."
-  },
-  "6426889c1644cb24": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "29e24a35e408509e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": "Texas has won all 12 of its games for the first time since the 2009-10 season, in a football and basketball school. Second-year head coach Sean Miller has assembled one of the deepest rosters in college basketball."
   },
   "649aa0d8a7fcc736": {
     "createdAt": "2026-12-21T20:14:41.868Z",
@@ -3583,15 +3558,6 @@
     ],
     "summary": "Texas quarterback MJ Morris is scouting Wake Forest's offense as the Longhorns prepare for next week's Rose Bowl matchup. The three-time transfer is imitating Heisman Trophy finalist Gio Lopez and wearing his No. 3 while running Wake Forest's offense for the No. 5 Texas scout team. Lopez has thrown for 3,123 yards and 25 touchdowns with two interceptions this season."
   },
-  "93b09cfb26b05bf4": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "8c90c531e2218cfb",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": "Boise State safety Travis Anderson has five interceptions, giving the Broncos one of the nation's most productive takeaway seasons. That creates a dangerous matchup with Texas quarterback Arch Manning, who has struggled with turnovers."
-  },
   "9485819ef2e7976a": {
     "createdAt": "2026-12-22T21:38:18.763Z",
     "inputHash": "e92c48409a24bec8",
@@ -4045,16 +4011,6 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
-  },
-  "a391a96e0d7ea922": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "3cb6d1f60b39e4ad",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com",
-      "Orangebloods"
-    ],
-    "summary": "Rasheem Biles and Colin Simmons earned unanimous All-American honors, becoming the 26th and 27th players in Texas history, while Jelani McDonald earned consensus recognition."
   },
   "a411bdead806db39": {
     "createdAt": "2026-12-20T05:39:13.623Z",
@@ -4738,6 +4694,15 @@
     ],
     "summary": null
   },
+  "c47034091174c940": {
+    "createdAt": "2026-12-31T18:38:09.086Z",
+    "inputHash": "6e8c05d8c206374c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "c472be2cff484aa9": {
     "createdAt": "2026-12-29T21:11:31.673Z",
     "inputHash": "bc269bc9858bd6bb",
@@ -5392,6 +5357,15 @@
       "Longhorns Wire"
     ],
     "summary": null
+  },
+  "dfb943ee66f63dbe": {
+    "createdAt": "2026-12-31T18:38:09.086Z",
+    "inputHash": "e529bd11899824ed",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "College football’s playoff run shows the value of evaluating players beyond recruiting rankings and developing them over time. Utah walk-on Jackson Bennee played four sports in high school. Quarterback Devon Dampier followed offensive coordinator Jason Beck from New Mexico to Utah, where he has thrown 59 touchdowns against 14 interceptions over the last two years and led the team to the semifinals and an undefeated record."
   },
   "dfd50fcf7f40d70d": {
     "createdAt": "2026-12-20T06:41:02.251Z",
