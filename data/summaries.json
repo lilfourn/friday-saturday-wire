@@ -2911,6 +2911,15 @@
     ],
     "summary": "Arch Manning’s NIL valuation was listed at $6.8 million in August 2025 and $2.5 million a year later, though a formula change affects the figures and they are not his actual earnings. He reportedly agreed to take less team money so Texas could invest in players around him. The 11-3 Longhorns are in the CFP quarterfinals, two wins from the national championship game."
   },
+  "75a20144dd5e51dc": {
+    "createdAt": "2026-12-31T17:11:26.884Z",
+    "inputHash": "83f4673471d02324",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Bill Simmons floated a hypothetical trade sending Rockets Kevin Durant and Steven Adams for Jaylen Brown, and argued the Rockets would take an on-court production downgrade. He cited Durant’s greater efficiency and 40.8% shooting from 3-point range since 2021-22. Durant is owed $43.9 million this season, compared with Brown’s $57.1 million."
+  },
   "75f914d72bf2e006": {
     "createdAt": "2026-12-20T23:39:35.884Z",
     "inputHash": "227d07d020f69cb1",
@@ -4105,6 +4114,15 @@
     ],
     "summary": "No. 5 Texas defeated No. 12 Boise State 44-18 on Saturday in the College Football Playoff first round to advance. Arch Manning threw three touchdown passes to Ryan Wingo, while Boise State lost starting quarterback Maddux Madsen to injury. The Broncos trailed 24-0 at halftime and had earned the final Group of Six playoff berth over schools including USC and Alabama."
   },
+  "a6e8e4935abf7ec5": {
+    "createdAt": "2026-12-31T17:11:26.884Z",
+    "inputHash": "45361c37f70058d9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas released a Rose Bowl hype video called 'Whatever it takes' featuring Vince Young ahead of Friday's game against the Wake Forest Demon Deacons. The Longhorns are playing for a College Football Playoff semifinals berth, and the video stresses that Texas will play whether conditions are rainy or not."
+  },
   "a706816d44c739e2": {
     "createdAt": "2026-12-26T20:12:56.083Z",
     "inputHash": "129aa9c30fc357d7",
@@ -4741,15 +4759,6 @@
       "Gridiron Heroics"
     ],
     "summary": "Arch Manning says he has thoroughly enjoyed his time at Texas, praising the city, education, passionate fans, balance across sports, teammates, coaches and academic advisers. The 11-3 Longhorns face 12-1 Wake Forest in the College Football Playoff quarterfinal at the Rose Bowl on Jan. 1. A win keeps their title run alive, while Manning can return to Austin for 2027, enter the transfer portal or head to the NFL Draft."
-  },
-  "c52cdfe253b5d472": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "6715b357669212ef",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report"
-    ],
-    "summary": "Yaxel Lendeborg said in a new video that he disliked the Golden State Warriors when Kevin Durant left the Oklahoma City Thunder to join them ahead of the 2016-17 season."
   },
   "c5eff6bfa21e581e": {
     "createdAt": "2026-12-29T03:19:24.698Z",

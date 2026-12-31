@@ -1,5 +1,49 @@
 [
   {
+    "id": "a6e8e4935abf7ec5",
+    "title": "WATCH: Texas releases ‘Whatever it takes’ Rose Bowl hype video",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109675/texas-longhorns-rose-bowl-hype-video-vince-young",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T16:41:27.000Z",
+    "snippet": "The Texas Longhorns are back at the Rose Bowl with a College Football Playoff semifinals berth on the line Friday against the Wake Forest Demon Deacons.",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2187072057.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "a6e8e4935abf7ec5"
+  },
+  {
+    "id": "20c22e4c61af62ae",
+    "title": "Rose Bowl weather updates: Storm rolls in ahead of Texas vs Wake Forest game in CFP",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-weather-updates-storm-163906732.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T16:39:06.000Z",
+    "snippet": "Just one day before the 2027 Rose Bowl Game, Texas and Wake Forest make plans on how to handle the stormy weather hitting California.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/8f779712eb48371fe01105edb9f2afc7e2d279d7fd253934461afabf04e04a49/lightyear_networkapi/resizefill_w560_h448%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fe57b01c28c621b457c3acd3c24b5a738.jpg",
+      "width": 560,
+      "height": 448
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "54accab5fd4db803"
+  },
+  {
     "id": "3fdf72be266c50b1",
     "title": "NFL Draft 2027 Scouting Report for Texas CB Bo Mascoe",
     "url": "https://bleacherreport.com/articles/25549163-nfl-draft-2027-scouting-report-texas-cb-bo-mascoe",
@@ -81,7 +125,7 @@
     "entities": [
       "Steve Sarkisian"
     ],
-    "clusterId": "e4e5ae4fcbd0b645"
+    "clusterId": "1dd6954a065b117b"
   },
   {
     "id": "d19ef13a2e53082d",
@@ -126,6 +170,28 @@
       "Wake Forest"
     ],
     "clusterId": "5a2699bc24493e17"
+  },
+  {
+    "id": "75a20144dd5e51dc",
+    "title": "Bill Simmons’ Kevin Durant trade idea is so, so bad",
+    "url": "https://sports.yahoo.com/nba/articles/bill-simmons-kevin-durant-trade-145306006.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nba/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T14:53:06.000Z",
+    "snippet": "Bill Simmons has a new trade idea for the Rockets.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/59cb5a9c1093d0d5c778467f0377a5dc.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nba",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "athletes": [
+      "Kevin Durant"
+    ],
+    "clusterId": "75a20144dd5e51dc"
   },
   {
     "id": "9d1023c8025e3651",
@@ -210,7 +276,7 @@
       "Steve Sarkisian",
       "Wake Forest"
     ],
-    "clusterId": "e4e5ae4fcbd0b645"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "eca512a275036e5e",
@@ -296,7 +362,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "f2bb6caee378263c"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "5020ae6973a05d5c",
@@ -317,7 +383,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "f2bb6caee378263c"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "f8d36c7d92531eb2",
@@ -359,7 +425,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "f2bb6caee378263c"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "2f92e51d496a20e4",
@@ -415,7 +481,7 @@
     "entities": [
       "Steve Sarkisian"
     ],
-    "clusterId": "e4e5ae4fcbd0b645"
+    "clusterId": "1dd6954a065b117b"
   },
   {
     "id": "c32162511a0367a0",
@@ -570,7 +636,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d69d2916cdd16b4b"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "9a74afe48fa8a378",
@@ -948,7 +1014,7 @@
       "Wake Forest",
       "Steve Sarkisian"
     ],
-    "clusterId": "e4e5ae4fcbd0b645"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "39393629b4aaa41d",
@@ -996,7 +1062,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d69d2916cdd16b4b"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "114dcd5e182f59cb",
@@ -1241,7 +1307,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d69d2916cdd16b4b"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "0d61fceb4d144fd0",
@@ -1696,7 +1762,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d69d2916cdd16b4b"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "68738a65a799fcbd",
@@ -1957,7 +2023,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d69d2916cdd16b4b"
+    "clusterId": "7adc236467dd04ca"
   },
   {
     "id": "e85405d05276c680",
@@ -19779,7 +19845,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f08806895a7fecec"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "46231507538fce1a",
@@ -19800,7 +19866,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f08806895a7fecec"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -20858,7 +20924,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f08806895a7fecec"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "f845c0a2041d39e2",
@@ -21025,7 +21091,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f08806895a7fecec"
+    "clusterId": "d723574bd941d285"
   },
   {
     "id": "4b31b8458561d2b1",
@@ -21145,68 +21211,6 @@
       "Boise State"
     ],
     "clusterId": "932f98e877b1ebae"
-  },
-  {
-    "id": "b656c2ecf1aa764f",
-    "title": "Steve Sarkisian believes the dam is about to break for Texas WR Cam Coleman",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109095/cam-coleman-steve-sarkisian-college-football-playoff",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T19:49:14.000Z",
-    "snippet": "After 13 games, Texas Longhorns head coach Steve Sarkisian still remains bullish about the possibility of better utilizing the skill set of junior wide…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2309426129.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Steve Sarkisian",
-      "Cam Coleman"
-    ],
-    "clusterId": "b656c2ecf1aa764f"
-  },
-  {
-    "id": "c52cdfe253b5d472",
-    "title": "Yaxel Lendeborg Says He 'Hated Everything About' Kevin Durant-Era Warriors in New Video",
-    "url": "https://bleacherreport.com/articles/25546423-yaxel-lendeborg-says-he-hated-everything-about-kevin-durant-era-warriors-new-video",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-17T19:10:22.000Z",
-    "snippet": "Yaxel Lendeborg says he wasn't a fan of the Golden State Warriors back when Kevin Durant left the Oklahoma City Thunder to join the franchise ahead of the…",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2304738714_large_cropped.jpg"
-    },
-    "topics": [],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Kevin Durant"
-    ],
-    "clusterId": "c52cdfe253b5d472"
-  },
-  {
-    "id": "f08806895a7fecec",
-    "title": "No. 5 Texas vs. No. 12 Boise State: How to Watch, Odds, Injuries, and More",
-    "url": "https://www.si.com/college/texas/football/no-5-texas-vs-no-12-boise-state-how-to-watch-odds-injuries-and-more",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-17T19:00:02.000Z",
-    "snippet": "The opening round of the College Football Playoff is here and the Texas Longhorns will welcome the Boise State Broncos to Austin",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7455,h_4193,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma1g3xh99j6k47pj72.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "f08806895a7fecec"
   },
   {
     "id": "21dee9a7b90a216e",
