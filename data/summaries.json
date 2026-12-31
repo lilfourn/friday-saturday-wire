@@ -128,6 +128,17 @@
     ],
     "summary": "Texas' weekly statistical review shows Derrek Cooper emerging at running back, Ryan Wingo performing strongly, an improved offensive line and the defense stopping Boise State's strong rushing attack."
   },
+  "04d9796e5d5d3c47": {
+    "createdAt": "2026-12-31T21:37:49.824Z",
+    "inputHash": "3619ba4ad7e655ab",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods",
+      "Hook 'Em Headlines",
+      "TexasLonghorns.com"
+    ],
+    "summary": "No. 3 Texas opened SEC play with a 70-50 win over Georgia on New Year’s Eve."
+  },
   "0582c80af660bfb0": {
     "createdAt": "2026-12-27T20:38:00.448Z",
     "inputHash": "b5325f6e5c775543",
@@ -998,6 +1009,20 @@
     ],
     "summary": "Texas finished 10-3 and will host No. 12 Boise State on Saturday after the College Football Playoff selection committee placed the Longhorns fifth, giving them no first-round bye. A 34-17 loss to Georgia left Texas with three losses. The Longhorns would play Wake Forest in a potential Rose Bowl quarterfinal."
   },
+  "26bce4063bbecfb3": {
+    "createdAt": "2026-12-31T21:37:49.824Z",
+    "inputHash": "288db41148b6388c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report",
+      "ClutchPoints",
+      "USA TODAY Sports",
+      "LA Times",
+      "Austin Horns Fan",
+      "NY Post Sports"
+    ],
+    "summary": "Texas and Wake Forest coaches say their teams are ready to play in wet conditions at the Rose Bowl and do not want their College Football Playoff quarterfinal postponed. The game will be the most weather-affected of the three remaining quarterfinals."
+  },
   "26caf8c7545c002d": {
     "createdAt": "2026-12-24T12:18:01.692Z",
     "inputHash": "4a8caa8e018f96ef",
@@ -1341,21 +1366,6 @@
       "SB Nation"
     ],
     "summary": "Cleveland Cavaliers forward Jaylon Tyson will miss at least two weeks with an ankle injury. The team removed him from the rotation as he rehabbed the injury and will re-evaluate him after that period. In 17 games, Tyson is averaging 6.6 points per game, shooting 33% overall and 27% from three-point range."
-  },
-  "32ca6ab901bd8fc6": {
-    "createdAt": "2026-12-20T11:37:29.077Z",
-    "inputHash": "8cb0ffdb6b8ad5f4",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report",
-      "Yahoo Sports",
-      "ProFootball Talk on NBC Sports",
-      "CBS Sports",
-      "SB Nation",
-      "Hook 'Em Headlines",
-      "USA TODAY Sports"
-    ],
-    "summary": "Quinn Ewers will start at quarterback for the Jacksonville Jaguars on Sunday against the Houston Texans after Trevor Lawrence was ruled out Friday. Lawrence suffered a concussion in last week's win over the Pittsburgh Steelers and remains in the league's concussion protocol. Ewers is set to make his first 2026 start."
   },
   "32f05714750062c4": {
     "createdAt": "2026-12-19T17:08:54.878Z",
@@ -1973,6 +1983,15 @@
     ],
     "summary": "Pro Football Focus released a 2027 NFL mock draft with six quarterbacks in the first round. Oklahoma State QB Drew Mestemaker is projected to go first to Miami, while Ohio State WR Jeremiah Smith goes second to Tennessee. The draft is scheduled for April 29th to May 1st in Washington D.C."
   },
+  "4ff9d10c1154c0c3": {
+    "createdAt": "2026-12-31T21:37:49.824Z",
+    "inputHash": "22518ed81c699708",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas started SEC play with a win over Georgia that gave the Longhorns their first conference victory of the season."
+  },
   "501ed0b42520a8ea": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "bc5ffc51e29450e2",
@@ -2244,23 +2263,19 @@
     ],
     "summary": "Texas will wear its icy white road jerseys with a Rose Bowl patch when it plays Wake Forest in the CFP quarterfinal. The No. 5 Longhorns take the field at 7 p.m. Central on New Year's Day. The winner will face Georgia or BYU in the semifinal at the Orange Bowl game on Jan. 14."
   },
-  "59c25fad32618767": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "accb68ee901f2ee4",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
-  },
   "5a2699bc24493e17": {
-    "createdAt": "2026-12-31T15:12:10.365Z",
-    "inputHash": "574bca9643f90e58",
+    "createdAt": "2026-12-31T21:37:49.824Z",
+    "inputHash": "cfc5787d5a23108d",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Orangebloods"
+      "Orangebloods",
+      "Inside Texas Football",
+      "Burnt Orange Nation",
+      "Inside Texas",
+      "SEC Country",
+      "HEAVY"
     ],
-    "summary": null
+    "summary": "Texas faces Wake Forest in Friday's Rose Bowl, with a College Football Playoff semifinals berth on the line. The game is in Pasadena."
   },
   "5a42648de4c7c0e5": {
     "createdAt": "2026-12-28T18:15:45.578Z",
@@ -4403,6 +4418,15 @@
     ],
     "summary": "Texas women's basketball finished non-conference play with a 76-60 win over Harvard. Madison Booker moved into second on the Longhorns' all-time career scoring list."
   },
+  "b9a15fa69bfa6130": {
+    "createdAt": "2026-12-31T21:37:49.824Z",
+    "inputHash": "5e1044278859d201",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas and Wake Forest meet in Friday's Rose Bowl, with the battle along the line of scrimmage drawing attention. The Demon Deacons average 7.3 yards per play but have surrendered quarterback pressure on 40.9% of passing dropbacks, the second-highest rate among Power Four programs. Consistent Texas pressure and an efficient performance from Arch Manning could help the Longhorns advance to the Orange Bowl."
+  },
   "b9b611ae60679411": {
     "createdAt": "2026-12-21T16:14:45.293Z",
     "inputHash": "c7783e622f8924c0",
@@ -5789,16 +5813,6 @@
       "Longhorns Wire"
     ],
     "summary": "Texas remains No. 2 in the latest USA TODAY Sports Coaches Poll behind Illinois, which has held the top spot for three weeks. The Longhorns beat Prairie View A&M 117-55 before the Christmas break. Texas hosts East Texas A&M tomorrow before opening SEC play against No. 6 Florida on Saturday, Jan. 2."
-  },
-  "f18454d616fc0c12": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "fa2098eea6f39763",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SB Nation",
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas football has three consensus All-Americans, all on defense, for the first time in program history. The American Football Coaches Association's Thursday selections made Rasheem Biles and Colin Simmons the program's 26th and 27th unanimous All-Americans. Jim Thorpe Award-winning safety Jelani McDonald earned consensus honors after receiving first-team recognition from four of five NCAA-recognized selectors, with the Football Writers Association of America the only exception."
   },
   "f1ea7579ce6bc231": {
     "createdAt": "2026-12-31T19:10:35.682Z",
