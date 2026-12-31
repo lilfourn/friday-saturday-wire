@@ -945,6 +945,29 @@
     "clusterId": "1a0bde839859b234"
   },
   {
+    "id": "70e2a4547b2ad491",
+    "title": "Texas Basketball: Behind the scenes speeches by Sean Miller",
+    "url": "https://www.orangebloods.com/2026/12/30/texas-basketball-behind-the-scenes-speeches-by-sean-miller/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-30T19:00:00.000Z",
+    "snippet": "Get an inside look at Texas Basketball in the latest episode of 'Texas Rising', featuring exclusive behind-the-scenes content.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/30222003/OB-Headline-picture-template-17.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Sean Miller"
+    ],
+    "clusterId": "70e2a4547b2ad491"
+  },
+  {
     "id": "1f7da50fbf89579f",
     "title": "Longtime meteorologist calls on Rose Bowl to postpone game amid Pasadena severe weather threat",
     "url": "https://on3.com/news/longtime-meteorologist-calls-on-rose-bowl-to-postpone-game-amid-pasadena-severe-weather-threat/",
@@ -21177,27 +21200,6 @@
       "Boise State"
     ],
     "clusterId": "f62b5c31d1f8ff73"
-  },
-  {
-    "id": "66939b640a164ec6",
-    "title": "Texas closing in on a home-and-home with Illinois speaks to where Sean Miller has the Horns",
-    "url": "https://hookemheadlines.com/texas-closing-in-on-home-and-home-with-illinois-speaks-to-where-sean-miller-has-longhorns",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T16:05:00.000Z",
-    "snippet": "The Texas Longhorns are the No. 2 team in the nation, and they may have an upcoming series against the only team ranked ahead of them, the No. 1 Illinois…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2712,h_1525,x_0,y_73/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma26zbr1ncqbxg11ny.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Sean Miller"
-    ],
-    "clusterId": "66939b640a164ec6"
   },
   {
     "id": "21dee9a7b90a216e",
