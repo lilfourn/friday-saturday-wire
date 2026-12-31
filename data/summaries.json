@@ -2286,6 +2286,15 @@
     ],
     "summary": null
   },
+  "5a2699bc24493e17": {
+    "createdAt": "2026-12-31T15:12:10.365Z",
+    "inputHash": "574bca9643f90e58",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": null
+  },
   "5a42648de4c7c0e5": {
     "createdAt": "2026-12-28T18:15:45.578Z",
     "inputHash": "97a0e0c091830133",
@@ -2944,15 +2953,6 @@
       "ClutchPoints"
     ],
     "summary": "Texas faces Wake Forest in Friday's College Football Playoff quarterfinal at the Rose Bowl after a 26-point win over Boise State. Heavy rain is expected in Southern California, but Rose Bowl officials said there was no chance the game would be moved."
-  },
-  "7791b9904dd90149": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "c83558d74a2e9343",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports"
-    ],
-    "summary": "Texas is 12-0 and ranked first in the Top 25 & 1, with Matas Vokietaitis leading the way. The Longhorns have a nation-best four Quad 1 victories and are set for a New Year's weekend showdown with Florida."
   },
   "779d0b942535e98d": {
     "createdAt": "2026-12-26T22:11:36.039Z",
@@ -3802,6 +3802,15 @@
       "SB Nation"
     ],
     "summary": "Kansas City signed Justin Tucker off the practice squad, putting Tucker and Harrison Butker on the 53-man roster. Tucker has handled kicking duties for the last two games. Special teams coordinator Dave Toub said the Chiefs cannot use both kickers on game day and plan to return to Butker if Tucker fails, with four regular-season games left."
+  },
+  "9d1023c8025e3651": {
+    "createdAt": "2026-12-31T15:12:10.365Z",
+    "inputHash": "c0d5c6fa65b6fbec",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Bijan Robinson and Chris Lindstrom are the Atlanta Falcons' 2026 Pro Bowlers, the team's only two selections. Robinson is fourth in the NFL in rushing yardage and earns the honor for a third straight year. Lindstrom is selected for a fifth straight season and is again rated by Pro Football Focus as the league's best run-blocking guard."
   },
   "9d4b3161c2b66892": {
     "createdAt": "2026-12-22T03:08:48.776Z",
