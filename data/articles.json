@@ -1,5 +1,132 @@
 [
   {
+    "id": "37ec23a8385ffae2",
+    "title": "No. 3 Texas Women’s Basketball Pulls Past Georgia In Conference Opener",
+    "url": "https://on3.com/teams/texas-longhorns/news/no-3-texas-womens-basketball-pulls-past-georgia-in-conference-opener/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T22:26:38.000Z",
+    "snippet": "No. 3 Texas Women's Basketball opened up the Southeastern Conference with a 20-point victory over the Georgia Lady Bulldogs in Athens.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/04091407/book-1.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "04d9796e5d5d3c47"
+  },
+  {
+    "id": "13ded9fa50d0cc35",
+    "title": "Where to watch Texas vs. Wake Forest: TV channel, kickoff time, odds, prediction for Rose Bowl",
+    "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-where-to-watch-tv-channel-stream-kickoff-time-rose-bowl-2027/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T22:23:50.000Z",
+    "snippet": "The Longhorns and Demon Deacons will meet in soggy Pasadena on Friday night in the last CFP quarterfinal",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/31/033f01cc-7d73-49e5-9934-afd3a033f5a8/wake.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "518359aeae63fca3"
+  },
+  {
+    "id": "b35468920e6d08d0",
+    "title": "Sark says: Five non-weather things Steve Sarkisian said Rose Bowl Eve and why they matter",
+    "url": "https://on3.com/teams/texas-longhorns/news/sark-says-five-non-weather-things-steve-sarkisian-said-rose-bowl-eve/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T22:22:29.000Z",
+    "snippet": "There's a college football game in Pasadena, Calif., tomorrow.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31161850/sark-9.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "b35468920e6d08d0"
+  },
+  {
+    "id": "1c336e4d6bfc5d7f",
+    "title": "No. 3 Women’s Basketball wins SEC opener, 70-50 at Georgia",
+    "url": "https://texaslonghorns.com/news/2026/12/31/womens-basketball-no-3-womens-basketball-wins-sec-opener-70-50-at-georgia",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T22:16:00.000Z",
+    "snippet": "Madison Booker becomes first player in program history to reach 2,000 points, 500 rebounds and 500 assists.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/31/D15A9430.JPG"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-all",
+    "athletes": [
+      "Madison Booker"
+    ],
+    "clusterId": "04d9796e5d5d3c47"
+  },
+  {
+    "id": "0f9a9ff9e75c4e55",
+    "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109700/texas-longhorns-wake-forest-demon-deacons-game-time-tv-weather",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T22:10:28.000Z",
+    "snippet": "After 16 years, the No. 5 Texas Longhorns return to the Rose Bowl, the site of one their highest highs and lowest lows in modern history — the site of Vince…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758234.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "518359aeae63fca3"
+  },
+  {
+    "id": "9075873aea4724c2",
+    "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
+    "url": "https://sports.yahoo.com/college-football/articles/watch-no-5-texas-vs-221028862.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T22:10:28.000Z",
+    "snippet": "The Horns are in Pasadena for a wet Rose Bowl game.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/441a4a953c87b66531e633576345aa56.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "518359aeae63fca3"
+  },
+  {
     "id": "4f701ecbba560705",
     "title": "3 transfer portal targets Texas football must sign to reload for another CFP run",
     "url": "https://sports.yahoo.com/college-football/articles/3-transfer-portal-targets-texas-215051854.html",
@@ -39,7 +166,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "4d97dc57da8ac316"
+    "clusterId": "518359aeae63fca3"
   },
   {
     "id": "574424eaa8355d1e",
@@ -120,7 +247,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "4d97dc57da8ac316"
+    "clusterId": "518359aeae63fca3"
   },
   {
     "id": "bf408ef058a1d6f1",
@@ -193,7 +320,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "4d97dc57da8ac316"
+    "clusterId": "518359aeae63fca3"
   },
   {
     "id": "19e3e295747a8d19",
@@ -610,7 +737,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "4d97dc57da8ac316"
+    "clusterId": "518359aeae63fca3"
   },
   {
     "id": "3e5378fd07a95d10",
@@ -1545,7 +1672,7 @@
       "texas-athletics"
     ],
     "feedId": "hookem-headlines",
-    "clusterId": "d97efc9a26458231"
+    "clusterId": "04d9796e5d5d3c47"
   },
   {
     "id": "26bce4063bbecfb3",
@@ -1566,7 +1693,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "4d97dc57da8ac316"
+    "clusterId": "518359aeae63fca3"
   },
   {
     "id": "5020ae6973a05d5c",
@@ -1587,7 +1714,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "4d97dc57da8ac316"
+    "clusterId": "518359aeae63fca3"
   },
   {
     "id": "f8d36c7d92531eb2",
@@ -1628,7 +1755,7 @@
       "texas-athletics"
     ],
     "feedId": "orangebloods",
-    "clusterId": "d97efc9a26458231"
+    "clusterId": "04d9796e5d5d3c47"
   },
   {
     "id": "f2bb6caee378263c",
@@ -1839,7 +1966,7 @@
       "Wake Forest",
       "Alex January"
     ],
-    "clusterId": "06e18ba6e732f381"
+    "clusterId": "518359aeae63fca3"
   },
   {
     "id": "9eef0db30184172c",
@@ -20164,7 +20291,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "59a9d8812d0d4ad2"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "7ad7bec9038ff777",
@@ -20422,7 +20549,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "59a9d8812d0d4ad2"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "548b388e5864139e",
@@ -20625,7 +20752,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "59a9d8812d0d4ad2"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "76b77137ceef4001",
@@ -20989,7 +21116,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "59a9d8812d0d4ad2"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -21033,7 +21160,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "59a9d8812d0d4ad2"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "46231507538fce1a",
@@ -21054,7 +21181,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "59a9d8812d0d4ad2"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -21163,125 +21290,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "59a9d8812d0d4ad2"
-  },
-  {
-    "id": "26a75deffb9d3343",
-    "title": "Texas’ resilience earned a home playoff game — now comes the harder part",
-    "url": "https://thedailytexan.com/2026/12/18/texas-resilience-earned-a-home-playoff-game-now-comes-the-harder-part/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:16:29.000Z",
-    "snippet": "Surviving close games, responding to setbacks and leaning on its defense while the offense searched for consistency is how Texas finds itself here.",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/12-12-26_CFPBracket_YsaMendoza.jpg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "clusterId": "26a75deffb9d3343"
-  },
-  {
-    "id": "feaa3982a890d70e",
-    "title": "Jaguars Turn to Quinn Ewers as Lawrence Ruled Out vs Texans",
-    "url": "https://sports.yahoo.com/nfl/articles/jaguars-turn-quinn-ewers-lawrence-161359339.html",
-    "source": "SB Nation",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:13:59.000Z",
-    "snippet": "Trevor Lawrence is out for Jaguars-Texans, with Quinn Ewers set to make his first 2026 start in a key AFC South game.",
-    "image": {
-      "url": "https://media.zenfs.com/en/sb_nation_articles_115/8a1dbb0698c95898b9978cd09d8747fb.jpg"
-    },
-    "topics": [],
-    "feedId": "yahoo-nfl",
-    "entities": [
-      "Quinn Ewers"
-    ],
-    "athletes": [
-      "Quinn Ewers"
-    ],
-    "clusterId": "feaa3982a890d70e"
-  },
-  {
-    "id": "5c79fd15d3d79074",
-    "title": "Texas brings playoff football home again with familiar stakes",
-    "url": "https://thedailytexan.com/2026/12/18/texas-brings-playoff-football-home-again-with-familiar-stakes-2/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:13:20.000Z",
-    "snippet": "On Saturday, Darrell K Royal-Texas Memorial Stadium will welcome fans one last time in 2026.",
-    "image": {
-      "url": "https://thedailytexan.com/wp-content/uploads/2026/12/12-12-26_2024txclemsonrecap_SkylerSharp.jpg",
-      "width": 2001,
-      "height": 1334
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "clusterId": "5c79fd15d3d79074"
-  },
-  {
-    "id": "5c63651aa96ca7ce",
-    "title": "Texas gets wake-up call before College Football Playoff thanks to Georgia",
-    "url": "https://thedailytexan.com/2026/12/18/texas-gets-wake-up-call-before-college-football-playoff-thanks-to-georgia/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:10:22.000Z",
-    "snippet": "The old saying is, “If you want the crown, you have to beat the king.”",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "5c63651aa96ca7ce"
-  },
-  {
-    "id": "59a9d8812d0d4ad2",
-    "title": "Coffee & Football: Boise State/Texas Breakdown | CFP| Steve Sarkisian| Arch Manning",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/8b983737-bf35-407a-bee2-ae598dede48c/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=8b983737-bf35-407a-bee2-ae598dede48c&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T16:10:04.000Z",
-    "snippet": "Good morning everyone!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Boise State",
-      "Steve Sarkisian",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "59a9d8812d0d4ad2"
-  },
-  {
-    "id": "dd3720ec1fa1f732",
-    "title": "English: Losing a bye may have been disappointing, but this path may be better",
-    "url": "https://thedailytexan.com/2026/12/18/english-losing-a-bye-may-have-been-disappointing-but-this-path-may-be-better/",
-    "source": "The Daily Texan",
-    "sourceHomepage": "https://thedailytexan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:08:48.000Z",
-    "snippet": "After the conclusion of the final playoff seeding show last Sunday, which saw Texas drop its No. 3 seed to No. 5, I spent a few minutes scrolling through X and…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "daily-texan-football",
-    "clusterId": "dd3720ec1fa1f732"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "21dee9a7b90a216e",

@@ -708,6 +708,18 @@
     ],
     "summary": "Atlanta Falcons running back Bijan Robinson is day-to-day after injuring his knee in Sunday's 22-21 win over the Washington Commanders. Coach Kevin Stefanski said Monday the knee sustained no structural damage, but it remains stiff and swollen, and Stefanski will see how it responds over the next couple days."
   },
+  "1c336e4d6bfc5d7f": {
+    "createdAt": "2026-12-31T22:37:54.495Z",
+    "inputHash": "0de66e6d1648773d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com",
+      "Inside Texas",
+      "Hook 'Em Headlines",
+      "Orangebloods"
+    ],
+    "summary": "No. 3 Texas women's basketball opened SEC play with a 70-50 win over Georgia in Athens. Madison Booker became the first player in program history to reach 2,000 points, 500 rebounds and 500 assists."
+  },
   "1c9f24da6b1e8bb4": {
     "createdAt": "2026-12-29T14:14:00.934Z",
     "inputHash": "dc764f6099b6e3d2",
@@ -1008,15 +1020,6 @@
       "Bleacher Report"
     ],
     "summary": "Texas coach Steve Sarkisian said a day before the Rose Bowl that he did not know whether quarterback Arch Manning would return next season."
-  },
-  "26a75deffb9d3343": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "211782865a2340dc",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Daily Texan"
-    ],
-    "summary": "Texas finished 10-3 and will host No. 12 Boise State on Saturday after the College Football Playoff selection committee placed the Longhorns fifth, giving them no first-round bye. A 34-17 loss to Georgia left Texas with three losses. The Longhorns would play Wake Forest in a potential Rose Bowl quarterfinal."
   },
   "26bce4063bbecfb3": {
     "createdAt": "2026-12-31T21:37:49.824Z",
@@ -1321,6 +1324,21 @@
       "Inside Texas"
     ],
     "summary": null
+  },
+  "305611ef8f3112cf": {
+    "createdAt": "2026-12-31T22:37:54.495Z",
+    "inputHash": "1e81bf64b0b69651",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic",
+      "Burnt Orange Nation",
+      "SB Nation",
+      "ClutchPoints",
+      "CBS Sports",
+      "Austin Horns Fan",
+      "Bleacher Report"
+    ],
+    "summary": "Texas and Wake Forest are preparing for rain and wind on an unprecedented scale at the Rose Bowl. The No. 5 Texas Longhorns face the No. 4 Wake Forest Demon Deacons in a College Football Playoff quarterfinal in Pasadena, Calif. The game could come down to which team protects the ball best."
   },
   "30ab72d699679db7": {
     "createdAt": "2026-12-25T16:13:51.251Z",
@@ -2362,15 +2380,6 @@
       "Athlon Sports"
     ],
     "summary": "Halving Scottie Scheffler’s published ranking average of 14.6317 would leave him No. 1. The reduced figure would round to 7.3159, still ahead of Rory McIlroy’s 6.9833. Scheffler has 614.53 ranking points, 6.58 more than McIlroy and Cameron Young’s 607.95 combined."
-  },
-  "5c63651aa96ca7ce": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "4beddbf38df1f49f",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Daily Texan"
-    ],
-    "summary": "Georgia beat Texas 34-17 in the SEC Championship game, handing the Longhorns another loss to head coach Kirby Smart. Texas trailed 24-10 at halftime and got within a touchdown early in the fourth quarter before Georgia scored 10 unanswered points. The loss leaves Texas with at least one College Football Playoff game left and likely a semifinal against Georgia in Las Vegas."
   },
   "5c7c960105889881": {
     "createdAt": "2026-12-23T03:38:58.106Z",
@@ -4303,6 +4312,15 @@
     ],
     "summary": "On3's experts split their College Football Playoff quarterfinal predictions, choosing Utah five times over No. 7 Miami in the Fiesta Bowl and naming different Rose Bowl winners. They unanimously picked Notre Dame over No. 11 Iowa and Georgia over No. 8 BYU. Miami faces No. 2 Utah Wednesday at 7:30 p.m. ET, with the other games on January 1, 2027."
   },
+  "b35468920e6d08d0": {
+    "createdAt": "2026-12-31T22:37:54.495Z",
+    "inputHash": "170dea0bfa6788d2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "b3717902676af00a": {
     "createdAt": "2026-12-26T01:45:03.537Z",
     "inputHash": "317b41b9a32f3687",
@@ -4451,16 +4469,18 @@
     "summary": "Miami moved to No. 5 in the reseeded College Football Playoff bracket, bumping Texas out of that spot entering the quarterfinals. Georgia holds the No. 1 seed, while four teams with first-round byes look to reverse a 1-7 quarterfinal record."
   },
   "b9d0356f76148fee": {
-    "createdAt": "2026-12-31T16:14:32.485Z",
-    "inputHash": "06c056d7bc649fb0",
+    "createdAt": "2026-12-31T22:37:54.495Z",
+    "inputHash": "8dd929bd9ca18b14",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Longhorns On SI",
       "ClutchPoints",
+      "Hook 'Em Headlines",
+      "NY Post Sports",
       "Inside Texas",
       "HEAVY"
     ],
-    "summary": null
+    "summary": "Texas coach Steve Sarkisian is preparing for a Rose Bowl quarterfinal against Wake Forest on New Year's Day, with rainy weather expected. Texas fans remember the 2006 Rose Bowl differently, and it is the only Rose Bowl he has lost."
   },
   "b9e63cf4e6e7682c": {
     "createdAt": "2026-12-29T05:18:32.611Z",
@@ -5285,15 +5305,6 @@
       "HEAVY"
     ],
     "summary": "Texas is set to lose freshman running back Jett Walker from its 2026 recruiting class. Walker plans to enter the NCAA transfer portal and will have four years of eligibility remaining. His plans come as the Longhorns prepare to face Wake Forest in the College Football Playoff quarterfinals."
-  },
-  "dd3720ec1fa1f732": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "21ffc0113a21185e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Daily Texan"
-    ],
-    "summary": "Texas dropped from the No. 3 playoff seed to No. 5 after its Southeastern Conference Championship loss, giving up a first-round bye and automatic quarterfinal entry. The Longhorns will host No. 12 Boise State Saturday and could meet No. 4 Wake Forest in the Rose Bowl if they advance."
   },
   "dd4b93b4f2212d47": {
     "createdAt": "2026-12-21T21:15:47.887Z",
