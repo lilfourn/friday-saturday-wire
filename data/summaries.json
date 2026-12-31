@@ -5735,6 +5735,15 @@
     ],
     "summary": "The Chiefs practiced Wednesday without wide receiver Xavier Worthy, who injured his shoulder in last Sunday's win over the 49ers and has also dealt with an injury to his other shoulder most of the season. Defensive end Felix Anudike-Uzomah and defensive back Jadon Canady remained out ahead of Saturday's game against the Chargers. Defensive tackle Omarr Norman-Lott and cornerback L'Jarius Sneed were limited by knee injuries."
   },
+  "eca512a275036e5e": {
+    "createdAt": "2026-12-31T14:14:21.103Z",
+    "inputHash": "4e2c31be8cc0436e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Arizona's Motiejus Krivas leads Polymarket odds for the 2026-27 Naismith National Player of the Year at 26%, up from 19% the previous week. Illinois' Andrej Stojaković is second at 15%, followed by Vanderbilt's Tyler Tanner at 11% and Michigan State's Jeremy Fears Jr. at 9%. Krivas is averaging 21.0 points and 10.5 rebounds, and no Arizona player has won the award."
+  },
   "ed12d3c7e1b8522a": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "f85a31a00555ca2e",
@@ -5770,16 +5779,6 @@
       "Inside Texas"
     ],
     "summary": "The Rose Bowl Game remains scheduled despite heavy rain and flood risk in Pasadena. Texas and Wake Forest are set to kick off at 5 p.m. PT on New Year’s Night. The National Weather Service has a flood watch in effect from Wednesday evening through late Friday night, with life-threatening flash and urban flooding expected."
-  },
-  "ee4193d2326a074b": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "0e470a077def0b0e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods",
-      "Longhorns On SI"
-    ],
-    "summary": "Texas is close to agreeing to a home-and-home series with Illinois as it builds its non-conference schedule for next season."
   },
   "ef792af2a225a7ab": {
     "createdAt": "2026-12-21T19:10:54.778Z",
