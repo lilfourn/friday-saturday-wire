@@ -1,5 +1,26 @@
 [
   {
+    "id": "f8d36c7d92531eb2",
+    "title": "MONSOON: Former Texas OL Explains How the Rain HELPS the Texas OL in the Rose Bowl | Texas Football",
+    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/2f19f4b3-fb3f-4697-b6c4-b219f1d29a85/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=2f19f4b3-fb3f-4697-b6c4-b219f1d29a85&feed=S6lYsUlD",
+    "source": "Locked On Longhorns",
+    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T10:00:00.000Z",
+    "snippet": "Texas Longhorns eye a national championship as they gear up for a rain-soaked showdown against Wake Forest in the Rose Bowl.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/ca7508c1-d5e2-44e5-a11e-51f3c360d913/3000x3000/photo_cutout_version_logo_right_2026_12_30t181137318.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-locked-on-longhorns",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "f8d36c7d92531eb2"
+  },
+  {
     "id": "f2bb6caee378263c",
     "title": "Texas vs. Wake Forest Rose Bowl is going to be played in the rain. Who has the advantage in the weather?",
     "url": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-rose-080853440.html",
@@ -21169,33 +21190,6 @@
       "Arch Manning"
     ],
     "clusterId": "6808f417a1ec02d3"
-  },
-  {
-    "id": "024693edff99b7c0",
-    "title": "Texas' Colin Simmons and Rasheem Biles named Unanimous All-Americans",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-colin-simmons-rasheem-biles-named-unanimous-all-americans-2026/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T16:30:33.000Z",
-    "snippet": "Texas defensive end Colin Simmons and linebacker Rasheem Biles are two of the best at what they do in college football.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/17102736/texas-4.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Colin Simmons",
-      "Rasheem Biles"
-    ],
-    "athletes": [
-      "Colin Simmons"
-    ],
-    "clusterId": "024693edff99b7c0"
   },
   {
     "id": "21dee9a7b90a216e",
