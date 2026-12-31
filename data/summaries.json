@@ -1700,6 +1700,15 @@
     ],
     "summary": "Fresno State coach Matt Entz is leaving after two seasons to replace Jake Dickert as Wake Forest's head coach. The move comes as the college football coaching carousel picks up speed."
   },
+  "3fdf72be266c50b1": {
+    "createdAt": "2026-12-31T16:38:09.538Z",
+    "inputHash": "0892c4e120c83184",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Texas cornerback Bo Mascoe is an instinctual playmaker in zone coverage. He started 26 games over his last two seasons and plays well in off coverage, where he sees routes unfold and reads the quarterback's eyes. He is slightly undersized for an outside corner, but has good length and can play multiple roles."
+  },
   "4043c328ecb16e00": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "fafe2ef98e4b813f",
@@ -3286,6 +3295,16 @@
     ],
     "summary": null
   },
+  "83a3dafff954fe68": {
+    "createdAt": "2026-12-31T16:38:09.538Z",
+    "inputHash": "06b72ce03a6ff3be",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas kicker Gianni Spetic is nearing three program records ahead of Friday's Rose Bowl. He has made 25 of 26 field goals this season, with 17 consecutive. His streak is two shy of Bert Auburn's 2023 record, and he needs four more makes to reach the single-season mark of 29."
+  },
   "858e25103f793f1a": {
     "createdAt": "2026-12-28T16:14:53.235Z",
     "inputHash": "8faa50e4479facc6",
@@ -4298,15 +4317,6 @@
       "Inside Texas"
     ],
     "summary": "On3's experts split their College Football Playoff quarterfinal predictions, choosing Utah five times over No. 7 Miami in the Fiesta Bowl and naming different Rose Bowl winners. They unanimously picked Notre Dame over No. 11 Iowa and Georgia over No. 8 BYU. Miami faces No. 2 Utah Wednesday at 7:30 p.m. ET, with the other games on January 1, 2027."
-  },
-  "b3004bee74431731": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "9c67dd77af492989",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas added former Kansas setter Cristin Cline from the NCAA transfer portal after the conclusion of the 2026 season. The 5’11 setter has one season of eligibility remaining. She sought more playing time after appearing in only 12 matches and playing just 26 sets at Kansas."
   },
   "b3717902676af00a": {
     "createdAt": "2026-12-26T01:45:03.537Z",
