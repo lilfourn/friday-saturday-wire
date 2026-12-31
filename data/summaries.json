@@ -303,15 +303,6 @@
     ],
     "summary": null
   },
-  "0a93e487288a8342": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "34dc63d2a171a116",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": "Ahead of Texas' CFP game against Boise State Saturday, college football Hall of Famer Aaron Taylor warned that the Longhorns' injury-hit offensive line could threaten Arch Manning's championship run."
-  },
   "0b0f066a347eb9f8": {
     "createdAt": "2026-12-23T15:38:16.401Z",
     "inputHash": "3d94cf8d425a2699",
@@ -320,15 +311,6 @@
       "Longhorns On SI"
     ],
     "summary": null
-  },
-  "0c1e612e4fbb9896": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "4e15f87cc20b9da5",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "The Inside Texas staff discussed priorities and predictions for Texas' first-round College Football Playoff game against Boise State on Saturday, September 19. Contributors focused heavily on the Longhorns' offensive line, pass protection and giving quarterback Arch Manning more time in the pocket. Several named player health or offensive-line improvements as the top priority during the bye week."
   },
   "0c74cbcf61319fed": {
     "createdAt": "2026-12-28T08:19:53.955Z",
@@ -393,15 +375,6 @@
       "ProFootball Talk on NBC Sports"
     ],
     "summary": "Running back Bijan Robinson plans to play for the Falcons against the Saints in this Sunday's home game. He did not play in last Sunday's loss to the Buccaneers because of a knee injury suffered in the team's Week 15 win over the Commanders. That was the first missed game of Robinson's career."
-  },
-  "0e0981df5d20d031": {
-    "createdAt": "2026-12-20T06:41:02.251Z",
-    "inputHash": "2c2bae475c2c89c9",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Will Muschamp is urging the Texas defense to prepare for a physical battle against Boise State in Saturday's first round of the College Football Playoff. Muschamp described the Broncos as a physical team with a well-balanced offense led by quarterback Maddux Madsen and Dylan Riley. Boise State ranks No. 7 nationally in SP+ and averages 214 rushing yards and 256 passing yards per game."
   },
   "0e5a37496c727ae5": {
     "createdAt": "2026-12-26T21:10:37.550Z",
@@ -2609,15 +2582,6 @@
     ],
     "summary": "Texas freshman running back Derrek Cooper has made College Football Playoff history after one playoff game and could do it again in the Rose Bowl."
   },
-  "67355ceaa123237e": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "4e4203152877634d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "KXAN"
-    ],
-    "summary": "Boise State enters Saturday's first-round CFP matchup against Texas as a heavy underdog. Steve Sarkisian is not overlooking the Broncos' sustained success and experience on the national stage."
-  },
   "67580c4d89b03400": {
     "createdAt": "2026-12-19T20:36:37.498Z",
     "inputHash": "b3e5874e1a5deafd",
@@ -2671,15 +2635,6 @@
       "Sporting News"
     ],
     "summary": null
-  },
-  "69d47c3898f1b812": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "54a70728c9b176ea",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": "Vegas oddsmakers appear to have little faith that Texas men's basketball will win the national championship, despite everything the Longhorns have accomplished this season."
   },
   "6a70db4a6d912dda": {
     "createdAt": "2026-12-20T19:11:09.054Z",
@@ -3059,6 +3014,15 @@
       "Our Austin"
     ],
     "summary": "Texas players reflected on Vince Young's 2006 Rose Bowl win before the Wake Forest College Football Playoff quarterfinal. The Longhorns' most recent national title game in Pasadena is now the backdrop for the playoff game at the same stadium."
+  },
+  "7989cdd21a347cc6": {
+    "createdAt": "2026-12-31T20:17:19.267Z",
+    "inputHash": "0eb235f531599b34",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": "The No. 2 men's basketball team opens SEC play against No. 8 Florida on Saturday at Moody Center. Tipoff is set for 5 p.m. CT on ESPN."
   },
   "7a03851a3bc7843e": {
     "createdAt": "2026-12-27T16:13:52.564Z",
@@ -4601,6 +4565,15 @@
     ],
     "summary": null
   },
+  "c119fb7abc8cd49a": {
+    "createdAt": "2026-12-31T20:17:19.267Z",
+    "inputHash": "800ba84c5e2c113d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "c123b87a9c2a0917": {
     "createdAt": "2026-12-29T16:38:19.238Z",
     "inputHash": "0b4cdd39a29f0f3e",
@@ -5847,6 +5820,15 @@
     ],
     "summary": "Texas defensive coordinator Will Muschamp pointed to freshmen Jamarion Carlton and Richard Wesley as players developing behind the scenes. Carlton has three tackles and a defensive stop against Boise State in 40 snaps this season, while Wesley has nine tackles, one tackle for loss and seven pressures in 110 snaps. Muschamp also said second-year tackles Myron Charles and Josiah Sharma are making strides."
   },
+  "f43632ff9deac485": {
+    "createdAt": "2026-12-31T20:17:19.267Z",
+    "inputHash": "42fac7201cd136a2",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Josh Pate predicts No. 1 Georgia and No. 5 Texas will win their College Football Playoff quarterfinals and advance to the semifinals. Georgia (12-1) faces No. 8 BYU (11-2) in the Peach Bowl, while Texas (11-3) plays No. 4 Wake Forest (12-1) in the Rose Bowl. If both advance, they would meet in the Orange Bowl on Jan. 14, after Georgia beat Texas 34-17 in the SEC Championship Game."
+  },
   "f45583d8199b6ef4": {
     "createdAt": "2026-12-21T19:10:54.778Z",
     "inputHash": "00fe65d84ed8de1e",
@@ -5884,15 +5866,6 @@
       "SB Nation"
     ],
     "summary": "Texas coach Steve Sarkisian said the new one-time transfer rule will make college athletes pause before moving and make more rational decisions. The Protect College Sports Act, which President Donald Trump will soon sign into law, limits players to one transfer without penalty, while a later move makes them ineligible for the next season unless an exception applies."
-  },
-  "f5956bf5b609b2bf": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "75bc826cfcceb395",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "f5a0b0f7622eed6b": {
     "createdAt": "2026-12-19T18:11:29.577Z",
@@ -6048,6 +6021,15 @@
       "Orangebloods"
     ],
     "summary": "Texas turns to SEC play Saturday, Jan. 2, when Florida visits Moody Center. The Longhorns are undefeated at 13-0."
+  },
+  "fcd6600c076b5fcc": {
+    "createdAt": "2026-12-31T20:17:19.267Z",
+    "inputHash": "f311fe95b42e1169",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas faces Wake Forest in the Rose Bowl, with one win from its third College Football Playoff semifinal appearance in four years. Heisman finalist Gio Lopez, the catalyst for the nation's No. 1 scoring offense in 2026, averaged 260 passing yards a game with 25 total passing touchdowns and ran for 82 yards against Miami in the ACC Championship game."
   },
   "fe275f2c8e71eff6": {
     "createdAt": "2026-12-26T22:39:13.982Z",
