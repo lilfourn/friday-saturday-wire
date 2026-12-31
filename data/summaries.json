@@ -4547,18 +4547,6 @@
     ],
     "summary": "Texas and Wake Forest are set to meet in the 2027 Rose Bowl in the College Football Playoff quarterfinals. Texas is the fifth-ranked SEC program, while Wake Forest is fourth. The predictions have Wake Forest quarterback Gio Lopez throwing twice and scoring three touchdowns, Texas quarterback Arch Manning facing at least three sacks and an interception, and Derrek Cooper scoring with 60-plus yards."
   },
-  "bdae372e9d527329": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "97df574ffbdc62b8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "The Morning Kick-Off",
-      "Hook 'Em Headlines",
-      "SEC Country"
-    ],
-    "summary": "Most Inside Texas staff members are picking Texas for a comfortable win over Boise State in the first round of the College Football Playoff. Only one is picking a victory by fewer than two touchdowns."
-  },
   "be39d10cc1f0d43f": {
     "createdAt": "2026-12-20T08:37:26.963Z",
     "inputHash": "f16ca5fc630e91aa",
@@ -5810,6 +5798,15 @@
       "Longhorns On SI"
     ],
     "summary": "Texas beat Boise State in the first round, and an imperfect victory still showed the Longhorns developing the offensive balance they will need to contend for a national championship."
+  },
+  "f160dec556e6e29d": {
+    "createdAt": "2026-12-31T23:11:14.215Z",
+    "inputHash": "7994939a0b0eae29",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Texas coach Steve Sarkisian supports keeping the transfer portal open longer, saying it gives players time to weigh their futures. The NCAA extended the window for the 2026-27 academic year after setting its original dates. Sarkisian also said quarterback Arch Manning had not indicated his intentions regarding the NFL draft."
   },
   "f164d3595fb797bc": {
     "createdAt": "2026-12-28T18:38:18.278Z",

@@ -65,13 +65,13 @@
   },
   {
     "id": "1c336e4d6bfc5d7f",
-    "title": "No. 3 Women’s Basketball wins SEC opener, 70-50 at Georgia",
+    "title": "No. 3 Women’s Basketball wins SEC opener, 70-50, at Georgia",
     "url": "https://texaslonghorns.com/news/2026/12/31/womens-basketball-no-3-womens-basketball-wins-sec-opener-70-50-at-georgia",
     "source": "TexasLonghorns.com",
     "sourceHomepage": "https://texaslonghorns.com/",
     "kind": "article",
     "publishedAt": "2026-12-31T22:16:00.000Z",
-    "snippet": "Madison Booker becomes first player in program history to reach 2,000 points, 500 rebounds and 500 assists.",
+    "snippet": "Booker becomes first player in program history to reach 2,000 points, 500 rebounds and 500 assists.",
     "image": {
       "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/31/D15A9430.JPG"
     },
@@ -79,9 +79,6 @@
       "texas-athletics"
     ],
     "feedId": "texaslonghorns-all",
-    "athletes": [
-      "Madison Booker"
-    ],
     "clusterId": "04d9796e5d5d3c47"
   },
   {
@@ -125,6 +122,27 @@
       "Wake Forest"
     ],
     "clusterId": "518359aeae63fca3"
+  },
+  {
+    "id": "f160dec556e6e29d",
+    "title": "Texas Head Coach Backs Transfer Portal Change",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-head-coach-backs-transfer-215435614.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T21:54:35.000Z",
+    "snippet": "Steve Sarkisian sees some good in the NCAA’s decision to keep the transfer portal open well into February.The Texas Longhorns are still in contention for a…",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/cc1dd6571ad36ae71daa37e1dc346b59.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "f160dec556e6e29d"
   },
   {
     "id": "4f701ecbba560705",
@@ -20291,7 +20309,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "1b3d28a2fbff9974"
   },
   {
     "id": "7ad7bec9038ff777",
@@ -20549,7 +20567,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "1b3d28a2fbff9974"
   },
   {
     "id": "548b388e5864139e",
@@ -20752,7 +20770,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "1b3d28a2fbff9974"
   },
   {
     "id": "76b77137ceef4001",
@@ -21116,7 +21134,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "1b3d28a2fbff9974"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -21160,7 +21178,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "1b3d28a2fbff9974"
   },
   {
     "id": "46231507538fce1a",
@@ -21181,7 +21199,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "1b3d28a2fbff9974"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -21268,29 +21286,6 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "613ad9f0e875c281"
-  },
-  {
-    "id": "bdae372e9d527329",
-    "title": "Inside Texas first-round CFP score predictions explained: Why the Longhorns will beat Boise State",
-    "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-cfp-college-football-playoff-score-picks-predictions-explained-boise-state/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:27:51.000Z",
-    "snippet": "Only one Inside Texas staff member is picking Texas to beat Boise State by fewer than two touchdowns.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/04135609/texas-10.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "21dee9a7b90a216e",
