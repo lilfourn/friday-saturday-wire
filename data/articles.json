@@ -1,5 +1,23 @@
 [
   {
+    "id": "2f92e51d496a20e4",
+    "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
+    "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T06:24:17.000Z",
+    "snippet": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "2f92e51d496a20e4"
+  },
+  {
     "id": "a8a0312026957afe",
     "title": "Men’s College Basketball Rankings: Texas Is 14-0 and Second in the Coaches Poll. We Have It 15th",
     "url": "https://www.yardbarker.com/general_sports/articles/mens_college_basketball_rankings_texas_is_14_0_and_second_in_the_coaches_poll_we_have_it_15th/s1_17668_44780775",
@@ -230,24 +248,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "0a7bf9d4e7f30e54"
-  },
-  {
-    "id": "2f92e51d496a20e4",
-    "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
-    "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-31T00:47:34.000Z",
-    "snippet": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "2f92e51d496a20e4"
   },
   {
     "id": "450055f0ec777e14",

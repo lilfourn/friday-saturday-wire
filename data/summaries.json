@@ -3850,13 +3850,14 @@
     "summary": null
   },
   "9d84bf389e3f14de": {
-    "createdAt": "2026-12-31T00:30:15.121Z",
-    "inputHash": "fb4661da49debcae",
+    "createdAt": "2026-12-31T06:46:40.348Z",
+    "inputHash": "e978353a71811613",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Sporting News"
+      "Sporting News",
+      "The Sporting News"
     ],
-    "summary": null
+    "summary": "Heavy rain is in the forecast for the 2027 Rose Bowl as a storm threatens the College Football Playoff quarterfinal. The game is between the Longhorns and Demon Deacons."
   },
   "9d9345cd4db4b1bc": {
     "createdAt": "2026-12-19T19:36:38.730Z",
