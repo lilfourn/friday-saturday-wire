@@ -1,5 +1,94 @@
 [
   {
+    "id": "9513a3fe370fff9f",
+    "title": "Arch Manning Reveals the Two Words That Turned Texas’ Season Around | Rose Bowl",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/2361fbce-ae28-4419-bae8-a1167e2c4da1/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=2361fbce-ae28-4419-bae8-a1167e2c4da1&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T19:30:21.000Z",
+    "snippet": "“Screw everyone.”",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "ebc82591e6d35240"
+  },
+  {
+    "id": "0153a7d3a56c7262",
+    "title": "The 2027 Rose Bowl Game – Texas vs. Wake Forest",
+    "url": "https://austinhornsfan.com/the-rose-bowl-game-texas-vs-wake-forest/",
+    "source": "Austin Horns Fan",
+    "sourceHomepage": "https://austinhornsfan.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T19:22:59.000Z",
+    "snippet": "No. 5 Texas Longhorns vs. No. 4 Wake Forest Demon Deacons The Longhorns and Demon Deacons meet in the Rose…",
+    "image": {
+      "url": "https://austinhornsfan.com/wp-content/uploads/2026/12/Rose-Bowl-UT-fireworks.png",
+      "width": 1537,
+      "height": 803
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "austin-horns-fan",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "de885dc6b58f9f31"
+  },
+  {
+    "id": "3e5378fd07a95d10",
+    "title": "Arch Manning Has One Priority When Asked About His Football Future",
+    "url": "https://www.si.com/college/texas/football/arch-manning-has-one-priority-when-asked-about-his-football-future",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-31T19:16:43.000Z",
+    "snippet": "With questions surrounding a potential NFL Draft decision or transfer portal entry following him into the College Football Playoff, Manning made it clear what…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6000,h_3375,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb6n8ajx83rjczwsse.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "3e5378fd07a95d10"
+  },
+  {
+    "id": "2b6305712486cc9a",
+    "title": "Texas Longhorns vs. Wake Forest Demon Deacons Preview & Predictions | IT Roundtable",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/c0203442-dbab-4eec-ba54-2e7561cf8c22/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=c0203442-dbab-4eec-ba54-2e7561cf8c22&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T19:00:00.000Z",
+    "snippet": "Here's our preview and predictions for the Texas vs. Wake Forest game.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/d5ca9821-bbb3-4b58-b1ea-4e6f64438b9e/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "2b6305712486cc9a"
+  },
+  {
     "id": "766781d5eda8738e",
     "title": "Tracking potential Texas transfer portal targets: Clemson WR Bryant Wesco Jr. plans to enter portal",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-bryant-wesco",
@@ -196,7 +285,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "14ae5ba9c284caf6"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "ffc09bb4ae378aef",
@@ -504,7 +593,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "ee14120240b80194",
@@ -804,7 +893,7 @@
       "Steve Sarkisian",
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "eca512a275036e5e",
@@ -890,7 +979,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "5020ae6973a05d5c",
@@ -911,7 +1000,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "f8d36c7d92531eb2",
@@ -953,7 +1042,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "2f92e51d496a20e4",
@@ -1133,7 +1222,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31121237/1AhTUES.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31141647/TPmplSO.jpg"
     },
     "topics": [
       "texas-football"
@@ -1164,7 +1253,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "9a74afe48fa8a378",
@@ -1542,7 +1631,7 @@
       "Wake Forest",
       "Steve Sarkisian"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "39393629b4aaa41d",
@@ -1590,7 +1679,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "114dcd5e182f59cb",
@@ -1835,7 +1924,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "de885dc6b58f9f31"
   },
   {
     "id": "0d61fceb4d144fd0",
@@ -2290,7 +2379,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "68738a65a799fcbd",
@@ -2551,7 +2640,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "7adc236467dd04ca"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "e85405d05276c680",
@@ -16106,7 +16195,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "0355bdce0aa5040a"
   },
   {
     "id": "27aa36272949c2dd",
@@ -18219,7 +18308,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "134c3152754bf4ea"
   },
   {
     "id": "91f76d1a6f77d326",
@@ -18397,7 +18486,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "943e1d4c3a259015"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -18660,7 +18749,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "134c3152754bf4ea"
   },
   {
     "id": "a47eec36be246865",
@@ -18792,7 +18881,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "134c3152754bf4ea"
   },
   {
     "id": "0f00430328e1fe45",
@@ -19632,7 +19721,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "134c3152754bf4ea"
   },
   {
     "id": "2c4c918dc8b8a67c",
@@ -20180,7 +20269,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "5055664256b86edf",
@@ -20329,7 +20418,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "9337e9a2d3537d65"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -20373,7 +20462,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "9337e9a2d3537d65"
   },
   {
     "id": "46231507538fce1a",
@@ -20394,7 +20483,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "9337e9a2d3537d65"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -20417,7 +20506,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "9278ffbddbde03b9"
   },
   {
     "id": "9266b3b1b837d805",
@@ -20759,7 +20848,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "072d46c24d2b318a"
   },
   {
     "id": "c179b4af0fde5326",
@@ -21022,7 +21111,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "04fcafc99df7877e"
+    "clusterId": "072d46c24d2b318a"
   },
   {
     "id": "0c1e612e4fbb9896",
@@ -21175,86 +21264,6 @@
     ],
     "feedId": "hookem-headlines",
     "clusterId": "69d47c3898f1b812"
-  },
-  {
-    "id": "62c9eb9524ef80a4",
-    "title": "College Football Playoff preview: Will Texas and Texas Tech advance? | Hear Me Out",
-    "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/SFO8006050938.mp3",
-    "source": "Hear Me Out",
-    "sourceHomepage": "https://www.houstonchronicle.com/sports/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T12:00:00.000Z",
-    "snippet": "College Football Playoff time is upon us, and the Hear Me Out crew has a full breakdown of the state’s two opening-round matchups: Texas Tech at Miami, and…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-hear-me-out",
-    "clusterId": "62c9eb9524ef80a4"
-  },
-  {
-    "id": "2b614cf678d24fe6",
-    "title": "Sorry, SEC Haters! Texas & Tennessee Are Moving On - Why the SEC Will Own CFP Opening Weekend",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/1d9767/lockedon.simplecastaudio.com/efd998ec-d4e2-4bd7-9aca-39d585bf38af/episodes/9fb67baa-56ce-4c04-bd34-f2cd6d4784a8/audio/128/default.mp3?aid=rss_feed&awCollectionId=efd998ec-d4e2-4bd7-9aca-39d585bf38af&awEpisodeId=9fb67baa-56ce-4c04-bd34-f2cd6d4784a8&feed=GHj4UQQY",
-    "source": "Locked On SEC",
-    "sourceHomepage": "https://lockedonpodcasts.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T11:00:00.000Z",
-    "snippet": "SEC playoff drama heats up as quarterback movement, coaching shakeups, and player retention take center stage.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/c537b543-f863-4d10-8f6c-29648fedcda8/9577b61e-9b4d-451b-b598-85e35f864a6e/3000x3000/photo_insert_version_logo_right_2026_12_17t201602825.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-sec",
-    "entities": [
-      "Tennessee"
-    ],
-    "clusterId": "2b614cf678d24fe6"
-  },
-  {
-    "id": "04fcafc99df7877e",
-    "title": "College Football Playoff Preview: Boise State at Texas",
-    "url": "https://www.yardbarker.com/college_football/articles/college_football_playoff_preview_boise_state_at_texas/s1_17642_44729398",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-18T08:22:55.000Z",
-    "snippet": "Boise State is back in the College Football Playoff.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "04fcafc99df7877e"
-  },
-  {
-    "id": "d2ba3123282e17ab",
-    "title": "Nobody has dealt with tough opponents more than Arch Manning and Texas",
-    "url": "https://www.espn.com/college-football/story/_/id/50790797/arch-manning-texas-longhorns-cfp-tough-opponents",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T03:23:15.000Z",
-    "snippet": "The Longhorns and their QB grinded out wins all season.",
-    "image": {
-      "url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760400_1296x729_16%2D9.jpg",
-      "width": 1296,
-      "height": 729
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "d2ba3123282e17ab"
   },
   {
     "id": "21dee9a7b90a216e",
