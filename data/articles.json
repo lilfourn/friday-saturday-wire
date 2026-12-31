@@ -1,5 +1,20 @@
 [
   {
+    "id": "a8a0312026957afe",
+    "title": "Men’s College Basketball Rankings: Texas Is 14-0 and Second in the Coaches Poll. We Have It 15th",
+    "url": "https://www.yardbarker.com/general_sports/articles/mens_college_basketball_rankings_texas_is_14_0_and_second_in_the_coaches_poll_we_have_it_15th/s1_17668_44780775",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-31T04:26:26.000Z",
+    "snippet": "Texas has not lost.",
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yardbarker-texas",
+    "clusterId": "a8a0312026957afe"
+  },
+  {
     "id": "1dd6954a065b117b",
     "title": "'Lets kick it off': What Texas coach Steve Sarkisian said about Rose Bowl rain",
     "url": "https://on3.com/teams/texas-longhorns/news/lets-kick-it-off-what-texas-head-coach-steve-sarkisian-said-rose-bowl-rain/",
@@ -21179,27 +21194,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "3260f4d5933239dd"
-  },
-  {
-    "id": "f62b5c31d1f8ff73",
-    "title": "December 17, 2026 - Analyzing the Boise State Matchup",
-    "url": "https://podcasters.spotify.com/pod/show/longhorn-republic/episodes/December-17--2026---Analyzing-the-Boise-State-Matchup-e3ufcfg",
-    "source": "The Longhorn Republic",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T16:13:56.000Z",
-    "snippet": "The No. 5 Texas Longhorns host a first-round playoff game against the Boise State Broncos, who have a reputation as postseason giant killers.",
-    "image": {
-      "url": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37075304/37075304-1680013550381-1424c5e9e3236.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-longhorn-republic",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "f62b5c31d1f8ff73"
   },
   {
     "id": "21dee9a7b90a216e",

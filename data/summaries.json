@@ -4156,6 +4156,15 @@
     ],
     "summary": "The storm has postponed the Tournament of Roses Parade. A longtime meteorologist wants Friday's Rose Bowl between No. 4 Wake Forest and No. 5 Texas postponed too."
   },
+  "a8a0312026957afe": {
+    "createdAt": "2026-12-31T05:13:08.704Z",
+    "inputHash": "65774166d8c1e364",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": null
+  },
   "a906d45d0bfb3076": {
     "createdAt": "2026-12-24T19:38:06.911Z",
     "inputHash": "5bffc938e21a245c",
