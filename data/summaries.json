@@ -3245,15 +3245,6 @@
     ],
     "summary": "No. 5 Texas opens as a 3.5-point favorite over No. 4 Wake Forest in the Rose Bowl, with a narrow Texas win projected to send the Longhorns to the College Football Playoff semifinals. Wake Forest interim coach Justin Kramer will lead the team after Jake Dickert's exit to Michigan."
   },
-  "80bba12cdc52bb50": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "29eb8452a5fc308a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Bleacher Report"
-    ],
-    "summary": null
-  },
   "80c8491140d05aff": {
     "createdAt": "2026-12-22T21:38:18.763Z",
     "inputHash": "c2742d92478924e5",
@@ -4010,8 +4001,8 @@
     "summary": "The Protect College Sports Act is headed to Trump's desk. Its transfer rules, $49 million cap and coaching limits could affect Texas football and college athletics."
   },
   "a28978fb5a1fdaf2": {
-    "createdAt": "2026-12-30T22:12:11.296Z",
-    "inputHash": "32b9d03c89d6918f",
+    "createdAt": "2026-12-31T04:16:41.799Z",
+    "inputHash": "350f4d2b5e5f8784",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Sports",
@@ -4019,10 +4010,11 @@
       "HEAVY",
       "Bleacher Report",
       "SEC Country",
-      "On Texas Football",
-      "The Morning Kick-Off"
+      "EssentiallySports",
+      "ClutchPoints",
+      "On Texas Football"
     ],
-    "summary": "Texas will face Wake Forest in the Rose Bowl, with a spot in the College Football Playoff semifinals on the line. Weather in Pasadena could affect the game, and the Rose Bowl has issued an official statement on a potential change to the kickoff time."
+    "summary": "Texas returns to the Rose Bowl for a game against Wake Forest Friday with a College Football Playoff semifinal berth on the line. Weather concerns have shifted attention to conditions in Pasadena and a possible kickoff time change. The Rose Parade ahead of the matchup has been postponed for the first time in its history."
   },
   "a2b006ac04f35b83": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -4687,6 +4679,15 @@
       "Inside Texas"
     ],
     "summary": "Texas beat Boise State in a big win, with Arch Manning at the center of it. Manning has often played a central role during his two-year career as UT's QB1."
+  },
+  "c32162511a0367a0": {
+    "createdAt": "2026-12-31T04:16:41.799Z",
+    "inputHash": "563e7539f550a69e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "The Washington Commanders had no players named to the NFC Pro Bowl roster, announced Wednesday evening. Right guard Sam Cosmi and rookie linebacker Sonny Styles were among those left out. Styles recorded 139 tackles, two interceptions and eight passes defensed."
   },
   "c32804416996c503": {
     "createdAt": "2026-12-29T03:50:10.094Z",
@@ -5734,13 +5735,14 @@
     "summary": null
   },
   "ebbd51ffc8524593": {
-    "createdAt": "2026-12-30T22:12:11.296Z",
-    "inputHash": "d79884f7bfb8c546",
+    "createdAt": "2026-12-31T04:16:41.799Z",
+    "inputHash": "5a26a292f404d873",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "ProFootball Talk on NBC Sports"
+      "ProFootball Talk on NBC Sports",
+      "SB Nation"
     ],
-    "summary": "The Chiefs practiced without wide receiver Xavier Worthy again Wednesday. He injured his shoulder in last Sunday's win over the 49ers and has also dealt with an injury to his other shoulder for most of the season, without missing any games. Felix Anudike-Uzomah and Jadon Canady also remained out ahead of Saturday's game against the Chargers."
+    "summary": "The Chiefs practiced Wednesday without wide receiver Xavier Worthy, who injured his shoulder in last Sunday's win over the 49ers and has also dealt with an injury to his other shoulder most of the season. Defensive end Felix Anudike-Uzomah and defensive back Jadon Canady remained out ahead of Saturday's game against the Chargers. Defensive tackle Omarr Norman-Lott and cornerback L'Jarius Sneed were limited by knee injuries."
   },
   "ed12d3c7e1b8522a": {
     "createdAt": "2026-12-22T03:17:31.878Z",

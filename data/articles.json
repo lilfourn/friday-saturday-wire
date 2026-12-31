@@ -23,6 +23,58 @@
     "clusterId": "1dd6954a065b117b"
   },
   {
+    "id": "c32162511a0367a0",
+    "title": "Commanders shut out of Pro Bowl, with Sam Cosmi and Sonny Styles shockingly snubbed",
+    "url": "https://sports.yahoo.com/nfl/articles/commanders-shut-pro-bowl-sam-032249847.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T03:22:49.000Z",
+    "snippet": "The Commanders didn’t get a single player on the NFC Pro Bowl roster despite a few deserving candidates",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/4f809896213bd0b3acbbdf32e6057a0a.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "athletes": [
+      "Sam Cosmi"
+    ],
+    "clusterId": "c32162511a0367a0"
+  },
+  {
+    "id": "015131cb3e3bd0c2",
+    "title": "OTF Clubhouse: Should the Rose Bowl Have Been Rescheduled? | Texas Football",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/d16e4545-ba8a-4674-9c11-bd69bfb6c283/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=d16e4545-ba8a-4674-9c11-bd69bfb6c283&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T02:30:38.000Z",
+    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "4c264e9b5bc63cf4"
+  },
+  {
+    "id": "87db3b9341a6dcd9",
+    "title": "Locking Horns: Can a True Freshman Carry Texas to a Rose Bowl Win?",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/e7543d6d-0c3b-46cc-9241-1f34e630c39e/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=e7543d6d-0c3b-46cc-9241-1f34e630c39e&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T02:28:28.000Z",
+    "snippet": "With heavy rain and strong winds expected in Pasadena, could true freshman running back Derrek Cooper become the most important player on the field for Texas?",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Derrek Cooper"
+    ],
+    "clusterId": "87db3b9341a6dcd9"
+  },
+  {
     "id": "c1693b48be44b47d",
     "title": "No changes for Texas' CFP Quarterfinal, but Wake Forest injury movement on Thursday's Availability Report",
     "url": "https://on3.com/teams/texas-longhorns/news/no-changes-for-texas-cfp-quarterfinal-but-wake-forest-injury-movement-on-thursdays-availability-report/",
@@ -21146,73 +21198,6 @@
       "Sean Miller"
     ],
     "clusterId": "66939b640a164ec6"
-  },
-  {
-    "id": "80bba12cdc52bb50",
-    "title": "Ranking Quinn Hughes, Cole Hutson and the Top Offensive Defenseman in the NHL This Season",
-    "url": "https://bleacherreport.com/articles/25546357-ranking-quinn-hughes-cole-hutson-and-top-offensive-defenseman-nhl-season",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-17T15:29:23.000Z",
-    "snippet": "There's never been a time like this in the NHL with the kind of immense offensive talent on the blue line that exists.",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310348027_large_cropped.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Cole Hutson"
-    ],
-    "athletes": [
-      "Cole Hutson"
-    ],
-    "clusterId": "80bba12cdc52bb50"
-  },
-  {
-    "id": "bd1f552fed964e14",
-    "title": "Texas' CFP Countdown, Texas Tech Controversy & Sark's Offensive Decisions",
-    "url": "https://www.spreaker.com/episode/texas-cfp-countdown-texas-tech-controversy-sark-s-offensive-decisions--77115346",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T15:19:07.000Z",
-    "snippet": "Texas' road to a National Championship begins this weekend!",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "bd1f552fed964e14"
-  },
-  {
-    "id": "1f7d26c8e16ac6d4",
-    "title": "Eric Henry: Sark's Playcalling Dilemma, Texas Tech Controversy & Texas Hoops",
-    "url": "https://www.spreaker.com/episode/eric-henry-sark-s-playcalling-dilemma-texas-tech-controversy-texas-hoops--77115300",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T15:17:06.000Z",
-    "snippet": "Is Steve Sarkisian trying to do too much as both Texas' head coach and offensive playcaller?",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football",
-      "texas-athletics"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "1f7d26c8e16ac6d4"
   },
   {
     "id": "21dee9a7b90a216e",
