@@ -644,6 +644,15 @@
     ],
     "summary": "The Baltimore Ravens added Devin Duvernay, Adisa Isaac and Rayshawn Jenkins to the active roster Saturday, Dec. 19. Placekicker Tyler Loop was activated from the reserve/injured list, while Trey Hendrickson and Devontez Walker were placed on the list, ending their seasons."
   },
+  "19e3e295747a8d19": {
+    "createdAt": "2026-12-31T22:13:10.052Z",
+    "inputHash": "d19a4348affd07c6",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Fox Sports wagering expert Chris Fallica predicts Scottie Scheffler will win the first three majors of 2027. Fallica expects victories at the Masters in Augusta, the PGA Championship at Fields Ranch East at PGA Frisco and the U.S. Open at Pebble Beach to complete Scheffler's career Grand Slam. He predicts Scheffler will come up just short at the British Open at St Andrews."
+  },
   "19e466b8bd6e2030": {
     "createdAt": "2026-12-29T22:38:38.962Z",
     "inputHash": "d7253e7cee4f6fee",
@@ -1974,6 +1983,15 @@
     ],
     "summary": "Rasheem Biles' emergence as a pass-rushing threat gives Will Muschamp several ways to exploit Wake Forest's pass-protection weaknesses in the Rose Bowl. Wake Forest cannot afford to focus only on Colin Simmons."
   },
+  "4f701ecbba560705": {
+    "createdAt": "2026-12-31T22:13:10.052Z",
+    "inputHash": "51fa4f3bd685d9d9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "Texas football is targeting three transfer portal players to reload its roster: Maryland edge rusher Zion Elee, Alabama cornerback Dijon Lee Jr. and Ole Miss offensive tackle Connor Howes. The 11-3 Longhorns play Wake Forest in Friday's Rose Bowl after beating Boise State 44-18."
+  },
   "4fbd9b90748f2e30": {
     "createdAt": "2026-12-29T17:41:47.633Z",
     "inputHash": "f7ef5d55cf02f2a1",
@@ -2182,19 +2200,6 @@
     ],
     "summary": "Texas will open its 2027 schedule with four straight home games, including Michigan on Sept. 4, and play seven games at DKR."
   },
-  "55ade922d50ee8ce": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "41d2bbd806383068",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports",
-      "ProFootball Talk on NBC Sports",
-      "Yahoo Sports",
-      "SB Nation",
-      "Bleacher Report"
-    ],
-    "summary": "Jacksonville Jaguars quarterback Trevor Lawrence will miss the game against Houston because he has not cleared concussion protocol after playing Monday night. He suffered the concussion in last week's win over the Pittsburgh Steelers. Quinn Ewers will start as the Jaguars look to clinch the AFC South."
-  },
   "55d8330cfe7a97d4": {
     "createdAt": "2026-12-20T06:41:02.251Z",
     "inputHash": "41c8ec4afb4b2b1e",
@@ -2233,6 +2238,15 @@
       "Inside Texas"
     ],
     "summary": "Texas used a safer, conservative strategy against Boise State, running the ball with freshman Derrek Cooper, retooling the offensive line for soundness and throwing perimeter screens."
+  },
+  "574424eaa8355d1e": {
+    "createdAt": "2026-12-31T22:13:10.052Z",
+    "inputHash": "30c391bee35e8ae0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Georgia and Texas lead the New Year’s Day College Football Playoff schedule, with both seeking a semifinal berth. No. 1 Georgia (12-1) faces No. 8 BYU (11-2) in Atlanta at 4 p.m. ET, while No. 5 Texas (11-3) meets No. 4 Wake Forest (12-1) in Pasadena at 8 p.m. ET on Friday, Jan. 1, 2027. A win by both would set up an Orange Bowl meeting on Jan. 14."
   },
   "57f09b351ada5504": {
     "createdAt": "2026-12-22T22:39:29.977Z",
@@ -5245,16 +5259,6 @@
     ],
     "summary": "Colin Cowherd has floated Arch Manning as a potential New York Jets quarterback if the Texas player declares for the 2027 NFL Draft. Manning has not decided between the pros and a final college season, while the Jets are 5-9, in their 16th straight season without a playoff berth and projected to have three first-round picks."
   },
-  "dcaf6983b4a7eec3": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "e2cfd73ac01bf82a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation",
-      "SB Nation"
-    ],
-    "summary": "Texas opens the College Football Playoff at home against Boise State after a regular season in which its defense collected numerous awards. In a roundtable, one panelist said two playoff wins would offset two regular-season losses and make the year successful, while another said reaching the semifinals should be the minimum to feel good about the postseason."
-  },
   "dcd122343ec1e801": {
     "createdAt": "2026-12-20T02:18:22.876Z",
     "inputHash": "2bc8314d2d8db574",
@@ -5338,15 +5342,6 @@
       "ProFootball Talk on NBC Sports"
     ],
     "summary": "Kansas City's final injury report before its Week 17 game at the Los Angeles Chargers ruled out wide receiver Xavier Worthy for the first time this season. Defensive back Jadon Canady and defensive end Felix Anudike-Uzomah were also out, while Chargers linebacker Daiyan Henley was ruled out. The Chiefs face the Chargers Saturday night."
-  },
-  "dec7e57f603bee6d": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "dad340e94297136a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "df2521d9790c408b": {
     "createdAt": "2026-12-22T03:17:31.878Z",

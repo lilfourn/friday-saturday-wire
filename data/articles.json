@@ -1,5 +1,68 @@
 [
   {
+    "id": "4f701ecbba560705",
+    "title": "3 transfer portal targets Texas football must sign to reload for another CFP run",
+    "url": "https://sports.yahoo.com/college-football/articles/3-transfer-portal-targets-texas-215051854.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T21:50:51.000Z",
+    "snippet": "Texas stands on the doorstep of history heading into Friday’s Rose Bowl against Wake Forest.",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/74833c398639f9a4e2357b8efbf94830.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "4f701ecbba560705"
+  },
+  {
+    "id": "305611ef8f3112cf",
+    "title": "Texas, Wake Forest preparing for unprecedented rain and wind at Rose Bowl",
+    "url": "https://www.nytimes.com/athletic/7901277/2026/12/31/rose-bowl-texas-wake-forest-weather-rain-wind/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T21:47:47.000Z",
+    "snippet": "Ultimately, the College Football Playoff quarterfinal in Pasadena, Calif., could come down to which team protects the ball best.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31153218/2026-12-28T214451Z_827766387_MT1USATODAY30687645_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-TEXAS-AT-WAKE-FOREST-3-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "4d97dc57da8ac316"
+  },
+  {
+    "id": "574424eaa8355d1e",
+    "title": "Georgia, Texas Headline Massive New Year’s Day College Football Playoff Slate: How To Watch",
+    "url": "https://sports.yahoo.com/college-football/articles/georgia-texas-headline-massive-day-214031720.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T21:40:31.000Z",
+    "snippet": "The Southeastern Conference’s national championship aspirations will be on the line Friday as Georgia and Texas take center stage in a loaded New Year’s Day…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/9ecbe5b56cb4fa255e9fbb85ea7c80f6.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "574424eaa8355d1e"
+  },
+  {
     "id": "4ff9d10c1154c0c3",
     "title": "4 winners and 1 loser from Texas WBB's win over Georgia to tip off SEC play",
     "url": "https://hookemheadlines.com/4-winners-1-loser-from-texas-longhorns-wbbs-win-over-georgia-tip-off-sec-play",
@@ -57,7 +120,34 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "4d97dc57da8ac316"
+  },
+  {
+    "id": "bf408ef058a1d6f1",
+    "title": "Texas, Arch Manning hope to parlay history of tight games into soggy Rose Bowl win",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-arch-manning-hope-parlay-211146426.html",
+    "source": "LA Times",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T21:11:46.000Z",
+    "snippet": "Texas quarterback Arch Manning considers his team battle tested, giving it an advantage entering a rainy Rose Bowl against Wake Forest.",
+    "image": {
+      "url": "https://media.zenfs.com/en/la_times_articles_853/3eb8175c4969629fa90866342c08ece7.jpg_up.jpg",
+      "width": 840,
+      "height": 560
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "ebc82591e6d35240"
   },
   {
     "id": "b9a15fa69bfa6130",
@@ -103,7 +193,29 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "4d97dc57da8ac316"
+  },
+  {
+    "id": "19e3e295747a8d19",
+    "title": "Scottie Scheffler Gets ‘Bold’ 2027 Prediction, But With 1 Cruel Twist",
+    "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-gets-bold-2027-205229056.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:52:29.000Z",
+    "snippet": "Scottie Scheffler has set an extraordinarily high standard for himself on the PGA Tour, and a bold new prediction from Fox Sports sees the golf superstar…",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/73c09b6bd16753db62bdb8c37f945a10.jpg_up.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "19e3e295747a8d19"
   },
   {
     "id": "2ae01b3d0dedca0f",
@@ -126,6 +238,28 @@
       "Boise State"
     ],
     "clusterId": "4d97dc57da8ac316"
+  },
+  {
+    "id": "beb153902a6f5d0f",
+    "title": "Colin Simmons & Rasheem Biles Rose Bowl PRESS CONFERENCE | Texas Football",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/a7b9aee9-44fc-4469-864f-8d8c2cf811f8/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=a7b9aee9-44fc-4469-864f-8d8c2cf811f8&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T20:39:11.000Z",
+    "snippet": "Colin Simmons & Rasheem Biles Rose Bowl PRESS CONFERENCE | Texas Football Hosted by Simplecast, an AdsWizz company.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Colin Simmons",
+      "Rasheem Biles"
+    ],
+    "athletes": [
+      "Colin Simmons"
+    ],
+    "clusterId": "beb153902a6f5d0f"
   },
   {
     "id": "993f3e4c26ff4704",
@@ -343,6 +477,29 @@
     "clusterId": "f43632ff9deac485"
   },
   {
+    "id": "70a4e808630f00c2",
+    "title": "“I Think He’s the Toughest Guy I’ve Ever Coached” | Steve Sarkisian on Arch Manning, Rose Bowl",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/0cb5b75c-d33d-480f-95da-424588de4c04/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=0cb5b75c-d33d-480f-95da-424588de4c04&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T19:37:12.000Z",
+    "snippet": "Texas head coach Steve Sarkisian meets with the media ahead of the Longhorns’ College Football Playoff quarterfinal against Wake Forest in the Rose Bowl.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Steve Sarkisian",
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "70a4e808630f00c2"
+  },
+  {
     "id": "fcd6600c076b5fcc",
     "title": "'We're going to get taxed tomorrow. I know that.' Heisman finalist Gio Lopez is the biggest threat standing in the way of Sarkisian's Texas Longhorns",
     "url": "https://on3.com/teams/texas-longhorns/news/were-going-to-get-taxed-tomorrow-i-know-that-heisman-finalist-gio-lopez-is-the-biggest-threat-standing-in-the-way-of-sarkisians-texas-longhorns/",
@@ -430,7 +587,7 @@
       "Steve Sarkisian",
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "e4e5ae4fcbd0b645"
   },
   {
     "id": "0153a7d3a56c7262",
@@ -453,7 +610,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "4d97dc57da8ac316"
   },
   {
     "id": "3e5378fd07a95d10",
@@ -715,7 +872,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "14ae5ba9c284caf6"
   },
   {
     "id": "ffc09bb4ae378aef",
@@ -839,7 +996,7 @@
       "Steve Sarkisian",
       "Wake Forest"
     ],
-    "clusterId": "1dd6954a065b117b"
+    "clusterId": "e4e5ae4fcbd0b645"
   },
   {
     "id": "6bcbf481223c1818",
@@ -1023,7 +1180,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "ee14120240b80194",
@@ -1128,7 +1285,7 @@
     "entities": [
       "Steve Sarkisian"
     ],
-    "clusterId": "1dd6954a065b117b"
+    "clusterId": "e4e5ae4fcbd0b645"
   },
   {
     "id": "d19ef13a2e53082d",
@@ -1323,7 +1480,7 @@
       "Steve Sarkisian",
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "e4e5ae4fcbd0b645"
   },
   {
     "id": "eca512a275036e5e",
@@ -1409,7 +1566,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "4d97dc57da8ac316"
   },
   {
     "id": "5020ae6973a05d5c",
@@ -1430,7 +1587,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "4d97dc57da8ac316"
   },
   {
     "id": "f8d36c7d92531eb2",
@@ -1492,7 +1649,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "2f92e51d496a20e4",
@@ -1548,7 +1705,7 @@
     "entities": [
       "Steve Sarkisian"
     ],
-    "clusterId": "1dd6954a065b117b"
+    "clusterId": "e4e5ae4fcbd0b645"
   },
   {
     "id": "c32162511a0367a0",
@@ -1703,7 +1860,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "9a74afe48fa8a378",
@@ -2045,7 +2202,7 @@
       "Wake Forest",
       "Steve Sarkisian"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "e4e5ae4fcbd0b645"
   },
   {
     "id": "39393629b4aaa41d",
@@ -2093,7 +2250,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "cd32adbe97810070"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "114dcd5e182f59cb",
@@ -2338,7 +2495,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "de885dc6b58f9f31"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "0d61fceb4d144fd0",
@@ -2793,7 +2950,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d69d2916cdd16b4b"
+    "clusterId": "54accab5fd4db803"
   },
   {
     "id": "68738a65a799fcbd",
@@ -3054,7 +3211,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d69d2916cdd16b4b"
+    "clusterId": "7adc236467dd04ca"
   },
   {
     "id": "e85405d05276c680",
@@ -20007,7 +20164,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "0bc379695e9fc1eb"
+    "clusterId": "59a9d8812d0d4ad2"
   },
   {
     "id": "7ad7bec9038ff777",
@@ -20265,7 +20422,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "0bc379695e9fc1eb"
+    "clusterId": "59a9d8812d0d4ad2"
   },
   {
     "id": "548b388e5864139e",
@@ -20468,7 +20625,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "59a9d8812d0d4ad2"
   },
   {
     "id": "76b77137ceef4001",
@@ -20638,7 +20795,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -20832,7 +20989,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "59a9d8812d0d4ad2"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -20876,7 +21033,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "59a9d8812d0d4ad2"
   },
   {
     "id": "46231507538fce1a",
@@ -20897,7 +21054,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "59a9d8812d0d4ad2"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -21006,7 +21163,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bdae372e9d527329"
+    "clusterId": "59a9d8812d0d4ad2"
   },
   {
     "id": "26a75deffb9d3343",
@@ -21048,7 +21205,7 @@
     "athletes": [
       "Quinn Ewers"
     ],
-    "clusterId": "5c71082eb218769b"
+    "clusterId": "feaa3982a890d70e"
   },
   {
     "id": "5c79fd15d3d79074",
@@ -21109,7 +21266,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "0bc379695e9fc1eb"
+    "clusterId": "59a9d8812d0d4ad2"
   },
   {
     "id": "dd3720ec1fa1f732",
@@ -21125,144 +21282,6 @@
     ],
     "feedId": "daily-texan-football",
     "clusterId": "dd3720ec1fa1f732"
-  },
-  {
-    "id": "d7c834b8db5193cf",
-    "title": "BON Roundtable: Setting College Football Playoff expectations for Texas",
-    "url": "https://sports.yahoo.com/college-football/articles/bon-roundtable-setting-college-football-160739177.html",
-    "source": "SB Nation",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:07:39.000Z",
-    "snippet": "Is this a “championship or bust” run for Texas?",
-    "image": {
-      "url": "https://media.zenfs.com/en/sb_nation_articles_115/00a5915b47e9e2313f3a91929bea1e75.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "clusterId": "d7c834b8db5193cf"
-  },
-  {
-    "id": "dcaf6983b4a7eec3",
-    "title": "BON Roundtable: Setting College Football Playoff expectations for Texas",
-    "url": "https://www.burntorangenation.com/general/109112/texas-longhorns-college-football-playoff-expectationsp-predictions",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:07:39.000Z",
-    "snippet": "Let’s start with award season, with the Longhorns taking home a ton of hardware on the defensive side of the ball.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308362595.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "clusterId": "d7c834b8db5193cf"
-  },
-  {
-    "id": "0bc379695e9fc1eb",
-    "title": "Coffee & Football: Boise State @ Texas | Coach Geoff Collins Joins Us! | CFP| Arch Manning",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/ad219e57-0ae7-499a-b661-7673a0a2a9de/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=ad219e57-0ae7-499a-b661-7673a0a2a9de&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T16:04:51.000Z",
-    "snippet": "Good morning everyone!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Boise State",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "0bc379695e9fc1eb"
-  },
-  {
-    "id": "dec7e57f603bee6d",
-    "title": "Five Texas Players Who Can Raise Their Stock the Most in the CFP",
-    "url": "https://www.si.com/college/texas/football/five-texas-players-who-can-raise-their-stock-the-most-in-the-cfp",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "snippet": "From strengthening NFL evaluations to positioning themselves for larger roles in 2027, these five Longhorns have plenty to gain from a strong postseason.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2446,h_1375,x_0,y_5/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma0hdsk0w8pkdg818c.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "dec7e57f603bee6d"
-  },
-  {
-    "id": "55ade922d50ee8ce",
-    "title": "Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion; Quinn Ewers to start",
-    "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/nfl/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T15:57:19.000Z",
-    "snippet": "Trevor Lawrence remains in concussion protocol and will miss Jacksonville's matchup with Houston, giving Quinn Ewers the start as the Jaguars look to clinch…",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/18/fb430116-5e46-46fb-9a90-91dee9925a99/trevor-lawrence-jaguars-4.jpg"
-    },
-    "topics": [],
-    "feedId": "cbssports-nfl",
-    "entities": [
-      "Quinn Ewers"
-    ],
-    "athletes": [
-      "Quinn Ewers"
-    ],
-    "clusterId": "5c71082eb218769b"
-  },
-  {
-    "id": "5c71082eb218769b",
-    "title": "Trevor Lawrence ruled out for Week 15, Quinn Ewers to start vs. Texans",
-    "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-ruled-week-15-154816525.html",
-    "source": "ProFootball Talk on NBC Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T15:48:16.000Z",
-    "snippet": "After playing Monday night, Lawrence has not cleared concussion protocol in time to play against Houston.",
-    "topics": [],
-    "feedId": "yahoo-nfl",
-    "entities": [
-      "Quinn Ewers"
-    ],
-    "athletes": [
-      "Quinn Ewers"
-    ],
-    "clusterId": "5c71082eb218769b"
-  },
-  {
-    "id": "497aa791fe630821",
-    "title": "Inside the Program: Final Team Intel Before Texas Takes on Boise State",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/9eb3002b-6cdc-4b01-a085-fafc2078e47e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=9eb3002b-6cdc-4b01-a085-fafc2078e47e&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T15:44:09.000Z",
-    "snippet": "Here's the latest team news before the1st round of the CFP.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/07c35733-54d9-4115-bfd7-fcc63d34e34d/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "497aa791fe630821"
   },
   {
     "id": "21dee9a7b90a216e",
