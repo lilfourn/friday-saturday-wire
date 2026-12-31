@@ -1,5 +1,71 @@
 [
   {
+    "id": "4ec6b99a76c3ddcd",
+    "title": "Why Wake Forest Can't Afford to Focus on Colin Simmons in the Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/why-wake-forest-cant-afford-to-focus-on-colin-simmons-in-the-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-31T12:00:05.000Z",
+    "snippet": "Rasheem Biles' emergence as a pass-rushing threat gives Will Muschamp several ways to exploit Wake Forest's vulnerabilities in pass protection.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4859,h_2733,x_0,y_48/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb4rg5at56fnny9dny.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Wake Forest",
+      "Colin Simmons",
+      "Rasheem Biles",
+      "Will Muschamp"
+    ],
+    "athletes": [
+      "Colin Simmons"
+    ],
+    "clusterId": "4ec6b99a76c3ddcd"
+  },
+  {
+    "id": "78717d908dc8016e",
+    "title": "Texas women's basketball vs. Georgia: How to watch, prediction, more for Horns' first SEC game",
+    "url": "https://hookemheadlines.com/texas-womens-basketball-vs-georgia-how-to-watch-prediction-more-for-longhorns-first-sec-game",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T12:00:05.000Z",
+    "snippet": "The Longhorns are diving into SEC play for the NYE ball drops, and the Georgia Bulldogs are up first for the Texas women's basketball team.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4031,h_2267,x_707,y_108/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mb4a5zha5bvsw8xj4v.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "hookem-headlines",
+    "clusterId": "d97efc9a26458231"
+  },
+  {
+    "id": "5020ae6973a05d5c",
+    "title": "Rose Bowl 2026 Odds, Box Score Prediction, Weather for Texas vs. Wake Forest",
+    "url": "https://bleacherreport.com/articles/25550828-rose-bowl-2026-odds-box-score-prediction-weather-texas-vs-wake-forest",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-31T12:00:00.000Z",
+    "snippet": "The Rose Bowl will be the most weather-affected game of the three remaining College Football Playoff quarterfinals.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311843293_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "f2bb6caee378263c"
+  },
+  {
     "id": "f8d36c7d92531eb2",
     "title": "MONSOON: Former Texas OL Explains How the Rain HELPS the Texas OL in the Rose Bowl | Texas Football",
     "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/2f19f4b3-fb3f-4697-b6c4-b219f1d29a85/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=2f19f4b3-fb3f-4697-b6c4-b219f1d29a85&feed=S6lYsUlD",
@@ -21133,63 +21199,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "088ede0c769b33e6"
-  },
-  {
-    "id": "3f01f584818ff6bd",
-    "title": "No. 2 Texas 88, Memphis 76: Three things we learned",
-    "url": "https://www.burntorangenation.com/texas-longhorns-basketball/109077/texas-longhorns-88-memphis-tigers-76-takeaways-matas-vokietaitis",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T16:57:36.000Z",
-    "snippet": "AUSTIN — In the only marquee home matchup of the non-conference schedule for the No. 2 Texas Longhorns on Wednesday, Sean Miller’s team used a 16-2 run that…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY306079681348378893.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "bon-all",
-    "entities": [
-      "Sean Miller"
-    ],
-    "clusterId": "3f01f584818ff6bd"
-  },
-  {
-    "id": "498ebf731a2fb0a0",
-    "title": "Bucky & BK - 12/17/26 - Hour 2 - Chip Brown Talks Texas Football, Texas Basketball Wins AGAIN, Lee Sterling Gives His Winners!",
-    "url": "https://pscrb.fm/rss/p/injector.simplecastaudio.com/14101670-c89d-4f2a-a17e-162f3665dbee/episodes/953ee54c-6f55-4be8-974a-0fdbb2949632/audio/128/default.mp3?aid=rss_feed&awCollectionId=14101670-c89d-4f2a-a17e-162f3665dbee&awEpisodeId=953ee54c-6f55-4be8-974a-0fdbb2949632&feed=geZ_6X0f",
-    "source": "Bucky & BK",
-    "sourceHomepage": "https://www.youtube.com/@TexasSportsUnfiltered",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T16:50:18.000Z",
-    "snippet": "It's a LOADED second hour of a Thursday progrum.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-bucky-and-bk",
-    "clusterId": "498ebf731a2fb0a0"
-  },
-  {
-    "id": "6808f417a1ec02d3",
-    "title": "‘Potential over production’: Josh Pate analyzes Arch Manning’s college career",
-    "url": "https://www.saturdaydownsouth.com/news/college-football/potential-over-production-josh-pate-analyzes-arch-mannings-college-career/",
-    "source": "Saturday Down South",
-    "sourceHomepage": "https://www.saturdaydownsouth.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T16:35:06.000Z",
-    "snippet": "The college football analyst laid out his thoughts on how Arch Manning's college career has unfolded ahead of the CFP.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-down-south",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "6808f417a1ec02d3"
   },
   {
     "id": "21dee9a7b90a216e",

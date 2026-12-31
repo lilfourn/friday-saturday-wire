@@ -1682,15 +1682,6 @@
     ],
     "summary": "After helping Texas reach the College Football Playoffs, the defense is likely to need reloading in 2027, with most key contributors heading to the NFL. The forecast covers linebacker, defensive line and safety needs, naming Xavier Atkins and Kendall Guervill as possible additions."
   },
-  "3f01f584818ff6bd": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "fe02c48fdad43e2e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas beat Memphis 88-76 Wednesday to remain undefeated. Sean Miller’s team opened a 16-2 run midway through the first half, then made 22 free throws in the second half to hold off comeback attempts. Matas Vokietaitis drew 12 fouls and shot 11-of-15 from the line."
-  },
   "3f09722cdece953a": {
     "createdAt": "2026-12-20T05:39:13.623Z",
     "inputHash": "bafd4530bcffa10c",
@@ -2014,6 +2005,15 @@
       "Texas Longhorns On SI videos"
     ],
     "summary": null
+  },
+  "4ec6b99a76c3ddcd": {
+    "createdAt": "2026-12-31T12:19:29.168Z",
+    "inputHash": "6de62043c25bb7ed",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Rasheem Biles' emergence as a pass-rushing threat gives Will Muschamp several ways to exploit Wake Forest's pass-protection weaknesses in the Rose Bowl. Wake Forest cannot afford to focus only on Colin Simmons."
   },
   "4fbd9b90748f2e30": {
     "createdAt": "2026-12-29T17:41:47.633Z",
@@ -2659,15 +2659,6 @@
     ],
     "summary": "LeBron James said his relationship with Nike will remain unchanged after the company ended its lifetime contract with Kevin Durant. James, who invested in Durant's competing Futures Basketball League, wrote on social media Wednesday that he told his team he needed to sell his equity. It was unclear whether he had sold it, and Durant still wore Nikes during Houston's game against Philadelphia."
   },
-  "6808f417a1ec02d3": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "8b7526d2fcb8f9ac",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Saturday Down South"
-    ],
-    "summary": "College football analyst Josh Pate says Arch Manning's Texas career has been defined more by potential than production, citing his last name and five-star recruiting reputation. He said a postseason run could change that perception, with Texas set to open the College Football Playoff against Boise State this Saturday. Manning's decision on the NFL draft follows the CFP."
-  },
   "680a7128c8bec2c0": {
     "createdAt": "2026-12-27T23:37:57.665Z",
     "inputHash": "72c04c2048c3e94c",
@@ -3043,6 +3034,16 @@
       "ClutchPoints"
     ],
     "summary": "Texas beat Boise State 44-18 Saturday to reach the Rose Bowl, where it will face No. 4-seeded Wake Forest on January 1. Defensive coordinator Will Muschamp said Colin Simmons affects games in ways that do not show up on the stat sheet, with opponents adjusting their protections around him. Simmons entered the playoff with 10.5 sacks and 16.5 tackles for loss despite missing four games with an ankle injury."
+  },
+  "78717d908dc8016e": {
+    "createdAt": "2026-12-31T12:19:29.168Z",
+    "inputHash": "30a1c4acb069d217",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines",
+      "TexasLonghorns.com"
+    ],
+    "summary": "No. 3 Texas women's basketball opens SEC play at Georgia on Thursday for the Longhorns' first SEC game. The Bulldogs are up first during the NYE ball drops."
   },
   "790795a95d3b751c": {
     "createdAt": "2026-12-19T13:10:49.301Z",
