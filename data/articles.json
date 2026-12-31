@@ -1,5 +1,65 @@
 [
   {
+    "id": "6ab02c9f28e0867e",
+    "title": "Arch Manning doesn't know his future plans, but Texas QB doesn't anticipate them including popular reality TV show",
+    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_doesnt_know_his_future_plans_but_texas_qb_doesnt_anticipate_them_including_popular_reality_tv_show/s1_13132_44783476",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:32:00.000Z",
+    "snippet": "The only time Texas Longhorns junior quarterback Arch Manning will dispense roses is during this week's Rose Bowl.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "6ab02c9f28e0867e"
+  },
+  {
+    "id": "9551744804cc0a0d",
+    "title": "Steve Sarkisian Belives Texas Has Become a Championship Program",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-belives-texas-has-become-a-championship-program",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:30:00.000Z",
+    "snippet": "After years of rebuilding the Longhorns into a national contender, Sarkisian believes the biggest change in his program is that competing for championships has…",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4176,h_2349,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb6ppz6z5rp22h91dn.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "9551744804cc0a0d"
+  },
+  {
+    "id": "9d84bf389e3f14de",
+    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/rose-bowl-weather-updates-news-forecast-rainfall-2027-cfp/1dcbf63f644e0dc0b716be3e",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:14:01.000Z",
+    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2024-12/Rose%20Bowl.jpg?itok=gLfnvmar"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "clusterId": "450055f0ec777e14"
+  },
+  {
     "id": "c119fb7abc8cd49a",
     "title": "Texas isn't worried about Rose Bowl rain, but the Longhorns are prepared for it",
     "url": "https://on3.com/teams/texas-longhorns/news/texas-isnt-worried-about-rose-bowl-rain-but-longhorns-are-preapred-for-it/",
@@ -1470,24 +1530,6 @@
       "texas-football"
     ],
     "feedId": "yahoo-ncaaf",
-    "clusterId": "450055f0ec777e14"
-  },
-  {
-    "id": "9d84bf389e3f14de",
-    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/rose-bowl-weather-updates-news-forecast-rainfall-2027-cfp/1dcbf63f644e0dc0b716be3e",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-31T00:14:01.000Z",
-    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2024-12/Rose%20Bowl.jpg?itok=gLfnvmar"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
     "clusterId": "450055f0ec777e14"
   },
   {
@@ -21008,7 +21050,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "072d46c24d2b318a"
+    "clusterId": "497aa791fe630821"
   },
   {
     "id": "c179b4af0fde5326",
@@ -21231,47 +21273,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "6026c925e2816ddf"
-  },
-  {
-    "id": "1ca4ca18f31629b1",
-    "title": "Join us for Texas’ College Football Playoff games on the SB Nation app",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109092/join-us-for-texas-college-football-playoff-games-on-the-sb-nation-app",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T15:00:00.000Z",
-    "snippet": "Almost four months ago, we announced the release of our new app, which you can find here or by searching SB Nation in your neighborhood app store.",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2308435708.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "clusterId": "1ca4ca18f31629b1"
-  },
-  {
-    "id": "072d46c24d2b318a",
-    "title": "Inside Texas: Latest Intel on the Longhorns Ahead of the Boise State Game",
-    "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-latest-intel-on-the-longhorns-ahead-of-the-boise-state-game/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T14:59:59.000Z",
-    "snippet": "Texas enters its playoff opener against Boise State as a heavy favorite, with all five secondary starters available and a potential offensive line shuffle.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/30085356/ut_vs_texas_am-0869_sark.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "072d46c24d2b318a"
   },
   {
     "id": "21dee9a7b90a216e",

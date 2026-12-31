@@ -149,19 +149,6 @@
     ],
     "summary": "Texas faces Wake Forest in the Rose Bowl with a chance to set a new program record for wins over opponents ranked in the Associated Press Top 25. The 11-3 Longhorns beat Boise State 44-18 to reach the College Football Playoff quarterfinal, tying their 2024 mark with six ranked victories this season. The game is set for New Year’s Day at 7 p.m. Central on ESPN."
   },
-  "072d46c24d2b318a": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "d8f5077871fd3df4",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "Inside Texas Football",
-      "The Daily Texan",
-      "Austin Horns Fan",
-      "Yardbarker"
-    ],
-    "summary": "Texas enters its College Football Playoff opener against Boise State as a heavy favorite. The Longhorns have all five secondary starters available but could shuffle their offensive line. No. 5 Texas hosts No. 12 Boise State in the first round on Saturday."
-  },
   "075d4b4241ae357c": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "0485979985329000",
@@ -709,15 +696,6 @@
       "Orangebloods"
     ],
     "summary": "Texas Longhorns running back Jett Walker and defensive tackle Josiah Sharma are headed to the portal, prompting an update to the Orangebloods scholarship board."
-  },
-  "1ca4ca18f31629b1": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "7aa2c73d768d7893",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": null
   },
   "1cbb3ca80556e8e6": {
     "createdAt": "2026-12-28T22:13:40.717Z",
@@ -1766,6 +1744,16 @@
     ],
     "summary": "The NFL injury report ahead of fantasy championship week includes two season-ending ACL injuries in Miami. De’Von Achane and Malik Washington will miss the rest of the season, while Drake Maye is reportedly out for at least six weeks and will not practice before Week 17."
   },
+  "450055f0ec777e14": {
+    "createdAt": "2026-12-31T20:38:10.461Z",
+    "inputHash": "8b2e1a8a81cdf265",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Sporting News",
+      "Sporting News"
+    ],
+    "summary": "A storm threatens the 2027 Rose Bowl between Texas and Wake Forest, prompting officials to postpone the Rose Bowl Parade to Saturday, Jan. 2. The parade move comes for the first time in its 137-year history. The game remains set for Friday at 8:10 p.m. ET, while the Weather Prediction Center has raised the Los Angeles flood threat to High Risk, warning of potentially life-threatening flash flooding."
+  },
   "452bf25434c40703": {
     "createdAt": "2026-12-31T19:10:35.682Z",
     "inputHash": "99ac3b26ffff8eb9",
@@ -2656,6 +2644,15 @@
       "NBC Sports Boston"
     ],
     "summary": "Nike ended its business relationship with Kevin Durant after nearly 20 years together. Durant signed a lifetime contract with Nike in 2023, joining only Michael Jordan and LeBron James in securing such a deal."
+  },
+  "6ab02c9f28e0867e": {
+    "createdAt": "2026-12-31T20:38:10.461Z",
+    "inputHash": "3fad404fdabbbc3a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Yardbarker"
+    ],
+    "summary": null
   },
   "6ac0f0a52d48a35f": {
     "createdAt": "2026-12-28T04:42:58.608Z",
@@ -3608,6 +3605,15 @@
       "LA Times"
     ],
     "summary": "Nike ended Kevin Durant's lifetime partnership on Monday after he backed the 18-and-under Futures Basketball League, an invitation-only venture set to launch in April and compete with Nike's Elite Youth Basketball League. Durant, 38, said he was shocked and saddened by the split, while Nike said he is no longer a Nike athlete."
+  },
+  "9551744804cc0a0d": {
+    "createdAt": "2026-12-31T20:38:10.461Z",
+    "inputHash": "7929c74c97efe14c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": "Steve Sarkisian says Texas no longer sees championship contention as a goal after years of rebuilding the Longhorns into a national contender. He views competing for championships as an expectation."
   },
   "95cc83dae5106072": {
     "createdAt": "2026-12-22T03:08:48.776Z",
