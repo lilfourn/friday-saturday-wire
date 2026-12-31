@@ -1122,6 +1122,17 @@
     ],
     "summary": "Texas beat Boise State 44-18 to reach the College Football Playoff's second round. Arch Manning threw three touchdown passes, and Derek Cooper added a 49-yard touchdown run for the No. 5 Longhorns. Texas will face No. 4 Wake Forest at the Rose Bowl Jan. 1."
   },
+  "2ae01b3d0dedca0f": {
+    "createdAt": "2026-12-31T21:11:45.652Z",
+    "inputHash": "690eaf3ad96f2e60",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "Inside Texas Football",
+      "ClutchPoints"
+    ],
+    "summary": "Texas opened its College Football Playoff run with a lopsided win over Boise State and its best rushing performance of the year. The Longhorns next face Wake Forest, whose high-scoring offense is led by Heisman finalist Gio Lopez and Carlos Hernandez, who has more than 1,300 yards this year."
+  },
   "2afa879556dd0b6e": {
     "createdAt": "2026-12-26T22:39:13.982Z",
     "inputHash": "50e0edff496a872d",
@@ -2416,15 +2427,6 @@
     ],
     "summary": "Texas coach Steve Sarkisian says Wake Forest’s Rob Ezell has an offense similar to his own, reflecting their time at Alabama. Ezell and former Texas quarterback and coach Major Applewhite served as offensive analysts there in 2019 and 2020, while Sarkisian was offensive coordinator. Wake Forest’s run-first attack, RPOs and pre-snap motion reflect those principles."
   },
-  "6026c925e2816ddf": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "74f0a7bfe21d792a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Dan Orlovsky said Texas must reach the College Football Playoffs semifinals to avoid a disappointment. He predicted the Longhorns will beat Boise State in the first round and play Wake Forest next. Orlovsky said quarterback Arch Manning should play by reacting rather than overthinking, with help from the offensive line and two receivers."
-  },
   "613ad9f0e875c281": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "2196cb33a6b1a521",
@@ -3691,6 +3693,15 @@
     ],
     "summary": null
   },
+  "993f3e4c26ff4704": {
+    "createdAt": "2026-12-31T21:11:45.652Z",
+    "inputHash": "c3dfeb38349dae40",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Georgia and Texas could meet in the Orange Bowl on Jan. 14 if both win their quarterfinals on New Year’s Day. Georgia beat Texas 34-17 in Atlanta earlier this month to win a third consecutive SEC championship. Georgia must play BYU next, while Texas faces Wake Forest."
+  },
   "9971095c948e84f8": {
     "createdAt": "2026-12-21T19:10:54.778Z",
     "inputHash": "4d1254ac1acf663b",
@@ -4712,6 +4723,15 @@
     ],
     "summary": "Texas women's basketball beat Harvard to level the series and enter SEC play with a 16-0 record. The Longhorns are currently No. 3 in the country."
   },
+  "c6833d81e13aba26": {
+    "createdAt": "2026-12-31T21:11:45.652Z",
+    "inputHash": "6f42230a6c201d60",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "College football analysts are split ahead of Friday’s Rose Bowl between Texas and Wake Forest, with Texas favored despite Wake Forest’s ability to derail the Longhorns’ title hopes. Five analysts picked Texas and four picked Wake Forest, and all projected a margin of seven points or fewer. Texas enters at 11-3 after a 44-18 win over Boise State, while Wake Forest is 12-1 with 10 straight victories."
+  },
   "c6ae54cbf9a6b419": {
     "createdAt": "2026-12-30T21:38:02.938Z",
     "inputHash": "8747073254c6138f",
@@ -5285,6 +5305,16 @@
     ],
     "summary": null
   },
+  "deb9a18c1fecc0c9": {
+    "createdAt": "2026-12-31T21:11:45.652Z",
+    "inputHash": "343f96c3096290cc",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "ProFootball Talk on NBC Sports"
+    ],
+    "summary": "Kansas City's final injury report before its Week 17 game at the Los Angeles Chargers ruled out wide receiver Xavier Worthy for the first time this season. Defensive back Jadon Canady and defensive end Felix Anudike-Uzomah were also out, while Chargers linebacker Daiyan Henley was ruled out. The Chiefs face the Chargers Saturday night."
+  },
   "dec7e57f603bee6d": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "dad340e94297136a",
@@ -5799,14 +5829,18 @@
     "summary": "Texas coach Steve Sarkisian shared a private message to players and staff after consecutive losses to Oklahoma and Florida, warning against whining and urging unity. Texas responded with six straight wins, entered the playoff as the No. 5 seed and beat Boise State 44-18 on Dec. 19. The Longhorns (11-3) face fourth-seeded Wake Forest (12-1) on Jan. 1 in the Rose Bowl."
   },
   "f2bb6caee378263c": {
-    "createdAt": "2026-12-31T14:38:54.577Z",
-    "inputHash": "50cef1509072a712",
+    "createdAt": "2026-12-31T21:11:45.652Z",
+    "inputHash": "1f3f52914d7430a8",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "ClutchPoints",
-      "Bleacher Report"
+      "Bleacher Report",
+      "USA TODAY Sports",
+      "LA Times",
+      "HEAVY",
+      "Longhorns Wire"
     ],
-    "summary": "No. 5 Texas is set to play No. 4 Wake Forest in Friday's Rose Bowl, one of four College Football Playoff quarterfinals. Heavy rain is expected in California throughout Thursday and Friday, prompting talks about potentially moving the game to Saturday. The Rose Bowl Parade was moved to Saturday, but the game remains scheduled for Friday in the rain."
+    "summary": "No. 5 Texas travels to Pasadena for the Rose Bowl against No. 4 Wake Forest. Heavy rain is expected Thursday and Friday, and the game remains scheduled for Friday despite talk of moving it to Saturday. Wake Forest will play without head coach Jake Dickert, while Heisman finalist Gio Lopez leads its passing attack. Texas ranks fourth nationally in adjusted EPA per play."
   },
   "f2dc3013e7e38fb9": {
     "createdAt": "2026-12-19T09:11:00.388Z",

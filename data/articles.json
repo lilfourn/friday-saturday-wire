@@ -1,5 +1,69 @@
 [
   {
+    "id": "2ae01b3d0dedca0f",
+    "title": "BON Roundtable: Can Texas knock off Wake Forest?",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109697/texas-longhorns-wake-forest-demon-deacons-predictions",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:42:02.000Z",
+    "snippet": "Texas opened up the College Football Playoff with a lopsided win over Boise State, with its best rushing performance of the year.",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2311843168.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest",
+      "Boise State"
+    ],
+    "clusterId": "4d97dc57da8ac316"
+  },
+  {
+    "id": "993f3e4c26ff4704",
+    "title": "Georgia And Texas Are One Win Away From Setting Up Massive SEC Rematch",
+    "url": "https://sports.yahoo.com/college-football/articles/georgia-texas-one-win-away-203727874.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:37:27.000Z",
+    "snippet": "The Southeastern Conference could be on the verge of securing another national championship game appearance before the College Football Playoff semifinals even…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/573c7ec473cda16578fd03d7737dca21.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "993f3e4c26ff4704"
+  },
+  {
+    "id": "c6833d81e13aba26",
+    "title": "National College Football Analysts Divided Over Fate of Texas In Rose Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/national-college-football-analysts-divided-203552212.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:35:52.000Z",
+    "snippet": "PASADENA, Calif. — Few College Football Playoff quarterfinal matchups have generated as much uncertainty as Friday’s Rose Bowl between Texas and Wake Forest.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/97ecc19ab3ad378f66c2359f8eab9e8a.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "c6833d81e13aba26"
+  },
+  {
     "id": "6ab02c9f28e0867e",
     "title": "Arch Manning doesn't know his future plans, but Texas QB doesn't anticipate them including popular reality TV show",
     "url": "https://www.yardbarker.com/college_football/articles/arch_manning_doesnt_know_his_future_plans_but_texas_qb_doesnt_anticipate_them_including_popular_reality_tv_show/s1_13132_44783476",
@@ -40,6 +104,46 @@
       "Steve Sarkisian"
     ],
     "clusterId": "9551744804cc0a0d"
+  },
+  {
+    "id": "deb9a18c1fecc0c9",
+    "title": "Chiefs-Chargers Week 17 Final injury report: Xavier Worthy out for first time this season",
+    "url": "https://sports.yahoo.com/nfl/articles/chiefs-chargers-week-17-final-203000235.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:30:00.000Z",
+    "snippet": "The latest injury news for the Week 17 game between Kansas City and Los Angeles.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/f6c630bb5033ff6d7be96f3a7015c4ff.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Xavier Worthy"
+    ],
+    "athletes": [
+      "Xavier Worthy"
+    ],
+    "clusterId": "ebbd51ffc8524593"
+  },
+  {
+    "id": "450055f0ec777e14",
+    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-live-weather-updates-001401866.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:14:01.000Z",
+    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/014892a6718ff7ce39476a19918d72c1"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "450055f0ec777e14"
   },
   {
     "id": "9d84bf389e3f14de",
@@ -288,7 +392,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "2b6305712486cc9a"
+    "clusterId": "4d97dc57da8ac316"
   },
   {
     "id": "766781d5eda8738e",
@@ -677,7 +781,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "70a331f518a3ceb8"
+    "clusterId": "4d97dc57da8ac316"
   },
   {
     "id": "26514a751b7e4bf5",
@@ -1515,24 +1619,6 @@
     "clusterId": "0a7bf9d4e7f30e54"
   },
   {
-    "id": "450055f0ec777e14",
-    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
-    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-live-weather-updates-001401866.html",
-    "source": "The Sporting News",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-31T00:14:01.000Z",
-    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
-    "image": {
-      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/014892a6718ff7ce39476a19918d72c1"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "clusterId": "450055f0ec777e14"
-  },
-  {
     "id": "803671d0fe5dc1f3",
     "title": "“These Ni**az Need Paper or Something”: Kevin Durant’s Brother Speaks Out After Iman Shumpert’s Latest Beef Sparks Controversy",
     "url": "https://www.sportskeeda.com/basketball/news-these-ni-az-need-paper-something-kevin-durant-s-brother-isn-t-holding-back-after-iman-shumpert-s-latest-beef-sparks-controversy",
@@ -1770,7 +1856,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "70a331f518a3ceb8"
+    "clusterId": "4d97dc57da8ac316"
   },
   {
     "id": "6cf8cfa908a368e2",
@@ -20256,7 +20342,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "9337e9a2d3537d65"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "76b77137ceef4001",
@@ -20426,7 +20512,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "9337e9a2d3537d65"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "9d0c0b818ebd17c2",
@@ -20620,7 +20706,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "9337e9a2d3537d65"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "6cb04dbf1fdcfeed",
@@ -20664,7 +20750,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "9337e9a2d3537d65"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "46231507538fce1a",
@@ -20685,7 +20771,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "9337e9a2d3537d65"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "9278ffbddbde03b9",
@@ -20794,7 +20880,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "9337e9a2d3537d65"
+    "clusterId": "bdae372e9d527329"
   },
   {
     "id": "26a75deffb9d3343",
@@ -21185,94 +21271,6 @@
       "Arch Manning"
     ],
     "clusterId": "3bd36d07497beab7"
-  },
-  {
-    "id": "52edeffe1ec184ca",
-    "title": "Cory Mose: Texas' CFP Blueprint, Arch Manning's Legs & Lance Jackson's Breakout",
-    "url": "https://www.spreaker.com/episode/cory-mose-texas-cfp-blueprint-arch-manning-s-legs-lance-jackson-s-breakout--77133866",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T15:15:49.000Z",
-    "snippet": "Can Texas ride its elite defense all the way to a National Championship?",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Arch Manning",
-      "Lance Jackson"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Lance Jackson"
-    ],
-    "clusterId": "52edeffe1ec184ca"
-  },
-  {
-    "id": "9337e9a2d3537d65",
-    "title": "Rod Babers: How Texas Fixes Its Offense, Avoids a CFP Upset & Beats Boise State",
-    "url": "https://www.spreaker.com/episode/rod-babers-how-texas-fixes-its-offense-avoids-a-cfp-upset-beats-boise-state--77133898",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T15:14:35.000Z",
-    "snippet": "Texas has the talent to make a deep College Football Playoff run, but can the Longhorns get their offense playing with the same toughness and aggression as…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "9337e9a2d3537d65"
-  },
-  {
-    "id": "ebae53a86aef0ea3",
-    "title": "Jay Tust: Boise State's Upset Blueprint, Maddux Madsen & Spencer Danielson's Impact",
-    "url": "https://www.spreaker.com/episode/jay-tust-boise-state-s-upset-blueprint-maddux-madsen-spencer-danielson-s-impact--77133907",
-    "source": "The Morning Kick-Off",
-    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T15:13:10.000Z",
-    "snippet": "Can Boise State shock Texas and pull off a College Football Playoff upset at DKR?",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-morning-kickoff",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "ebae53a86aef0ea3"
-  },
-  {
-    "id": "6026c925e2816ddf",
-    "title": "ESPN analyst Dan Orlovsky: It's semifinals or bust for Texas",
-    "url": "https://on3.com/news/espn-analyst-dan-orlovsky-it-is-semifinals-or-bust-for-texas/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T15:11:44.000Z",
-    "snippet": "The College Football Playoffs have been known to produce their fair share of blowouts, particularly in the early round games with the field expanded to 12…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/27205250/arch-3.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "6026c925e2816ddf"
   },
   {
     "id": "21dee9a7b90a216e",
