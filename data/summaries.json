@@ -18,15 +18,6 @@
     ],
     "summary": "Steve Sarkisian said Texas still expects a tough Rose Bowl fight against Wake Forest after Jake Dickert's move to Michigan. Sarkisian said not one Wake Forest player opted out of the game after almost all of its coaches moved to Michigan. He blamed the overlap of coaching moves, the transfer portal and the playoff calendar rather than Dickert, with Texas set to play Wake Forest on New Year's Day."
   },
-  "01dc400555d28bcd": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "6439ce95490b8772",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": "Tony Kornheiser says Arch Manning has not shown enough to be ready for the NFL yet and could use an extra college year. Manning joined the Texas Longhorns two years ago as one of the top quarterback prospects, with the expectation that his standout play would lead to a top draft pick."
-  },
   "024033dd02ed094f": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "85cd5fd24d26d151",
@@ -347,6 +338,15 @@
       "Inside Texas"
     ],
     "summary": "ESPN ranked 26 last-second college football endings since 2000. Michigan State's 26-24 win over Michigan in 2001 is No. 26, while Texas A&M's 74-72 seven-overtime win over LSU in 2018 is No. 18. Vanderbilt's 35-31 win over NC State in 2026, No. 21, followed a game-winning fumble recovery."
+  },
+  "0a7bf9d4e7f30e54": {
+    "createdAt": "2026-12-31T01:17:19.381Z",
+    "inputHash": "7f129c70e357e900",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
   },
   "0a93e487288a8342": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -838,13 +838,13 @@
     "summary": "Cleveland Cavaliers coach Kenny Atkinson says Jaylon Tyson will return to the rotation, and his time out of it is not permanent. Tyson has shot 27% from three this season after 44.6% last year, and his defensive energy has also dipped. Craig Porter Jr. and Thomas Bryant have taken some of his minutes."
   },
   "1f7da50fbf89579f": {
-    "createdAt": "2026-12-30T19:14:43.607Z",
-    "inputHash": "b97cf7d4c57d4bf7",
+    "createdAt": "2026-12-31T01:17:19.381Z",
+    "inputHash": "973a6786c974098b",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas"
     ],
-    "summary": "Kenneth Clark is urging the Rose Bowl to postpone Friday’s College Football Playoff quarterfinal between Texas and Wake Forest because of severe weather. Clark, who was at AccuWeather for more than three decades, cited forecasts for torrential rain, flooding, mudslides and dangerous winds. The game is slated for Friday night at 8 ET."
+    "summary": "Kenneth Clark is urging organizers to postpone Friday's College Football Playoff quarterfinal between Texas and Wake Forest because of severe weather forecasts. The Rose Bowl is slated for Friday at 8 ET, with torrential rain expected in the area. Clark, who spent more than three decades at AccuWeather, said adjusting the game time would be best."
   },
   "1ff8e58d8f1dea25": {
     "createdAt": "2026-12-20T00:50:09.673Z",
@@ -1354,6 +1354,15 @@
       "Inside Texas"
     ],
     "summary": "The 24K Retreat brought elite prospects from across the country to Orlando this week. Interviews with 16 prospects covered school moves, upcoming junior day visits, commitment timelines and which programs are beginning to separate."
+  },
+  "2f92e51d496a20e4": {
+    "createdAt": "2026-12-31T01:17:19.381Z",
+    "inputHash": "89038ce5decbc202",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ESPN"
+    ],
+    "summary": "Organizers have postponed the Rose Parade in Pasadena for the first time in its history. The parade was scheduled for New Year's Day. Organizers say the Rose Bowl game between Wake Forest and Texas will be played as scheduled, keeping the CFP quarterfinal on."
   },
   "2feb9d6a6fc65ca4": {
     "createdAt": "2026-12-26T22:11:36.039Z",
@@ -3794,6 +3803,15 @@
     ],
     "summary": "Tennessee lost its College Football Playoff game to Iowa after Braylon Staley dropped a pass in the fourth quarter. The Volunteers were one catch away from taking the lead, and Staley had gone all season without a fourth-quarter drop."
   },
+  "9a74afe48fa8a378": {
+    "createdAt": "2026-12-31T01:17:19.381Z",
+    "inputHash": "4b8b56696a97b76b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "The Friday morning Rose Parade has been postponed, but Wake Forest and Texas are still set for the Jan. 1 game at 5 p.m. PT, or 7 p.m. Central. Organizers said the game is expected outside the severe weather window and will continue monitoring conditions with life-threatening flooding forecast for Friday. Dangerous travel could still prompt a last-minute postponement."
+  },
   "9b71e1209b3e2382": {
     "createdAt": "2026-12-23T04:20:13.678Z",
     "inputHash": "9c389db6f954b9b1",
@@ -5024,16 +5042,6 @@
     ],
     "summary": null
   },
-  "d3ccfd88958dd50f": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "10d27929f0495f9c",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com",
-      "Hook 'Em Headlines"
-    ],
-    "summary": "Texas beat Memphis 88-76 at the Moody Center on Wednesday night. Vokietaitis recorded his seventh double-double of the season with 27 points and 13 rebounds."
-  },
   "d41616cb8b688107": {
     "createdAt": "2026-12-21T22:38:27.706Z",
     "inputHash": "5683299a09bdc170",
@@ -5665,15 +5673,6 @@
     ],
     "summary": "Texas coach Steve Sarkisian emphasized ball security and discipline against Wake Forest. Heavy rain is forecast for Friday's Rose Bowl."
   },
-  "e968a987e137bb8c": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "1af8a4d56688c253",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Athletic"
-    ],
-    "summary": "Arch Manning and the Texas offense must improve for a deep Playoff run. Manning’s 16 turnovers are the third-most among FBS quarterbacks this season, but not all the problems have been his."
-  },
   "e972ff070a2b2fa9": {
     "createdAt": "2026-12-19T16:37:04.236Z",
     "inputHash": "74f941612a1ad267",
@@ -5959,15 +5958,6 @@
       "Longhorns On SI"
     ],
     "summary": "Texas and Boise State have faced very different schedules this season. No College Football Playoff participant has faced a tougher schedule than Texas, while none has faced an easier one than Boise State."
-  },
-  "f62be6359c48ada3": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "97ded0c25b5e241d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Athletic"
-    ],
-    "summary": null
   },
   "f679057bc9bd37f1": {
     "createdAt": "2026-12-30T18:14:57.478Z",

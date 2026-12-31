@@ -1,5 +1,80 @@
 [
   {
+    "id": "9a74afe48fa8a378",
+    "title": "Rose Bowl parade postponement won’t impact game’s schedule, for now",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109665/rose-bowl-game-time-weather-parade",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T01:00:28.000Z",
+    "snippet": "Confirmation that the Rose Bowl parade will not happen as scheduled on Friday morning is not going to impact the game’s schedule, as of Wednesday evening…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2311233371.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "clusterId": "9a74afe48fa8a378"
+  },
+  {
+    "id": "0a7bf9d4e7f30e54",
+    "title": "A Rose Bowl Win Would Set Steve Sarkisian and Texas Apart From Every Other CFP Team",
+    "url": "https://www.si.com/college/texas/football/a-rose-bowl-win-would-set-steve-sarkisian-and-texas-apart-from-every-other-cfp-team",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2026-12-31T00:51:07.000Z",
+    "snippet": "Texas is on the verge of another semifinals appearance, marking something special not only for the team, but for the program as a whole.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2199,h_1236,x_347,y_300/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb4cz2kad2gqhnnksk.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "0a7bf9d4e7f30e54"
+  },
+  {
+    "id": "2f92e51d496a20e4",
+    "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
+    "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T00:47:34.000Z",
+    "snippet": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "2f92e51d496a20e4"
+  },
+  {
+    "id": "450055f0ec777e14",
+    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-live-weather-updates-001401866.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T00:14:01.000Z",
+    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/014892a6718ff7ce39476a19918d72c1"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "450055f0ec777e14"
+  },
+  {
     "id": "9d84bf389e3f14de",
     "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/rose-bowl-weather-updates-news-forecast-rainfall-2027-cfp/1dcbf63f644e0dc0b716be3e",
@@ -15,14 +90,29 @@
       "texas-football"
     ],
     "feedId": "sporting-news",
-    "clusterId": "9d84bf389e3f14de"
+    "clusterId": "450055f0ec777e14"
+  },
+  {
+    "id": "803671d0fe5dc1f3",
+    "title": "“These Ni**az Need Paper or Something”: Kevin Durant’s Brother Isn’t Holding Back After Iman Shumpert’s Latest Beef Sparks Controversy",
+    "url": "https://www.sportskeeda.com/basketball/news-these-ni-az-need-paper-something-kevin-durant-s-brother-isn-t-holding-back-after-iman-shumpert-s-latest-beef-sparks-controversy",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-30T23:59:45.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "803671d0fe5dc1f3"
   },
   {
     "id": "768875c203413cdc",
     "title": "Video: Texas Rising, Episode 3",
     "url": "https://texaslonghorns.com/news/2026/12/30/mens-basketball-video-texas-rising-episode-3",
     "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
+    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
     "kind": "article",
     "publishedAt": "2026-12-30T23:50:00.000Z",
     "snippet": "Texas Rising presented by St. David's HealthCare is a four-part docuseries offering an all-access look at the Men's Basketball program.",
@@ -32,7 +122,7 @@
     "topics": [
       "texas-athletics"
     ],
-    "feedId": "texaslonghorns-all",
+    "feedId": "texaslonghorns-mbball",
     "clusterId": "768875c203413cdc"
   },
   {
@@ -21123,113 +21213,6 @@
       "Trevor Goosby"
     ],
     "clusterId": "90d074cc7ab8cd60"
-  },
-  {
-    "id": "e968a987e137bb8c",
-    "title": "What Arch Manning, Texas offense must fix to make a deep Playoff run",
-    "url": "https://www.nytimes.com/athletic/7868331/2026/12/17/arch-manning-texas-offense-college-football-playoff/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T11:10:09.000Z",
-    "snippet": "Manning’s 16 turnovers are the third-most among FBS quarterbacks this season, but it hasn’t all been on him.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16144051/2026-12-05T210000Z_455790302_MT1USATODAY30521910_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "e968a987e137bb8c"
-  },
-  {
-    "id": "01dc400555d28bcd",
-    "title": "Tony Kornheiser claims Arch Manning hasn’t ‘lived up’ to expectations, could use extra college year",
-    "url": "https://www.yardbarker.com/college_football/articles/tony_kornheiser_claims_arch_manning_hasnt_lived_up_to_expectations_could_use_extra_college_year/s1_17664_44724923",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-17T11:10:00.000Z",
-    "snippet": "Tony Kornheiser believes Arch Manning hasn’t shown enough to prove that he is ready to make the jump to the NFL yet.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "01dc400555d28bcd"
-  },
-  {
-    "id": "f62be6359c48ada3",
-    "title": "CFP Haters Guide: Texas, Georgia have done much to earn your disdain",
-    "url": "https://www.nytimes.com/athletic/7868511/2026/12/17/cfp-haters-guide-which-teams-deserve-hate/",
-    "source": "The Athletic",
-    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T11:05:26.000Z",
-    "snippet": "Consider this a guide for the unbiased on the teams in the field most worthy of your support and of your scorn.",
-    "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16153802/GettyImages-2188411187-scaled.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "athletic-texas-football",
-    "entities": [
-      "Georgia"
-    ],
-    "clusterId": "f62be6359c48ada3"
-  },
-  {
-    "id": "83fecf67e474efbe",
-    "title": "BREAKOUT? Steve Sarkisian Says Cam Coleman is Set for HUGE CFP Run - Is He Right? | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/62383092-8e5e-4c63-90b9-73f04b2064f4/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=62383092-8e5e-4c63-90b9-73f04b2064f4&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T10:00:00.000Z",
-    "snippet": "Texas Longhorns face mounting pressure as Steve Sarkisian predicts a breakout for Cam Coleman ahead of the College Football Playoff showdown with Boise State.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/048a773e-518f-4dd8-9f8f-be0d87d65572/3000x3000/photo_cutout_version_logo_right_6.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Steve Sarkisian",
-      "Cam Coleman",
-      "Boise State"
-    ],
-    "clusterId": "83fecf67e474efbe"
-  },
-  {
-    "id": "d3ccfd88958dd50f",
-    "title": "No. 2/2 Men's Basketball defeats Memphis, 88-76",
-    "url": "https://texaslonghorns.com/news/2026/12/17/no-2-2-mens-basketball-defeats-memphis-88-76",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-17T07:21:00.000Z",
-    "snippet": "Vokietaitis records his seventh double-double of the season with 27 points and 13 rebounds on Wednesday night.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/17/Matas_with_left_vs_Memphis.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "clusterId": "d3ccfd88958dd50f"
   },
   {
     "id": "21dee9a7b90a216e",
