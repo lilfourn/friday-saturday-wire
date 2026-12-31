@@ -18338,18 +18338,6 @@
       "events": [
         {
           "sport": "Tennis",
-          "date": "2027-01-03",
-          "endDate": "2027-01-10",
-          "title": "Brisbane International presented by ANZ",
-          "venue": "Brisbane, AUS",
-          "fieldId": "800/2027",
-          "fieldUrl": "https://www.wtatennis.com/tournaments/800/brisbane/2027/player-list",
-          "athletes": [
-            "Peyton Stearns"
-          ]
-        },
-        {
-          "sport": "Tennis",
           "date": "2027-01-04",
           "endDate": "2027-01-10",
           "title": "ASB Classic",
@@ -21504,8 +21492,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,
