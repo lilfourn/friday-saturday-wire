@@ -2465,15 +2465,6 @@
     ],
     "summary": "Texas coach Steve Sarkisian says Wake Forest’s Rob Ezell has an offense similar to his own, reflecting their time at Alabama. Ezell and former Texas quarterback and coach Major Applewhite served as offensive analysts there in 2019 and 2020, while Sarkisian was offensive coordinator. Wake Forest’s run-first attack, RPOs and pre-snap motion reflect those principles."
   },
-  "613ad9f0e875c281": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "2196cb33a6b1a521",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": null
-  },
   "619ad639ab5d7ecb": {
     "createdAt": "2026-12-23T00:30:51.378Z",
     "inputHash": "d1b916d4837fde00",

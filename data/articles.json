@@ -1,5 +1,29 @@
 [
   {
+    "id": "c8c329b4d714f77c",
+    "title": "Arch Manning dodges talk about future ahead of Texas’ Rose Bowl matchup",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-dodges-talk-future-230102574.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T23:01:02.000Z",
+    "snippet": "Arch has a lot to think about when it comes to his future in football.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/f35515dafa494d9bc3ffd842a746ef11.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "ebc82591e6d35240"
+  },
+  {
     "id": "37ec23a8385ffae2",
     "title": "No. 3 Texas Women’s Basketball Pulls Past Georgia In Conference Opener",
     "url": "https://on3.com/teams/texas-longhorns/news/no-3-texas-womens-basketball-pulls-past-georgia-in-conference-opener/",
@@ -1974,7 +1998,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31161611/q64fT1R.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31181650/htjtlQc.jpg"
     },
     "topics": [
       "texas-football"
@@ -21267,25 +21291,6 @@
     ],
     "feedId": "daily-texan-football",
     "clusterId": "229190011fac5b9a"
-  },
-  {
-    "id": "613ad9f0e875c281",
-    "title": "Longhorns won't want to miss Texas WBB in the Players Era Showcase (even if it's during the CFP)",
-    "url": "https://hookemheadlines.com/longhorns-wont-want-to-miss-texas-wbb-in-players-era-showcase-even-if-its-during-cfp",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T16:30:00.000Z",
-    "snippet": "As Texas football enters the College Football Playoff, the Longhorns' women's basketball team will face elite competition of its own at the Players Era…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5870,h_3301,x_0,y_85/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma4sdtt4b3yc9y1s0v.jpg"
-    },
-    "topics": [
-      "texas-football",
-      "texas-athletics"
-    ],
-    "feedId": "hookem-headlines",
-    "clusterId": "613ad9f0e875c281"
   },
   {
     "id": "21dee9a7b90a216e",
