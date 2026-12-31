@@ -291,17 +291,6 @@
     ],
     "summary": "Nike dropped Kevin Durant from its lifetime contract in an announcement Monday. The exit clause was tied to Durant's investment in the Futures Basketball League, which is set to begin play in April 2027 and would compete with Nike's AAU. LeBron James also invested in the league, and Nike and James are in active discussions about dissolving his stake."
   },
-  "088ede0c769b33e6": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "4ccbdcebe9ab44f8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "Hook 'Em Headlines",
-      "Saturday Down South"
-    ],
-    "summary": "Florida State running back Tre Wisner is leaving the program after one season and plans to enter the NCAA Transfer Portal. He spent the first three seasons of his career at Texas, rushing for 1,734 yards and nine touchdowns on 369 carries."
-  },
   "0902b94cd79b7fdd": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "c9f69c4603a67b6d",

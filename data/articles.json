@@ -45,6 +45,27 @@
     "clusterId": "d97efc9a26458231"
   },
   {
+    "id": "26bce4063bbecfb3",
+    "title": "Rose Bowl 2026 Odds, Box Score Prediction, Weather for Texas vs. Wake Forest CFP Quarterfinal",
+    "url": "https://bleacherreport.com/articles/25550828-rose-bowl-2026-odds-box-score-prediction-weather-texas-vs-wake-forest-cfp-quarterfinal",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-31T12:00:00.000Z",
+    "snippet": "The Rose Bowl will be the most weather-affected game of the three remaining College Football Playoff quarterfinals.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311843293_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "f2bb6caee378263c"
+  },
+  {
     "id": "5020ae6973a05d5c",
     "title": "Rose Bowl 2026 Odds, Box Score Prediction, Weather for Texas vs. Wake Forest",
     "url": "https://bleacherreport.com/articles/25550828-rose-bowl-2026-odds-box-score-prediction-weather-texas-vs-wake-forest",
@@ -20708,7 +20729,7 @@
       "texas-football"
     ],
     "feedId": "saturday-down-south",
-    "clusterId": "088ede0c769b33e6"
+    "clusterId": "a8f13adcd6753c86"
   },
   {
     "id": "a2b006ac04f35b83",
@@ -20991,7 +21012,7 @@
     "athletes": [
       "Quintrevion Wisner"
     ],
-    "clusterId": "088ede0c769b33e6"
+    "clusterId": "a8f13adcd6753c86"
   },
   {
     "id": "582a37df2c863e46",
@@ -21179,26 +21200,6 @@
     ],
     "feedId": "orangebloods",
     "clusterId": "ee4193d2326a074b"
-  },
-  {
-    "id": "088ede0c769b33e6",
-    "title": "Florida State RB Tre Wisner plans to enter NCAA Transfer Portal",
-    "url": "https://on3.com/news/florida-state-rb-tre-wisner-plans-to-enter-ncaa-transfer-portal/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T17:01:45.000Z",
-    "snippet": "Florida State RB Tre Wisner plans to enter the NCAA Transfer Portal, On3’s Hayes Fawcett reports.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/17105511/On3-Tre-Wisner-hookly.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "088ede0c769b33e6"
   },
   {
     "id": "21dee9a7b90a216e",
