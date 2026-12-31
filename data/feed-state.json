@@ -2,7 +2,7 @@
   "texaslonghorns-football": {
     "url": "https://texaslonghorns.com/rss?path=football",
     "bodyHash": "d8493a98a79b6966",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "4dca21d6"
   },
   "texaslonghorns-mbball": {
@@ -38,28 +38,28 @@
   "texaslonghorns-all": {
     "url": "https://texaslonghorns.com/rss",
     "bodyHash": "c8090f7b4e931069",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "9e71544a"
   },
   "bon-football": {
     "url": "https://www.burntorangenation.com/rss/texas-longhorns-football/index.xml",
-    "etag": "W/\"c7786b6e028625de71d6b4fe0d8f2b68\"",
-    "bodyHash": "04bc47bf41d6dc70",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"08ef6e3c8e12fbdb3a9aafe7d4760410\"",
+    "bodyHash": "124a64e87c3325b9",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "25a3efed"
   },
   "bon-all": {
     "url": "https://www.burntorangenation.com/rss/index.xml",
     "etag": "W/\"c7786b6e028625de71d6b4fe0d8f2b68\"",
     "bodyHash": "c363cd327b7e549c",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "on3-inside-texas": {
     "url": "https://www.on3.com/teams/texas-longhorns/feed/",
     "etag": "\"cuvo08l9243vm3\"",
     "bodyHash": "7ee568b99413c451",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "orangebloods": {
@@ -67,35 +67,35 @@
     "etag": "\"882b855f6de97ac5f0e73b9c28241f0c-gzip\"",
     "lastModified": "Thu, 31 Dec 2026 14:57:36 GMT",
     "bodyHash": "c797bf31d0e1a7f0",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "athletic-texas-football": {
     "url": "https://www.nytimes.com/athletic/rss/college-football/texas-longhorns-college-football/",
-    "etag": "\"12qla080bgh3q6x\"",
-    "bodyHash": "7e3c59ff3503d97f",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "\"tuzos93j013q6x\"",
+    "bodyHash": "fe39c294aba9fd38",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "si-longhorns": {
     "url": "https://www.si.com/college/texas/feed",
     "lastModified": "Thu, 31 Dec 2026 16:11:46 GMT",
     "bodyHash": "914003783938e099",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "hookem-headlines": {
     "url": "https://hookemheadlines.com/feed/",
     "lastModified": "Thu, 31 Dec 2026 14:37:06 GMT",
     "bodyHash": "6353db642cdc6856",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "yardbarker-texas": {
     "url": "https://www.yardbarker.com/rss/school/61",
     "etag": "W/\"88a53cc1254aa9adbb4f63cbcee2c997\"",
     "bodyHash": "88a53cc1254aa9ad",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "daily-texan-football": {
@@ -119,7 +119,7 @@
     "etag": "W/\"ace50eb3fe487727f1994ff5baebf994\"",
     "lastModified": "Thu, 24 Dec 2026 20:32:03 GMT",
     "bodyHash": "89cbe5ecbb48cd3f",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "redcup-texas": {
@@ -134,41 +134,41 @@
     "etag": "W/\"02897eff83d9eae24fcbf1a87d8268dd\"",
     "lastModified": "Thu, 31 Dec 2026 02:12:44 GMT",
     "bodyHash": "d823a1bc858ca29f",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e51298c3"
   },
   "kvue-longhorns": {
     "url": "https://www.kvue.com/feeds/syndication/rss/sports/ncaa/longhorns",
     "bodyHash": "9a05f00020ea3e9b",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "fox7-longhorns-football": {
     "url": "https://www.fox7austin.com/rss/tags/ncaa-football,longhorns",
     "etag": "W/\"442f-AI0aKh7Eb1qbpnq7xMB29XtZl7I\"",
     "bodyHash": "4dc18ae4ab8f965c",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "25a3efed"
   },
   "fox7-high-school": {
     "url": "https://www.fox7austin.com/rss/tags/high-school",
-    "etag": "W/\"3996-SsZbIM00GdZ6IiLDyrRw53Leisw\"",
-    "bodyHash": "a2e3daaa6ab845e5",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"3996-bQUsoLVhdROJeLsp67wgvQtLisQ\"",
+    "bodyHash": "c71a61cb8de03a68",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "61cc78de"
   },
   "fox7-sports": {
     "url": "https://www.fox7austin.com/rss/tags/sports",
-    "etag": "W/\"42cd-HJWNsQKNEPH+7NR6eahDOFNftqs\"",
-    "bodyHash": "00ccf271b4f66cd6",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"42cd-DfKlNBlMyzZ/LCGORMRjtUtF4dg\"",
+    "bodyHash": "392bedd809d9756e",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "a420d8a5"
   },
   "keye-sports": {
     "url": "https://cbsaustin.com/sports.rss",
-    "etag": "W/\"6ed9-SKoq8ZDwL6YLhS69IoMJE4uPjBI\"",
-    "bodyHash": "9199b90e9ec14228",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"6ed9-q4KyXR0OJbCXPvt5qeBJtrymIO4\"",
+    "bodyHash": "3c041e0883b26571",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "a420d8a5"
   },
   "audacy-talk1370-sports": {
@@ -176,7 +176,7 @@
     "etag": "\"9e8fdd16af84fd2230cdbcddc0ba2949\"",
     "lastModified": "Thu, 31 Dec 2026 15:54:20 GMT",
     "bodyHash": "488a45281ee577eb",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "9287a72c"
   },
   "espn-ncf": {
@@ -193,92 +193,92 @@
   },
   "athletic-texas-mbb": {
     "url": "https://www.nytimes.com/athletic/rss/college-basketball/texas-longhorns-college-basketball/",
-    "etag": "\"c7qx5tqo513i1p\"",
-    "bodyHash": "661433acd045cd5f",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "\"t7y9a5evc83i1p\"",
+    "bodyHash": "66d80101fa4ca053",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "23c2415b"
   },
   "athletic-texas-wbb": {
     "url": "https://www.nytimes.com/athletic/rss/womens-college-basketball/texas-longhorns/",
-    "etag": "\"t2t6w70o3e3fb8\"",
-    "bodyHash": "5c248cfabed0a824",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "\"dyewtotv5g3fb8\"",
+    "bodyHash": "858fa751bf624764",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "23c2415b"
   },
   "cbssports-cfb": {
     "url": "https://www.cbssports.com/rss/headlines/college-football/",
-    "etag": "W/\"051649308cbab6b4cccf6b88ac3695ea\"",
-    "bodyHash": "a515d39eae239869",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"6b883a9d41496583aee3e2c1c3bfd9e7\"",
+    "bodyHash": "3f9669b352ddc60e",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "cbssports-cbb": {
     "url": "https://www.cbssports.com/rss/headlines/college-basketball/",
-    "etag": "W/\"3b9bd38b5a4e52de2ce3981b19a86459\"",
-    "bodyHash": "a90eb28bd9b630ff",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"76c5f279d764e39fb62b937b2bd1da03\"",
+    "bodyHash": "176601bbf0aefb57",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "23c2415b"
   },
   "on3-national": {
     "url": "https://www.on3.com/feed/",
-    "etag": "\"13ci2x5mbe54m29\"",
-    "bodyHash": "9e595f0305e11d76",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "\"75ntftsf244m2a\"",
+    "bodyHash": "c4ade1afda73fe8d",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "26f6de31"
   },
   "bleacher-report": {
     "url": "https://feeds.bleacherreport.com/articles",
-    "etag": "\"fa7f7273d8dda61d94973d507b62c4f9\"",
-    "lastModified": "Thu, 31 Dec 2026 17:04:45 GMT",
-    "bodyHash": "dd2cdb7fa883f108",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "\"e8171c74391b3b0275455642fce22c69\"",
+    "lastModified": "Thu, 31 Dec 2026 17:34:40 GMT",
+    "bodyHash": "e86bbb40319325c4",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "26f6de31"
   },
   "saturday-down-south": {
     "url": "https://www.saturdaydownsouth.com/feed/",
-    "etag": "\"955f43b113d92f6637be58897baf373a\"",
-    "lastModified": "Thu, 31 Dec 2026 16:09:41 GMT",
-    "bodyHash": "0459fd4c4ff2f5a3",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "\"71ea5138ef8ec07987e60e04d8036c36\"",
+    "lastModified": "Thu, 31 Dec 2026 17:04:15 GMT",
+    "bodyHash": "25de299aaef2051a",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "26f6de31"
   },
   "sporting-news": {
     "url": "https://www.sportingnews.com/us/rss",
-    "lastModified": "Thu, 31 Dec 2026 17:09:19 GMT",
-    "bodyHash": "170719462ddf710f",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "lastModified": "Thu, 31 Dec 2026 17:36:19 GMT",
+    "bodyHash": "cc987d6c7c69f328",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "26f6de31"
   },
   "saturday-blitz": {
     "url": "https://saturdayblitz.com/feed",
     "lastModified": "Mon, 28 Dec 2026 13:05:10 GMT",
     "bodyHash": "c74fabf76e12d761",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "college-football-news": {
     "url": "https://collegefootballnews.com/feed",
-    "etag": "W/\"6a060-qIGtQkLzOwByMZc0ebzYQW/IZG8\"",
-    "bodyHash": "cc0449cc6d8df7ae",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"6a060-8ghy3w+54bgEk0bMchCL1yC2zTk\"",
+    "bodyHash": "941392537625300d",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "yahoo-ncaaf": {
     "url": "https://sports.yahoo.com/ncaaf/rss/",
-    "bodyHash": "ad38f226042c78e7",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "d17958c30b43eaaa",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "yahoo-ncaab": {
     "url": "https://sports.yahoo.com/ncaab/rss/",
-    "bodyHash": "6b901b7e9e29aa96",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "39b49200e903bce7",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "23c2415b"
   },
   "yahoo-ncaaw": {
     "url": "https://sports.yahoo.com/ncaaw/rss/",
-    "bodyHash": "1b71c540d36b90d1",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "eb8e3c9c70f3de6f",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "23c2415b"
   },
   "d1baseball": {
@@ -292,7 +292,7 @@
     "etag": "W/\"52607f267b76e530c2ac52319ebbd0d4\"",
     "lastModified": "Thu, 31 Dec 2026 16:51:31 GMT",
     "bodyHash": "7c901c006b9bd954",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "23c2415b"
   },
   "volleyball-mag": {
@@ -300,7 +300,7 @@
     "etag": "W/\"3b3fb4cbd69db0788bd9e109b210a5b9\"",
     "lastModified": "Thu, 31 Dec 2026 13:30:00 GMT",
     "bodyHash": "f9848b081b8e9732",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "23c2415b"
   },
   "austin-chronicle-sports": {
@@ -308,7 +308,7 @@
     "etag": "W/\"5aba9bb1417d5bf63f258fbdb699ac5d\"",
     "lastModified": "Thu, 31 Dec 2026 05:23:25 GMT",
     "bodyHash": "e7a1cd48de7646ca",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "a420d8a5"
   },
   "featherduster-sports": {
@@ -316,14 +316,14 @@
     "etag": "\"a16df53f0eca8240c80fd73fccf44661\"",
     "lastModified": "Fri, 18 Dec 2026 14:59:42 GMT",
     "bodyHash": "ed4b8a8ec4572d5b",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "cb93c76b"
   },
   "audacy-westlake-football": {
     "url": "https://www.audacy.com/feeds/talk1370/sports/westlake-hs-football.rss",
     "etag": "\"0f26ea845bb9de11da0f5c0bb0dabf0c\"",
     "lastModified": "Sat, 12 Sep 2026 19:33:02 GMT",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "9f523bcf"
   },
   "kxan-high-school": {
@@ -331,13 +331,13 @@
     "etag": "W/\"86c879af1568f58929505ac9a4d0797a\"",
     "lastModified": "Wed, 23 Dec 2026 21:07:33 GMT",
     "bodyHash": "9b1bc63fdf0e90ca",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "5482b09e"
   },
   "kvue-high-school": {
     "url": "https://www.kvue.com/feeds/syndication/rss/sports/high-school",
     "bodyHash": "39c46e25ce1b356a",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "61cc78de"
   },
   "vype-austin": {
@@ -345,28 +345,28 @@
     "etag": "\"d9334294ba77d535db44fb034ec6c54a\"",
     "lastModified": "Thu, 31 Dec 2026 01:30:21 GMT",
     "bodyHash": "24791c93ff039ba7",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "61cc78de"
   },
   "community-impact-ltw": {
     "url": "https://communityimpact.com/rss/lake-travis-westlake/",
-    "lastModified": "Thu, 31 Dec 2026 17:09:39 GMT",
-    "bodyHash": "58f20eacce97efcd",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "lastModified": "Thu, 31 Dec 2026 17:36:19 GMT",
+    "bodyHash": "9571c4f4a2876d60",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "c13a5275"
   },
   "si-high-school": {
     "url": "https://www.si.com/high-school/feed",
     "lastModified": "Thu, 31 Dec 2026 17:09:40 GMT",
     "bodyHash": "018b075d4c6e56b7",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "61cc78de"
   },
   "texashsfootball": {
     "url": "https://texashsfootball.com/feed/",
     "lastModified": "Wed, 30 Dec 2026 16:48:47 GMT",
     "bodyHash": "fe8f45e8ca90baeb",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "61cc78de"
   },
   "kxan-sports": {
@@ -374,77 +374,77 @@
     "etag": "W/\"02897eff83d9eae24fcbf1a87d8268dd\"",
     "lastModified": "Thu, 31 Dec 2026 02:12:44 GMT",
     "bodyHash": "4f4b1bbe1f616e13",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "52c6d8f6"
   },
   "kvue-sports": {
     "url": "https://www.kvue.com/feeds/syndication/rss/sports",
     "bodyHash": "2e4f11751b34bc33",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "a420d8a5"
   },
   "kcen-sports": {
     "url": "https://www.kcentv.com/feeds/syndication/rss/sports",
     "bodyHash": "79f8b9a3d0353381",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "26f6de31"
   },
   "fox4-college-sports": {
     "url": "https://www.fox4news.com/rss/tags/college-sports",
     "etag": "W/\"4525-GBO9Tb5rBndgXZsxoHfGFNSQHao\"",
     "bodyHash": "7a1435c362dddf00",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "26f6de31"
   },
   "pod-inside-texas-football": {
     "url": "https://feeds.simplecast.com/RDJ7SGEI",
-    "etag": "W/\"8af27631c8c56f553a2dd3bba487ff0a\"",
-    "lastModified": "Wed, 30 Dec 2026 22:01:13 GMT",
-    "bodyHash": "1e7c3df985902944",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "etag": "W/\"4c793597f20aa9b3f7b1f442236781ff\"",
+    "lastModified": "Thu, 31 Dec 2026 17:00:38 GMT",
+    "bodyHash": "582b41c36ebaf38f",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "25a3efed"
   },
   "pod-on-texas-football": {
     "url": "https://feeds.simplecast.com/oflDcJp_",
-    "etag": "\"8275417e09383145345a89dc15c5758d\"",
-    "lastModified": "Thu, 31 Dec 2026 02:31:08 GMT",
-    "bodyHash": "9f8f846dfb0e371c",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "etag": "\"95b62a46805f92a7ca0a3d030126d579\"",
+    "lastModified": "Thu, 31 Dec 2026 17:11:01 GMT",
+    "bodyHash": "adc6b8890a8a8ab5",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "25a3efed"
   },
   "pod-horns247": {
     "url": "https://rss.amperwave.net/v2/feed/audacynetwork/longhornblitz",
     "etag": "W/\"42cf35-IvNvj+xpXCp6X6Cxisiru4qZXM8\"",
     "bodyHash": "0c912ebe73aa6152",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "pod-on-second-thought": {
     "url": "https://feeds.megaphone.fm/SFO7094900311",
     "lastModified": "Thu, 31 Dec 2026 12:00:00 GMT",
     "bodyHash": "8b7fe0bfb9efcc76",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "26f6de31"
   },
   "pod-longhorns-sports-zone": {
     "url": "https://www.spreaker.com/show/5969771/episodes/feed",
     "etag": "W/\"5ddc0d00702c1421f9634bf639a1a342\"",
     "lastModified": "Mon, 14 Dec 2026 21:13:11 GMT",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "pod-the-stampede": {
     "url": "https://feeds.megaphone.fm/thestampede",
     "lastModified": "Mon, 28 Dec 2026 22:41:10 GMT",
     "bodyHash": "e006c73b103430ce",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "25a3efed"
   },
   "pod-hear-me-out": {
     "url": "https://feeds.megaphone.fm/SFO1550596012",
     "lastModified": "Fri, 18 Dec 2026 12:00:00 GMT",
     "bodyHash": "03cb9424885eae2e",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "pod-locked-on-longhorns": {
@@ -452,7 +452,7 @@
     "etag": "W/\"d3cf48d657237423dce839c20b362c28\"",
     "lastModified": "Thu, 31 Dec 2026 10:00:50 GMT",
     "bodyHash": "92ddd7ebec56dba0",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "pod-3rd-and-longhorn": {
@@ -460,15 +460,15 @@
     "etag": "W/\"79a316b3f074ca0ef5db9945bceb722f\"",
     "lastModified": "Thu, 31 Dec 2026 14:28:22 GMT",
     "bodyHash": "f8e095115dd51840",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "pod-morning-kickoff": {
     "url": "https://www.spreaker.com/show/6009644/episodes/feed",
-    "etag": "W/\"6966047556a2b05fff175f5dbdc9c33b\"",
-    "lastModified": "Thu, 31 Dec 2026 15:07:12 GMT",
-    "bodyHash": "fe4e842a08964301",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "etag": "W/\"48c3f3c0c15aba0e079db56c905421c8\"",
+    "lastModified": "Thu, 31 Dec 2026 15:19:21 GMT",
+    "bodyHash": "73e2ef0702f966a2",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "26f6de31"
   },
   "pod-craig-way": {
@@ -476,35 +476,35 @@
     "etag": "W/\"2fdfe21a29fb9169afee1eb32dada7f2\"",
     "lastModified": "Wed, 30 Dec 2026 23:53:59 GMT",
     "bodyHash": "214233868c3728c3",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "26f6de31"
   },
   "pod-dctf-college": {
     "url": "https://feeds.megaphone.fm/TSITC5469506700",
     "lastModified": "Wed, 30 Dec 2026 11:00:00 GMT",
     "bodyHash": "f81dec0daf508d7f",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "pod-joel-klatt": {
     "url": "https://feeds.megaphone.fm/breaking-the-huddle",
     "lastModified": "Thu, 31 Dec 2026 10:00:00 GMT",
     "bodyHash": "9e478e23552a90ef",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "pod-longhorn-huddle": {
     "url": "https://anchor.fm/s/108cbec34/podcast/rss",
     "etag": "W/\"d10d-tsBVTPeViNADMC41h8Z+sIzaRIw\"",
     "bodyHash": "8c39ef667aca283b",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "pod-longhorn-republic": {
     "url": "https://anchor.fm/s/dd950320/podcast/rss",
     "etag": "W/\"1c5d49-BzHjOZZMB2hT2+uJhQQlKg10cWc\"",
     "bodyHash": "15930c327dfb2abd",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "0bba9e55"
   },
   "pod-voice-of-cfb-texas": {
@@ -512,15 +512,15 @@
     "etag": "W/\"09a0b7f3d84c49a1a7d0c9e74ae2d75b\"",
     "lastModified": "Wed, 30 Dec 2026 09:24:55 GMT",
     "bodyHash": "269b8dd7756d5b30",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "cda00997"
   },
   "pod-bucky-and-bk": {
     "url": "https://feeds.simplecast.com/geZ_6X0f",
-    "etag": "\"85d64abaff834fc4e969ecdd3dcb4484\"",
-    "lastModified": "Wed, 30 Dec 2026 16:41:21 GMT",
-    "bodyHash": "3899faca7baa5949",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "etag": "\"1629319a32d0773911ccdfe1579b08ac\"",
+    "lastModified": "Thu, 31 Dec 2026 16:33:20 GMT",
+    "bodyHash": "fd4370ba85f10726",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "pod-locked-on-sec": {
@@ -528,103 +528,103 @@
     "etag": "W/\"d0abaf5cb23e9431901d7b111610701c\"",
     "lastModified": "Thu, 31 Dec 2026 11:00:52 GMT",
     "bodyHash": "e4ecae7b532e6cd9",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "e17f8daf"
   },
   "pod-westlake-nation": {
     "url": "https://radio.securenetsystems.net/dx/get_podcasts_connect.cfm?stationCallSign=WLATX",
     "bodyHash": "ec135dfcbf140f45",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "cb93c76b"
   },
   "pod-texas-hs-football": {
     "url": "https://rss.buzzsprout.com/2022857.rss",
     "etag": "W/\"667b15c77fe391b8c4e59e299fec119b\"",
     "lastModified": "Fri, 11 Dec 2026 14:18:44 GMT",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "61cc78de"
   },
   "pod-4th-and-var": {
     "url": "https://waterloo-rss.streamguys1.com/4th-and-var/4th-and-var-itunes.xml",
     "etag": "W/\"6afa617f-ade6\"",
     "lastModified": "Mon, 16 Nov 2026 01:50:55 GMT",
-    "checkedAt": "2026-12-31T15:10:22.774Z",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "61cc78de"
   },
   "cbssports-nfl": {
     "url": "https://www.cbssports.com/rss/headlines/nfl/",
-    "etag": "W/\"26d851e89dbc9db0b971575de4f1860c\"",
-    "bodyHash": "c3f48951ddd7f743",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"b9ea4a8f66f650c8d5fa122b13965558\"",
+    "bodyHash": "a23fda1c32e90690",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "cbssports-nba": {
     "url": "https://www.cbssports.com/rss/headlines/nba/",
-    "etag": "W/\"d83c267e674af8c9d565c885f1011764\"",
-    "bodyHash": "1e30537c12dda04f",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"2ee0ee3bd00ef0664fbea3e8b88542f9\"",
+    "bodyHash": "20c8cf4fe2b8a6ac",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "cbssports-mlb": {
     "url": "https://www.cbssports.com/rss/headlines/mlb/",
-    "etag": "W/\"487f8cd1ed639c02354129076ef32a23\"",
-    "bodyHash": "88d508f70a18f0de",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"3cc5e3700b4ca9f3bc15433a3fffd6e3\"",
+    "bodyHash": "27ce2444943a92aa",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "cbssports-golf": {
     "url": "https://www.cbssports.com/rss/headlines/golf/",
-    "etag": "W/\"a0714da2870c841869b3ba2b04750414\"",
-    "bodyHash": "246651553b2d2690",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "etag": "W/\"e5b7ca7e099df30eb59a7d1c8f0e8191\"",
+    "bodyHash": "ab73f5ca9f0048c3",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "yahoo-nfl": {
     "url": "https://sports.yahoo.com/nfl/rss/",
-    "bodyHash": "cf92d4ece7fee62f",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "45023e876b94d5c8",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "yahoo-nba": {
     "url": "https://sports.yahoo.com/nba/rss/",
-    "bodyHash": "66075269ec072cc0",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "992ab64c650119a1",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "yahoo-wnba": {
     "url": "https://sports.yahoo.com/wnba/rss/",
-    "bodyHash": "4e01aefe9a9776db",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "fbee1c9c2bd4234b",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "yahoo-mlb": {
     "url": "https://sports.yahoo.com/mlb/rss/",
-    "bodyHash": "a6ffde169a3677b9",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "3d4fb0a4d7e348c7",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "yahoo-golf": {
     "url": "https://sports.yahoo.com/golf/rss/",
-    "bodyHash": "844f13c762130ce0",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "3687ebf02b1fb489",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "yahoo-tennis": {
     "url": "https://sports.yahoo.com/tennis/rss/",
-    "bodyHash": "6b0815d790adba1c",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "46d94768b12426e3",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "yahoo-soccer": {
     "url": "https://sports.yahoo.com/soccer/rss/",
-    "bodyHash": "dc6969ebfea9215c",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "4a79bed00247d3e2",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "3891dde5"
   },
   "ouraustin-news": {
     "url": "https://ouraustin.org/news-sitemap/0.xml",
-    "bodyHash": "b3af43da7a4e86ee",
-    "checkedAt": "2026-12-31T17:09:37.870Z",
+    "bodyHash": "afedcad4ef9aed61",
+    "checkedAt": "2026-12-31T17:36:17.549Z",
     "filterSig": "160c1bed"
   },
   "ouraustin-stories": {
@@ -670,16 +670,16 @@
     "https://cbsaustin.com": {
       "status": "ok",
       "rules": "User-agent: *\nAllow: /\nDisallow: /resources/ftptransfer/",
-      "fetchedAt": "2026-12-31T15:10:23.178Z",
-      "expiresAt": "2026-12-31T17:10:23.178Z",
+      "fetchedAt": "2026-12-31T17:36:18.207Z",
+      "expiresAt": "2026-12-31T19:36:18.207Z",
       "etag": "\"e0d717a9c9c328aa45b3e8294f936d22\"",
       "lastModified": "Mon, 31 Aug 2026 21:50:49 GMT"
     },
     "https://collegefootballnews.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /.api/\nDisallow: /api/\nDisallow: /*?_rsc=*\nDisallow: /account$\nDisallow: /my-comments$",
-      "fetchedAt": "2026-12-31T17:09:38.356Z",
-      "expiresAt": "2026-12-31T17:10:38.356Z",
+      "fetchedAt": "2026-12-31T17:36:18.269Z",
+      "expiresAt": "2026-12-31T17:37:18.269Z",
       "etag": "W/\"b7a9adb9fe-1798715396181\""
     },
     "https://communityimpact.com": {
@@ -702,8 +702,8 @@
     "https://feeds.megaphone.fm": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: ",
-      "fetchedAt": "2026-12-31T15:10:22.933Z",
-      "expiresAt": "2026-12-31T15:13:22.933Z",
+      "fetchedAt": "2026-12-31T17:36:17.807Z",
+      "expiresAt": "2026-12-31T17:39:17.807Z",
       "etag": "W/\"fbf0643f270620d0486ed1a243d0e582\""
     },
     "https://feeds.simplecast.com": {
@@ -720,9 +720,9 @@
     "https://hookemheadlines.com": {
       "status": "ok",
       "rules": "User-agent: *\nAllow: /\nDisallow: */?*utm_source=*\nDisallow: */?*utm_campaign=*\nDisallow: */?*utm_medium=*\nDisallow: /*?source=*\nDisallow: */?*utm_content =*\nDisallow: */?*utm_newsbreak=*\nAllow: /ads.txt\nDisallow: *?embed*\nDisallow: */*a_aid=*\nDisallow: /*?partner=*\nDisallow: */*?mm-experiments=*\nDisallow: /*?*s=*\nDisallow: *?app=*\nDisallow: *?fbclid=*\nDisallow: /*?setLocale=*\nDisallow: *?georedirect=*\nDisallow: /*?term=*\nDisallow: *?ref=*\nDisallow: /*?view_source=*\nDisallow: /*?view_medium=*\nDisallow: /*?initialLeagueId=*\nDisallow: *_ga_*\nDisallow: */?_gl=*\nDisallow: */api/*\nDisallow: */videos/undefinedc_fill,w_360,ar_16:9,f_auto,q_auto,g_auto/undefined\nDisallow: */teams/mainNavigationChevron_icon.svg?*\nDisallow: */leagues/mainNavigationChevron_icon.svg?*\nDisallow: */undefinedc_fill,w_360,ar_16:9,f_auto,q_auto,g_auto/undefined\nDisallow: */files/*\nDisallow: */wp-admin/*\nDisallow: */?*utm_newsbreak=*\nDisallow: */?*utm_content =*\nDisallow: */wp-content/*\nDisallow: */wp-includes/*\nDisallow: */app/*\nDisallow: */embed_code*\nDisallow: */{{url/*\nDisallow: */v2/*",
-      "fetchedAt": "2026-12-31T17:09:38.476Z",
-      "expiresAt": "2026-12-31T17:24:38.476Z",
-      "lastModified": "Thu, 31 Dec 2026 17:09:38 GMT"
+      "fetchedAt": "2026-12-31T17:36:18.493Z",
+      "expiresAt": "2026-12-31T17:51:18.493Z",
+      "lastModified": "Thu, 31 Dec 2026 17:36:18 GMT"
     },
     "https://ouraustin.org": {
       "status": "ok",
@@ -752,8 +752,8 @@
     },
     "https://rss.buzzsprout.com": {
       "status": "allow-all",
-      "fetchedAt": "2026-12-31T10:36:27.597Z",
-      "expiresAt": "2026-12-31T16:36:27.597Z",
+      "fetchedAt": "2026-12-31T17:36:18.196Z",
+      "expiresAt": "2026-12-31T23:36:18.196Z",
       "etag": "W/\"ee54b66320fb3765bbb6173ce87da021\"",
       "lastModified": "Wed, 05 Nov 2025 16:44:50 GMT"
     },
@@ -765,9 +765,9 @@
     "https://saturdayblitz.com": {
       "status": "ok",
       "rules": "User-agent: *\nAllow: /\nDisallow: */?*utm_source=*\nDisallow: */?*utm_campaign=*\nDisallow: */?*utm_medium=*\nDisallow: /*?source=*\nDisallow: */?*utm_content =*\nDisallow: */?*utm_newsbreak=*\nAllow: /ads.txt\nDisallow: *?embed*\nDisallow: */*a_aid=*\nDisallow: /*?partner=*\nDisallow: */*?mm-experiments=*\nDisallow: /*?*s=*\nDisallow: *?app=*\nDisallow: *?fbclid=*\nDisallow: /*?setLocale=*\nDisallow: *?georedirect=*\nDisallow: /*?term=*\nDisallow: *?ref=*\nDisallow: /*?view_source=*\nDisallow: /*?view_medium=*\nDisallow: /*?initialLeagueId=*\nDisallow: *_ga_*\nDisallow: */?_gl=*\nDisallow: */api/*\nDisallow: */videos/undefinedc_fill,w_360,ar_16:9,f_auto,q_auto,g_auto/undefined\nDisallow: */teams/mainNavigationChevron_icon.svg?*\nDisallow: */leagues/mainNavigationChevron_icon.svg?*\nDisallow: */undefinedc_fill,w_360,ar_16:9,f_auto,q_auto,g_auto/undefined\nDisallow: */files/*\nDisallow: */wp-admin/*\nDisallow: */?*utm_newsbreak=*\nDisallow: */?*utm_content =*\nDisallow: */wp-content/*\nDisallow: */wp-includes/*\nDisallow: */app/*\nDisallow: */embed_code*\nDisallow: */{{url/*\nDisallow: */v2/*",
-      "fetchedAt": "2026-12-31T17:09:38.473Z",
-      "expiresAt": "2026-12-31T17:24:38.473Z",
-      "lastModified": "Thu, 31 Dec 2026 17:09:38 GMT"
+      "fetchedAt": "2026-12-31T17:36:18.563Z",
+      "expiresAt": "2026-12-31T17:51:18.563Z",
+      "lastModified": "Thu, 31 Dec 2026 17:36:18 GMT"
     },
     "https://sports.yahoo.com": {
       "status": "ok",
@@ -785,9 +785,9 @@
     "https://swimswam.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /wp-admin/\nDisallow: /search/\nDisallow: /*?s=\nAllow: /wp-admin/admin-ajax.php",
-      "fetchedAt": "2026-12-31T16:11:45.514Z",
-      "expiresAt": "2026-12-31T17:11:45.514Z",
-      "etag": "W/\"5e1ce460-a7\"",
+      "fetchedAt": "2026-12-31T17:36:18.445Z",
+      "expiresAt": "2026-12-31T18:36:18.445Z",
+      "etag": "\"5e1ce460-a7\"",
       "lastModified": "Mon, 13 Jan 2020 21:42:56 GMT"
     },
     "https://texashsfootball.com": {
@@ -829,8 +829,8 @@
     "https://www.audacy.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /preview/\nDisallow: /na3yw0\nDisallow: /core/*\nDisallow: /r/*\nDisallow: /mnt/*\nAllow: /r/kappa/api/*",
-      "fetchedAt": "2026-12-31T17:09:38.286Z",
-      "expiresAt": "2026-12-31T17:09:38.286Z",
+      "fetchedAt": "2026-12-31T17:36:18.005Z",
+      "expiresAt": "2026-12-31T17:36:18.005Z",
       "etag": "W/\"b668575145023fccf04f2b72d27ee997\""
     },
     "https://www.austinchronicle.com": {
@@ -850,34 +850,34 @@
     "https://www.cbssports.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /info/search\nDisallow: /data/*\nDisallow: /partners\nDisallow: /component/*\nDisallow: /get-id*\nDisallow: /get-pass*\nDisallow: /login*\nDisallow: /logout*\nDisallow: /player/avia*\nDisallow: /registration*\nDisallow: /user*\nDisallow: /user/login*\nDisallow: /user/logout*\nDisallow: /watch/navigation-api\nDisallow: /*?*sortdir=*\nDisallow: /*?*sortcol=*\nDisallow: /2/",
-      "fetchedAt": "2026-12-31T17:09:38.042Z",
-      "expiresAt": "2026-12-31T17:09:38.042Z",
+      "fetchedAt": "2026-12-31T17:36:17.724Z",
+      "expiresAt": "2026-12-31T17:36:17.724Z",
       "etag": "\"6b2ad66a-36b\"",
       "lastModified": "Tue, 22 Dec 2026 19:58:34 GMT"
     },
     "https://www.espn.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: */admin/\nDisallow: */boxscore?\nDisallow: */calendar/\nDisallow: */cat/\nDisallow: */conversation?\nDisallow: */conversation/\nDisallow: */conversations?\nDisallow: */conversations/\nDisallow: */databaseresults/\nDisallow: */date/\nDisallow: */deportes/\nDisallow: */flash/\nDisallow: */login?\nDisallow: */login/\nDisallow: */order/\nDisallow: */photoId/\nDisallow: */playbyplay?\nDisallow: /watch/*?*lang=\nDisallow: /watch/*?*rb=\nDisallow: /watch/*?*country=\nDisallow: /watch/*?*search=\nDisallow: /watch/*?*device=\nDisallow: /watch/*?*partner=\nDisallow: /watch/*?*redirected=\nDisallow: /watch/_/redirected/*\nDisallow: /watch/*?*om-navmethod=\nDisallow: */print?id\nDisallow: */printschedule/\nDisallow: */season/200\nDisallow: */split/\nDisallow: */start/\nDisallow: */swf/\nDisallow: */util/\nDisallow: */webslices/\nDisallow: */year/200\nDisallow: /*?ex_cid=\nDisallow: /*?innings=\nDisallow: /*?user=\nDisallow: /*&action=login\nDisallow: /*&full=\nDisallow: /*&order=\nDisallow: /*&photoId=\nDisallow: /*&sort=*\nDisallow: /ad/\nDisallow: /broadband/\nDisallow: /cgi\nDisallow: /community/\nDisallow: /composer/\nDisallow: /contests/\nDisallow: /espn/now\nDisallow: /espnradio/podcast/feeds/easports/\nDisallow: /index?sport=*&topId=*\nDisallow: /index?sport=*&type=replay\nDisallow: /members/\nDisallow: /personalization/\nDisallow: /sports*/index?topId=*\nDisallow: /travel/passport/\nDisallow: /video/clipDeportes\nDisallow: /video/search\nDisallow: /nba/tradeMachine/?tradeId=*\nDisallow: */wire?\nDisallow: /load_video_player/*\nDisallow: /football/conversation?gameId=*\nDisallow: */channels/*\nDisallow: */crossdomain/*\nDisallow: */makecorsrequest/*\nDisallow: */utils/*\nDisallow: */strategies/*\nDisallow: */child/*\nDisallow: */message/*\nDisallow: */units/*\nDisallow: */om-navmethod/*\nDisallow: */null\nDisallow: */null/*\nDisallow: */undefined\nDisallow: */undefined/*\nDisallow: *ESPNPlusAdobeTracking/\nDisallow: */modifier/*\nDisallow: /*&xhr=1\nDisallow: /*&wsVar=*\nDisallow: /*&_slug_=*\nDisallow: /*.com\nDisallow: /*.net\nDisallow: /*.org\nDisallow: /*.co.uk\nDisallow: */platform/*\nDisallow: /*&platform=\nDisallow: /*?platform=\nDisallow: /football/matchstats\nDisallow: /football/lineups\nDisallow: /football/commentary\nDisallow: /soccer/matchstats\nDisallow: /football/video\nDisallow: /soccer/lineups\nDisallow: /soccer/commentary\nDisallow: /soccer/video\nDisallow: //*\nDisallow: /*?*::*\nDisallow: /rugby?*\nDisallow: /jayski/tracks/archive/story/_/id/*/*/*\nDisallow: */baltimore-ravens-head-coach-john-harbaugh-clocks-long-hours-prep-game-day-espn-magazine\nDisallow: */kansas-city-royals-manager-ned-yost-lightning-rod-criticism\nDisallow: */wwe-aj-styles-retains-top-spot-narrowest-margins-kevin-owens-john-cena\nAllow: */platform/amp*\nAllow: /*&platform=amp\nAllow: /*?platform=amp\nAllow: /.well-known/amphtml/apikey.pub",
-      "fetchedAt": "2026-12-31T16:11:45.219Z",
-      "expiresAt": "2026-12-31T17:11:45.219Z",
+      "fetchedAt": "2026-12-31T17:36:18.092Z",
+      "expiresAt": "2026-12-31T18:36:18.092Z",
       "etag": "W/\"20163eef21e4edcf7927170c559038b7\"",
       "lastModified": "Mon, 21 Dec 2026 23:17:51 GMT"
     },
     "https://www.fox4news.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /search\nDisallow: /maintenance/\nDisallow: /_wzln\nDisallow: /_wzln/\nDisallow: /*mailto:*\nDisallow: /*@*\nDisallow: /*%40*\nDisallow: /*email=*\nDisallow: /*contact=*\nDisallow: /news/mailto:\nDisallow: /news/@",
-      "fetchedAt": "2026-12-31T17:09:38.420Z",
-      "expiresAt": "2026-12-31T17:14:38.420Z",
-      "etag": "W/\"326-1a2a3740c88\"",
-      "lastModified": "Wed, 23 Dec 2026 15:10:21 GMT"
+      "fetchedAt": "2026-12-31T17:36:18.351Z",
+      "expiresAt": "2026-12-31T17:41:18.351Z",
+      "etag": "W/\"326-1a2858fd890\"",
+      "lastModified": "Thu, 17 Dec 2026 19:52:06 GMT"
     },
     "https://www.fox7austin.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /search\nDisallow: /maintenance/\nDisallow: /_wzln\nDisallow: /_wzln/\nDisallow: /*mailto:*\nDisallow: /*@*\nDisallow: /*%40*\nDisallow: /*email=*\nDisallow: /*contact=*\nDisallow: /news/mailto:\nDisallow: /news/@",
-      "fetchedAt": "2026-12-31T17:09:38.238Z",
-      "expiresAt": "2026-12-31T17:14:38.238Z",
-      "etag": "W/\"32e-1a2a3744997\"",
-      "lastModified": "Wed, 23 Dec 2026 15:10:36 GMT"
+      "fetchedAt": "2026-12-31T17:36:17.923Z",
+      "expiresAt": "2026-12-31T17:41:17.923Z",
+      "etag": "W/\"32e-1a2858fd5db\"",
+      "lastModified": "Thu, 17 Dec 2026 19:52:05 GMT"
     },
     "https://www.kcentv.com": {
       "status": "ok",
@@ -894,8 +894,8 @@
     "https://www.kxan.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: */?s=\nDisallow: */search/\nDisallow: /tag/\nDisallow: /page/\nDisallow: /wp-content/plugins/\nDisallow: /wp-content/client-mu-plugins/\nDisallow: /wp-includes/css/\nDisallow: /wp-includes/js/\nDisallow: /wp-content/themes/nexstar/client/build/js/\nDisallow: /wp-content/themes/nexstar/client/build/css/\nDisallow: /nxs-video-player/",
-      "fetchedAt": "2026-12-31T17:09:38.203Z",
-      "expiresAt": "2026-12-31T17:14:38.203Z"
+      "fetchedAt": "2026-12-31T17:36:17.960Z",
+      "expiresAt": "2026-12-31T17:41:17.960Z"
     },
     "https://www.lpga.com": {
       "status": "ok",
@@ -906,15 +906,15 @@
     "https://www.nytimes.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /ads/\nDisallow: /adx/bin/\nDisallow: /athletic/wp/wp-admin/\nAllow: /athletic/wp/wp-admin/admin-ajax.php\nDisallow: /athletic/async-*\nDisallow: /athletic/search/*\nAllow: /athletic/search/$\nDisallow: /athletic/checkout/\nDisallow: /athletic/checkout?plan_id*\nAllow: /athletic/checkout/$\nDisallow: /athletic/checkout2*\nDisallow: /athletic/login/\nDisallow: /athletic/login?login_source*\nDisallow: /athletic/login?ref_page*\nAllow: /athletic/login/$\nDisallow: /athletic/login2/\nDisallow: /athletic/login2?login_source*\nDisallow: /athletic/login2?ref_page*\nAllow: /athletic/login2/$\nDisallow: /athletic/report/\nDisallow: /athletic/*/discuss/*\nAllow: /athletic/live-blogs/discuss/\nAllow: /athletic/nfl/game/discuss/\nDisallow: /athletic/register/\nDisallow: /athletic/register?welcome_redirect*\nDisallow: /athletic/register2/\nDisallow: /athletic/register2?welcome_redirect*\nDisallow: /athletic/betmgm-redirect*\nDisallow: /athletic/cdn-cgi/\nDisallow: /athletic/verizon/*\nDisallow: /athletic/forgot-password/*\nDisallow: /athletic/forgot-password2/*\nDisallow: /athletic/amp-social-login*\nDisallow: /athletic/track-analytics/\nDisallow: /athletic/amp-auth/\nDisallow: /athletic/rss-feed/\nDisallow: /athletic/*?*rss=1\nDisallow: /athletic/global-color-test.php\nDisallow: /athletic/global-font-test.php\nDisallow: /athletic/graphql*\nDisallow: /athletic/api*\nDisallow: /athletic/ip*\nDisallow: /athletic/call-set-cookie-with-context/*\nDisallow: /athletic/get-current-user/\nDisallow: /athletic/pv.json\nDisallow: /athletic/following-feed-test/*\nDisallow: /athletic*/boxscore/*\nDisallow: /athletic/feed-test/\nDisallow: /athletic*/signed-mp3-redirect-url/*\nDisallow: /athletic/embedded-interactive/*\nDisallow: /card/panel/\nDisallow: /panel/\nDisallow: /puzzles/leaderboards/invite/*\nDisallow: /svc\nAllow: /svc/crosswords\nAllow: /svc/games\nAllow: /svc/letter-boxed\nAllow: /svc/spelling-bee\nAllow: /svc/wordle\nAllow: /svc/connections\nAllow: /svc/sudoku\nAllow: /svc/strands\nAllow: /svc/pips\nDisallow: /video/embedded/*\nDisallow: /search\nDisallow: /multiproduct/\nDisallow: /hd/\nDisallow: /inyt/\nDisallow: /*?*query=\nDisallow: /*.pdf$\nDisallow: /*?*login=\nDisallow: /*?*campaignId=\nDisallow: /*?*mcubz=\nDisallow: /*?*smprod=\nDisallow: /*?*ProfileID=\nDisallow: /*?*ListingID=\nDisallow: /*?*campaign_id=\nDisallow: /*?*hybrid=\nDisallow: /*?*entry=\nDisallow: /*?*embed=\nDisallow: /*?ls=\nDisallow: /*?*&ls=\nDisallow: /v1/initialize*\nDisallow: /v1/rgstr*\nDisallow: /wirecutter/wp-admin/\nDisallow: /wirecutter/*.zip$\nDisallow: /wirecutter/*.csv$\nDisallow: /wirecutter/deals/beta\nDisallow: /wirecutter/data-requests\nDisallow: /wirecutter/*?s=\nDisallow: /wirecutter/*&xid=\nDisallow: /wirecutter/*?q=\nDisallow: /wirecutter/*?l=\nDisallow: /wirecutter/*?merchant=\nDisallow: /wirecutter/out/\nDisallow: /search\nDisallow: /subscription/*?*source=\nDisallow: /subscription/*?*onboarded=\nDisallow: /*?*smid=\nDisallow: /*?*partner=\nDisallow: /*?*utm_source=\nAllow: /wirecutter/search\nAllow: /wirecutter/gifts/search\nAllow: /wirecutter/*?*utm_source=\nAllow: /ads/public/\nAllow: /svc/news/v3/all/pshb.rss\nAllow: /wirecutter/reviews/*?*utm_source=\nAllow: /wirecutter/blog/*?*utm_source=\nAllow: /wirecutter/lists/*?*utm_source=\nAllow: /wirecutter/gifts/*?*utm_source=",
-      "fetchedAt": "2026-12-31T17:09:38.240Z",
-      "expiresAt": "2026-12-31T17:09:38.240Z",
+      "fetchedAt": "2026-12-31T17:36:17.823Z",
+      "expiresAt": "2026-12-31T17:36:17.823Z",
       "lastModified": "Fri, 18 Dec 2026 17:37:08 GMT"
     },
     "https://www.on3.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /boards/admin.php\nDisallow: /login/\nDisallow: /register/",
-      "fetchedAt": "2026-12-31T17:09:38.279Z",
-      "expiresAt": "2026-12-31T17:09:38.279Z",
+      "fetchedAt": "2026-12-31T17:36:18.071Z",
+      "expiresAt": "2026-12-31T17:36:18.071Z",
       "etag": "W/\"1cd-1a2c7c05f38\"",
       "lastModified": "Wed, 30 Dec 2026 16:20:03 GMT"
     },
@@ -941,9 +941,9 @@
     "https://www.si.com": {
       "status": "ok",
       "rules": "User-agent: *\nAllow: /\nAllow: /ads.txt\nDisallow: *?embed*\nDisallow: */*a_aid=*\nDisallow: /*?partner=*\nDisallow: */*?mm-experiments=*\nDisallow: /*?*s=*\nDisallow: *?app=*\nDisallow: *?fbclid=*\nDisallow: /*?setLocale=*\nDisallow: *?georedirect=*\nDisallow: /*?term=*\nDisallow: *?ref=*\nDisallow: /*?view_source=*\nDisallow: /*?view_medium=*\nDisallow: /*?initialLeagueId=*\nDisallow: *_ga_*\nDisallow: */?_gl=*\nDisallow: */api/*\nDisallow: */videos/undefinedc_fill,w_360,ar_16:9,f_auto,q_auto,g_auto/undefined\nDisallow: */teams/mainNavigationChevron_icon.svg?*\nDisallow: */leagues/mainNavigationChevron_icon.svg?*\nDisallow: */undefinedc_fill,w_360,ar_16:9,f_auto,q_auto,g_auto/undefined\nDisallow: */betting/visit/\nDisallow: /onsi/superlatives",
-      "fetchedAt": "2026-12-31T17:09:38.350Z",
-      "expiresAt": "2026-12-31T17:24:38.350Z",
-      "lastModified": "Thu, 31 Dec 2026 16:48:34 GMT"
+      "fetchedAt": "2026-12-31T17:36:18.087Z",
+      "expiresAt": "2026-12-31T17:51:18.087Z",
+      "lastModified": "Thu, 31 Dec 2026 17:31:06 GMT"
     },
     "https://www.sportingnews.com": {
       "status": "ok",
@@ -976,8 +976,8 @@
     "https://www.vype.com": {
       "status": "ok",
       "rules": "User-agent: *\nDisallow: /core/*\nDisallow: /r/*\nDisallow: /mnt/*",
-      "fetchedAt": "2026-12-31T17:09:38.458Z",
-      "expiresAt": "2026-12-31T17:09:38.458Z",
+      "fetchedAt": "2026-12-31T17:36:18.422Z",
+      "expiresAt": "2026-12-31T17:36:18.422Z",
       "etag": "W/\"46c1870174a92cabbd9772a230359cd0\""
     },
     "https://www.yardbarker.com": {
@@ -1030,7 +1030,7 @@
     "Men's Tennis": 1798683292225,
     "Softball": 1798690398934,
     "history Men's Swimming and Diving": 1798302951806,
-    "history Men's Tennis": 1798734981575,
+    "history Men's Tennis": 1798738577549,
     "history Softball": 1798320955563,
     "history Women's Basketball": 1798576593800,
     "Women's Basketball": 1798697911514,

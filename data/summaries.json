@@ -43,15 +43,6 @@
     ],
     "summary": null
   },
-  "02e6413c808f55b1": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "fb910d7fdabb6b90",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "KXAN"
-    ],
-    "summary": "Two Longhorn commits will take the field in UIL state title games in what will be their final high school game."
-  },
   "033d62a021d36d5d": {
     "createdAt": "2026-12-29T12:40:33.190Z",
     "inputHash": "e2727a635f20a5cb",
@@ -1122,15 +1113,6 @@
       "Inside Texas Football"
     ],
     "summary": "Texas beat Boise State 44-18 in a College Football Playoff first-round game to reach the Rose Bowl. The No. 5 Longhorns will face No. 4 Wake Forest on New Year's Day night at 8 p.m. ET on ESPN. Interviewer Taylor McGregor gave coach Steve Sarkisian a rose after the game, a reminder of Texas's trip to Pasadena."
-  },
-  "29321e04832671ff": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "3db4c2df142e9415",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Texas improved to 12-0 with an 88-76 win over Memphis Wednesday night at the Moody Center in Austin. Sean Miller praised the crowd and the Longhorns’ free throw shooting, noting they attempted 44, with Marcus going 4-for-4, Matas 11-for-15 and Punch 7-for-10."
   },
   "29421fbce52fe802": {
     "createdAt": "2026-12-22T17:38:31.844Z",
@@ -3155,6 +3137,15 @@
     ],
     "summary": "Texas edge rusher Smith Orogbo plans to enter the NCAA transfer portal, ending his two-season run in Austin. He has three years left."
   },
+  "7e221e11f58380be": {
+    "createdAt": "2026-12-31T17:38:04.800Z",
+    "inputHash": "3ac76ccdd0d6616e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Texas head coach Steve Sarkisian said he does not know whether quarterback Arch Manning plans to return next season. He made the comment a day before the Rose Bowl."
+  },
   "7e2faf5ff2b51cf6": {
     "createdAt": "2026-12-22T03:08:48.776Z",
     "inputHash": "6fe14733215ecf72",
@@ -3543,15 +3534,6 @@
       "The Daily Texan"
     ],
     "summary": "No. 5 Texas drew No. 12 Boise State in the College Football Playoff despite earning a first-round bye. The Longhorns have a favorable matchup, but the Broncos are no pushover after winning the Pac-12 championship and going 11-2 in their inaugural Pac-12 season. Boise State averages 38 points per game, with running back Dylan Riley at the center of its attack."
-  },
-  "932f98e877b1ebae": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "739819a6f93d5405",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Steve Sarkisian is using lessons from previous CFPs to Texas' advantage in 2026. If Texas beats Boise State soundly Saturday, some starters could leave the game earlier than usual."
   },
   "934e4a1352692031": {
     "createdAt": "2026-12-18T17:47:21.824Z",
@@ -4927,14 +4909,15 @@
     "summary": null
   },
   "cc33b6d021aa8943": {
-    "createdAt": "2026-12-30T18:14:57.478Z",
-    "inputHash": "e183b1d2d0b3c1e4",
+    "createdAt": "2026-12-31T17:38:04.800Z",
+    "inputHash": "a033fb53e2a1afdb",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Burnt Orange Nation",
-      "SB Nation"
+      "SB Nation",
+      "On Texas Football"
     ],
-    "summary": "Arch Manning will play his first Rose Bowl on Friday, when Texas meets No. 4 seed Wake Forest in a College Football Playoff quarterfinal at 7:10 p.m. Central on ESPN. Vince Young’s first Rose Bowl is the comparison. On Jan. 1, 2005, Young beat Michigan, 38-37, with 192 rushing yards, four rushing touchdowns, 180 passing yards and another touchdown."
+    "summary": "Texas faces No. 4 Wake Forest in a College Football Playoff quarterfinal Friday, giving Arch Manning his first Rose Bowl appearance. Manning’s difficult October 2026 games draw a comparison to Vince Young before his 2004 Rose Bowl, when he led Texas past Michigan, 38-37. A win over Wake Forest would send Texas to its third CFP semifinal in four seasons."
   },
   "cc4cfeb80f463246": {
     "createdAt": "2026-12-22T17:38:31.844Z",
@@ -5319,15 +5302,6 @@
       "HEAVY"
     ],
     "summary": "Texas is set to lose freshman running back Jett Walker from its 2026 recruiting class. Walker plans to enter the NCAA transfer portal and will have four years of eligibility remaining. His plans come as the Longhorns prepare to face Wake Forest in the College Football Playoff quarterfinals."
-  },
-  "dd2882541c13961b": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "c1899db4a6cf2ffc",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "dd3720ec1fa1f732": {
     "createdAt": "2026-12-18T17:47:21.824Z",

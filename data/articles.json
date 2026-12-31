@@ -1,5 +1,72 @@
 [
   {
+    "id": "7e221e11f58380be",
+    "title": "Arch Manning's Texas Future Addressed by Steve Sarkisian amid 2027 NFL Draft Rumors",
+    "url": "https://bleacherreport.com/articles/25550899-arch-mannings-texas-future-addressed-steve-sarkisian-amid-2027-nfl-draft-rumors",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2026-12-31T17:21:30.000Z",
+    "snippet": "Texas head coach Steve Sarkisian says that, as of the day before the Rose Bowl, he doesn't know if quarterback Arch Manning plans to return next season.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311316410_0_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Arch Manning",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "7e221e11f58380be"
+  },
+  {
+    "id": "ebc82591e6d35240",
+    "title": "Coffee and Football: Texas Arrives at the Rose Bowl! | Arch Manning",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/0272404c-96bd-4729-a9aa-18cc3ccbd9b7/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=0272404c-96bd-4729-a9aa-18cc3ccbd9b7&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T17:10:20.000Z",
+    "snippet": "OTF's Coffee and Football is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "41281fc8fc1dd79d"
+  },
+  {
+    "id": "503bf26a4b9866c6",
+    "title": "Inside the Program: Texas’ Rose Bowl Preparations & Roster Intel",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/6efa9387-eab3-40d8-9c10-6c543cb03d39/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=6efa9387-eab3-40d8-9c10-6c543cb03d39&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T17:00:00.000Z",
+    "snippet": "Here's the latest team intel headed into the Rose Bowl against Wake Forest.",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/1aeb14f4-cdfb-4b06-b270-6196c2e8302b/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "503bf26a4b9866c6"
+  },
+  {
     "id": "a6e8e4935abf7ec5",
     "title": "WATCH: Texas releases ‘Whatever it takes’ Rose Bowl hype video",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109675/texas-longhorns-rose-bowl-hype-video-vince-young",
@@ -42,6 +109,27 @@
       "Wake Forest"
     ],
     "clusterId": "54accab5fd4db803"
+  },
+  {
+    "id": "ee14120240b80194",
+    "title": "How Does Texas Battle the Elements in the Rose Bowl? | IT Live",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/a11b98f6-e4ca-4c8c-a6f2-d86183ab161e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=a11b98f6-e4ca-4c8c-a6f2-d86183ab161e&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T16:32:49.000Z",
+    "snippet": "Can the Texas Longhorns survive a rainy matchup with Wake Forest in Pasadena?",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/9971c07f-c9fc-4982-8de1-855bf67032bb/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "ee14120240b80194"
   },
   {
     "id": "3fdf72be266c50b1",
@@ -147,6 +235,50 @@
       "Wake Forest"
     ],
     "clusterId": "d19ef13a2e53082d"
+  },
+  {
+    "id": "60a2f42abc452e22",
+    "title": "Texas Rose Bowl Countdown, Sark's Final Preparations, Utah's CFP Statement & Texas WBB",
+    "url": "https://www.spreaker.com/episode/texas-rose-bowl-countdown-sark-s-final-preparations-utah-s-cfp-statement-texas-wbb--77326831",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T15:16:36.000Z",
+    "snippet": "The Longhorns are in California, and the Rose Bowl showdown with Wake Forest is just one day away!",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "60a2f42abc452e22"
+  },
+  {
+    "id": "b1f3155ed8ead320",
+    "title": "Eric Henry: Rose Bowl Weather Debate, Sark's Game Plan, Rasheem Biles & Gio Lopez",
+    "url": "https://www.spreaker.com/episode/eric-henry-rose-bowl-weather-debate-sark-s-game-plan-rasheem-biles-gio-lopez--77326790",
+    "source": "The Morning Kick-Off",
+    "sourceHomepage": "https://www.iheart.com/podcast/128170448/",
+    "kind": "podcast",
+    "publishedAt": "2026-12-31T15:15:27.000Z",
+    "snippet": "Should the Rose Bowl go on as scheduled, or would delaying the game until Saturday be better for the players?",
+    "image": {
+      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5e7ed16dfb25204aaf87492e93d27eee.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-morning-kickoff",
+    "entities": [
+      "Rasheem Biles",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "b1f3155ed8ead320"
   },
   {
     "id": "5a2699bc24493e17",
@@ -605,7 +737,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31101221/6KdjkKf.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31121237/1AhTUES.jpg"
     },
     "topics": [
       "texas-football"
@@ -21092,125 +21224,6 @@
       "Boise State"
     ],
     "clusterId": "d723574bd941d285"
-  },
-  {
-    "id": "4b31b8458561d2b1",
-    "title": "If Sark Is a Genius, Texas Will Look Different in the Playoff",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/8611b5ee-3a0a-4888-abba-62e348853684/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=8611b5ee-3a0a-4888-abba-62e348853684&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T21:00:00.000Z",
-    "snippet": "Jeff Howe and Rod Babers compare Texas’ 2026 College Football Playoff opportunity with the Longhorns’ 2024 run, examining what Steve Sarkisian learned from the…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "4b31b8458561d2b1"
-  },
-  {
-    "id": "e0842018f93828d5",
-    "title": "Arch’s Return, Portal Timing & Texas’ OL Plans | IT Q&A",
-    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/a6bdf246-6470-4af1-bb58-6a2216004e30/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=a6bdf246-6470-4af1-bb58-6a2216004e30&feed=RDJ7SGEI",
-    "source": "Inside Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-17T21:00:00.000Z",
-    "snippet": "Let's answer your questions about the Texas Longhorns before CFP Round 1.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/9efd2002-5afe-42a0-8c20-05c8eb5d00f4/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-inside-texas-football",
-    "clusterId": "e0842018f93828d5"
-  },
-  {
-    "id": "02e6413c808f55b1",
-    "title": "Which Texas commits are in UIL state title games?",
-    "url": "https://www.kxan.com/sports-general/horns-report/which-texas-commits-are-in-uil-state-title-games/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T20:35:18.000Z",
-    "snippet": "Two Longhorn commits will take the field looking for a state championship in what will be their final high school game.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/10/AP25287151716290.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "clusterId": "02e6413c808f55b1"
-  },
-  {
-    "id": "dd2882541c13961b",
-    "title": "Takeaways From the 2027 Texas Longhorns Football Schedule Reveal",
-    "url": "https://www.si.com/college/texas/football/takeaways-from-2027-texas-longhorns-football-schedule-reveal",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-17T20:10:00.000Z",
-    "snippet": "The Texas Longhorns have an intriguing 2027 schedule.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4005,h_2252,x_559,y_112/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma2n8cwb6rj5etsgyq.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "clusterId": "dd2882541c13961b"
-  },
-  {
-    "id": "29321e04832671ff",
-    "title": "Everything Sean Miller said following No. 2 Texas' victory over Memphis",
-    "url": "https://on3.com/teams/texas-longhorns/news/everything-sean-miller-said-following-no-2-texas-victory-over-memphis/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T20:09:06.000Z",
-    "snippet": "The No. 2 Texas Longhorns improved to 12-0 on the season after taking down the Memphis Tigers, 88-76 Wednesday night at the Moody Center in Austin, Texas.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/21191036/Untitled-design-2026-03-21T191029.342.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Sean Miller"
-    ],
-    "clusterId": "29321e04832671ff"
-  },
-  {
-    "id": "932f98e877b1ebae",
-    "title": "'Let's get to Miami': What Steve Sarkisian learned in previous CFPs he's using to Texas' advantage in 2026",
-    "url": "https://on3.com/teams/texas-longhorns/news/what-steve-sarkisian-learned-previous-cfps-use-texas-2026-alabama-longhorns-playoff/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-17T19:49:57.000Z",
-    "snippet": "If Texas is beating Boise State soundly Saturday, don't be surprised to see some starters come out of the game earlier than they normally would.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01174946/ut_vs_texas_am-0869_sark.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Steve Sarkisian",
-      "Boise State"
-    ],
-    "clusterId": "932f98e877b1ebae"
   },
   {
     "id": "21dee9a7b90a216e",
