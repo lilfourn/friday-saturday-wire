@@ -1,5 +1,26 @@
 [
   {
+    "id": "d19ef13a2e53082d",
+    "title": "Texas vs. Wake Forest NIL money breakdown: How Deamon Deacons compare to $50M Longhorns roster",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-wake-forest-nil-money-longhorns-demon-deacons-roster/c40fec192b2c498487865261",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2026-12-31T15:25:17.000Z",
+    "snippet": "Here's a breakdown of the estimated NIL disparity between Texas and Wake Forest as they face off in the CFP.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-09/Collin%20Simmons.jpg?itok=BU0J2e55"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "d19ef13a2e53082d"
+  },
+  {
     "id": "5a2699bc24493e17",
     "title": "Texas Longhorn Football: Rose Bowl Staff Predictions",
     "url": "https://www.orangebloods.com/2026/12/31/texas-rose-bowl-predictions/",
@@ -117,7 +138,7 @@
     "publishedAt": "2026-12-31T13:39:02.000Z",
     "snippet": "As the 2026-27 college basketball season heads fully into 2027, Arizona senior center Motiejus Krivas is the current Polymarket favorite to be named 2026-27…",
     "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31073841/On3-NPOY-hookly.png",
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31091145/On3-Basketball-AFI-Fears-Krivas-Stojakovic-1200x630-1.png",
       "width": 1200,
       "height": 630
     },
@@ -434,7 +455,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31081859/CJ9M5Q6.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31101221/6KdjkKf.jpg"
     },
     "topics": [
       "texas-football"
@@ -21182,27 +21203,6 @@
       "Steve Sarkisian"
     ],
     "clusterId": "844fcbca4dfe9005"
-  },
-  {
-    "id": "928c9346ec58b93a",
-    "title": "ESPN analyst makes the case for Arch Manning coming back to Texas in 2027",
-    "url": "https://www.yardbarker.com/college_football/articles/espn_analyst_makes_the_case_for_arch_manning_coming_back_to_texas_in_2027/s1_13132_44722295",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-17T17:48:36.000Z",
-    "snippet": "Folks in the NFL have been dreaming about Arch Manning joining the NFL for several years now.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "928c9346ec58b93a"
   },
   {
     "id": "21dee9a7b90a216e",

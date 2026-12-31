@@ -3525,15 +3525,6 @@
     ],
     "summary": "No. 5 Texas drew No. 12 Boise State in the College Football Playoff despite earning a first-round bye. The Longhorns have a favorable matchup, but the Broncos are no pushover after winning the Pac-12 championship and going 11-2 in their inaugural Pac-12 season. Boise State averages 38 points per game, with running back Dylan Riley at the center of its attack."
   },
-  "928c9346ec58b93a": {
-    "createdAt": "2026-12-18T17:47:21.824Z",
-    "inputHash": "3b5ff89a0936e38a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": "An ESPN analyst has made the case for Arch Manning to return to Texas in 2027. People in the NFL have dreamed of Manning joining the league for several years."
-  },
   "932f98e877b1ebae": {
     "createdAt": "2026-12-18T17:47:21.824Z",
     "inputHash": "739819a6f93d5405",
@@ -4998,6 +4989,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas will face Wake Forest in a College Football Playoff quarterfinal Friday at 7:10 p.m. Central on ESPN, the latest chapter in its long pursuit of the Rose Bowl. In 1941, Oregon State chose Duke over Texas, but Duke hosted the game in Durham after the Pearl Harbor attack and lost to Oregon State 20-16. Texas has won the Rose Bowl twice since finally getting there."
+  },
+  "d19ef13a2e53082d": {
+    "createdAt": "2026-12-31T15:38:19.827Z",
+    "inputHash": "04591c7b1a23d585",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
   },
   "d24deee0b0d621fb": {
     "createdAt": "2026-12-19T21:10:08.344Z",
