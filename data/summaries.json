@@ -3051,6 +3051,15 @@
     ],
     "summary": "Rose Bowl officials are monitoring severe weather in Pasadena but do not expect delays or a postponement. More than 6 inches of rain is forecast before the 5 pm PT kickoff for the Texas Longhorns vs. Wake Forest CFP quarterfinal, with a 90% chance of rain during the game."
   },
+  "7e8ee6aab4aa7af8": {
+    "createdAt": "2027-01-01T12:42:50.705Z",
+    "inputHash": "46ffdaaa8ef1746b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SwimSwam"
+    ],
+    "summary": "George Washington University has added Kim Brackin to its swimming coaching staff midseason. Brackin spent six seasons as Texas women's head coach, leading the team to two Big 12 championships and four NCAA top-ten finishes, and previously coached at Auburn during seven of its NCAA team championships."
+  },
   "7f03cafa8555b159": {
     "createdAt": "2027-01-01T00:34:15.079Z",
     "inputHash": "df66912d74a50663",
