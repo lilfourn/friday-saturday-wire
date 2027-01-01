@@ -1435,15 +1435,6 @@
     ],
     "summary": "Steve Sarkisian said No. 5-seed Texas is making a shorter, football-focused trip to Southern California for its Rose Bowl game against No. 4-seed Wake Forest. The Longhorns practice Monday through Wednesday, take Christmas off, and will start game week Dec. 26, with the game on the 1st. Sarkisian said the setting will still feel like the Rose Bowl."
   },
-  "350b4118a6ec0c9d": {
-    "createdAt": "2026-12-20T03:14:51.711Z",
-    "inputHash": "d9560a02877cfaaf",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "FOX 7 Austin"
-    ],
-    "summary": "Texas beat Boise State 44-18 on Saturday in the opening round of the 2026 College Football Playoff. The Longhorns moved one step closer to a national championship with the win."
-  },
   "36a6515ab4f2a109": {
     "createdAt": "2026-12-28T14:38:02.867Z",
     "inputHash": "2b4998852e0299f2",
@@ -2327,17 +2318,6 @@
     ],
     "summary": "No. 2 Texas men and No. 3 Texas women are both unbeaten. The men improved to 13-0 with a 117-55 win Monday over Prairie View A&M, shooting 65 percent. The women are 15-0 after beating No. 10 UCLA, and Madison Booker scored 59 combined points against Duke and UCLA to earn USBWA National Player of the Week and SEC Player of the Week honors."
   },
-  "5e9ed1efeb54d314": {
-    "createdAt": "2026-12-22T05:38:32.236Z",
-    "inputHash": "00de1ab387678eed",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Athletic",
-      "On Texas Football",
-      "The Morning Kick-Off"
-    ],
-    "summary": "Boise State is by far the biggest underdog in its first-round College Football Playoff matchup against Texas, which puts pressure on Arch Manning and the Longhorns."
-  },
   "5f1b1e16de5ab99a": {
     "createdAt": "2026-12-20T22:14:38.793Z",
     "inputHash": "eef8f2b0229431e5",
@@ -2586,6 +2566,15 @@
       "On Texas Football"
     ],
     "summary": "Arch Manning could play in the final game of his college football career when Texas faces Wake Forest in the Rose Bowl."
+  },
+  "6bc32adaa307f55b": {
+    "createdAt": "2027-01-01T14:39:46.927Z",
+    "inputHash": "9b98afd51cadfcd1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
   },
   "6bcbf481223c1818": {
     "createdAt": "2027-01-01T00:34:15.079Z",
@@ -2937,15 +2926,6 @@
       "Inside Texas"
     ],
     "summary": null
-  },
-  "7ad7bec9038ff777": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "7d09029a01bc8b6e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Athletic"
-    ],
-    "summary": "Texas defeated Boise State in the playoff opener and improved to 11-3. The team will face Wake Forest in the Rose Bowl on Jan. 1."
   },
   "7af66cb9929173e1": {
     "createdAt": "2026-12-19T19:09:50.705Z",
@@ -4992,6 +4972,18 @@
     ],
     "summary": "Some fans in Austin are changing their Rose Bowl travel plans because of rain concerns. The game between the Longhorns and Wake Forest is still set for Friday."
   },
+  "d30bf0b532aae1bc": {
+    "createdAt": "2027-01-01T14:39:46.927Z",
+    "inputHash": "54bc9dffa38253f9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Talk 1370",
+      "ClutchPoints",
+      "Bleacher Report",
+      "USA TODAY Sports"
+    ],
+    "summary": "Texas and Wake Forest meet Friday night in Pasadena for a Rose Bowl College Football Playoff quarterfinal, with the winner advancing to the Orange Bowl. Texas is 11-3 and No. 5, while Wake Forest is 12-1 and No. 4, and rain is expected for the game."
+  },
   "d41616cb8b688107": {
     "createdAt": "2026-12-21T22:38:27.706Z",
     "inputHash": "5683299a09bdc170",
@@ -5704,6 +5696,19 @@
       "Longhorns On SI"
     ],
     "summary": "Texas beat Boise State in the first round, and an imperfect victory still showed the Longhorns developing the offensive balance they will need to contend for a national championship."
+  },
+  "f0a15365bca4c4df": {
+    "createdAt": "2027-01-01T14:39:46.927Z",
+    "inputHash": "aa96cfe26c31c213",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Sporting News",
+      "Sporting News",
+      "Inside Texas",
+      "USA TODAY Sports",
+      "Bleacher Report"
+    ],
+    "summary": "The Rose Bowl has moved to prime time for the Wake Forest and Texas College Football Playoff quarterfinal. The game kicks off Friday, Jan. 1, at 8 p.m. ET in Pasadena, California, airs on ESPN and streams on DIRECTV, and sends the winner to the semifinals."
   },
   "f160dec556e6e29d": {
     "createdAt": "2026-12-31T23:11:14.215Z",
