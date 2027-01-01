@@ -1,5 +1,26 @@
 [
   {
+    "id": "f6f669e77a4c2ab7",
+    "title": "‘Unacceptable,’ ‘Refs Blew This, They Should’ve Thrown Multiple Flags’ — CFB Fans React To Missouri-Baylor Texas Brawl",
+    "url": "https://sports.yahoo.com/college-football/articles/unacceptable-refs-blew-ve-thrown-064348715.html",
+    "source": "Pro Football Network",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T06:43:48.000Z",
+    "snippet": "The Missouri Tigers and Baylor Bears were supposed to close out the season with a hard-fought bowl game, but the final moments brought a fight neither side…",
+    "image": {
+      "url": "https://media.zenfs.com/en/pro_football_network_512/af13e5803c02a70d43ec1f6a5802a91b.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Missouri"
+    ],
+    "clusterId": "f6f669e77a4c2ab7"
+  },
+  {
     "id": "6ab02c9f28e0867e",
     "title": "Arch Manning doesn't know his future plans, but Texas QB doesn't anticipate them including popular reality TV show",
     "url": "https://www.yardbarker.com/college_football/articles/arch_manning_doesnt_know_his_future_plans_but_texas_qb_doesnt_anticipate_them_including_popular_reality_tv_show/s1_13132_44783476",
@@ -21261,26 +21282,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "76b77137ceef4001"
-  },
-  {
-    "id": "8d1cdbf6a616c29b",
-    "title": "Texas Longhorns College Football Playoff tickets, current prices",
-    "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-college-football-playoff-204759090.html",
-    "source": "Longhorns Wire",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T20:47:59.000Z",
-    "snippet": "The Texas Longhorns will play in the College Football Playoff first round.",
-    "image": {
-      "url": "https://media.zenfs.com/en/longhorns_wire_usa_today_articles_557/0047d5a243fe81313863a3baf124381e.jpg",
-      "width": 4578,
-      "height": 3060
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "clusterId": "8d1cdbf6a616c29b"
   },
   {
     "id": "21dee9a7b90a216e",

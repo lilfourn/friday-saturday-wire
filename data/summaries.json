@@ -3375,15 +3375,6 @@
     ],
     "summary": "Kevin Durant responded in a video to former Cavaliers players JR Smith, Kevin Love and Richard Jefferson, who mocked his 2016 decision to sign with the Golden State Warriors on a recent podcast. Patrick Beverley weighed in on Durant's social media comments about Smith's costly mistake in the 2018 NBA Finals."
   },
-  "8d1cdbf6a616c29b": {
-    "createdAt": "2026-12-18T21:09:28.655Z",
-    "inputHash": "f9bf5684098f1609",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns Wire"
-    ],
-    "summary": "Texas will host Boise State in the first round of the 2026 College Football Playoff after earning the No. 5 seed. The game is set for Saturday, Dec. 19, at 3:30 p.m. ET at DKR-Texas Memorial Stadium in Austin. The cheapest available tickets start at $74, with TNT and HBO Max listed as the TV channels."
-  },
   "8d563e8b98c18e4e": {
     "createdAt": "2026-12-27T22:38:08.118Z",
     "inputHash": "0605122f3b27ae6a",
@@ -5892,6 +5883,15 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "f6f669e77a4c2ab7": {
+    "createdAt": "2027-01-01T07:38:19.607Z",
+    "inputHash": "a64874681429b5cc",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Pro Football Network"
+    ],
+    "summary": "Missouri beat Baylor 31-28 in the Kinder’s Texas Bowl on Dec. 31, but the game ended in a bench-clearing brawl after Baylor wide receiver Gavin Freeman hit Missouri wide receiver Cayden Lee following a late onside-kick recovery. Baylor safety Micah Gifford shoved Shaun Terry II and stomped on his helmet, and officials ejected several players, including Gifford, after assessing unsportsmanlike conduct penalties to players from both teams."
   },
   "f76080fb59df773d": {
     "createdAt": "2026-12-22T16:14:45.031Z",
