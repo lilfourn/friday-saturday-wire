@@ -3272,13 +3272,14 @@
     "summary": "ESPN’s updated BPI rankings put South Carolina last among SEC teams after Week 7, while LSU remains unbeaten at 13-0 but sits 11th in the conference. Tennessee ranks fifth and Ole Miss fourth. LSU is also No. 4 in the AP Poll, and the rankings shift ahead of Week 8."
   },
   "88a82f610f418d3c": {
-    "createdAt": "2027-01-01T03:40:36.637Z",
-    "inputHash": "3daa0440ef572648",
+    "createdAt": "2027-01-01T14:13:54.379Z",
+    "inputHash": "a04e6adc8b2eada4",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "Bleacher Report"
+      "Bleacher Report",
+      "ProFootball Talk on NBC Sports"
     ],
-    "summary": null
+    "summary": "Seahawks defensive tackle Byron Murphy II was angry after learning this week that he was a Pro Bowl snub. He had expected to make the team."
   },
   "89381e557a46ad84": {
     "createdAt": "2026-12-23T08:38:31.741Z",
@@ -4647,6 +4648,15 @@
     ],
     "summary": null
   },
+  "c471aff2785e000e": {
+    "createdAt": "2027-01-01T14:13:54.379Z",
+    "inputHash": "71b5be06c15f4ce8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HITC"
+    ],
+    "summary": "Scottie Scheffler enters the 2027 PGA Tour season with one concern: maintaining his elite putting while his ball-striking returns to earlier levels. He has won 22 PGA Tour titles since February 2022, including four majors, but dropped to fourth in strokes gained approach and sixth off the tee in 2026. He finished that season fifth in strokes gained putting, a category that can fluctuate sharply from week to week."
+  },
   "c472be2cff484aa9": {
     "createdAt": "2026-12-29T21:11:31.673Z",
     "inputHash": "bc269bc9858bd6bb",
@@ -5311,15 +5321,6 @@
       "Longhorns On SI"
     ],
     "summary": "Texas will face Wake Forest in the Rose Bowl on New Year's Day after beating Boise State in the College Football Playoff's first round. The game gives Longhorns coach Steve Sarkisian a return to Pasadena, where he grew up watching and later coached on the USC sideline. Wake Forest enters as the No. 4 seed after winning the ACC championship, while Texas looks to reach the playoff semifinals."
-  },
-  "e199099076a56973": {
-    "createdAt": "2026-12-19T05:36:35.291Z",
-    "inputHash": "2b7f1a3b809679a3",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": "Arch Manning’s health remains a concern for Steve Sarkisian after he has taken a beating this season. Texas has home-field advantage and a shot at advancing in the College Football Playoff as Boise State comes to Austin. The latest update on Manning offers some relief without easing those concerns."
   },
   "e1d65beb52e2be7c": {
     "createdAt": "2026-12-20T20:21:14.160Z",

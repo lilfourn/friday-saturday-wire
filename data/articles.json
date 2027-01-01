@@ -1,5 +1,86 @@
 [
   {
+    "id": "967bad40ec8e2bba",
+    "title": "Texas Longhorns' final injury report ahead of second-round CFP game vs. Wake Forest",
+    "url": "https://hookemheadlines.com/texas-longhorns-final-injury-report-ahead-of-second-round-cfp-game-vs-wake-forest",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T14:00:05.000Z",
+    "snippet": "There were no surprises for the Texas Longhorns on Steve Sarkisian's latest availability report ahead of the College Football Playoff quarterfinals.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2293,h_1289,x_0,y_138/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mb6pdwrfaqngzgp49q.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "clusterId": "be79896efb14ce00"
+  },
+  {
+    "id": "c471aff2785e000e",
+    "title": "Scottie Scheffler should have one big concern ahead of the 2027 PGA Tour season",
+    "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-one-big-concern-140000733.html",
+    "source": "HITC",
+    "sourceHomepage": "https://sports.yahoo.com/golf/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T14:00:00.000Z",
+    "snippet": "There is no doubt that Scottie Scheffler has been the dominant player in professional golf over the past five years.",
+    "image": {
+      "url": "https://media.zenfs.com/en/hitc_articles_832/fd878ff835c7745db232ec3c7152eedd.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-golf",
+    "entities": [
+      "Scottie Scheffler"
+    ],
+    "athletes": [
+      "Scottie Scheffler"
+    ],
+    "clusterId": "c471aff2785e000e"
+  },
+  {
+    "id": "16dd295e96473233",
+    "title": "Byron Murphy II was \"pissed off\" over Pro Bowl snub",
+    "url": "https://sports.yahoo.com/nfl/articles/byron-murphy-ii-pissed-off-134120098.html",
+    "source": "ProFootball Talk on NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T13:41:20.000Z",
+    "snippet": "Seahawks defensive tackle Byron Murphy II was convinced he'd make it to the Pro Bowl this year.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Byron Murphy II"
+    ],
+    "athletes": [
+      "Byron Murphy II"
+    ],
+    "clusterId": "88a82f610f418d3c"
+  },
+  {
+    "id": "9d84bf389e3f14de",
+    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/rose-bowl-weather-updates-news-forecast-rainfall-2027-cfp/1dcbf63f644e0dc0b716be3e",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T13:38:01.000Z",
+    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/2026-12-28T214451Z_827766387_MT1USATODAY30687645_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-TEXAS-AT-WAKE-FOREST.JPG?itok=noMfvqS1"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "clusterId": "450055f0ec777e14"
+  },
+  {
     "id": "4ab7666dc5a58d34",
     "title": "4 things Michigan fans should watch for in Wake Forest’s offense vs Texas",
     "url": "https://sports.yahoo.com/college-football/articles/4-things-michigan-fans-watch-130000707.html",
@@ -1365,24 +1446,6 @@
       "texas-football"
     ],
     "feedId": "yahoo-ncaaf",
-    "clusterId": "450055f0ec777e14"
-  },
-  {
-    "id": "9d84bf389e3f14de",
-    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/rose-bowl-weather-updates-news-forecast-rainfall-2027-cfp/1dcbf63f644e0dc0b716be3e",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-31T20:14:01.000Z",
-    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2024-12/Rose%20Bowl.jpg?itok=gLfnvmar"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
     "clusterId": "450055f0ec777e14"
   },
   {
@@ -19703,7 +19766,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "09898ed1f76c721c"
+    "clusterId": "07dc579e894f53fc"
   },
   {
     "id": "d96ae9c114f65092",
@@ -20201,7 +20264,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "09898ed1f76c721c"
+    "clusterId": "501ed0b42520a8ea"
   },
   {
     "id": "2883381c44a56bd4",
@@ -20948,7 +21011,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "09898ed1f76c721c"
+    "clusterId": "501ed0b42520a8ea"
   },
   {
     "id": "afb0ddee602927cb",
@@ -21223,68 +21286,6 @@
       "Boise State"
     ],
     "clusterId": "350b4118a6ec0c9d"
-  },
-  {
-    "id": "3a9d8889cd08496f",
-    "title": "Who is the Texas Offensive MVP for the Playoff Run? | Our Picks",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/7ae21874-ff4c-468b-8c47-e7c03368d596/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=7ae21874-ff4c-468b-8c47-e7c03368d596&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-19T02:00:00.000Z",
-    "snippet": "Texas enters the College Football Playoff with three consensus All-Americans capable of taking over a game.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "clusterId": "3a9d8889cd08496f"
-  },
-  {
-    "id": "e199099076a56973",
-    "title": "ESPN Insider Shares Concerning Arch Manning Injury Update Before Texas’ CFP Opener",
-    "url": "https://www.yardbarker.com/college_football/articles/espn_insider_shares_concerning_arch_manning_injury_update_before_texas_cfp_opener/s1_17730_44733305",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-19T01:40:31.000Z",
-    "snippet": "Texas has home-field advantage and a shot at advancing in the College Football Playoff, but Steve Sarkisian has a pressing concern.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning",
-      "Steve Sarkisian"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "e199099076a56973"
-  },
-  {
-    "id": "09898ed1f76c721c",
-    "title": "Why Arch Manning is the ‘wildcard’ for Texas’ CFP chances",
-    "url": "https://sports.yahoo.com/college-football/articles/why-arch-manning-wildcard-texas-013320023.html",
-    "source": "ClutchPoints",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T01:33:20.000Z",
-    "snippet": "The College Football Playoff features one potential brilliant champion in Georgia, a team that may be considered one of the greatest college football teams in…",
-    "image": {
-      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/566c284ee016f5360b84e281645c2885.jpg_up.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Arch Manning",
-      "Georgia"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "09898ed1f76c721c"
   },
   {
     "id": "21dee9a7b90a216e",
