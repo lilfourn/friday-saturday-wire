@@ -2203,6 +2203,15 @@
     ],
     "summary": null
   },
+  "5a33fe64598202a9": {
+    "createdAt": "2027-01-01T23:11:24.590Z",
+    "inputHash": "6cdf2503d1486ee7",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Severe weather in Los Angeles has moved the Rose Bowl to Saturday, creating an overlap between Texas football's game against Wake Forest and men's basketball's showdown with Florida. Longhorn fans are hoping for a later tipoff."
+  },
   "5a42648de4c7c0e5": {
     "createdAt": "2026-12-28T18:15:45.578Z",
     "inputHash": "97a0e0c091830133",
@@ -3241,23 +3250,6 @@
       "CBS Sports"
     ],
     "summary": null
-  },
-  "867cbba2b8dcfa6f": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "cff499e67558bc60",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "KXAN",
-      "On3",
-      "Longhorns On SI",
-      "Orangebloods",
-      "Burnt Orange Nation",
-      "SB Nation",
-      "Longhorns Wire",
-      "Sporting News"
-    ],
-    "summary": "Texas beat Boise State 44-18 in the College Football Playoff first round, advancing to the quarterfinals. The Longhorns led 24-0 at halftime, with Ryan Wingo scoring his third touchdown. Texas will face Wake Forest in the Rose Bowl on January 1."
   },
   "86dd9b8f90ecacb6": {
     "createdAt": "2027-01-01T19:10:37.101Z",
