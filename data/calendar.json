@@ -2764,11 +2764,11 @@
         },
         {
           "sport": "MLB",
-          "title": "San Diego Padres at Seattle Mariners",
+          "title": "Chicago Cubs at Athletics",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-02-19T20:10:00.000Z",
+          "start": "2027-02-19T20:05:00.000Z",
           "date": "2027-02-19"
         },
         {
@@ -2836,19 +2836,20 @@
         },
         {
           "sport": "MLB",
+          "title": "Cincinnati Reds at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-02-20T20:05:00.000Z",
+          "date": "2027-02-20"
+        },
+        {
+          "sport": "MLB",
           "title": "Chicago White Sox at Milwaukee Brewers",
           "athletes": [
             "David Hamilton"
           ],
           "start": "2027-02-20T20:10:00.000Z",
-          "date": "2027-02-20"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Colorado Rockies",
-          "athletes": [
-            "Hoby Milner"
-          ],
           "date": "2027-02-20"
         },
         {
@@ -2898,11 +2899,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Dodgers at Seattle Mariners",
+          "title": "San Diego Padres at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-02-21T20:10:00.000Z",
+          "start": "2027-02-21T20:05:00.000Z",
           "date": "2027-02-21"
         },
         {
@@ -2943,11 +2944,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Chicago White Sox",
+          "title": "Chicago Cubs at Arizona Diamondbacks",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-02-22T20:05:00.000Z",
+          "start": "2027-02-22T20:10:00.000Z",
           "date": "2027-02-22"
         },
         {
@@ -3016,20 +3017,20 @@
         },
         {
           "sport": "MLB",
-          "title": "Milwaukee Brewers at Cleveland Guardians",
+          "title": "Chicago White Sox at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "Hoby Milner"
           ],
           "start": "2027-02-23T20:05:00.000Z",
           "date": "2027-02-23"
         },
         {
           "sport": "MLB",
-          "title": "Athletics at Seattle Mariners",
+          "title": "Milwaukee Brewers at Cleveland Guardians",
           "athletes": [
-            "Hoby Milner"
+            "David Hamilton"
           ],
-          "start": "2027-02-23T20:10:00.000Z",
+          "start": "2027-02-23T20:05:00.000Z",
           "date": "2027-02-23"
         },
         {
@@ -3062,6 +3063,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Kansas City Royals",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-02-24T20:05:00.000Z",
+          "date": "2027-02-24"
+        },
+        {
+          "sport": "MLB",
           "title": "Texas Rangers at Chicago White Sox",
           "athletes": [
             "Nolan Kingham"
@@ -3073,7 +3083,6 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Milwaukee Brewers",
           "athletes": [
-            "Hoby Milner",
             "David Hamilton"
           ],
           "start": "2027-02-24T20:10:00.000Z",
@@ -3109,20 +3118,20 @@
         },
         {
           "sport": "MLB",
-          "title": "Milwaukee Brewers at Athletics",
+          "title": "Los Angeles Angels at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "Hoby Milner"
           ],
           "start": "2027-02-25T20:05:00.000Z",
           "date": "2027-02-25"
         },
         {
           "sport": "MLB",
-          "title": "Cleveland Guardians at Seattle Mariners",
+          "title": "Milwaukee Brewers at Athletics",
           "athletes": [
-            "Hoby Milner"
+            "David Hamilton"
           ],
-          "start": "2027-02-25T20:10:00.000Z",
+          "start": "2027-02-25T20:05:00.000Z",
           "date": "2027-02-25"
         },
         {
@@ -3173,10 +3182,18 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Texas Rangers",
           "athletes": [
-            "Hoby Milner",
             "Nolan Kingham"
           ],
           "start": "2027-02-26T20:05:00.000Z",
+          "date": "2027-02-26"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at San Diego Padres",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-02-26T20:10:00.000Z",
           "date": "2027-02-26"
         },
         {
@@ -3227,11 +3244,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Cincinnati Reds at Seattle Mariners",
+          "title": "Colorado Rockies at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-02-27T20:10:00.000Z",
+          "start": "2027-02-27T20:05:00.000Z",
           "date": "2027-02-27"
         },
         {
@@ -3290,7 +3307,7 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Athletics",
+          "title": "Kansas City Royals at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
@@ -3301,6 +3318,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Texas Rangers",
           "athletes": [
+            "Hoby Milner",
             "Nolan Kingham"
           ],
           "start": "2027-02-28T20:05:00.000Z",
@@ -3335,11 +3353,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Los Angeles Dodgers",
+          "title": "Chicago Cubs at Los Angeles Angels",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-03-01T20:05:00.000Z",
           "date": "2027-03-01"
         },
         {
@@ -3349,15 +3366,6 @@
             "Nolan Kingham"
           ],
           "start": "2027-03-02T20:05:00.000Z",
-          "date": "2027-03-02"
-        },
-        {
-          "sport": "MLB",
-          "title": "San Francisco Giants at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-03-02T20:10:00.000Z",
           "date": "2027-03-02"
         },
         {
@@ -3434,6 +3442,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Cleveland Guardians",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-03-04T01:05:00.000Z",
+          "date": "2027-03-03"
+        },
+        {
+          "sport": "MLB",
           "title": "Texas Rangers at Los Angeles Dodgers",
           "athletes": [
             "Nolan Kingham"
@@ -3448,14 +3465,6 @@
             "David Hamilton"
           ],
           "start": "2027-03-04T01:05:00.000Z",
-          "date": "2027-03-03"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Los Angeles Angels",
-          "athletes": [
-            "Hoby Milner"
-          ],
           "date": "2027-03-03"
         },
         {
@@ -3490,7 +3499,8 @@
           "sport": "MLB",
           "title": "Texas Rangers at Chicago Cubs",
           "athletes": [
-            "Nolan Kingham"
+            "Nolan Kingham",
+            "Hoby Milner"
           ],
           "start": "2027-03-04T20:05:00.000Z",
           "date": "2027-03-04"
@@ -3550,6 +3560,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Los Angeles Dodgers",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-03-05T20:05:00.000Z",
+          "date": "2027-03-05"
+        },
+        {
+          "sport": "MLB",
           "title": "Cleveland Guardians at Milwaukee Brewers",
           "athletes": [
             "David Hamilton"
@@ -3561,8 +3580,7 @@
           "sport": "MLB",
           "title": "Texas Rangers at Seattle Mariners",
           "athletes": [
-            "Nolan Kingham",
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
           "start": "2027-03-06T01:10:00.000Z",
           "date": "2027-03-05"
@@ -3686,17 +3704,9 @@
         },
         {
           "sport": "MLB",
-          "title": "Colorado Rockies at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-03-07T20:10:00.000Z",
-          "date": "2027-03-07"
-        },
-        {
-          "sport": "MLB",
           "title": "Chicago Cubs at Milwaukee Brewers",
           "athletes": [
+            "Hoby Milner",
             "David Hamilton"
           ],
           "start": "2027-03-07T20:10:00.000Z",
@@ -3732,20 +3742,20 @@
         },
         {
           "sport": "MLB",
-          "title": "Kansas City Royals at Texas Rangers",
+          "title": "San Francisco Giants at Chicago Cubs",
           "athletes": [
-            "Nolan Kingham"
+            "Hoby Milner"
           ],
           "start": "2027-03-08T20:05:00.000Z",
           "date": "2027-03-08"
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at San Diego Padres",
+          "title": "Kansas City Royals at Texas Rangers",
           "athletes": [
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
-          "start": "2027-03-08T20:10:00.000Z",
+          "start": "2027-03-08T20:05:00.000Z",
           "date": "2027-03-08"
         },
         {
@@ -3796,15 +3806,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Kansas City Royals at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-03-09T20:10:00.000Z",
-          "date": "2027-03-09"
-        },
-        {
-          "sport": "MLB",
           "title": "Tampa Bay Rays at Detroit Tigers",
           "athletes": [
             "Ty Madden"
@@ -3841,11 +3842,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at San Francisco Giants",
+          "title": "Athletics at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-03-10T20:05:00.000Z",
+          "start": "2027-03-11T01:05:00.000Z",
           "date": "2027-03-10"
         },
         {
@@ -3887,20 +3888,19 @@
         },
         {
           "sport": "MLB",
-          "title": "Arizona Diamondbacks at Seattle Mariners",
+          "title": "San Francisco Giants at Milwaukee Brewers",
           "athletes": [
-            "Hoby Milner"
+            "David Hamilton"
           ],
           "start": "2027-03-11T20:10:00.000Z",
           "date": "2027-03-11"
         },
         {
           "sport": "MLB",
-          "title": "San Francisco Giants at Milwaukee Brewers",
+          "title": "Chicago Cubs at Colorado Rockies",
           "athletes": [
-            "David Hamilton"
+            "Hoby Milner"
           ],
-          "start": "2027-03-11T20:10:00.000Z",
           "date": "2027-03-11"
         },
         {
@@ -3933,7 +3933,16 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Cincinnati Reds",
+          "title": "Cleveland Guardians at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-03-12T20:05:00.000Z",
+          "date": "2027-03-12"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Chicago White Sox",
           "athletes": [
             "Hoby Milner"
           ],
@@ -4005,7 +4014,7 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Angels at Seattle Mariners",
+          "title": "Chicago Cubs at Arizona Diamondbacks",
           "athletes": [
             "Hoby Milner"
           ],
@@ -4052,7 +4061,7 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Cleveland Guardians",
+          "title": "Athletics at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
@@ -4102,6 +4111,15 @@
             "Bryce Elder"
           ],
           "start": "2027-03-15T17:05:00.000Z",
+          "date": "2027-03-15"
+        },
+        {
+          "sport": "MLB",
+          "title": "Los Angeles Dodgers at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-03-15T20:05:00.000Z",
           "date": "2027-03-15"
         },
         {
@@ -4171,10 +4189,18 @@
           "sport": "MLB",
           "title": "Milwaukee Brewers at Seattle Mariners",
           "athletes": [
-            "David Hamilton",
-            "Hoby Milner"
+            "David Hamilton"
           ],
           "start": "2027-03-16T20:10:00.000Z",
+          "date": "2027-03-16"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Cincinnati Reds",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-03-17T01:05:00.000Z",
           "date": "2027-03-16"
         },
         {
@@ -4205,29 +4231,12 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Kansas City Royals",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-03-17T20:05:00.000Z",
-          "date": "2027-03-17"
-        },
-        {
-          "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
-          ],
-          "start": "2027-03-17T20:05:00.000Z",
-          "date": "2027-03-17"
-        },
-        {
-          "sport": "MLB",
-          "title": "San Diego Padres at Seattle Mariners",
-          "athletes": [
+            "David Hamilton",
             "Hoby Milner"
           ],
-          "start": "2027-03-17T20:10:00.000Z",
+          "start": "2027-03-17T20:05:00.000Z",
           "date": "2027-03-17"
         },
         {
@@ -4256,15 +4265,6 @@
             "Bryce Elder"
           ],
           "start": "2027-03-18T17:05:00.000Z",
-          "date": "2027-03-18"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Arizona Diamondbacks",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-03-18T20:10:00.000Z",
           "date": "2027-03-18"
         },
         {
@@ -4306,11 +4306,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Chicago White Sox at Seattle Mariners",
+          "title": "Arizona Diamondbacks at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-03-20T01:10:00.000Z",
+          "start": "2027-03-20T01:05:00.000Z",
           "date": "2027-03-19"
         },
         {
@@ -4369,7 +4369,7 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Los Angeles Dodgers",
+          "title": "Chicago Cubs at San Francisco Giants",
           "athletes": [
             "Hoby Milner"
           ],
@@ -4460,18 +4460,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at San Diego Padres",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-03-22T19:10:00.000Z",
-          "date": "2027-03-22"
-        },
-        {
-          "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "David Hamilton",
+            "Hoby Milner"
           ],
           "start": "2027-03-22T20:05:00.000Z",
           "date": "2027-03-22"
@@ -4507,19 +4499,11 @@
           "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "David Hamilton",
+            "Hoby Milner"
           ],
           "start": "2027-03-23T19:05:00.000Z",
           "date": "2027-03-23"
-        },
-        {
-          "sport": "MLB",
-          "title": "Boston Red Sox at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-03-25T00:10:00.000Z",
-          "date": "2027-03-24"
         },
         {
           "sport": "MLB",
@@ -4568,6 +4552,14 @@
         },
         {
           "sport": "MLB",
+          "title": "Cleveland Guardians at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-03-25"
+        },
+        {
+          "sport": "MLB",
           "title": "Atlanta Braves at Los Angeles Dodgers",
           "athletes": [
             "Bryce Elder"
@@ -4581,15 +4573,6 @@
             "Nolan Kingham"
           ],
           "start": "2027-03-26T23:10:00.000Z",
-          "date": "2027-03-26"
-        },
-        {
-          "sport": "MLB",
-          "title": "Boston Red Sox at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-03-27T01:40:00.000Z",
           "date": "2027-03-26"
         },
         {
@@ -4647,11 +4630,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Boston Red Sox at Seattle Mariners",
+          "title": "Cleveland Guardians at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-03-28T01:40:00.000Z",
           "date": "2027-03-27"
         },
         {
@@ -4700,11 +4682,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Boston Red Sox at Seattle Mariners",
+          "title": "Cleveland Guardians at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-03-28T20:10:00.000Z",
           "date": "2027-03-28"
         },
         {
@@ -4739,10 +4720,17 @@
           "sport": "MLB",
           "title": "Texas Rangers at Seattle Mariners",
           "athletes": [
-            "Nolan Kingham",
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
           "start": "2027-03-30T01:40:00.000Z",
+          "date": "2027-03-29"
+        },
+        {
+          "sport": "MLB",
+          "title": "St. Louis Cardinals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-03-29"
         },
         {
@@ -4785,10 +4773,17 @@
           "sport": "MLB",
           "title": "Texas Rangers at Seattle Mariners",
           "athletes": [
-            "Nolan Kingham",
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
           "start": "2027-03-31T01:40:00.000Z",
+          "date": "2027-03-30"
+        },
+        {
+          "sport": "MLB",
+          "title": "St. Louis Cardinals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-03-30"
         },
         {
@@ -4831,10 +4826,17 @@
           "sport": "MLB",
           "title": "Texas Rangers at Seattle Mariners",
           "athletes": [
-            "Nolan Kingham",
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
           "start": "2027-03-31T20:10:00.000Z",
+          "date": "2027-03-31"
+        },
+        {
+          "sport": "MLB",
+          "title": "St. Louis Cardinals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-03-31"
         },
         {
@@ -4900,15 +4902,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Toronto Blue Jays",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-02T23:07:00.000Z",
-          "date": "2027-04-02"
-        },
-        {
-          "sport": "MLB",
           "title": "Houston Astros at Atlanta Braves",
           "athletes": [
             "Bryce Elder"
@@ -4927,20 +4920,20 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Los Angeles Angels",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-04-03T01:38:00.000Z",
+          "date": "2027-04-02"
+        },
+        {
+          "sport": "MLB",
           "title": "Washington Nationals at Philadelphia Phillies",
           "athletes": [
             "Chase Shugart"
           ],
           "start": "2027-04-03T17:05:00.000Z",
-          "date": "2027-04-03"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Toronto Blue Jays",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-03T19:07:00.000Z",
           "date": "2027-04-03"
         },
         {
@@ -4981,6 +4974,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Los Angeles Angels",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-04-04T01:38:00.000Z",
+          "date": "2027-04-03"
+        },
+        {
+          "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago White Sox",
           "athletes": [
             "David Hamilton"
@@ -5016,15 +5018,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Toronto Blue Jays",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-04T17:37:00.000Z",
-          "date": "2027-04-04"
-        },
-        {
-          "sport": "MLB",
           "title": "Tampa Bay Rays at Minnesota Twins",
           "athletes": [
             "Kody Clemens"
@@ -5039,6 +5032,15 @@
             "Nolan Kingham"
           ],
           "start": "2027-04-04T18:40:00.000Z",
+          "date": "2027-04-04"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Los Angeles Angels",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-04-04T20:07:00.000Z",
           "date": "2027-04-04"
         },
         {
@@ -5078,10 +5080,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Cleveland Guardians",
+          "title": "Chicago Cubs at Athletics",
           "athletes": [
             "Hoby Milner"
           ],
+          "start": "2027-04-06T01:40:00.000Z",
           "date": "2027-04-05"
         },
         {
@@ -5132,10 +5135,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Cleveland Guardians",
+          "title": "Chicago Cubs at Athletics",
           "athletes": [
             "Hoby Milner"
           ],
+          "start": "2027-04-07T01:40:00.000Z",
           "date": "2027-04-06"
         },
         {
@@ -5154,6 +5158,15 @@
             "David Hamilton"
           ],
           "start": "2027-04-07T19:07:00.000Z",
+          "date": "2027-04-07"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Athletics",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-04-07T19:35:00.000Z",
           "date": "2027-04-07"
         },
         {
@@ -5182,14 +5195,6 @@
             "Nolan Kingham"
           ],
           "start": "2027-04-08T00:10:00.000Z",
-          "date": "2027-04-07"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Cleveland Guardians",
-          "athletes": [
-            "Hoby Milner"
-          ],
           "date": "2027-04-07"
         },
         {
@@ -5268,18 +5273,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Colorado Rockies at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-10T01:40:00.000Z",
-          "date": "2027-04-09"
-        },
-        {
-          "sport": "MLB",
           "title": "Texas Rangers at Chicago Cubs",
           "athletes": [
-            "Nolan Kingham"
+            "Nolan Kingham",
+            "Hoby Milner"
           ],
           "date": "2027-04-09"
         },
@@ -5322,18 +5319,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Colorado Rockies at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-11T01:40:00.000Z",
-          "date": "2027-04-10"
-        },
-        {
-          "sport": "MLB",
           "title": "Texas Rangers at Chicago Cubs",
           "athletes": [
-            "Nolan Kingham"
+            "Nolan Kingham",
+            "Hoby Milner"
           ],
           "date": "2027-04-10"
         },
@@ -5376,18 +5365,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Colorado Rockies at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-11T20:10:00.000Z",
-          "date": "2027-04-11"
-        },
-        {
-          "sport": "MLB",
           "title": "Texas Rangers at Chicago Cubs",
           "athletes": [
-            "Nolan Kingham"
+            "Nolan Kingham",
+            "Hoby Milner"
           ],
           "date": "2027-04-11"
         },
@@ -5438,15 +5419,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Chicago White Sox at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-14T01:40:00.000Z",
-          "date": "2027-04-13"
-        },
-        {
-          "sport": "MLB",
           "title": "Minnesota Twins at Cleveland Guardians",
           "athletes": [
             "Kody Clemens"
@@ -5457,7 +5429,8 @@
           "sport": "MLB",
           "title": "Philadelphia Phillies at Chicago Cubs",
           "athletes": [
-            "Chase Shugart"
+            "Chase Shugart",
+            "Hoby Milner"
           ],
           "date": "2027-04-13"
         },
@@ -5499,15 +5472,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Chicago White Sox at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-15T01:40:00.000Z",
-          "date": "2027-04-14"
-        },
-        {
-          "sport": "MLB",
           "title": "Minnesota Twins at Cleveland Guardians",
           "athletes": [
             "Kody Clemens"
@@ -5518,7 +5482,8 @@
           "sport": "MLB",
           "title": "Philadelphia Phillies at Chicago Cubs",
           "athletes": [
-            "Chase Shugart"
+            "Chase Shugart",
+            "Hoby Milner"
           ],
           "date": "2027-04-14"
         },
@@ -5560,15 +5525,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Chicago White Sox at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-15T20:10:00.000Z",
-          "date": "2027-04-15"
-        },
-        {
-          "sport": "MLB",
           "title": "Minnesota Twins at Cleveland Guardians",
           "athletes": [
             "Kody Clemens"
@@ -5579,7 +5535,8 @@
           "sport": "MLB",
           "title": "Philadelphia Phillies at Chicago Cubs",
           "athletes": [
-            "Chase Shugart"
+            "Chase Shugart",
+            "Hoby Milner"
           ],
           "date": "2027-04-15"
         },
@@ -5623,11 +5580,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Houston Astros at Seattle Mariners",
+          "title": "Chicago Cubs at Los Angeles Dodgers",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-04-17T01:40:00.000Z",
           "date": "2027-04-16"
         },
         {
@@ -5651,15 +5607,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Houston Astros at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-17T23:15:00.000Z",
-          "date": "2027-04-17"
-        },
-        {
-          "sport": "MLB",
           "title": "Miami Marlins at Atlanta Braves",
           "athletes": [
             "Bryce Elder"
@@ -5675,6 +5622,14 @@
             "Chase Shugart"
           ],
           "start": "2027-04-17T23:15:00.000Z",
+          "date": "2027-04-17"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Los Angeles Dodgers",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-04-17"
         },
         {
@@ -5717,11 +5672,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Houston Astros at Seattle Mariners",
+          "title": "Chicago Cubs at Los Angeles Dodgers",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-04-18T23:20:00.000Z",
           "date": "2027-04-18"
         },
         {
@@ -5746,10 +5700,18 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Texas Rangers",
           "athletes": [
-            "Hoby Milner",
             "Nolan Kingham"
           ],
           "start": "2027-04-20T00:10:00.000Z",
+          "date": "2027-04-19"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Arizona Diamondbacks",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-04-20T01:40:00.000Z",
           "date": "2027-04-19"
         },
         {
@@ -5800,10 +5762,18 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Texas Rangers",
           "athletes": [
-            "Hoby Milner",
             "Nolan Kingham"
           ],
           "start": "2027-04-21T00:10:00.000Z",
+          "date": "2027-04-20"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Arizona Diamondbacks",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-04-21T01:40:00.000Z",
           "date": "2027-04-20"
         },
         {
@@ -5827,10 +5797,18 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Texas Rangers",
           "athletes": [
-            "Hoby Milner",
             "Nolan Kingham"
           ],
           "start": "2027-04-21T18:40:00.000Z",
+          "date": "2027-04-21"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Arizona Diamondbacks",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-04-21T19:40:00.000Z",
           "date": "2027-04-21"
         },
         {
@@ -5884,15 +5862,6 @@
             "Chase Shugart"
           ],
           "start": "2027-04-22T23:10:00.000Z",
-          "date": "2027-04-22"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Athletics",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-23T01:40:00.000Z",
           "date": "2027-04-22"
         },
         {
@@ -5959,11 +5928,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Athletics",
+          "title": "Pittsburgh Pirates at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-04-24T01:40:00.000Z",
           "date": "2027-04-23"
         },
         {
@@ -5973,15 +5941,6 @@
             "Chase Shugart"
           ],
           "start": "2027-04-24T17:05:00.000Z",
-          "date": "2027-04-24"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Athletics",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-24T20:05:00.000Z",
           "date": "2027-04-24"
         },
         {
@@ -6027,6 +5986,14 @@
             "Kody Clemens"
           ],
           "start": "2027-04-24T23:15:00.000Z",
+          "date": "2027-04-24"
+        },
+        {
+          "sport": "MLB",
+          "title": "Pittsburgh Pirates at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-04-24"
         },
         {
@@ -6085,11 +6052,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Athletics",
+          "title": "Pittsburgh Pirates at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-04-25T20:05:00.000Z",
           "date": "2027-04-25"
         },
         {
@@ -6121,18 +6087,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at San Francisco Giants",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-27T01:45:00.000Z",
-          "date": "2027-04-26"
-        },
-        {
-          "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "David Hamilton",
+            "Hoby Milner"
           ],
           "date": "2027-04-26"
         },
@@ -6183,18 +6141,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at San Francisco Giants",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-28T01:45:00.000Z",
-          "date": "2027-04-27"
-        },
-        {
-          "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "David Hamilton",
+            "Hoby Milner"
           ],
           "date": "2027-04-27"
         },
@@ -6205,15 +6155,6 @@
             "Bryce Elder"
           ],
           "start": "2027-04-28T17:15:00.000Z",
-          "date": "2027-04-28"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at San Francisco Giants",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-04-28T19:45:00.000Z",
           "date": "2027-04-28"
         },
         {
@@ -6256,7 +6197,8 @@
           "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "David Hamilton",
+            "Hoby Milner"
           ],
           "date": "2027-04-28"
         },
@@ -6307,6 +6249,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at New York Yankees",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-04-30T23:05:00.000Z",
+          "date": "2027-04-30"
+        },
+        {
+          "sport": "MLB",
           "title": "New York Mets at Atlanta Braves",
           "athletes": [
             "Bryce Elder"
@@ -6336,8 +6287,7 @@
           "sport": "MLB",
           "title": "Minnesota Twins at Seattle Mariners",
           "athletes": [
-            "Kody Clemens",
-            "Hoby Milner"
+            "Kody Clemens"
           ],
           "start": "2027-05-01T01:40:00.000Z",
           "date": "2027-04-30"
@@ -6358,6 +6308,15 @@
             "Ty Madden"
           ],
           "date": "2027-04-30"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at New York Yankees",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-05-01T17:35:00.000Z",
+          "date": "2027-05-01"
         },
         {
           "sport": "MLB",
@@ -6399,8 +6358,7 @@
           "sport": "MLB",
           "title": "Minnesota Twins at Seattle Mariners",
           "athletes": [
-            "Kody Clemens",
-            "Hoby Milner"
+            "Kody Clemens"
           ],
           "start": "2027-05-02T01:40:00.000Z",
           "date": "2027-05-01"
@@ -6418,6 +6376,15 @@
           "title": "New York Mets at Atlanta Braves",
           "athletes": [
             "Bryce Elder"
+          ],
+          "start": "2027-05-02T17:35:00.000Z",
+          "date": "2027-05-02"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at New York Yankees",
+          "athletes": [
+            "Hoby Milner"
           ],
           "start": "2027-05-02T17:35:00.000Z",
           "date": "2027-05-02"
@@ -6444,8 +6411,7 @@
           "sport": "MLB",
           "title": "Minnesota Twins at Seattle Mariners",
           "athletes": [
-            "Kody Clemens",
-            "Hoby Milner"
+            "Kody Clemens"
           ],
           "start": "2027-05-02T20:10:00.000Z",
           "date": "2027-05-02"
@@ -6466,6 +6432,15 @@
             "Ty Madden"
           ],
           "date": "2027-05-02"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Pittsburgh Pirates",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-05-03T22:40:00.000Z",
+          "date": "2027-05-03"
         },
         {
           "sport": "MLB",
@@ -6505,12 +6480,12 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Dodgers at Seattle Mariners",
+          "title": "Chicago Cubs at Pittsburgh Pirates",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-05-04T01:40:00.000Z",
-          "date": "2027-05-03"
+          "start": "2027-05-04T22:40:00.000Z",
+          "date": "2027-05-04"
         },
         {
           "sport": "MLB",
@@ -6568,15 +6543,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Dodgers at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-05T01:40:00.000Z",
-          "date": "2027-05-04"
-        },
-        {
-          "sport": "MLB",
           "title": "San Francisco Giants at Milwaukee Brewers",
           "athletes": [
             "David Hamilton"
@@ -6591,6 +6557,15 @@
             "Ty Madden"
           ],
           "start": "2027-05-05T19:10:00.000Z",
+          "date": "2027-05-05"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Pittsburgh Pirates",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-05-05T22:40:00.000Z",
           "date": "2027-05-05"
         },
         {
@@ -6631,12 +6606,12 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Dodgers at Seattle Mariners",
+          "title": "Chicago Cubs at Pittsburgh Pirates",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-05-06T01:40:00.000Z",
-          "date": "2027-05-05"
+          "start": "2027-05-06T16:35:00.000Z",
+          "date": "2027-05-06"
         },
         {
           "sport": "MLB",
@@ -6856,15 +6831,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Los Angeles Angels",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-11T01:38:00.000Z",
-          "date": "2027-05-10"
-        },
-        {
-          "sport": "MLB",
           "title": "Atlanta Braves at Detroit Tigers",
           "athletes": [
             "Bryce Elder",
@@ -6902,15 +6868,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Los Angeles Angels",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-12T01:38:00.000Z",
-          "date": "2027-05-11"
-        },
-        {
-          "sport": "MLB",
           "title": "Texas Rangers at San Francisco Giants",
           "athletes": [
             "Nolan Kingham"
@@ -6920,20 +6877,19 @@
         },
         {
           "sport": "MLB",
+          "title": "Miami Marlins at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-05-11"
+        },
+        {
+          "sport": "MLB",
           "title": "Houston Astros at Minnesota Twins",
           "athletes": [
             "Kody Clemens"
           ],
           "start": "2027-05-12T17:40:00.000Z",
-          "date": "2027-05-12"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Los Angeles Angels",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-12T20:07:00.000Z",
           "date": "2027-05-12"
         },
         {
@@ -6975,6 +6931,14 @@
         },
         {
           "sport": "MLB",
+          "title": "Miami Marlins at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-05-12"
+        },
+        {
+          "sport": "MLB",
           "title": "Milwaukee Brewers at Pittsburgh Pirates",
           "athletes": [
             "David Hamilton"
@@ -7012,6 +6976,14 @@
         },
         {
           "sport": "MLB",
+          "title": "Miami Marlins at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-05-13"
+        },
+        {
+          "sport": "MLB",
           "title": "Philadelphia Phillies at New York Yankees",
           "athletes": [
             "Chase Shugart"
@@ -7039,6 +7011,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Houston Astros",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-05-15T00:10:00.000Z",
+          "date": "2027-05-14"
+        },
+        {
+          "sport": "MLB",
           "title": "Detroit Tigers at Texas Rangers",
           "athletes": [
             "Ty Madden",
@@ -7058,20 +7039,20 @@
         },
         {
           "sport": "MLB",
-          "title": "Pittsburgh Pirates at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-15T01:40:00.000Z",
-          "date": "2027-05-14"
-        },
-        {
-          "sport": "MLB",
           "title": "Philadelphia Phillies at New York Yankees",
           "athletes": [
             "Chase Shugart"
           ],
           "start": "2027-05-15T17:35:00.000Z",
+          "date": "2027-05-15"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Houston Astros",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-05-15T23:10:00.000Z",
           "date": "2027-05-15"
         },
         {
@@ -7113,15 +7094,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Pittsburgh Pirates at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-16T01:40:00.000Z",
-          "date": "2027-05-15"
-        },
-        {
-          "sport": "MLB",
           "title": "Arizona Diamondbacks at Atlanta Braves",
           "athletes": [
             "Bryce Elder"
@@ -7140,6 +7112,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Houston Astros",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-05-16T18:10:00.000Z",
+          "date": "2027-05-16"
+        },
+        {
+          "sport": "MLB",
           "title": "New York Mets at Milwaukee Brewers",
           "athletes": [
             "David Hamilton"
@@ -7154,15 +7135,6 @@
             "Kody Clemens"
           ],
           "start": "2027-05-16T19:10:00.000Z",
-          "date": "2027-05-16"
-        },
-        {
-          "sport": "MLB",
-          "title": "Pittsburgh Pirates at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-16T20:10:00.000Z",
           "date": "2027-05-16"
         },
         {
@@ -7188,18 +7160,10 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Milwaukee Brewers",
           "athletes": [
+            "Hoby Milner",
             "David Hamilton"
           ],
           "start": "2027-05-17T23:40:00.000Z",
-          "date": "2027-05-17"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Arizona Diamondbacks",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-18T01:40:00.000Z",
           "date": "2027-05-17"
         },
         {
@@ -7215,6 +7179,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Milwaukee Brewers",
           "athletes": [
+            "Hoby Milner",
             "David Hamilton"
           ],
           "start": "2027-05-18T17:40:00.000Z",
@@ -7254,15 +7219,6 @@
             "Nolan Kingham"
           ],
           "start": "2027-05-19T00:10:00.000Z",
-          "date": "2027-05-18"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Arizona Diamondbacks",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-19T01:40:00.000Z",
           "date": "2027-05-18"
         },
         {
@@ -7314,6 +7270,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Milwaukee Brewers",
           "athletes": [
+            "Hoby Milner",
             "David Hamilton"
           ],
           "start": "2027-05-19T23:40:00.000Z",
@@ -7330,15 +7287,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Arizona Diamondbacks",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-20T01:40:00.000Z",
-          "date": "2027-05-19"
-        },
-        {
-          "sport": "MLB",
           "title": "San Francisco Giants at Detroit Tigers",
           "athletes": [
             "Ty Madden"
@@ -7350,6 +7298,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Milwaukee Brewers",
           "athletes": [
+            "Hoby Milner",
             "David Hamilton"
           ],
           "start": "2027-05-20T17:40:00.000Z",
@@ -7420,18 +7369,17 @@
         },
         {
           "sport": "MLB",
-          "title": "Tampa Bay Rays at Seattle Mariners",
+          "title": "Texas Rangers at Boston Red Sox",
           "athletes": [
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
-          "start": "2027-05-22T02:10:00.000Z",
           "date": "2027-05-21"
         },
         {
           "sport": "MLB",
-          "title": "Texas Rangers at Boston Red Sox",
+          "title": "Washington Nationals at Chicago Cubs",
           "athletes": [
-            "Nolan Kingham"
+            "Hoby Milner"
           ],
           "date": "2027-05-21"
         },
@@ -7482,18 +7430,17 @@
         },
         {
           "sport": "MLB",
-          "title": "Tampa Bay Rays at Seattle Mariners",
+          "title": "Texas Rangers at Boston Red Sox",
           "athletes": [
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
-          "start": "2027-05-23T02:10:00.000Z",
           "date": "2027-05-22"
         },
         {
           "sport": "MLB",
-          "title": "Texas Rangers at Boston Red Sox",
+          "title": "Washington Nationals at Chicago Cubs",
           "athletes": [
-            "Nolan Kingham"
+            "Hoby Milner"
           ],
           "date": "2027-05-22"
         },
@@ -7535,15 +7482,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Tampa Bay Rays at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-23T20:10:00.000Z",
-          "date": "2027-05-23"
-        },
-        {
-          "sport": "MLB",
           "title": "Atlanta Braves at Kansas City Royals",
           "athletes": [
             "Bryce Elder"
@@ -7556,6 +7494,14 @@
           "title": "Texas Rangers at Boston Red Sox",
           "athletes": [
             "Nolan Kingham"
+          ],
+          "date": "2027-05-23"
+        },
+        {
+          "sport": "MLB",
+          "title": "Washington Nationals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
           ],
           "date": "2027-05-23"
         },
@@ -7585,15 +7531,6 @@
             "Kody Clemens"
           ],
           "start": "2027-05-24T23:40:00.000Z",
-          "date": "2027-05-24"
-        },
-        {
-          "sport": "MLB",
-          "title": "Athletics at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-25T01:40:00.000Z",
           "date": "2027-05-24"
         },
         {
@@ -7644,11 +7581,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Athletics at Seattle Mariners",
+          "title": "Kansas City Royals at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-05-26T01:40:00.000Z",
           "date": "2027-05-25"
         },
         {
@@ -7681,15 +7617,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Athletics at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-26T20:10:00.000Z",
-          "date": "2027-05-26"
-        },
-        {
-          "sport": "MLB",
           "title": "Philadelphia Phillies at Tampa Bay Rays",
           "athletes": [
             "Chase Shugart"
@@ -7704,6 +7631,14 @@
             "David Hamilton"
           ],
           "start": "2027-05-26T22:40:00.000Z",
+          "date": "2027-05-26"
+        },
+        {
+          "sport": "MLB",
+          "title": "Kansas City Royals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-05-26"
         },
         {
@@ -7722,6 +7657,14 @@
             "Chase Shugart"
           ],
           "start": "2027-05-27T22:40:00.000Z",
+          "date": "2027-05-27"
+        },
+        {
+          "sport": "MLB",
+          "title": "Kansas City Royals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-05-27"
         },
         {
@@ -7772,10 +7715,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Chicago White Sox",
+          "title": "Chicago Cubs at St. Louis Cardinals",
           "athletes": [
             "Hoby Milner"
           ],
+          "start": "2027-05-29T00:15:00.000Z",
           "date": "2027-05-28"
         },
         {
@@ -7816,20 +7760,21 @@
         },
         {
           "sport": "MLB",
-          "title": "Philadelphia Phillies at Texas Rangers",
+          "title": "Chicago Cubs at St. Louis Cardinals",
           "athletes": [
-            "Chase Shugart",
-            "Nolan Kingham"
+            "Hoby Milner"
           ],
           "start": "2027-05-29T23:15:00.000Z",
           "date": "2027-05-29"
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Chicago White Sox",
+          "title": "Philadelphia Phillies at Texas Rangers",
           "athletes": [
-            "Hoby Milner"
+            "Chase Shugart",
+            "Nolan Kingham"
           ],
+          "start": "2027-05-29T23:15:00.000Z",
           "date": "2027-05-29"
         },
         {
@@ -7861,6 +7806,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at St. Louis Cardinals",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-05-30T18:15:00.000Z",
+          "date": "2027-05-30"
+        },
+        {
+          "sport": "MLB",
           "title": "Philadelphia Phillies at Texas Rangers",
           "athletes": [
             "Chase Shugart",
@@ -7880,28 +7834,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Chicago White Sox",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "date": "2027-05-30"
-        },
-        {
-          "sport": "MLB",
           "title": "Los Angeles Dodgers at Milwaukee Brewers",
           "athletes": [
             "David Hamilton"
           ],
           "start": "2027-05-31T19:40:00.000Z",
-          "date": "2027-05-31"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Houston Astros",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-05-31T20:10:00.000Z",
           "date": "2027-05-31"
         },
         {
@@ -7943,6 +7880,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Miami Marlins",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-05-31T22:40:00.000Z",
+          "date": "2027-05-31"
+        },
+        {
+          "sport": "MLB",
           "title": "Minnesota Twins at Detroit Tigers",
           "athletes": [
             "Kody Clemens",
@@ -7956,6 +7902,15 @@
           "title": "Toronto Blue Jays at Philadelphia Phillies",
           "athletes": [
             "Chase Shugart"
+          ],
+          "start": "2027-06-01T22:40:00.000Z",
+          "date": "2027-06-01"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Miami Marlins",
+          "athletes": [
+            "Hoby Milner"
           ],
           "start": "2027-06-01T22:40:00.000Z",
           "date": "2027-06-01"
@@ -7980,15 +7935,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Houston Astros",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-02T00:10:00.000Z",
-          "date": "2027-06-01"
-        },
-        {
-          "sport": "MLB",
           "title": "Cleveland Guardians at Texas Rangers",
           "athletes": [
             "Nolan Kingham"
@@ -8003,6 +7949,15 @@
             "David Hamilton"
           ],
           "start": "2027-06-02T17:40:00.000Z",
+          "date": "2027-06-02"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Miami Marlins",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-06-02T20:10:00.000Z",
           "date": "2027-06-02"
         },
         {
@@ -8044,20 +7999,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Houston Astros",
+          "title": "Los Angeles Dodgers at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-06-03T00:10:00.000Z",
-          "date": "2027-06-02"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Houston Astros",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-03T18:10:00.000Z",
           "date": "2027-06-03"
         },
         {
@@ -8108,11 +8053,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Washington Nationals at Seattle Mariners",
+          "title": "Los Angeles Dodgers at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-06-05T02:10:00.000Z",
           "date": "2027-06-04"
         },
         {
@@ -8163,11 +8107,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Washington Nationals at Seattle Mariners",
+          "title": "Los Angeles Dodgers at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-06-06T02:10:00.000Z",
           "date": "2027-06-05"
         },
         {
@@ -8209,21 +8152,29 @@
         },
         {
           "sport": "MLB",
-          "title": "Washington Nationals at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-06T20:10:00.000Z",
-          "date": "2027-06-06"
-        },
-        {
-          "sport": "MLB",
           "title": "Milwaukee Brewers at San Diego Padres",
           "athletes": [
             "David Hamilton"
           ],
           "start": "2027-06-06T20:10:00.000Z",
           "date": "2027-06-06"
+        },
+        {
+          "sport": "MLB",
+          "title": "Los Angeles Dodgers at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-06-06"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Cincinnati Reds",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-06-07T23:10:00.000Z",
+          "date": "2027-06-07"
         },
         {
           "sport": "MLB",
@@ -8245,15 +8196,6 @@
         },
         {
           "sport": "MLB",
-          "title": "St. Louis Cardinals at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-08T01:40:00.000Z",
-          "date": "2027-06-07"
-        },
-        {
-          "sport": "MLB",
           "title": "Texas Rangers at Athletics",
           "athletes": [
             "Nolan Kingham"
@@ -8284,6 +8226,15 @@
             "David Hamilton"
           ],
           "date": "2027-06-07"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Cincinnati Reds",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-06-08T23:10:00.000Z",
+          "date": "2027-06-08"
         },
         {
           "sport": "MLB",
@@ -8305,15 +8256,6 @@
         },
         {
           "sport": "MLB",
-          "title": "St. Louis Cardinals at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-09T01:40:00.000Z",
-          "date": "2027-06-08"
-        },
-        {
-          "sport": "MLB",
           "title": "Texas Rangers at Athletics",
           "athletes": [
             "Nolan Kingham"
@@ -8344,6 +8286,15 @@
             "David Hamilton"
           ],
           "date": "2027-06-08"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Cincinnati Reds",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-06-09T16:40:00.000Z",
+          "date": "2027-06-09"
         },
         {
           "sport": "MLB",
@@ -8370,15 +8321,6 @@
             "Nolan Kingham"
           ],
           "start": "2027-06-09T19:35:00.000Z",
-          "date": "2027-06-09"
-        },
-        {
-          "sport": "MLB",
-          "title": "St. Louis Cardinals at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-09T19:40:00.000Z",
           "date": "2027-06-09"
         },
         {
@@ -8442,15 +8384,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Cincinnati Reds",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-11T23:10:00.000Z",
-          "date": "2027-06-11"
-        },
-        {
-          "sport": "MLB",
           "title": "St. Louis Cardinals at Milwaukee Brewers",
           "athletes": [
             "David Hamilton"
@@ -8487,6 +8420,14 @@
         },
         {
           "sport": "MLB",
+          "title": "Colorado Rockies at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-06-11"
+        },
+        {
+          "sport": "MLB",
           "title": "Houston Astros at Detroit Tigers",
           "athletes": [
             "Ty Madden"
@@ -8510,15 +8451,6 @@
             "Chase Shugart"
           ],
           "start": "2027-06-12T19:07:00.000Z",
-          "date": "2027-06-12"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Cincinnati Reds",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-12T20:10:00.000Z",
           "date": "2027-06-12"
         },
         {
@@ -8550,6 +8482,14 @@
         },
         {
           "sport": "MLB",
+          "title": "Colorado Rockies at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-06-12"
+        },
+        {
+          "sport": "MLB",
           "title": "Philadelphia Phillies at Toronto Blue Jays",
           "athletes": [
             "Chase Shugart"
@@ -8562,15 +8502,6 @@
           "title": "Houston Astros at Detroit Tigers",
           "athletes": [
             "Ty Madden"
-          ],
-          "start": "2027-06-13T17:40:00.000Z",
-          "date": "2027-06-13"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Cincinnati Reds",
-          "athletes": [
-            "Hoby Milner"
           ],
           "start": "2027-06-13T17:40:00.000Z",
           "date": "2027-06-13"
@@ -8613,9 +8544,16 @@
         },
         {
           "sport": "MLB",
+          "title": "Colorado Rockies at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-06-13"
+        },
+        {
+          "sport": "MLB",
           "title": "Seattle Mariners at Detroit Tigers",
           "athletes": [
-            "Hoby Milner",
             "Ty Madden"
           ],
           "start": "2027-06-14T22:40:00.000Z",
@@ -8660,9 +8598,16 @@
         },
         {
           "sport": "MLB",
+          "title": "Cincinnati Reds at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-06-14"
+        },
+        {
+          "sport": "MLB",
           "title": "Seattle Mariners at Detroit Tigers",
           "athletes": [
-            "Hoby Milner",
             "Ty Madden"
           ],
           "start": "2027-06-15T22:40:00.000Z",
@@ -8707,9 +8652,16 @@
         },
         {
           "sport": "MLB",
+          "title": "Cincinnati Reds at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-06-15"
+        },
+        {
+          "sport": "MLB",
           "title": "Seattle Mariners at Detroit Tigers",
           "athletes": [
-            "Hoby Milner",
             "Ty Madden"
           ],
           "start": "2027-06-16T17:10:00.000Z",
@@ -8754,12 +8706,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Angels at Seattle Mariners",
+          "title": "Cincinnati Reds at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-06-18T01:40:00.000Z",
-          "date": "2027-06-17"
+          "date": "2027-06-16"
         },
         {
           "sport": "MLB",
@@ -8808,11 +8759,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Angels at Seattle Mariners",
+          "title": "Chicago Cubs at Colorado Rockies",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-06-19T02:10:00.000Z",
+          "start": "2027-06-19T00:40:00.000Z",
           "date": "2027-06-18"
         },
         {
@@ -8870,11 +8821,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Angels at Seattle Mariners",
+          "title": "Chicago Cubs at Colorado Rockies",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-06-20T02:10:00.000Z",
+          "start": "2027-06-20T01:10:00.000Z",
           "date": "2027-06-19"
         },
         {
@@ -8923,11 +8874,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Angels at Seattle Mariners",
+          "title": "Chicago Cubs at Colorado Rockies",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-06-20T20:10:00.000Z",
+          "start": "2027-06-20T19:10:00.000Z",
           "date": "2027-06-20"
         },
         {
@@ -8977,11 +8928,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Miami Marlins at Seattle Mariners",
+          "title": "Chicago Cubs at San Diego Padres",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-06-22T01:40:00.000Z",
+          "start": "2027-06-22T00:10:00.000Z",
           "date": "2027-06-21"
         },
         {
@@ -8991,6 +8942,24 @@
             "Nolan Kingham"
           ],
           "date": "2027-06-21"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at San Diego Padres",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-06-22T19:10:00.000Z",
+          "date": "2027-06-22"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at San Diego Padres",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-06-23T00:40:00.000Z",
+          "date": "2027-06-22"
         },
         {
           "sport": "MLB",
@@ -9031,15 +9000,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Miami Marlins at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-23T01:40:00.000Z",
-          "date": "2027-06-22"
-        },
-        {
-          "sport": "MLB",
           "title": "Texas Rangers at Chicago White Sox",
           "athletes": [
             "Nolan Kingham"
@@ -9053,15 +9013,6 @@
             "David Hamilton"
           ],
           "start": "2027-06-23T17:10:00.000Z",
-          "date": "2027-06-23"
-        },
-        {
-          "sport": "MLB",
-          "title": "Miami Marlins at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-23T20:10:00.000Z",
           "date": "2027-06-23"
         },
         {
@@ -9130,6 +9081,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at San Francisco Giants",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-06-25T01:45:00.000Z",
+          "date": "2027-06-24"
+        },
+        {
+          "sport": "MLB",
           "title": "Philadelphia Phillies at Pittsburgh Pirates",
           "athletes": [
             "Chase Shugart"
@@ -9175,20 +9135,20 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Houston Astros",
+          "title": "Cleveland Guardians at Minnesota Twins",
           "athletes": [
-            "Hoby Milner"
+            "Kody Clemens"
           ],
           "start": "2027-06-26T00:10:00.000Z",
           "date": "2027-06-25"
         },
         {
           "sport": "MLB",
-          "title": "Cleveland Guardians at Minnesota Twins",
+          "title": "Chicago Cubs at San Francisco Giants",
           "athletes": [
-            "Kody Clemens"
+            "Hoby Milner"
           ],
-          "start": "2027-06-26T00:10:00.000Z",
+          "start": "2027-06-26T02:15:00.000Z",
           "date": "2027-06-25"
         },
         {
@@ -9229,20 +9189,20 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Houston Astros",
+          "title": "Washington Nationals at Milwaukee Brewers",
           "athletes": [
-            "Hoby Milner"
+            "David Hamilton"
           ],
           "start": "2027-06-26T20:10:00.000Z",
           "date": "2027-06-26"
         },
         {
           "sport": "MLB",
-          "title": "Washington Nationals at Milwaukee Brewers",
+          "title": "Chicago Cubs at San Francisco Giants",
           "athletes": [
-            "David Hamilton"
+            "Hoby Milner"
           ],
-          "start": "2027-06-26T20:10:00.000Z",
+          "start": "2027-06-26T23:15:00.000Z",
           "date": "2027-06-26"
         },
         {
@@ -9253,15 +9213,6 @@
           ],
           "start": "2027-06-26T23:15:00.000Z",
           "date": "2027-06-26"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Houston Astros",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-27T17:15:00.000Z",
-          "date": "2027-06-27"
         },
         {
           "sport": "MLB",
@@ -9319,12 +9270,12 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at New York Yankees",
+          "title": "Chicago Cubs at San Francisco Giants",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-06-28T23:05:00.000Z",
-          "date": "2027-06-28"
+          "start": "2027-06-27T23:20:00.000Z",
+          "date": "2027-06-27"
         },
         {
           "sport": "MLB",
@@ -9347,6 +9298,14 @@
         },
         {
           "sport": "MLB",
+          "title": "San Diego Padres at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-06-28"
+        },
+        {
+          "sport": "MLB",
           "title": "Cleveland Guardians at Detroit Tigers",
           "athletes": [
             "Ty Madden"
@@ -9361,15 +9320,6 @@
             "Chase Shugart"
           ],
           "start": "2027-06-29T22:40:00.000Z",
-          "date": "2027-06-29"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at New York Yankees",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-29T23:05:00.000Z",
           "date": "2027-06-29"
         },
         {
@@ -9396,6 +9346,14 @@
           "title": "Minnesota Twins at Boston Red Sox",
           "athletes": [
             "Kody Clemens"
+          ],
+          "date": "2027-06-29"
+        },
+        {
+          "sport": "MLB",
+          "title": "San Diego Padres at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
           ],
           "date": "2027-06-29"
         },
@@ -9428,15 +9386,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at New York Yankees",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-06-30T23:05:00.000Z",
-          "date": "2027-06-30"
-        },
-        {
-          "sport": "MLB",
           "title": "Atlanta Braves at Texas Rangers",
           "athletes": [
             "Bryce Elder",
@@ -9450,6 +9399,14 @@
           "title": "Minnesota Twins at Boston Red Sox",
           "athletes": [
             "Kody Clemens"
+          ],
+          "date": "2027-06-30"
+        },
+        {
+          "sport": "MLB",
+          "title": "San Diego Padres at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
           ],
           "date": "2027-06-30"
         },
@@ -9473,15 +9430,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at New York Yankees",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-01T23:05:00.000Z",
-          "date": "2027-07-01"
-        },
-        {
-          "sport": "MLB",
           "title": "Minnesota Twins at Boston Red Sox",
           "athletes": [
             "Kody Clemens"
@@ -9490,9 +9438,16 @@
         },
         {
           "sport": "MLB",
+          "title": "St. Louis Cardinals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-07-01"
+        },
+        {
+          "sport": "MLB",
           "title": "Seattle Mariners at Philadelphia Phillies",
           "athletes": [
-            "Hoby Milner",
             "Chase Shugart"
           ],
           "start": "2027-07-02T22:40:00.000Z",
@@ -9544,9 +9499,16 @@
         },
         {
           "sport": "MLB",
+          "title": "St. Louis Cardinals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-07-02"
+        },
+        {
+          "sport": "MLB",
           "title": "Seattle Mariners at Philadelphia Phillies",
           "athletes": [
-            "Hoby Milner",
             "Chase Shugart"
           ],
           "start": "2027-07-03T22:05:00.000Z",
@@ -9598,6 +9560,14 @@
         },
         {
           "sport": "MLB",
+          "title": "St. Louis Cardinals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-07-03"
+        },
+        {
+          "sport": "MLB",
           "title": "Chicago White Sox at Texas Rangers",
           "athletes": [
             "Nolan Kingham"
@@ -9609,7 +9579,6 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Philadelphia Phillies",
           "athletes": [
-            "Hoby Milner",
             "Chase Shugart"
           ],
           "start": "2027-07-04T17:35:00.000Z",
@@ -9647,6 +9616,14 @@
           "title": "Minnesota Twins at Cleveland Guardians",
           "athletes": [
             "Kody Clemens"
+          ],
+          "date": "2027-07-04"
+        },
+        {
+          "sport": "MLB",
+          "title": "St. Louis Cardinals at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
           ],
           "date": "2027-07-04"
         },
@@ -9707,6 +9684,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Atlanta Braves",
           "athletes": [
+            "Hoby Milner",
             "Bryce Elder"
           ],
           "start": "2027-07-06T23:15:00.000Z",
@@ -9728,15 +9706,6 @@
             "Nolan Kingham"
           ],
           "start": "2027-07-07T01:38:00.000Z",
-          "date": "2027-07-06"
-        },
-        {
-          "sport": "MLB",
-          "title": "San Diego Padres at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-07T01:40:00.000Z",
           "date": "2027-07-06"
         },
         {
@@ -9769,6 +9738,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Atlanta Braves",
           "athletes": [
+            "Hoby Milner",
             "Bryce Elder"
           ],
           "start": "2027-07-07T23:15:00.000Z",
@@ -9790,15 +9760,6 @@
             "Nolan Kingham"
           ],
           "start": "2027-07-08T01:38:00.000Z",
-          "date": "2027-07-07"
-        },
-        {
-          "sport": "MLB",
-          "title": "San Diego Padres at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-08T02:10:00.000Z",
           "date": "2027-07-07"
         },
         {
@@ -9840,6 +9801,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Atlanta Braves",
           "athletes": [
+            "Hoby Milner",
             "Bryce Elder"
           ],
           "start": "2027-07-08T23:15:00.000Z",
@@ -9856,17 +9818,9 @@
         },
         {
           "sport": "MLB",
-          "title": "San Diego Padres at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-09T01:40:00.000Z",
-          "date": "2027-07-08"
-        },
-        {
-          "sport": "MLB",
           "title": "Chicago Cubs at Detroit Tigers",
           "athletes": [
+            "Hoby Milner",
             "Ty Madden"
           ],
           "start": "2027-07-09T22:40:00.000Z",
@@ -9910,15 +9864,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Kansas City Royals at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-10T02:10:00.000Z",
-          "date": "2027-07-09"
-        },
-        {
-          "sport": "MLB",
           "title": "Milwaukee Brewers at Cleveland Guardians",
           "athletes": [
             "David Hamilton"
@@ -9929,6 +9874,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Detroit Tigers",
           "athletes": [
+            "Hoby Milner",
             "Ty Madden"
           ],
           "start": "2027-07-10T17:10:00.000Z",
@@ -9972,15 +9918,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Kansas City Royals at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-11T02:10:00.000Z",
-          "date": "2027-07-10"
-        },
-        {
-          "sport": "MLB",
           "title": "Milwaukee Brewers at Cleveland Guardians",
           "athletes": [
             "David Hamilton"
@@ -10009,6 +9946,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Detroit Tigers",
           "athletes": [
+            "Hoby Milner",
             "Ty Madden"
           ],
           "start": "2027-07-11T17:40:00.000Z",
@@ -10030,15 +9968,6 @@
             "Nolan Kingham"
           ],
           "start": "2027-07-11T20:05:00.000Z",
-          "date": "2027-07-11"
-        },
-        {
-          "sport": "MLB",
-          "title": "Kansas City Royals at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-11T20:10:00.000Z",
           "date": "2027-07-11"
         },
         {
@@ -10096,11 +10025,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at San Diego Padres",
+          "title": "Chicago White Sox at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-07-17T01:40:00.000Z",
           "date": "2027-07-16"
         },
         {
@@ -10142,18 +10070,17 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at San Diego Padres",
+          "title": "Atlanta Braves at Boston Red Sox",
           "athletes": [
-            "Hoby Milner"
+            "Bryce Elder"
           ],
-          "start": "2027-07-17T23:15:00.000Z",
           "date": "2027-07-17"
         },
         {
           "sport": "MLB",
-          "title": "Atlanta Braves at Boston Red Sox",
+          "title": "Chicago White Sox at Chicago Cubs",
           "athletes": [
-            "Bryce Elder"
+            "Hoby Milner"
           ],
           "date": "2027-07-17"
         },
@@ -10196,18 +10123,17 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at San Diego Padres",
+          "title": "Atlanta Braves at Boston Red Sox",
           "athletes": [
-            "Hoby Milner"
+            "Bryce Elder"
           ],
-          "start": "2027-07-18T20:10:00.000Z",
           "date": "2027-07-18"
         },
         {
           "sport": "MLB",
-          "title": "Atlanta Braves at Boston Red Sox",
+          "title": "Chicago White Sox at Chicago Cubs",
           "athletes": [
-            "Bryce Elder"
+            "Hoby Milner"
           ],
           "date": "2027-07-18"
         },
@@ -10219,15 +10145,6 @@
             "Bryce Elder"
           ],
           "start": "2027-07-19T23:15:00.000Z",
-          "date": "2027-07-19"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Kansas City Royals",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-19T23:40:00.000Z",
           "date": "2027-07-19"
         },
         {
@@ -10252,21 +10169,20 @@
         },
         {
           "sport": "MLB",
+          "title": "Pittsburgh Pirates at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-07-19"
+        },
+        {
+          "sport": "MLB",
           "title": "Philadelphia Phillies at Atlanta Braves",
           "athletes": [
             "Chase Shugart",
             "Bryce Elder"
           ],
           "start": "2027-07-20T23:15:00.000Z",
-          "date": "2027-07-20"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Kansas City Royals",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-20T23:40:00.000Z",
           "date": "2027-07-20"
         },
         {
@@ -10291,21 +10207,20 @@
         },
         {
           "sport": "MLB",
+          "title": "Pittsburgh Pirates at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-07-20"
+        },
+        {
+          "sport": "MLB",
           "title": "Philadelphia Phillies at Atlanta Braves",
           "athletes": [
             "Chase Shugart",
             "Bryce Elder"
           ],
           "start": "2027-07-21T16:15:00.000Z",
-          "date": "2027-07-21"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Kansas City Royals",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-21T18:10:00.000Z",
           "date": "2027-07-21"
         },
         {
@@ -10326,6 +10241,14 @@
             "Nolan Kingham"
           ],
           "start": "2027-07-21T18:40:00.000Z",
+          "date": "2027-07-21"
+        },
+        {
+          "sport": "MLB",
+          "title": "Pittsburgh Pirates at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-07-21"
         },
         {
@@ -10404,18 +10327,10 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Minnesota Twins",
           "athletes": [
+            "Hoby Milner",
             "Kody Clemens"
           ],
           "start": "2027-07-24T00:10:00.000Z",
-          "date": "2027-07-23"
-        },
-        {
-          "sport": "MLB",
-          "title": "New York Yankees at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-24T02:10:00.000Z",
           "date": "2027-07-23"
         },
         {
@@ -10432,15 +10347,6 @@
           "title": "Philadelphia Phillies at New York Mets",
           "athletes": [
             "Chase Shugart"
-          ],
-          "start": "2027-07-24T20:10:00.000Z",
-          "date": "2027-07-24"
-        },
-        {
-          "sport": "MLB",
-          "title": "New York Yankees at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
           ],
           "start": "2027-07-24T20:10:00.000Z",
           "date": "2027-07-24"
@@ -10467,6 +10373,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Minnesota Twins",
           "athletes": [
+            "Hoby Milner",
             "Kody Clemens"
           ],
           "start": "2027-07-24T23:10:00.000Z",
@@ -10512,6 +10419,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Minnesota Twins",
           "athletes": [
+            "Hoby Milner",
             "Kody Clemens"
           ],
           "start": "2027-07-25T18:10:00.000Z",
@@ -10524,15 +10432,6 @@
             "David Hamilton"
           ],
           "start": "2027-07-25T18:10:00.000Z",
-          "date": "2027-07-25"
-        },
-        {
-          "sport": "MLB",
-          "title": "New York Yankees at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-07-25T20:10:00.000Z",
           "date": "2027-07-25"
         },
         {
@@ -10560,6 +10459,15 @@
             "Bryce Elder"
           ],
           "start": "2027-07-26T22:40:00.000Z",
+          "date": "2027-07-26"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Washington Nationals",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-07-26T22:45:00.000Z",
           "date": "2027-07-26"
         },
         {
@@ -10609,6 +10517,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Washington Nationals",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-07-27T22:45:00.000Z",
+          "date": "2027-07-27"
+        },
+        {
+          "sport": "MLB",
           "title": "Toronto Blue Jays at Minnesota Twins",
           "athletes": [
             "Kody Clemens"
@@ -10629,8 +10546,7 @@
           "sport": "MLB",
           "title": "Milwaukee Brewers at Seattle Mariners",
           "athletes": [
-            "David Hamilton",
-            "Hoby Milner"
+            "David Hamilton"
           ],
           "start": "2027-07-28T01:40:00.000Z",
           "date": "2027-07-27"
@@ -10642,6 +10558,15 @@
             "Kody Clemens"
           ],
           "start": "2027-07-28T17:40:00.000Z",
+          "date": "2027-07-28"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Washington Nationals",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-07-28T20:05:00.000Z",
           "date": "2027-07-28"
         },
         {
@@ -10684,8 +10609,7 @@
           "sport": "MLB",
           "title": "Milwaukee Brewers at Seattle Mariners",
           "athletes": [
-            "David Hamilton",
-            "Hoby Milner"
+            "David Hamilton"
           ],
           "start": "2027-07-29T01:40:00.000Z",
           "date": "2027-07-28"
@@ -10730,8 +10654,7 @@
           "sport": "MLB",
           "title": "Milwaukee Brewers at Seattle Mariners",
           "athletes": [
-            "David Hamilton",
-            "Hoby Milner"
+            "David Hamilton"
           ],
           "start": "2027-07-29T19:40:00.000Z",
           "date": "2027-07-29"
@@ -10801,11 +10724,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Baltimore Orioles at Seattle Mariners",
+          "title": "Boston Red Sox at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-07-31T02:10:00.000Z",
           "date": "2027-07-30"
         },
         {
@@ -10864,11 +10786,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Baltimore Orioles at Seattle Mariners",
+          "title": "Boston Red Sox at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-08-01T01:40:00.000Z",
           "date": "2027-07-31"
         },
         {
@@ -10927,11 +10848,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Baltimore Orioles at Seattle Mariners",
+          "title": "Boston Red Sox at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-08-01T20:15:00.000Z",
           "date": "2027-08-01"
         },
         {
@@ -10950,6 +10870,14 @@
             "David Hamilton"
           ],
           "start": "2027-08-02T23:10:00.000Z",
+          "date": "2027-08-02"
+        },
+        {
+          "sport": "MLB",
+          "title": "San Francisco Giants at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-08-02"
         },
         {
@@ -10983,7 +10911,6 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Atlanta Braves",
           "athletes": [
-            "Hoby Milner",
             "Bryce Elder"
           ],
           "start": "2027-08-03T23:15:00.000Z",
@@ -11003,6 +10930,14 @@
           "title": "Texas Rangers at Cleveland Guardians",
           "athletes": [
             "Nolan Kingham"
+          ],
+          "date": "2027-08-03"
+        },
+        {
+          "sport": "MLB",
+          "title": "San Francisco Giants at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
           ],
           "date": "2027-08-03"
         },
@@ -11037,7 +10972,6 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Atlanta Braves",
           "athletes": [
-            "Hoby Milner",
             "Bryce Elder"
           ],
           "start": "2027-08-04T23:15:00.000Z",
@@ -11048,6 +10982,14 @@
           "title": "Texas Rangers at Cleveland Guardians",
           "athletes": [
             "Nolan Kingham"
+          ],
+          "date": "2027-08-04"
+        },
+        {
+          "sport": "MLB",
+          "title": "San Francisco Giants at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
           ],
           "date": "2027-08-04"
         },
@@ -11072,7 +11014,6 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Atlanta Braves",
           "athletes": [
-            "Hoby Milner",
             "Bryce Elder"
           ],
           "start": "2027-08-05T23:15:00.000Z",
@@ -11093,15 +11034,6 @@
             "Ty Madden"
           ],
           "date": "2027-08-05"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Tampa Bay Rays",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-06T22:40:00.000Z",
-          "date": "2027-08-06"
         },
         {
           "sport": "MLB",
@@ -11159,20 +11091,19 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Chicago White Sox",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-08-06"
+        },
+        {
+          "sport": "MLB",
           "title": "Atlanta Braves at Toronto Blue Jays",
           "athletes": [
             "Bryce Elder"
           ],
           "start": "2027-08-07T19:07:00.000Z",
-          "date": "2027-08-07"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Tampa Bay Rays",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-07T20:10:00.000Z",
           "date": "2027-08-07"
         },
         {
@@ -11222,6 +11153,14 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Chicago White Sox",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-08-07"
+        },
+        {
+          "sport": "MLB",
           "title": "Cleveland Guardians at Minnesota Twins",
           "athletes": [
             "Kody Clemens"
@@ -11245,15 +11184,6 @@
             "Bryce Elder"
           ],
           "start": "2027-08-08T17:37:00.000Z",
-          "date": "2027-08-08"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Tampa Bay Rays",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-08T17:40:00.000Z",
           "date": "2027-08-08"
         },
         {
@@ -11285,6 +11215,14 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Chicago White Sox",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-08-08"
+        },
+        {
+          "sport": "MLB",
           "title": "Atlanta Braves at New York Mets",
           "athletes": [
             "Bryce Elder"
@@ -11303,6 +11241,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at St. Louis Cardinals",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-08-09T23:45:00.000Z",
+          "date": "2027-08-09"
+        },
+        {
+          "sport": "MLB",
           "title": "Los Angeles Dodgers at Texas Rangers",
           "athletes": [
             "Nolan Kingham"
@@ -11317,15 +11264,6 @@
             "Chase Shugart"
           ],
           "start": "2027-08-10T00:40:00.000Z",
-          "date": "2027-08-09"
-        },
-        {
-          "sport": "MLB",
-          "title": "Cleveland Guardians at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-10T01:40:00.000Z",
           "date": "2027-08-09"
         },
         {
@@ -11357,6 +11295,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at St. Louis Cardinals",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-08-10T23:45:00.000Z",
+          "date": "2027-08-10"
+        },
+        {
+          "sport": "MLB",
           "title": "Los Angeles Dodgers at Texas Rangers",
           "athletes": [
             "Nolan Kingham"
@@ -11378,15 +11325,6 @@
           "title": "Detroit Tigers at Athletics",
           "athletes": [
             "Ty Madden"
-          ],
-          "start": "2027-08-11T01:40:00.000Z",
-          "date": "2027-08-10"
-        },
-        {
-          "sport": "MLB",
-          "title": "Cleveland Guardians at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
           ],
           "start": "2027-08-11T01:40:00.000Z",
           "date": "2027-08-10"
@@ -11420,20 +11358,20 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at St. Louis Cardinals",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-08-11T18:15:00.000Z",
+          "date": "2027-08-11"
+        },
+        {
+          "sport": "MLB",
           "title": "Milwaukee Brewers at San Francisco Giants",
           "athletes": [
             "David Hamilton"
           ],
           "start": "2027-08-11T19:45:00.000Z",
-          "date": "2027-08-11"
-        },
-        {
-          "sport": "MLB",
-          "title": "Cleveland Guardians at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-11T20:10:00.000Z",
           "date": "2027-08-11"
         },
         {
@@ -11530,10 +11468,17 @@
           "sport": "MLB",
           "title": "Detroit Tigers at Seattle Mariners",
           "athletes": [
-            "Ty Madden",
-            "Hoby Milner"
+            "Ty Madden"
           ],
           "start": "2027-08-14T02:10:00.000Z",
+          "date": "2027-08-13"
+        },
+        {
+          "sport": "MLB",
+          "title": "Tampa Bay Rays at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-08-13"
         },
         {
@@ -11557,8 +11502,7 @@
           "sport": "MLB",
           "title": "Detroit Tigers at Seattle Mariners",
           "athletes": [
-            "Ty Madden",
-            "Hoby Milner"
+            "Ty Madden"
           ],
           "start": "2027-08-14T23:15:00.000Z",
           "date": "2027-08-14"
@@ -11588,6 +11532,14 @@
             "David Hamilton"
           ],
           "start": "2027-08-15T00:10:00.000Z",
+          "date": "2027-08-14"
+        },
+        {
+          "sport": "MLB",
+          "title": "Tampa Bay Rays at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-08-14"
         },
         {
@@ -11638,10 +11590,17 @@
           "sport": "MLB",
           "title": "Detroit Tigers at Seattle Mariners",
           "athletes": [
-            "Ty Madden",
-            "Hoby Milner"
+            "Ty Madden"
           ],
           "start": "2027-08-16T02:10:00.000Z",
+          "date": "2027-08-15"
+        },
+        {
+          "sport": "MLB",
+          "title": "Tampa Bay Rays at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-08-15"
         },
         {
@@ -11690,11 +11649,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Angels at Seattle Mariners",
+          "title": "Arizona Diamondbacks at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-08-17T01:40:00.000Z",
           "date": "2027-08-16"
         },
         {
@@ -11744,11 +11702,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Los Angeles Angels at Seattle Mariners",
+          "title": "Arizona Diamondbacks at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-08-18T01:40:00.000Z",
           "date": "2027-08-17"
         },
         {
@@ -11775,15 +11732,6 @@
             "David Hamilton"
           ],
           "start": "2027-08-18T18:10:00.000Z",
-          "date": "2027-08-18"
-        },
-        {
-          "sport": "MLB",
-          "title": "Los Angeles Angels at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-18T20:10:00.000Z",
           "date": "2027-08-18"
         },
         {
@@ -11815,6 +11763,14 @@
         },
         {
           "sport": "MLB",
+          "title": "Arizona Diamondbacks at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-08-18"
+        },
+        {
+          "sport": "MLB",
           "title": "Tampa Bay Rays at Detroit Tigers",
           "athletes": [
             "Ty Madden"
@@ -11837,6 +11793,15 @@
             "Bryce Elder"
           ],
           "start": "2027-08-19T17:10:00.000Z",
+          "date": "2027-08-19"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Toronto Blue Jays",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-08-19T23:10:00.000Z",
           "date": "2027-08-19"
         },
         {
@@ -11887,7 +11852,6 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Minnesota Twins",
           "athletes": [
-            "Hoby Milner",
             "Kody Clemens"
           ],
           "start": "2027-08-21T00:10:00.000Z",
@@ -11912,6 +11876,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Toronto Blue Jays",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-08-21T19:07:00.000Z",
+          "date": "2027-08-21"
+        },
+        {
+          "sport": "MLB",
           "title": "Cincinnati Reds at Philadelphia Phillies",
           "athletes": [
             "Chase Shugart"
@@ -11923,7 +11896,6 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Minnesota Twins",
           "athletes": [
-            "Hoby Milner",
             "Kody Clemens"
           ],
           "start": "2027-08-21T23:10:00.000Z",
@@ -11975,9 +11947,17 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Toronto Blue Jays",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-08-22T17:37:00.000Z",
+          "date": "2027-08-22"
+        },
+        {
+          "sport": "MLB",
           "title": "Seattle Mariners at Minnesota Twins",
           "athletes": [
-            "Hoby Milner",
             "Kody Clemens"
           ],
           "start": "2027-08-22T18:10:00.000Z",
@@ -12020,6 +12000,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Pittsburgh Pirates",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-08-23T22:40:00.000Z",
+          "date": "2027-08-23"
+        },
+        {
+          "sport": "MLB",
           "title": "Milwaukee Brewers at Atlanta Braves",
           "athletes": [
             "David Hamilton",
@@ -12032,7 +12021,6 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Texas Rangers",
           "athletes": [
-            "Hoby Milner",
             "Nolan Kingham"
           ],
           "start": "2027-08-24T00:10:00.000Z",
@@ -12053,6 +12041,15 @@
             "Kody Clemens"
           ],
           "start": "2027-08-24T22:35:00.000Z",
+          "date": "2027-08-24"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Pittsburgh Pirates",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-08-24T22:40:00.000Z",
           "date": "2027-08-24"
         },
         {
@@ -12078,7 +12075,6 @@
           "sport": "MLB",
           "title": "Seattle Mariners at Texas Rangers",
           "athletes": [
-            "Hoby Milner",
             "Nolan Kingham"
           ],
           "start": "2027-08-25T00:10:00.000Z",
@@ -12095,9 +12091,17 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Pittsburgh Pirates",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-08-25T16:35:00.000Z",
+          "date": "2027-08-25"
+        },
+        {
+          "sport": "MLB",
           "title": "Seattle Mariners at Texas Rangers",
           "athletes": [
-            "Hoby Milner",
             "Nolan Kingham"
           ],
           "start": "2027-08-25T18:40:00.000Z",
@@ -12205,18 +12209,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Houston Astros at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-28T02:10:00.000Z",
-          "date": "2027-08-27"
-        },
-        {
-          "sport": "MLB",
           "title": "Atlanta Braves at Chicago Cubs",
           "athletes": [
-            "Bryce Elder"
+            "Bryce Elder",
+            "Hoby Milner"
           ],
           "date": "2027-08-27"
         },
@@ -12258,15 +12254,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Houston Astros at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-28T23:15:00.000Z",
-          "date": "2027-08-28"
-        },
-        {
-          "sport": "MLB",
           "title": "Philadelphia Phillies at Arizona Diamondbacks",
           "athletes": [
             "Chase Shugart"
@@ -12278,7 +12265,8 @@
           "sport": "MLB",
           "title": "Atlanta Braves at Chicago Cubs",
           "athletes": [
-            "Bryce Elder"
+            "Bryce Elder",
+            "Hoby Milner"
           ],
           "date": "2027-08-28"
         },
@@ -12320,15 +12308,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Houston Astros at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-29T20:10:00.000Z",
-          "date": "2027-08-29"
-        },
-        {
-          "sport": "MLB",
           "title": "Philadelphia Phillies at Arizona Diamondbacks",
           "athletes": [
             "Chase Shugart"
@@ -12340,24 +12319,17 @@
           "sport": "MLB",
           "title": "Atlanta Braves at Chicago Cubs",
           "athletes": [
-            "Bryce Elder"
+            "Bryce Elder",
+            "Hoby Milner"
           ],
           "date": "2027-08-29"
         },
         {
           "sport": "MLB",
-          "title": "Athletics at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-08-31T01:40:00.000Z",
-          "date": "2027-08-30"
-        },
-        {
-          "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "David Hamilton",
+            "Hoby Milner"
           ],
           "date": "2027-08-30"
         },
@@ -12391,18 +12363,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Athletics at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-01T01:40:00.000Z",
-          "date": "2027-08-31"
-        },
-        {
-          "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "David Hamilton",
+            "Hoby Milner"
           ],
           "date": "2027-08-31"
         },
@@ -12413,15 +12377,6 @@
             "Ty Madden"
           ],
           "date": "2027-08-31"
-        },
-        {
-          "sport": "MLB",
-          "title": "Athletics at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-01T20:10:00.000Z",
-          "date": "2027-09-01"
         },
         {
           "sport": "MLB",
@@ -12455,7 +12410,8 @@
           "sport": "MLB",
           "title": "Milwaukee Brewers at Chicago Cubs",
           "athletes": [
-            "David Hamilton"
+            "David Hamilton",
+            "Hoby Milner"
           ],
           "date": "2027-09-01"
         },
@@ -12505,6 +12461,15 @@
         },
         {
           "sport": "MLB",
+          "title": "Chicago Cubs at Cincinnati Reds",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-09-03T22:40:00.000Z",
+          "date": "2027-09-03"
+        },
+        {
+          "sport": "MLB",
           "title": "New York Mets at Philadelphia Phillies",
           "athletes": [
             "Chase Shugart"
@@ -12532,14 +12497,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Boston Red Sox",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "date": "2027-09-03"
-        },
-        {
-          "sport": "MLB",
           "title": "Atlanta Braves at Cleveland Guardians",
           "athletes": [
             "Bryce Elder"
@@ -12554,6 +12511,15 @@
             "Ty Madden"
           ],
           "date": "2027-09-03"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Cincinnati Reds",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-09-04T22:10:00.000Z",
+          "date": "2027-09-04"
         },
         {
           "sport": "MLB",
@@ -12584,14 +12550,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Boston Red Sox",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "date": "2027-09-04"
-        },
-        {
-          "sport": "MLB",
           "title": "Atlanta Braves at Cleveland Guardians",
           "athletes": [
             "Bryce Elder"
@@ -12606,6 +12564,15 @@
             "Ty Madden"
           ],
           "date": "2027-09-04"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at Cincinnati Reds",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-09-05T16:10:00.000Z",
+          "date": "2027-09-05"
         },
         {
           "sport": "MLB",
@@ -12636,14 +12603,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Boston Red Sox",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "date": "2027-09-05"
-        },
-        {
-          "sport": "MLB",
           "title": "Atlanta Braves at Cleveland Guardians",
           "athletes": [
             "Bryce Elder"
@@ -12670,15 +12629,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at New York Mets",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-06T20:10:00.000Z",
-          "date": "2027-09-06"
-        },
-        {
-          "sport": "MLB",
           "title": "Los Angeles Dodgers at Atlanta Braves",
           "athletes": [
             "Bryce Elder"
@@ -12699,6 +12649,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Milwaukee Brewers",
           "athletes": [
+            "Hoby Milner",
             "David Hamilton"
           ],
           "start": "2027-09-06T23:20:00.000Z",
@@ -12731,15 +12682,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at New York Mets",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-07T23:10:00.000Z",
-          "date": "2027-09-07"
-        },
-        {
-          "sport": "MLB",
           "title": "Los Angeles Dodgers at Atlanta Braves",
           "athletes": [
             "Bryce Elder"
@@ -12751,6 +12693,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Milwaukee Brewers",
           "athletes": [
+            "Hoby Milner",
             "David Hamilton"
           ],
           "start": "2027-09-07T23:40:00.000Z",
@@ -12794,6 +12737,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Milwaukee Brewers",
           "athletes": [
+            "Hoby Milner",
             "David Hamilton"
           ],
           "start": "2027-09-08T17:40:00.000Z",
@@ -12806,15 +12750,6 @@
             "Chase Shugart"
           ],
           "start": "2027-09-08T22:40:00.000Z",
-          "date": "2027-09-08"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at New York Mets",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-08T23:10:00.000Z",
           "date": "2027-09-08"
         },
         {
@@ -12853,12 +12788,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Baltimore Orioles",
+          "title": "Cincinnati Reds at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-09-10T23:05:00.000Z",
-          "date": "2027-09-10"
+          "date": "2027-09-09"
         },
         {
           "sport": "MLB",
@@ -12907,12 +12841,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Baltimore Orioles",
+          "title": "Cincinnati Reds at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-09-11T22:35:00.000Z",
-          "date": "2027-09-11"
+          "date": "2027-09-10"
         },
         {
           "sport": "MLB",
@@ -12961,12 +12894,11 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Baltimore Orioles",
+          "title": "Cincinnati Reds at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-09-12T17:35:00.000Z",
-          "date": "2027-09-12"
+          "date": "2027-09-11"
         },
         {
           "sport": "MLB",
@@ -13015,10 +12947,17 @@
         },
         {
           "sport": "MLB",
+          "title": "Cincinnati Reds at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "date": "2027-09-12"
+        },
+        {
+          "sport": "MLB",
           "title": "Texas Rangers at Seattle Mariners",
           "athletes": [
-            "Nolan Kingham",
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
           "start": "2027-09-14T01:40:00.000Z",
           "date": "2027-09-13"
@@ -13054,8 +12993,7 @@
           "sport": "MLB",
           "title": "Texas Rangers at Seattle Mariners",
           "athletes": [
-            "Nolan Kingham",
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
           "start": "2027-09-15T01:40:00.000Z",
           "date": "2027-09-14"
@@ -13067,6 +13005,14 @@
             "Bryce Elder"
           ],
           "start": "2027-09-15T01:40:00.000Z",
+          "date": "2027-09-14"
+        },
+        {
+          "sport": "MLB",
+          "title": "Baltimore Orioles at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-09-14"
         },
         {
@@ -13100,8 +13046,7 @@
           "sport": "MLB",
           "title": "Texas Rangers at Seattle Mariners",
           "athletes": [
-            "Nolan Kingham",
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
           "start": "2027-09-16T01:40:00.000Z",
           "date": "2027-09-15"
@@ -13113,6 +13058,14 @@
             "Bryce Elder"
           ],
           "start": "2027-09-16T02:10:00.000Z",
+          "date": "2027-09-15"
+        },
+        {
+          "sport": "MLB",
+          "title": "Baltimore Orioles at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-09-15"
         },
         {
@@ -13155,10 +13108,17 @@
           "sport": "MLB",
           "title": "Texas Rangers at Seattle Mariners",
           "athletes": [
-            "Nolan Kingham",
-            "Hoby Milner"
+            "Nolan Kingham"
           ],
           "start": "2027-09-17T01:40:00.000Z",
+          "date": "2027-09-16"
+        },
+        {
+          "sport": "MLB",
+          "title": "Baltimore Orioles at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-09-16"
         },
         {
@@ -13208,20 +13168,19 @@
         },
         {
           "sport": "MLB",
-          "title": "Toronto Blue Jays at Seattle Mariners",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-18T02:10:00.000Z",
-          "date": "2027-09-17"
-        },
-        {
-          "sport": "MLB",
           "title": "Atlanta Braves at San Francisco Giants",
           "athletes": [
             "Bryce Elder"
           ],
           "start": "2027-09-18T02:15:00.000Z",
+          "date": "2027-09-17"
+        },
+        {
+          "sport": "MLB",
+          "title": "New York Mets at Chicago Cubs",
+          "athletes": [
+            "Hoby Milner"
+          ],
           "date": "2027-09-17"
         },
         {
@@ -13279,11 +13238,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Toronto Blue Jays at Seattle Mariners",
+          "title": "New York Mets at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-09-19T01:40:00.000Z",
           "date": "2027-09-18"
         },
         {
@@ -13341,11 +13299,10 @@
         },
         {
           "sport": "MLB",
-          "title": "Toronto Blue Jays at Seattle Mariners",
+          "title": "New York Mets at Chicago Cubs",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-09-19T20:10:00.000Z",
           "date": "2027-09-19"
         },
         {
@@ -13377,6 +13334,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Philadelphia Phillies",
           "athletes": [
+            "Hoby Milner",
             "Chase Shugart"
           ],
           "start": "2027-09-21T22:40:00.000Z",
@@ -13420,15 +13378,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Los Angeles Angels",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-22T01:38:00.000Z",
-          "date": "2027-09-21"
-        },
-        {
-          "sport": "MLB",
           "title": "Detroit Tigers at Chicago White Sox",
           "athletes": [
             "Ty Madden"
@@ -13448,6 +13397,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Philadelphia Phillies",
           "athletes": [
+            "Hoby Milner",
             "Chase Shugart"
           ],
           "start": "2027-09-22T22:40:00.000Z",
@@ -13482,15 +13432,6 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Los Angeles Angels",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-23T01:38:00.000Z",
-          "date": "2027-09-22"
-        },
-        {
-          "sport": "MLB",
           "title": "Detroit Tigers at Chicago White Sox",
           "athletes": [
             "Ty Madden"
@@ -13519,6 +13460,7 @@
           "sport": "MLB",
           "title": "Chicago Cubs at Philadelphia Phillies",
           "athletes": [
+            "Hoby Milner",
             "Chase Shugart"
           ],
           "start": "2027-09-23T22:05:00.000Z",
@@ -13535,20 +13477,20 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Los Angeles Angels",
-          "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-24T01:38:00.000Z",
-          "date": "2027-09-23"
-        },
-        {
-          "sport": "MLB",
           "title": "Washington Nationals at Philadelphia Phillies",
           "athletes": [
             "Chase Shugart"
           ],
           "start": "2027-09-24T22:40:00.000Z",
+          "date": "2027-09-24"
+        },
+        {
+          "sport": "MLB",
+          "title": "Chicago Cubs at New York Mets",
+          "athletes": [
+            "Hoby Milner"
+          ],
+          "start": "2027-09-24T23:10:00.000Z",
           "date": "2027-09-24"
         },
         {
@@ -13582,12 +13524,12 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Athletics",
+          "title": "Chicago Cubs at New York Mets",
           "athletes": [
             "Hoby Milner"
           ],
-          "start": "2027-09-25T01:40:00.000Z",
-          "date": "2027-09-24"
+          "start": "2027-09-25T20:10:00.000Z",
+          "date": "2027-09-25"
         },
         {
           "sport": "MLB",
@@ -13629,29 +13571,20 @@
         },
         {
           "sport": "MLB",
-          "title": "Seattle Mariners at Athletics",
+          "title": "Washington Nationals at Philadelphia Phillies",
           "athletes": [
-            "Hoby Milner"
-          ],
-          "start": "2027-09-26T02:05:00.000Z",
-          "date": "2027-09-25"
-        },
-        {
-          "sport": "MLB",
-          "title": "Seattle Mariners at Athletics",
-          "athletes": [
-            "Hoby Milner"
+            "Chase Shugart"
           ],
           "start": "2027-09-26T19:05:00.000Z",
           "date": "2027-09-26"
         },
         {
           "sport": "MLB",
-          "title": "Washington Nationals at Philadelphia Phillies",
+          "title": "Chicago Cubs at New York Mets",
           "athletes": [
-            "Chase Shugart"
+            "Hoby Milner"
           ],
-          "start": "2027-09-26T19:05:00.000Z",
+          "start": "2027-09-26T19:10:00.000Z",
           "date": "2027-09-26"
         },
         {
@@ -13718,38 +13651,6 @@
         "Tristan Thompson"
       ],
       "events": [
-        {
-          "sport": "NBA",
-          "start": "2026-12-31T20:00:00.000Z",
-          "date": "2026-12-31",
-          "title": "Milwaukee Bucks at Atlanta Hawks",
-          "athletes": [
-            "Jericho Sims",
-            "Myles Turner"
-          ],
-          "venue": "State Farm Arena"
-        },
-        {
-          "sport": "NBA",
-          "start": "2026-12-31T20:00:00.000Z",
-          "date": "2026-12-31",
-          "title": "LA Clippers at Cleveland Cavaliers",
-          "athletes": [
-            "Jarrett Allen",
-            "Jaylon Tyson"
-          ],
-          "venue": "Rocket Arena"
-        },
-        {
-          "sport": "NBA",
-          "start": "2027-01-01T01:00:00.000Z",
-          "date": "2026-12-31",
-          "title": "Los Angeles Lakers at New Orleans Pelicans",
-          "athletes": [
-            "Arthur Kaluma"
-          ],
-          "venue": "Smoothie King Center"
-        },
         {
           "sport": "NBA",
           "start": "2027-01-01T22:00:00.000Z",
@@ -17908,17 +17809,6 @@
       "events": [
         {
           "sport": "NFL",
-          "title": "Baltimore Ravens at Cincinnati Bengals",
-          "athletes": [
-            "Devin Duvernay",
-            "Ethan Burke",
-            "Jack Endries"
-          ],
-          "start": "2027-01-01T01:15:00.000Z",
-          "date": "2026-12-31"
-        },
-        {
-          "sport": "NFL",
           "title": "Washington Commanders at Jacksonville Jaguars",
           "athletes": [
             "Charles Omenihu",
@@ -21442,8 +21332,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,

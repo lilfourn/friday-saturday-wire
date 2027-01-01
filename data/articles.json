@@ -1,5 +1,49 @@
 [
   {
+    "id": "a8349254f1286557",
+    "title": "Rose Bowl ticket prices skyrocket after Texas-Wake Forest game moved",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-ticket-prices-skyrocket-200419792.html",
+    "source": "The Big Lead",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T20:04:19.000Z",
+    "snippet": "College football fans need to pay higher prices for the 2027 Rose Bowl after the game was moved due to bad weather.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/c909bbd79af604ef6452f5624ed8f95c37c6197f7f03f7bb178b51b5e448e548/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2Fd591b07cb9dcf354065d24f60b10fbea.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
+    "id": "9075873aea4724c2",
+    "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
+    "url": "https://sports.yahoo.com/college-football/articles/watch-no-5-texas-vs-221028862.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:40:10.000Z",
+    "snippet": "The Horns are in Pasadena for a wet Rose Bowl game.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/441a4a953c87b66531e633576345aa56.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0f9a9ff9e75c4e55"
+  },
+  {
     "id": "2ff4770b302f7845",
     "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
@@ -15,6 +59,27 @@
       "texas-football"
     ],
     "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
+    "id": "487bc5918b71d755",
+    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
+    "url": "https://sports.yahoo.com/college-football/articles/where-watch-wake-forest-vs-110001857.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:18:01.000Z",
+    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/5fc30073a6025d382e9e1dffeb0e471a"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
     "entities": [
       "Wake Forest"
     ],
@@ -80,6 +145,27 @@
       "texas-football"
     ],
     "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
+    "id": "f0a15365bca4c4df",
+    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
+    "url": "https://sports.yahoo.com/college-football/articles/time-rose-bowl-today-tv-055001460.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:12:01.000Z",
+    "snippet": "Here's when and where to watch Wake vs. Texas after the Rose Bowl was postponed due to weather.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/c52e78c5195db15c213908884e8c911b"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
     "entities": [
       "Wake Forest"
     ],
@@ -277,7 +363,7 @@
     "title": "Rose Bowl CFP Quarterfinal: Texas, Wake Forest game postponed",
     "url": "https://www.fox7austin.com/news/rose-bowl-texas-wake-forest-game-postponed-cfp-college-football",
     "source": "FOX 7 Austin",
-    "sourceHomepage": "https://www.fox7austin.com/sports",
+    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
     "kind": "article",
     "publishedAt": "2027-01-01T18:56:54.000Z",
     "snippet": "The Rose Bowl CFP Quarterfinal game between the Texas Longhorns and Wake Forest Demon Deacons has been postponed.",
@@ -287,7 +373,7 @@
     "topics": [
       "texas-football"
     ],
-    "feedId": "fox7-sports",
+    "feedId": "fox7-longhorns-football",
     "entities": [
       "Wake Forest"
     ],
@@ -1161,27 +1247,6 @@
     "clusterId": "e2b1ff24408fec57"
   },
   {
-    "id": "487bc5918b71d755",
-    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
-    "url": "https://sports.yahoo.com/college-football/articles/where-watch-wake-forest-vs-110001857.html",
-    "source": "The Sporting News",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2027-01-01T11:00:01.000Z",
-    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
-    "image": {
-      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/5fc30073a6025d382e9e1dffeb0e471a"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "e2b1ff24408fec57"
-  },
-  {
     "id": "be79896efb14ce00",
     "title": "Texas vs. Wake Forest: Final odds and prediction for 2nd-round College Football Playoff game",
     "url": "https://hookemheadlines.com/texas-vs-wake-forest-final-odds-prediction-for-2nd-round-college-football-playoff-game",
@@ -1420,27 +1485,6 @@
     "clusterId": "6ab02c9f28e0867e"
   },
   {
-    "id": "f0a15365bca4c4df",
-    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
-    "url": "https://sports.yahoo.com/college-football/articles/time-rose-bowl-today-tv-055001460.html",
-    "source": "The Sporting News",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2027-01-01T05:50:01.000Z",
-    "snippet": "The Rose Bowl is in a different time slot than usual this year.",
-    "image": {
-      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/c52e78c5195db15c213908884e8c911b"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "e2b1ff24408fec57"
-  },
-  {
     "id": "0e7323a5c45ca5df",
     "title": "OTF Clubhouse: LIVE From State Social House! | Texas Football",
     "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/67a2e80a-8633-41c9-bfd8-6faef47058d5/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=67a2e80a-8633-41c9-bfd8-6faef47058d5&feed=oflDcJp_",
@@ -1471,7 +1515,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "2f92e51d496a20e4"
   },
   {
     "id": "7dd6b9928cf4eedb",
@@ -1948,28 +1992,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
-  },
-  {
-    "id": "9075873aea4724c2",
-    "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
-    "url": "https://sports.yahoo.com/college-football/articles/watch-no-5-texas-vs-221028862.html",
-    "source": "SB Nation",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-31T22:10:28.000Z",
-    "snippet": "The Horns are in Pasadena for a wet Rose Bowl game.",
-    "image": {
-      "url": "https://media.zenfs.com/en/sb_nation_articles_115/441a4a953c87b66531e633576345aa56.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "0f9a9ff9e75c4e55"
   },
   {
     "id": "f160dec556e6e29d",
@@ -3823,7 +3846,7 @@
       "Wake Forest",
       "Alex January"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "06e18ba6e732f381"
   },
   {
     "id": "9eef0db30184172c",
@@ -21218,27 +21241,6 @@
       "Boise State"
     ],
     "clusterId": "a9b83e37add4815d"
-  },
-  {
-    "id": "c3c606c5c7cdcd7f",
-    "title": "Polymarket Promo Code RAD25: Get $25 Bonus for Boise State-Texas, CFP, NFL Games (Dec. 19)",
-    "url": "https://www.saturdaydownsouth.com/news/trading/polymarket-promo-code-rad25-get-25-bonus-for-boise-state-texas-cfp-nfl-games-dec-19/",
-    "source": "Saturday Down South",
-    "sourceHomepage": "https://www.saturdaydownsouth.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:30:00.000Z",
-    "snippet": "Using Polymarket promo code RAD25, new Polymarket customers can deposit $10 and get a $25 bonus ahead of the Boise State vs Texas matchup on Saturday, December…",
-    "image": {
-      "url": "https://www.saturdaydownsouth.com/app/uploads/2025/12/cgen-partner-polymarket-icon-300x300-1-150x150.png"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-down-south",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "c3c606c5c7cdcd7f"
   },
   {
     "id": "21dee9a7b90a216e",

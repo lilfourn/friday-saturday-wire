@@ -442,6 +442,16 @@
     ],
     "summary": "Arch Manning is balancing college life and training as Texas prepares to face Wake Forest in the College Football Playoff quarterfinals. Manning recently graduated and says his class schedule was light this semester, so he spends much of his extra time in the facility working on his body. He also plans to hang out with friends and keep things fun."
   },
+  "0f9a9ff9e75c4e55": {
+    "createdAt": "2027-01-01T20:13:10.616Z",
+    "inputHash": "a9e5e5ea299b8cf3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "SB Nation"
+    ],
+    "summary": "No. 5 Texas returns to the Rose Bowl for the first time in 16 years to play No. 4 Wake Forest in the College Football Playoff. ESPN and WatchESPN will carry the game at 7:00 p.m. Central, and rain is expected to leave the field wet and muddy. The deluge has already forced the postponement of the Rose Bowl Parade for the first time in the event's history."
+  },
   "0fa39775fe9a4cca": {
     "createdAt": "2026-12-22T00:47:33.581Z",
     "inputHash": "565783d2cb1bbfc6",
@@ -4617,17 +4627,18 @@
     "summary": "Texas quarterback Arch Manning plans to seek advice from Vince Young before the Rose Bowl. Young capped Texas' 41-38 comeback over USC in the 2006 BCS National Championship with an 8-yard touchdown run and two-point conversion. Texas is three games from a national championship and faces Wake Forest in the quarterfinals."
   },
   "c1693b48be44b47d": {
-    "createdAt": "2027-01-01T11:11:54.754Z",
-    "inputHash": "5e6304064ed4f00a",
+    "createdAt": "2027-01-01T20:13:10.616Z",
+    "inputHash": "952d1a158d3f759e",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
+      "The Athletic",
       "Inside Texas Football",
       "Hook 'Em Headlines",
       "Longhorns On SI",
       "Burnt Orange Nation"
     ],
-    "summary": "No. 5 Texas kept its injury list unchanged in Thursday’s College Football Playoff availability report, with six players listed as out. Hero Kanu and Hollywood Smothers are making progress and are likely to play in the semifinals if Texas wins the Rose Bowl. No. 4 Wake Forest listed Ty Clark III, Rushaun Tongue, Devin Cook and Isaac Nelson as out."
+    "summary": "Texas has no availability changes, while No. 4 Wake Forest has injury movement before its College Football Playoff quarterfinal with the No. 5 Longhorns. Texas lists six players OUT, with Hero Kanu and Hollywood Smothers making progress and likely able to play in the semifinals if the Longhorns advance. Wake Forest lists Ty Clark III, Rushaun Tongue and Devin Cook OUT, and Isaac Nelson moved from doubtful to OUT."
   },
   "c1e23c4f3899bc96": {
     "createdAt": "2026-12-24T14:14:27.422Z",
@@ -4682,15 +4693,6 @@
       "TexasLonghorns.com"
     ],
     "summary": "No. 3 Texas beat No. 16 Duke 84-80 in the opening game of the Players Era Showcase. Madison Booker led Texas with 37 points."
-  },
-  "c3c606c5c7cdcd7f": {
-    "createdAt": "2026-12-19T20:09:44.527Z",
-    "inputHash": "9bed10e4547ba410",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Saturday Down South"
-    ],
-    "summary": null
   },
   "c47034091174c940": {
     "createdAt": "2026-12-31T18:38:09.086Z",
