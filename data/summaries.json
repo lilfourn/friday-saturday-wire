@@ -3107,6 +3107,15 @@
     ],
     "summary": "Texas quarterback Arch Manning can draw level with Colt McCoy for wins against AP Top 25 opponents with a victory over Wake Forest in Friday's Rose Bowl. Manning is 10-3 against ranked teams, while McCoy has 11, the most by a Texas starting quarterback since 2003. A win would raise Manning's winning percentage against ranked opponents to .786."
   },
+  "7b94627ef74b4e4a": {
+    "createdAt": "2027-01-01T04:14:45.041Z",
+    "inputHash": "6a83c4bf55f2f865",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "Steve Sarkisian said his wife, Loreal, helped him regain perspective after his difficult October stretch. He spoke ahead of Friday’s Rose Bowl quarterfinal against Wake Forest, in which No. 4 Wake Forest stands between Texas and a College Football Playoff semifinal. Texas has gone 7-1 since its 27-24 home loss to Florida and beat Boise State 44-18 in the playoff’s first round."
+  },
   "7cbf0eb282dc0431": {
     "createdAt": "2026-12-22T20:14:29.199Z",
     "inputHash": "9de348fd069640c9",
@@ -4627,15 +4636,6 @@
       "Inside Texas"
     ],
     "summary": "No. 3 Texas beat No. 16 Duke 84-80 on Saturday night after Duke scored six straight baskets and cut an 18-point deficit to one with under 30 seconds left. Madison Booker scored 37 points and added nine rebounds, four assists and four blocks. Texas will face No. 10 UCLA at 4 p.m. CT at Michelob ULTRA Arena in Las Vegas, Nevada."
-  },
-  "c0b1900fe856b252": {
-    "createdAt": "2026-12-18T19:09:50.107Z",
-    "inputHash": "c8b863c72f57be94",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
   },
   "c119fb7abc8cd49a": {
     "createdAt": "2026-12-31T20:17:19.267Z",

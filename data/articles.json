@@ -1,5 +1,26 @@
 [
   {
+    "id": "7b94627ef74b4e4a",
+    "title": "Steve Sarkisian Reveals His Wife Loreal's Role in Pulling Him Out of a Dark Place During Texas’ Toughest Stretch",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-reveals-wife-loreals-032051584.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T03:20:51.000Z",
+    "snippet": "Texas is three wins away from a national title, but back in October, Steve Sarkisian was dealing with mounting pressure in Austin.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/2cfd96318c406bfe275e63734028580c.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "7b94627ef74b4e4a"
+  },
+  {
     "id": "88a82f610f418d3c",
     "title": "Byron Murphy II 'Mad as Hell' After Pro Bowl Snub, Seahawks DT 'Going to Make Them Pay'",
     "url": "https://bleacherreport.com/articles/25551023-byron-murphy-ii-mad-hell-after-pro-bowl-snub-seahawks-dt-going-make-them-pay",
@@ -21292,26 +21313,6 @@
     ],
     "feedId": "cbssports-cbb",
     "clusterId": "5055664256b86edf"
-  },
-  {
-    "id": "c0b1900fe856b252",
-    "title": "How much impact players out of the 2027 transfer portal will cost your team",
-    "url": "https://on3.com/news/how-much-impact-players-out-of-the-2027-transfer-portal-will-cost-your-team/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T18:50:13.000Z",
-    "snippet": "This is premium content.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/18124623/Drake-Lindsey-Jackson-Cantwell-Xavier-Atkins-1.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "c0b1900fe856b252"
   },
   {
     "id": "21dee9a7b90a216e",
