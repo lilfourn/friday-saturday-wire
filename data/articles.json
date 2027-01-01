@@ -66,7 +66,7 @@
     "publishedAt": "2027-01-01T21:20:09.000Z",
     "snippet": "Texas is one win from the College Football Playoff semifinals, and with a storm soaking Pasadena ahead of the Rose Bowl against Wake Forest, ESPN analyst Paul…",
     "image": {
-      "url": "https://media.zenfs.com/en/pro_football_network_512/03c9ec566bc9214dd4638a2b7274af76.jpg"
+      "url": "https://media.zenfs.com/en/pro_football_network_512/fce6ec1626de4936d6b4b4cc9a9890c7.jpg"
     },
     "topics": [
       "texas-football"
@@ -175,6 +175,21 @@
       "Ryan Wingo"
     ],
     "clusterId": "9a21d8e1a434b5d7"
+  },
+  {
+    "id": "5cdd19e0c5e59052",
+    "title": "\"Stop using my name for clicks\": Xavier Worthy rips ex-Chiefs WR for calling out his performance vs. 49ers",
+    "url": "https://www.sportskeeda.com/nfl/news-stop-using-name-clicks-xavier-worthy-rips-ex-chiefs-wr-calling-performance-vs-49ers",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2027-01-01T20:11:47.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Xavier Worthy"
+    ],
+    "clusterId": "5cdd19e0c5e59052"
   },
   {
     "id": "ee84287cd0d9a45a",
@@ -21214,30 +21229,6 @@
       "Boise State"
     ],
     "clusterId": "867cbba2b8dcfa6f"
-  },
-  {
-    "id": "d24deee0b0d621fb",
-    "title": "Texas OL Andre Cojoe seems to be stuck on the bench as Horns warm up for CFP",
-    "url": "https://hookemheadlines.com/texas-ol-andre-cojoe-seems-to-be-stuck-on-bench-as-longhorns-warm-up-for-cfp",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:37:20.000Z",
-    "snippet": "As the Texas Longhorns warmed up for the College Football Playoff, offensive lineman Andre Cojoe wasn't warming up with the starting five like usual.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3864,h_2173,x_0,y_403/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma7zt0dqgbyytb6q98.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Andre Cojoe"
-    ],
-    "athletes": [
-      "Andre Cojoe"
-    ],
-    "clusterId": "d24deee0b0d621fb"
   },
   {
     "id": "21dee9a7b90a216e",
