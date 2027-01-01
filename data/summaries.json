@@ -1422,15 +1422,6 @@
     ],
     "summary": "Texas hosts Boise State on Saturday in a first-round College Football Playoff game. The Longhorns are seeking their second trip to the CFP quarterfinals in three years."
   },
-  "348ce93169dd0c14": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "42129880250b8bb5",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "34c3b35d652b27f1": {
     "createdAt": "2026-12-24T09:38:39.689Z",
     "inputHash": "d41c830850fbef5e",
@@ -4156,6 +4147,15 @@
     ],
     "summary": null
   },
+  "b215d83a7d0994a4": {
+    "createdAt": "2027-01-01T12:17:42.405Z",
+    "inputHash": "b8e97ebe78ee43f5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Action Network"
+    ],
+    "summary": "Three college football player props are listed for Friday, Jan. 1. The selections are Tony Diaz over 38.5 receiving yards, Talyn Taylor under 3.5 receptions and Ryan Wingo as an anytime touchdown scorer. Diaz has 50 catches for 696 yards and four touchdowns in 13 games, while Wingo caught three touchdowns in Texas's 44-18 win over Boise State."
+  },
   "b22df3a2d9c3d438": {
     "createdAt": "2026-12-26T02:19:05.231Z",
     "inputHash": "f9ca03ea95a940f0",
@@ -5377,15 +5377,6 @@
     ],
     "summary": null
   },
-  "e4de7e41fb83f2db": {
-    "createdAt": "2026-12-19T00:25:42.556Z",
-    "inputHash": "00e20d8ceeb2574f",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Orangebloods"
-    ],
-    "summary": "Arch Manning appears ready for Texas's first-round playoff game despite a shoulder injury that has not fully healed. Coach Steve Sarkisian does not plan to drastically change his play-calling, and Manning is not expected to operate under different instructions because of the injury. Sarkisian does not want Manning to take unnecessary risks."
-  },
   "e554257d5af906bb": {
     "createdAt": "2026-12-29T17:11:38.357Z",
     "inputHash": "266efee0ed1705c8",
@@ -5942,6 +5933,15 @@
       "The Big Lead"
     ],
     "summary": "Texas will bring Bevo, its 12-year-old live mascot, to Friday's College Football Playoff quarterfinal against Wake Forest. The Rose Bowl takes place Jan. 1 at 8 p.m. ET on ABC in Pasadena, California. Texas and Wake Forest are playing for a spot in the semifinals, with the winner facing the BYU-Georgia winner in the Orange Bowl on Jan. 14."
+  },
+  "fa4b2a0a2f164b86": {
+    "createdAt": "2027-01-01T12:17:42.405Z",
+    "inputHash": "8243e93bab161eb9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": "Texas faces Wake Forest in the Rose Bowl College Football Playoff quarterfinal, where the Longhorns' 22 giveaways this season could be a liability against the Demon Deacons and Gio Lopez."
   },
   "fb4b3e3781318ea8": {
     "createdAt": "2026-12-26T22:11:36.039Z",

@@ -1,5 +1,55 @@
 [
   {
+    "id": "fa4b2a0a2f164b86",
+    "title": "Texas vs. Wake Forest prediction, picks & best bets for the Rose Bowl College Football Playoff quarterfinal",
+    "url": "https://www.cbssports.com/betting/news/texas-vs-wake-forest-prediction-picks-best-bets-for-the-rose-bowl-college-football-playoff-quarterfinal/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T12:06:01.000Z",
+    "snippet": "Why the Longhorns' 22 giveaways this season could doom Arch Manning & Co. against the surprising Demon Deacons & Gio Lopez",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/31/e3d82cbf-8e0b-4d52-948b-6027f31e7fe7/arch-manning-texas.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "fa4b2a0a2f164b86"
+  },
+  {
+    "id": "b215d83a7d0994a4",
+    "title": "College Football Player Props: Picks for Tony Diaz, Talyn Taylor, Ryan Wingo on Friday, Jan. 1",
+    "url": "https://sports.yahoo.com/betting/articles/college-football-player-props-picks-112140935.html",
+    "source": "Action Network",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T11:21:40.000Z",
+    "snippet": "Read for college football player props, including picks for Tony Diaz, Talyn Taylor, and Ryan Wingo on Friday, January 1.",
+    "image": {
+      "url": "https://media.zenfs.com/en/action_network_147/bff5ccd884d53803bd6ed89fb25b13ae.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Ryan Wingo",
+      "Alex January"
+    ],
+    "athletes": [
+      "Ryan Wingo"
+    ],
+    "clusterId": "b215d83a7d0994a4"
+  },
+  {
     "id": "4d5ba86998a52fdc",
     "title": "Where to Watch Rose Bowl: Texas vs. Wake Forest time, channel, stream",
     "url": "https://sports.yahoo.com/college-football/articles/where-watch-rose-bowl-texas-110505374.html",
@@ -38,6 +88,27 @@
       "texas-football"
     ],
     "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
+    "id": "487bc5918b71d755",
+    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
+    "url": "https://sports.yahoo.com/college-football/articles/where-watch-wake-forest-vs-110001857.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T11:00:01.000Z",
+    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/5fc30073a6025d382e9e1dffeb0e471a"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
     "entities": [
       "Wake Forest"
     ],
@@ -1715,7 +1786,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "14ae5ba9c284caf6"
   },
   {
     "id": "ffc09bb4ae378aef",
@@ -21209,73 +21280,6 @@
     ],
     "feedId": "fox4-college-sports",
     "clusterId": "50446dfb8477e5d5"
-  },
-  {
-    "id": "348ce93169dd0c14",
-    "title": "Steve Sarkisian Sends Warning to Doubters of Texas WR Cam Coleman",
-    "url": "https://www.si.com/college/texas/football/steve-sarkisian-sends-warning-to-doubters-of-texas-wr-cam-coleman",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-18T23:52:26.000Z",
-    "snippet": "Cam Coleman could be in line for a much-needed big day against the Boise State Broncos.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4474,h_2516,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma5p1srpjveev7g4pp.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Steve Sarkisian",
-      "Cam Coleman",
-      "Boise State"
-    ],
-    "clusterId": "348ce93169dd0c14"
-  },
-  {
-    "id": "e4de7e41fb83f2db",
-    "title": "Texas Longhorns Football: About Arch…",
-    "url": "https://www.orangebloods.com/2026/12/18/texas-longhorns-football-about-arch/",
-    "source": "Orangebloods",
-    "sourceHomepage": "https://www.orangebloods.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T23:44:53.000Z",
-    "snippet": "In this week's world-famous Orangebloods War Room, the focus is on Texas Longhorns Football's Boise State preparations and the upcoming Portal opening.",
-    "image": {
-      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/08/06172049/Arch-Manning-1-1-scaled.jpg",
-      "width": 2560,
-      "height": 1707
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "orangebloods",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "e4de7e41fb83f2db"
-  },
-  {
-    "id": "902f86347e4b68d1",
-    "title": "CFP Picks, Texas' Expectations, Must-Win NFL Matchups",
-    "url": "https://www.spreaker.com/episode/cfp-picks-texas-expectations-must-win-nfl-matchups--77142281",
-    "source": "The Craig Way Show",
-    "sourceHomepage": "https://www.iheart.com/podcast/121980059/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T23:23:54.000Z",
-    "snippet": "Brad Kellner joins Jake at the beginning of the show, sharing his thoughts on Texas-Boise State and why the Longhorn offense has a good chance to get back on…",
-    "image": {
-      "url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e18772557216d32d63e4b1d1d6b6b742.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-craig-way",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "902f86347e4b68d1"
   },
   {
     "id": "21dee9a7b90a216e",
