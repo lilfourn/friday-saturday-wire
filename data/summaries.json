@@ -282,16 +282,6 @@
     ],
     "summary": "Texas beat Boise State 44-18 on Saturday in the first round of the College Football Playoff. Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score."
   },
-  "09c876e621278eef": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "67af95860091e647",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SB Nation",
-      "ProFootball Talk on NBC Sports"
-    ],
-    "summary": "The Kansas City Chiefs added Justin Tucker to their 53-man roster after the Giants tried to sign him. Signing with the Giants would have reunited Tucker with coach John Harbaugh."
-  },
   "0a242410b0947509": {
     "createdAt": "2026-12-22T16:39:08.320Z",
     "inputHash": "9c02e99a9a7377f0",
@@ -3405,6 +3395,15 @@
       "ESPN"
     ],
     "summary": "Boise State quarterback Maddux Madsen went to the medical tent after slamming his helmet on the turf in the College Football Playoff game against Texas. He was being evaluated for a concussion, and trainers later took his helmet as he appeared to be done for the day. Boise State trailed 14-0 with six minutes remaining in the first half."
+  },
+  "91a28b544fe2dd0b": {
+    "createdAt": "2027-01-01T17:11:24.584Z",
+    "inputHash": "ed45359171ddedb1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "ESPN's College GameDay crew has picked winners for the three College Football Playoff quarterfinals. Nick Saban chose Georgia, Texas and Notre Dame, while Desmond Howard backed BYU, Wake Forest and Notre Dame. Pat McAfee picked Georgia, Texas and Iowa, and Kirk Herbstreit chose Texas, Wake Forest and Iowa."
   },
   "91d293f0ea996067": {
     "createdAt": "2026-12-20T18:15:55.715Z",
