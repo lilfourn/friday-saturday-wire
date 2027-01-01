@@ -1,5 +1,112 @@
 [
   {
+    "id": "9d84bf389e3f14de",
+    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/rose-bowl-weather-updates-news-forecast-rainfall-2027-cfp/1dcbf63f644e0dc0b716be3e",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T17:13:01.000Z",
+    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/2026-12-28T214451Z_827766387_MT1USATODAY30687645_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-TEXAS-AT-WAKE-FOREST.JPG?itok=noMfvqS1"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "clusterId": "450055f0ec777e14"
+  },
+  {
+    "id": "73aac047d88d31f6",
+    "title": "Georgia, Texas Face Major College Football Playoff Tests Today: TV Channels, Kickoff Times, Spreads",
+    "url": "https://sports.yahoo.com/college-football/articles/georgia-texas-face-major-college-171055198.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T17:10:55.000Z",
+    "snippet": "The SEC’s national championship hopes will take center stage on New Year’s Day as the Georgia Bulldogs and Texas Longhorns compete for spots in the College…",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/673159f256017acb374e94c116ddfc19.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "73aac047d88d31f6"
+  },
+  {
+    "id": "66915829765d2589",
+    "title": "Steve Sarkisian, Texas Can Make College Football Playoff History On Friday",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-texas-college-football-170852523.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T17:08:52.000Z",
+    "snippet": "Steve Sarkisian and the Texas Longhorns have an opportunity to separate themselves from the rest of college football Friday night.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/36cd13780c70270cf17c1146b12b9dd3.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "66915829765d2589"
+  },
+  {
+    "id": "543fccbc21e7d3a6",
+    "title": "Best Kalshi promo code CBSSPORTS55: Get $55 bonus for BYU-Georgia, Texas-Wake Forest, College Football Playoff",
+    "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-georgia-byu-texas-wake-forest-college-football-playoff/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T17:05:13.000Z",
+    "snippet": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's College Football Playoff games",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Georgia",
+      "Wake Forest"
+    ],
+    "clusterId": "0896e16a8bd27d91"
+  },
+  {
+    "id": "d1a0315e3fc87dae",
+    "title": "Arch Manning Addresses NFL Future Ahead Of Texas-Wake Forest Game",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-addresses-nfl-future-170437907.html",
+    "source": "SEC Country",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T17:04:37.000Z",
+    "snippet": "Texas quarterback Arch Manning has more immediate concerns than his NFL future.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sec_country_157/661004759f60765d59e038d777b80cda.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "ebc82591e6d35240"
+  },
+  {
     "id": "03b52c4961636312",
     "title": "Best Kalshi promo code CBSSPORTS55: Snag $55 bonus on Texas-Wake Forest, Georgia-BYU, College Football Playoff",
     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-snag-55-bonus-texas-wake-forest-georgia-byu-college-football-playoff/",
@@ -417,24 +524,6 @@
       "texas-football"
     ],
     "feedId": "yahoo-ncaaf",
-    "clusterId": "450055f0ec777e14"
-  },
-  {
-    "id": "9d84bf389e3f14de",
-    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/rose-bowl-weather-updates-news-forecast-rainfall-2027-cfp/1dcbf63f644e0dc0b716be3e",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2027-01-01T13:38:01.000Z",
-    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/2026-12-28T214451Z_827766387_MT1USATODAY30687645_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-TEXAS-AT-WAKE-FOREST.JPG?itok=noMfvqS1"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
     "clusterId": "450055f0ec777e14"
   },
   {
@@ -3263,7 +3352,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01101747/RTRjD8i.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01121125/gi3D5xb.jpg"
     },
     "topics": [
       "texas-football"
@@ -20491,7 +20580,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "57327bb448560072"
+    "clusterId": "33d17360fdea3e28"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -20907,7 +20996,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "57327bb448560072"
+    "clusterId": "0f00430328e1fe45"
   },
   {
     "id": "f5a0b0f7622eed6b",
@@ -21044,7 +21133,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "57327bb448560072"
+    "clusterId": "024033dd02ed094f"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -21173,90 +21262,6 @@
       "Boise State"
     ],
     "clusterId": "dbd68ffa7c2cbc15"
-  },
-  {
-    "id": "4cebd6744d1f872f",
-    "title": "PROVE IT: Texas NEEDS a STATEMENT Win Against Boise State - Can Sark, Arch Deliver? | Texas Football",
-    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/ad28cfc3-f9f1-4bbb-b490-7cfc664e4c7f/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=ad28cfc3-f9f1-4bbb-b490-7cfc664e4c7f&feed=S6lYsUlD",
-    "source": "Locked On Longhorns",
-    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-19T14:48:38.000Z",
-    "snippet": "Texas Longhorns gear up for a must-win clash against Boise State with playoff hopes on the line.",
-    "image": {
-      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/d67c86b6-48f0-4145-ae15-02c06f1260a8/3000x3000/photo_cutout_version_logo_right_2026_12_19t084623046.png?aid=rss_feed"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-locked-on-longhorns",
-    "entities": [
-      "Boise State",
-      "Steve Sarkisian"
-    ],
-    "clusterId": "4cebd6744d1f872f"
-  },
-  {
-    "id": "523e4570a17e3cf5",
-    "title": "Why Texas overlooking Boise State (at least a little) wouldn't be surprising | Hey Horka!",
-    "url": "https://on3.com/teams/texas-longhorns/news/why-texas-overlooking-boise-state-wouldnt-be-too-surprising-longhorns-broncos-playoff-cfp/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T14:33:20.000Z",
-    "snippet": "Could Texas be overlooking the Broncos considering they are, on paper, the worst team and the least battle tested squad in the playoff field?",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/17102357/texas-20.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "523e4570a17e3cf5"
-  },
-  {
-    "id": "6011b09abda1ea2c",
-    "title": "Texas’ Biggest CFP Threat Isn’t Boise State—It’s Itself",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/65010ffa-2a7c-4e93-898d-fa0403e59f2e/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=65010ffa-2a7c-4e93-898d-fa0403e59f2e&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-19T14:17:31.000Z",
-    "snippet": "Thank you to our sponsor: Kalshi - A prediction market where you can trade on the outcomes of real-world events, from sports to politics, entertainment, and…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "6011b09abda1ea2c"
-  },
-  {
-    "id": "57327bb448560072",
-    "title": "Texas vs Boise State Odds, Picks, Parlay: Our SGP for College Football Playoff Round 1",
-    "url": "https://sports.yahoo.com/betting/articles/texas-vs-boise-state-odds-140040237.html",
-    "source": "Action Network",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T14:00:40.000Z",
-    "snippet": "Check out our Texas Longhorns vs Boise State Broncos odds, picks, and same-game parlay for their College Football Playoff Round 1 game on Saturday, December 19.",
-    "image": {
-      "url": "https://media.zenfs.com/en/action_network_147/d14f0be4ebd5e002135ad8997c8a9dd0.jpg_up.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "57327bb448560072"
   },
   {
     "id": "21dee9a7b90a216e",

@@ -2003,15 +2003,6 @@
     ],
     "summary": "Ketch says he is at peace with the 2026 Texas Longhorns football team after its 44-18 playoff win over Boise State."
   },
-  "523e4570a17e3cf5": {
-    "createdAt": "2026-12-19T15:09:45.210Z",
-    "inputHash": "5a7bf399c1fb3cb0",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
-  },
   "5253a47d7a4d78ac": {
     "createdAt": "2026-12-23T20:13:56.342Z",
     "inputHash": "fe5bf0df92909f11",
@@ -2452,6 +2443,15 @@
     ],
     "summary": "Texas quarterback Arch Manning faces Wake Forest in Friday's College Football Playoff quarterfinal, with the winner advancing to the Orange Bowl semifinal. Vince Young praised Manning's handling of scrutiny, saying he works with coaches and stays composed after mistakes. Texas beat Boise State 44-18 in the first round, with Manning passing for 248 yards and three touchdowns and no interceptions."
   },
+  "66915829765d2589": {
+    "createdAt": "2027-01-01T17:38:13.296Z",
+    "inputHash": "d0c64a2330123f4e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "The Texas Longhorns will face Wake Forest in the Rose Bowl Friday night for a College Football Playoff semifinal berth. The fifth-seeded Longhorns (11-3) are facing fourth-seeded Wake Forest (12-1), and a win would make Texas the only program to reach the playoff semifinals in three of the past four seasons."
+  },
   "66f22cdb5bb3ddec": {
     "createdAt": "2026-12-23T22:12:31.239Z",
     "inputHash": "5dc4ce6e464da242",
@@ -2735,6 +2735,15 @@
       "TexasLonghorns.com"
     ],
     "summary": null
+  },
+  "73aac047d88d31f6": {
+    "createdAt": "2027-01-01T17:38:13.296Z",
+    "inputHash": "3b88ebd6b35f2d86",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Georgia and Texas will seek College Football Playoff semifinal spots in bowl games on Friday, Jan. 1. No. 1 Georgia (12-1) plays No. 8 BYU (11-2) in the Peach Bowl at 4 p.m. ET, while No. 5 Texas (11-3) faces No. 4 Wake Forest (12-1) in the Rose Bowl at 8 p.m. ET. If both win, Georgia and Texas would meet again in the Orange Bowl on Jan. 14."
   },
   "74ac7fda03a5e83e": {
     "createdAt": "2026-12-27T02:19:22.791Z",
@@ -4979,6 +4988,23 @@
       "Sporting News"
     ],
     "summary": null
+  },
+  "d1a0315e3fc87dae": {
+    "createdAt": "2027-01-01T17:38:13.296Z",
+    "inputHash": "814f5d529298d761",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country",
+      "ESPN",
+      "Longhorns Wire",
+      "NY Post Sports",
+      "LA Times",
+      "On3",
+      "ClutchPoints",
+      "On Texas Football",
+      "The Big Lead"
+    ],
+    "summary": "Arch Manning avoided questions about his NFL future and the transfer portal before the Rose Bowl, and he has not made a final decision on his future. Fifth-seeded Texas (11-3) faces fourth-seeded Wake Forest (12-1) Friday night, with a College Football Playoff semifinal berth at stake. Manning plans to address his future after the postseason."
   },
   "d24deee0b0d621fb": {
     "createdAt": "2026-12-19T21:10:08.344Z",
