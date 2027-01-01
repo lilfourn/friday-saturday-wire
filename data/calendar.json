@@ -420,14 +420,6 @@
   },
   "events": [
     {
-      "sport": "Women's Basketball",
-      "title": "Texas at Georgia",
-      "start": "2026-12-31T19:00:00.000Z",
-      "date": "2026-12-31",
-      "venue": "Athens, Ga., Stegeman Coliseum",
-      "tv": "SECN+"
-    },
-    {
       "sport": "Football",
       "title": "Texas vs Wake Forest",
       "start": "2027-01-02T01:00:00.000Z",

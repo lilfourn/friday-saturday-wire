@@ -42,6 +42,27 @@
     "clusterId": "26bce4063bbecfb3"
   },
   {
+    "id": "f0a15365bca4c4df",
+    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
+    "url": "https://sports.yahoo.com/college-football/articles/time-rose-bowl-today-tv-055001460.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T05:50:01.000Z",
+    "snippet": "The Rose Bowl is in a different time slot than usual this year.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/c52e78c5195db15c213908884e8c911b"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
     "id": "be897a6f561aa257",
     "title": "Inside Texas transfer portal promo: Subscribe NOW for 75% off exclusive access",
     "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-transfer-portal-poromo-sign-up-now-exclusive-access-longhorns-football/",
@@ -21291,28 +21312,6 @@
       "Boise State"
     ],
     "clusterId": "2f0db707aa6c0a58"
-  },
-  {
-    "id": "9d0c0b818ebd17c2",
-    "title": "The Chiefs could still go back to Harrison Butker if Justin Tucker fails",
-    "url": "https://sports.yahoo.com/nfl/articles/chiefs-could-still-back-harrison-193000813.html",
-    "source": "SB Nation",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T19:30:00.000Z",
-    "snippet": "Kansas City’s options at kicker still include the man who was benched this season.",
-    "image": {
-      "url": "https://media.zenfs.com/en/sb_nation_articles_115/f28764bd89913c376411ea81e19955a5.jpg"
-    },
-    "topics": [],
-    "feedId": "yahoo-nfl",
-    "entities": [
-      "Justin Tucker"
-    ],
-    "athletes": [
-      "Justin Tucker"
-    ],
-    "clusterId": "9d0c0b818ebd17c2"
   },
   {
     "id": "21dee9a7b90a216e",
