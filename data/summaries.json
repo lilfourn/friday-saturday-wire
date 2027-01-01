@@ -1196,16 +1196,6 @@
     ],
     "summary": "Penn State offensive lineman Cooper Cousins is entering the NCAA transfer portal, and Texas is tracking other potential targets. Cousins earned honorable mention All-Big Ten honors this year, made 12 starts and has two years remaining. The list also includes Auburn linebacker Xavier Atkins, who led the Tigers with 9.0 sacks last season, Pitt safety Cruce Brookins and North Texas receiver Justin Stevenson."
   },
-  "2c4c918dc8b8a67c": {
-    "createdAt": "2026-12-19T21:10:08.344Z",
-    "inputHash": "36d289006fa516a1",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SB Nation",
-      "ProFootball Talk on NBC Sports"
-    ],
-    "summary": "The Giants tried to sign Justin Tucker, and the Chiefs added him to their 53-man roster because of that interest. Signing with the Giants would have reunited Tucker with coach John Harbaugh."
-  },
   "2cd2781839e213e5": {
     "createdAt": "2026-12-22T00:31:10.463Z",
     "inputHash": "5bcd65a1cc6cf007",
@@ -1859,6 +1849,15 @@
       "Pro Football Network"
     ],
     "summary": "Texas and Wake Forest will play their College Football Playoff quarterfinal in Pasadena on New Year’s Day as planned, despite a severe weather forecast and flood watch through Friday. Organizers are monitoring lightning and severe wind but have ruled out moving the game or postponing it. The winner advances to face either Georgia or BYU in the semifinals."
+  },
+  "4ab7666dc5a58d34": {
+    "createdAt": "2027-01-01T13:38:57.360Z",
+    "inputHash": "af3c78efc77b8e4e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Wake Forest plays Texas in the Rose Bowl on New Year’s Day, with offensive coordinator Rob Ezell among the assistants heading to Michigan. The Demon Deacons average 39.8 points and 458.9 yards per game, running on 56.8% of plays and gaining 185.5 rushing yards. Quarterback Gio Lopez is a dual threat who made 12 starts at South Alabama before making 11 at North Carolina."
   },
   "4aef28a4348f5033": {
     "createdAt": "2026-12-28T01:13:23.180Z",
@@ -3979,6 +3978,15 @@
       "On Texas Football"
     ],
     "summary": "No. 5 Texas defeated No. 12 Boise State 44-18 on Saturday in the College Football Playoff first round to advance. Arch Manning threw three touchdown passes to Ryan Wingo, while Boise State lost starting quarterback Maddux Madsen to injury. The Broncos trailed 24-0 at halftime and had earned the final Group of Six playoff berth over schools including USC and Alabama."
+  },
+  "a608ff7d05e561a8": {
+    "createdAt": "2027-01-01T13:38:57.360Z",
+    "inputHash": "b342e0b68834b0e8",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Rose Bowl officials postponed the Rose Parade for the first time in its 138-year history because of a severe storm forecast. A move to Jan. 2 on Colorado Boulevard is not yet confirmed, and the parade will not take place on Friday, January 1. Officials have not postponed the Texas vs. Wake Forest kickoff, which is expected to bring 3-8 inches of rain and severe wind."
   },
   "a6e8e4935abf7ec5": {
     "createdAt": "2026-12-31T17:11:26.884Z",

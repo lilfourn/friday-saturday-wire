@@ -1,5 +1,26 @@
 [
   {
+    "id": "4ab7666dc5a58d34",
+    "title": "4 things Michigan fans should watch for in Wake Forest’s offense vs Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/4-things-michigan-fans-watch-130000707.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T13:00:00.000Z",
+    "snippet": "Many Michigan Football fans will be watching Wake Forest and Rob Ezell’s offense in the Rose Bowl vs Texas, so here’s everything you should watch for:",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/ab436822fbbe9d032c872204482c7826.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "4ab7666dc5a58d34"
+  },
+  {
     "id": "fa4b2a0a2f164b86",
     "title": "Texas vs. Wake Forest prediction, picks & best bets for the Rose Bowl College Football Playoff quarterfinal",
     "url": "https://www.cbssports.com/betting/news/texas-vs-wake-forest-prediction-picks-best-bets-for-the-rose-bowl-college-football-playoff-quarterfinal/",
@@ -631,7 +652,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "a608ff7d05e561a8"
   },
   {
     "id": "1f127d64b0603dd8",
@@ -769,6 +790,33 @@
       "Jerrick Gibson"
     ],
     "clusterId": "9e2c1efed2048ac9"
+  },
+  {
+    "id": "d30bf0b532aae1bc",
+    "title": "Texas returns to the Rose Bowl to face upstart Wake Forest in a rainy CFP quarterfinal showdown",
+    "url": "https://www.audacy.com/knss/sports/rose-bowl-texas-wake-forest-aa35c5aaa1489461530054f1a30b8d03",
+    "source": "Talk 1370",
+    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
+    "kind": "article",
+    "publishedAt": "2026-12-31T23:01:22.000Z",
+    "snippet": "LOS ANGELES (AP) — Arch Manning wasn't old enough to personally witness Texas' landmark Rose Bowl victory in the BCS title game 21 years ago.",
+    "image": {
+      "url": "https://www.audacy.com/media-library/cfp-rose-bowl-texas-football.jpg?id=69055976&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
+      "width": 1245,
+      "height": 700
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "audacy-talk1370-sports",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "c8c329b4d714f77c",
@@ -2796,7 +2844,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01061306/cF4tBV1.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01081155/4No0dtQ.jpg"
     },
     "topics": [
       "texas-football"
@@ -17733,7 +17781,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "0355bdce0aa5040a"
+    "clusterId": "a74d55c1914a7997"
   },
   {
     "id": "27aa36272949c2dd",
@@ -19315,9 +19363,9 @@
     "publishedAt": "2026-12-20T00:22:43.000Z",
     "snippet": "AUSTIN, Texas (AP) — Two weeks ago, Arch Manning wore a sling on his throwing arm after taking a beating in a loss in the Southeastern Conference title game.",
     "image": {
-      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -19846,7 +19894,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "134c3152754bf4ea"
+    "clusterId": "a74d55c1914a7997"
   },
   {
     "id": "91f76d1a6f77d326",
@@ -19982,7 +20030,7 @@
     "athletes": [
       "Justin Tucker"
     ],
-    "clusterId": "2c4c918dc8b8a67c"
+    "clusterId": "09c876e621278eef"
   },
   {
     "id": "f7758562b23a71e7",
@@ -20024,7 +20072,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "943e1d4c3a259015"
+    "clusterId": "a74d55c1914a7997"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -20287,7 +20335,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "134c3152754bf4ea"
+    "clusterId": "a74d55c1914a7997"
   },
   {
     "id": "a47eec36be246865",
@@ -20419,7 +20467,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "134c3152754bf4ea"
+    "clusterId": "a74d55c1914a7997"
   },
   {
     "id": "0f00430328e1fe45",
@@ -20811,7 +20859,7 @@
     "athletes": [
       "Justin Tucker"
     ],
-    "clusterId": "2c4c918dc8b8a67c"
+    "clusterId": "09c876e621278eef"
   },
   {
     "id": "0dd8dedf1105b3c9",
@@ -21095,9 +21143,9 @@
     "publishedAt": "2026-12-19T05:25:30.000Z",
     "snippet": "AUSTIN, Texas — Fifth-seeded Texas is preparing to host No. 12 Boise State in the first round of the College Football Playoff , with the Longhorns heavily…",
     "image": {
-      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
+      "width": 1245,
+      "height": 700
     },
     "topics": [
       "texas-football"
@@ -21237,51 +21285,6 @@
       "Arch Manning"
     ],
     "clusterId": "09898ed1f76c721c"
-  },
-  {
-    "id": "134c3152754bf4ea",
-    "title": "Latest from Texas on Friday's CFB Playoff's Injury Report vs Boise State",
-    "url": "https://on3.com/teams/texas-longhorns/news/latest-from-texas-on-fridays-cfb-playoffs-injury-report-vs-boise-state/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T01:16:55.000Z",
-    "snippet": "The day before No. 5 Texas hosts No. 12 Boise State Broncos in the First Round of the College Football Playoff’s on Saturday from Darrel K Royal-Texas Memorial…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/23130604/kanu-1.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "134c3152754bf4ea"
-  },
-  {
-    "id": "2c4c918dc8b8a67c",
-    "title": "Giants tried to poach PK Justin Tucker from the Kansas City Chiefs",
-    "url": "https://sports.yahoo.com/nfl/articles/giants-tried-poach-pk-justin-010349625.html",
-    "source": "SB Nation",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T01:03:49.000Z",
-    "snippet": "Report indicate Giants’ interest fored Chiefs to add Tucker to their 53-man roster.",
-    "image": {
-      "url": "https://media.zenfs.com/en/sb_nation_articles_115/4729fea283a50824751b8ab360c1869c.jpg"
-    },
-    "topics": [],
-    "feedId": "yahoo-nfl",
-    "entities": [
-      "Justin Tucker"
-    ],
-    "athletes": [
-      "Justin Tucker"
-    ],
-    "clusterId": "2c4c918dc8b8a67c"
   },
   {
     "id": "21dee9a7b90a216e",
