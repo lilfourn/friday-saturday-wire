@@ -621,6 +621,18 @@
     ],
     "summary": "Texas beat UCLA 63-52 in a rematch of the 2026 Final Four game, giving the Longhorns their fourth ranked win and leaving them unbeaten at 14-0. Madison Booker scored 22 points, including 10 in the third quarter, after UCLA led by seven late in the first half. The Bruins fell to 10-3 and enter Big Ten play on a three-game losing streak."
   },
+  "17e54eb191d37cc0": {
+    "createdAt": "2027-01-01T20:39:05.409Z",
+    "inputHash": "9de3fd321f2e23c9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods",
+      "Inside Texas Football",
+      "SEC Country",
+      "Inside Texas"
+    ],
+    "summary": "Texas and Wake Forest will play their Rose Bowl game Saturday afternoon instead of Friday. The Rose Bowl announced the change Friday afternoon."
+  },
   "1877fb87aacaf10c": {
     "createdAt": "2026-12-29T02:52:21.551Z",
     "inputHash": "1e1dc7b759ffe3f0",
@@ -1065,15 +1077,6 @@
       "Longhorns On SI"
     ],
     "summary": "Texas is 14-1 when Arch Manning scores a rushing touchdown. That could be one of the most important advantages against Wake Forest."
-  },
-  "2883381c44a56bd4": {
-    "createdAt": "2026-12-19T20:04:45.300Z",
-    "inputHash": "acc9303b1e5473f1",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Sportsnaut"
-    ],
-    "summary": "Arch Manning could enter January's transfer portal if Texas disappoints in the college football playoffs, with six programs he might consider joining in 2027. The destinations include Miami and Indiana, while eight of 15 NFL scouts questioned by ESPN believed Manning had first-round value."
   },
   "289fbf73840c5bd0": {
     "createdAt": "2026-12-20T15:11:30.177Z",
@@ -2222,6 +2225,21 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas will play fourth-seeded Wake Forest in the Rose Bowl for a chance to become the only program to reach three College Football Playoff semifinals over the past four seasons. The 11-3 Longhorns and 12-1 Demon Deacons kick off at 7 p.m. Central on New Year’s Day on ESPN. A win would give coach Steve Sarkisian his 60th victory at Texas."
+  },
+  "5acbb923bc9db17d": {
+    "createdAt": "2027-01-01T20:39:05.409Z",
+    "inputHash": "6b7f2fe528b8aa10",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation",
+      "Sporting News",
+      "The Sporting News",
+      "Longhorns Wire",
+      "CBS Sports",
+      "Locked On Longhorns",
+      "CBS Austin"
+    ],
+    "summary": "The Rose Bowl between No. 5 Texas and No. 4 Wake Forest was postponed because heavy rain and flooding endangered the game. Organizers moved the College Football Playoff quarterfinal from Friday at 7 p.m. Central to Saturday at 3 p.m. Central on ABC. Kickoff is scheduled for 1 p.m. PT on January 2, and fans were told not to travel to Rose Bowl Stadium on Friday."
   },
   "5afe16e60cc15b12": {
     "createdAt": "2026-12-24T05:38:38.540Z",
@@ -3405,15 +3423,14 @@
     "summary": null
   },
   "9075873aea4724c2": {
-    "createdAt": "2027-01-01T02:20:27.671Z",
-    "inputHash": "04cdaa870b017ffd",
+    "createdAt": "2027-01-01T20:39:05.409Z",
+    "inputHash": "f38609a4294427fc",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "SB Nation",
-      "Burnt Orange Nation",
-      "The Athletic"
+      "Burnt Orange Nation"
     ],
-    "summary": "No. 5 Texas returns to the Rose Bowl for the first time in 16 years, facing No. 4 Wake Forest on January 1. The game is set for 7:00 p.m. Central on ESPN, with streaming on WatchESPN. Rain is expected to leave the field wet, and the Rose Bowl Parade has been postponed for the first time in the event's history."
+    "summary": "Texas and Wake Forest were set to meet in the Rose Bowl on Saturday after organizers postponed the game because of heavy rain. The No. 5 Longhorns returned to the Rose Bowl after 16 years, while the No. 4 Demon Deacons entered as ACC champions. ABC was scheduled to air the game at 3:00 p.m. Central."
   },
   "9161ac0c2dc78490": {
     "createdAt": "2026-12-20T08:16:16.607Z",
@@ -3557,16 +3574,6 @@
       "Longhorns On SI"
     ],
     "summary": "Steve Sarkisian says Texas no longer sees championship contention as a goal after years of rebuilding the Longhorns into a national contender. He views competing for championships as an expectation."
-  },
-  "95cc83dae5106072": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "2ee3338b52e3439e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI",
-      "SEC Country"
-    ],
-    "summary": "Texas faces Boise State Saturday, with its defensive front needing a strong performance against the Broncos' offense. Edge rusher Colin Simmons has one of his biggest challenges of the season, while quarterback Arch Manning will draw considerable attention."
   },
   "96083ee2c3a36358": {
     "createdAt": "2026-12-30T20:39:08.977Z",
@@ -5363,6 +5370,15 @@
     "sources": [
       "Sporting News",
       "The Sporting News"
+    ],
+    "summary": null
+  },
+  "e00f7aea02b67214": {
+    "createdAt": "2027-01-01T20:39:05.409Z",
+    "inputHash": "e7c0a0bd2f9315b3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
     ],
     "summary": null
   },

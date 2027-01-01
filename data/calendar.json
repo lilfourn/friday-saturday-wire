@@ -422,10 +422,10 @@
     {
       "sport": "Football",
       "title": "Texas vs Wake Forest",
-      "start": "2027-01-02T01:00:00.000Z",
-      "date": "2027-01-01",
+      "start": "2027-01-02T21:00:00.000Z",
+      "date": "2027-01-02",
       "venue": "Pasadena, Calif. , Rose Bowl Stadium",
-      "tv": "ESPN"
+      "tv": "ABC"
     },
     {
       "sport": "Men's Basketball",
@@ -433,7 +433,7 @@
       "start": "2027-01-02T23:00:00.000Z",
       "date": "2027-01-02",
       "venue": "Austin, Texas, Moody Center",
-      "tv": "ESPN"
+      "tv": "ESPN2"
     },
     {
       "sport": "Women's Basketball",

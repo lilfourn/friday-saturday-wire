@@ -1,5 +1,23 @@
 [
   {
+    "id": "ee84287cd0d9a45a",
+    "title": "BREAKING: Rose Bowl Postponed | What It Means For Texas vs. Wake Forest",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/e56d28cf-51b0-4ec9-a0ed-2f4af5bbb5ba/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=e56d28cf-51b0-4ec9-a0ed-2f4af5bbb5ba&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2027-01-01T20:06:05.000Z",
+    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
     "id": "a8349254f1286557",
     "title": "Rose Bowl ticket prices skyrocket after Texas-Wake Forest game moved",
     "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-ticket-prices-skyrocket-200419792.html",
@@ -23,6 +41,66 @@
     "clusterId": "e2b1ff24408fec57"
   },
   {
+    "id": "dfa9b58309f4b5e2",
+    "title": "BREAKING: Texas-Wake Forest Rose Bowl POSTPONED - How Does it Impact Texas? | Texas Football",
+    "url": "https://dts.podtrac.com/redirect.mp3/pdrl.fm/a86af0/lockedon.simplecastaudio.com/2b345882-4804-4701-b79c-4e011d5cc78d/episodes/0faa98ff-ef59-419b-b2b7-e7242f54cb9e/audio/128/default.mp3?aid=rss_feed&awCollectionId=2b345882-4804-4701-b79c-4e011d5cc78d&awEpisodeId=0faa98ff-ef59-419b-b2b7-e7242f54cb9e&feed=S6lYsUlD",
+    "source": "Locked On Longhorns",
+    "sourceHomepage": "https://lockedonpodcasts.com/podcasts/locked-on-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2027-01-01T19:58:17.000Z",
+    "snippet": "Texas Longhorns face unexpected Rose Bowl chaos as severe Los Angeles storms force a last-minute postponement of their College Football Playoff showdown with…",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/cf33e6b3-0cea-4fb5-af52-5fea9d1c351a/4b5d33ff-8eb0-4d3a-9b19-d7bb1b29f344/3000x3000/photo_cutout_version_logo_right_8.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-locked-on-longhorns",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
+    "id": "b092320f48e0291a",
+    "title": "Rose Bowl Delay and the Impact on Texas",
+    "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/1427754f-f9e7-47b9-b60b-9a7264bc8b64/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=1427754f-f9e7-47b9-b60b-9a7264bc8b64&feed=RDJ7SGEI",
+    "source": "Inside Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2027-01-01T19:54:14.000Z",
+    "snippet": "How does the Rose Bowl moving to Saturday change the game outlook?",
+    "image": {
+      "url": "https://image.simplecastcdn.com/images/657198a0-133d-430c-9d4c-15c713456500/3450bbb2-cb40-44fb-8ec2-d60f85afbaf0/3000x3000/insidetexas_main_logo.png?aid=rss_feed"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-inside-texas-football",
+    "clusterId": "c119fb7abc8cd49a"
+  },
+  {
+    "id": "0f9a9ff9e75c4e55",
+    "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109700/texas-longhorns-wake-forest-demon-deacons-game-time-tv-weather",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:40:10.000Z",
+    "snippet": "After 16 years, the No. 5 Texas Longhorns return to the Rose Bowl, the site of one their highest highs and lowest lows in modern history — the site of Vince…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758234.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0f9a9ff9e75c4e55"
+  },
+  {
     "id": "9075873aea4724c2",
     "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
     "url": "https://sports.yahoo.com/college-football/articles/watch-no-5-texas-vs-221028862.html",
@@ -42,6 +120,27 @@
       "Wake Forest"
     ],
     "clusterId": "0f9a9ff9e75c4e55"
+  },
+  {
+    "id": "5acbb923bc9db17d",
+    "title": "Texas vs. Wake Forest: Rose Bowl postponed until Saturday",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109715/rose-bowl-postponed-weather-texas-wake-forest",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:31:26.000Z",
+    "snippet": "The atmospheric river dumping inches of rain on southern California resulted in the postponement of the Rose Bowl between the No. 5 Texas Longhorns and the No…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2027/01/gettyimages-2312517630.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "2ff4770b302f7845",
@@ -191,7 +290,7 @@
       "Wake Forest",
       "Alex January"
     ],
-    "clusterId": "29bd97faad2c0d01"
+    "clusterId": "769f689b7353c11f"
   },
   {
     "id": "cc5da1a6a582565f",
@@ -209,7 +308,7 @@
       "texas-football"
     ],
     "feedId": "kxan-horns-report",
-    "clusterId": "29bd97faad2c0d01"
+    "clusterId": "769f689b7353c11f"
   },
   {
     "id": "73dd9c1a82c79d10",
@@ -335,7 +434,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e00f7aea02b67214"
   },
   {
     "id": "13ded9fa50d0cc35",
@@ -465,7 +564,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "29bd97faad2c0d01"
+    "clusterId": "c119fb7abc8cd49a"
   },
   {
     "id": "ab40d0370d2b30fe",
@@ -509,7 +608,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "29bd97faad2c0d01"
+    "clusterId": "769f689b7353c11f"
   },
   {
     "id": "86dd9b8f90ecacb6",
@@ -633,7 +732,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "450055f0ec777e14",
@@ -827,7 +926,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "c396de6cb988544a",
@@ -1051,7 +1150,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "84686b1f9b734b84",
@@ -1114,7 +1213,7 @@
       "Wake Forest",
       "Steve Sarkisian"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "967bad40ec8e2bba"
   },
   {
     "id": "c471aff2785e000e",
@@ -1265,7 +1364,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "6eb16e8f5fd86fae",
@@ -1850,9 +1949,9 @@
     "publishedAt": "2026-12-31T23:01:22.000Z",
     "snippet": "LOS ANGELES (AP) — Arch Manning wasn't old enough to personally witness Texas' landmark Rose Bowl victory in the BCS title game 21 years ago.",
     "image": {
-      "url": "https://www.audacy.com/media-library/cfp-rose-bowl-texas-football.jpg?id=69055976&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/cfp-rose-bowl-texas-football.jpg?id=69055976&width=2000&height=1500&coordinates=278%2C0%2C278%2C0",
+      "width": 2000,
+      "height": 1500
     },
     "topics": [
       "texas-football"
@@ -1972,27 +2071,6 @@
     ],
     "feedId": "texaslonghorns-wbball",
     "clusterId": "04d9796e5d5d3c47"
-  },
-  {
-    "id": "0f9a9ff9e75c4e55",
-    "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109700/texas-longhorns-wake-forest-demon-deacons-game-time-tv-weather",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-31T22:10:28.000Z",
-    "snippet": "After 16 years, the No. 5 Texas Longhorns return to the Rose Bowl, the site of one their highest highs and lowest lows in modern history — the site of Vince…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758234.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "0f9a9ff9e75c4e55"
   },
   {
     "id": "f160dec556e6e29d",
@@ -2115,7 +2193,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "29bd97faad2c0d01"
+    "clusterId": "c119fb7abc8cd49a"
   },
   {
     "id": "0e0b2059b9dd8ee0",
@@ -2317,7 +2395,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "c6833d81e13aba26"
+    "clusterId": "c119fb7abc8cd49a"
   },
   {
     "id": "9551744804cc0a0d",
@@ -18190,7 +18268,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "d9f40a9cc0280d0a"
   },
   {
     "id": "50f27936732a3b6e",
@@ -18484,7 +18562,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -18805,7 +18883,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -18851,7 +18929,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -19123,7 +19201,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "32f4223f7988c689",
@@ -19201,7 +19279,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "d9f40a9cc0280d0a"
   },
   {
     "id": "27a00d79fe0a36a3",
@@ -19849,7 +19927,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "d9f40a9cc0280d0a"
   },
   {
     "id": "86619008f3eb51bb",
@@ -20128,7 +20206,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -20322,7 +20400,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "2e99721dec39f724",
@@ -20334,9 +20412,9 @@
     "publishedAt": "2026-12-20T00:22:43.000Z",
     "snippet": "AUSTIN, Texas (AP) — Two weeks ago, Arch Manning wore a sling on his throwing arm after taking a beating in a loss in the Southeastern Conference title game.",
     "image": {
-      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=2000&height=1500&coordinates=111%2C0%2C111%2C0",
+      "width": 2000,
+      "height": 1500
     },
     "topics": [
       "texas-football"
@@ -20350,7 +20428,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -20368,7 +20446,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "53074b291b71d183",
@@ -20391,7 +20469,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "1e43d455b00e45f9",
@@ -20413,7 +20491,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "31a2c63e044c4694",
@@ -20434,7 +20512,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "d9f40a9cc0280d0a"
   },
   {
     "id": "de54daf3980fe9b7",
@@ -20481,7 +20559,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "74dd451f2304489b",
@@ -20502,7 +20580,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "d9f40a9cc0280d0a",
@@ -20525,7 +20603,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "d9f40a9cc0280d0a"
   },
   {
     "id": "ae8f291abc375c06",
@@ -20546,7 +20624,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "a9930b14b07a4f1b",
@@ -20567,7 +20645,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "a5767b0284a6f317",
@@ -20695,7 +20773,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "209d8ef670fdf970",
@@ -20888,7 +20966,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "38de5f893d2a67f0",
@@ -20935,7 +21013,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "867cbba2b8dcfa6f",
@@ -20958,7 +21036,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "d24deee0b0d621fb",
@@ -21022,7 +21100,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "33d17360fdea3e28",
@@ -21104,7 +21182,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a9b83e37add4815d"
+    "clusterId": "bd9d30a075e6378a"
   },
   {
     "id": "454dbea9945610cf",
@@ -21152,95 +21230,6 @@
       "Scottie Scheffler"
     ],
     "clusterId": "67580c4d89b03400"
-  },
-  {
-    "id": "f1df8ec23c734081",
-    "title": "Desmond Howard says Arch Manning can improve his ‘perception’ in CFP",
-    "url": "https://www.saturdaydownsouth.com/news/college-football/desmond-howard-says-arch-manning-can-improve-his-perception-in-cfp/",
-    "source": "Saturday Down South",
-    "sourceHomepage": "https://www.saturdaydownsouth.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:45:36.000Z",
-    "snippet": "The Michigan legend believes Manning can quiet his doubters with a dominant College Football Playoff run for Texas.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-down-south",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "f1df8ec23c734081"
-  },
-  {
-    "id": "2883381c44a56bd4",
-    "title": "New Report Fuels Arch Manning Transfer Portal Speculation: 6 Potential Destinations, Including Miami & Indiana",
-    "url": "https://sports.yahoo.com/college-football/articles/report-fuels-arch-manning-transfer-193036738.html",
-    "source": "Sportsnaut",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:30:36.000Z",
-    "snippet": "While Texas star Arch Manning has hopes of carrying the Longhorns to the National Championship — starting with a matchup […]",
-    "image": {
-      "url": "https://media.zenfs.com/en/sportsnaut_articles_397/52cb30c78cf5b48d59b9a0a4752fcaf2.jpg",
-      "width": 2560,
-      "height": 1707
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "2883381c44a56bd4"
-  },
-  {
-    "id": "95cc83dae5106072",
-    "title": "Texas' Defensive Front Faces Critical Test Against Boise State's Explosive Offense",
-    "url": "https://www.si.com/college/texas/football/texas-defensive-front-faces-critical-test-against-boise-states-explosive-offense",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:30:00.000Z",
-    "snippet": "The Texas Longhorns will need a dominant performance from the defensive front against the Boise State Broncos",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4606,h_2590,x_488,y_163/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma59n83htjj74cmmpq.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "95cc83dae5106072"
-  },
-  {
-    "id": "a9b83e37add4815d",
-    "title": "No. 5 Texas vs. Boise State gamethread",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109183/no-5-texas-vs-boise-state-gamethread",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:30:00.000Z",
-    "snippet": "The No. 5 Texas Longhorns are hosting a College Football Playoff game at Darrell K Royal-Texas Memorial Stadium for the second time in three years with the…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2309956011.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "21dee9a7b90a216e",
