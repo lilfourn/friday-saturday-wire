@@ -4431,20 +4431,20 @@
     "summary": "Texas appears well positioned for 2027 as new eligibility rules could reduce the transfer market. The Protect College Sports Act is pending the president’s signature on January 1 and would limit transfers to one free pass as an undergraduate and one as a graduate student."
   },
   "bccbc690c2437576": {
-    "createdAt": "2027-01-01T02:20:27.671Z",
-    "inputHash": "e698e0ad08233b64",
+    "createdAt": "2027-01-01T08:43:29.326Z",
+    "inputHash": "24a897c3ed6a93ca",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Bleacher Report",
       "HEAVY",
       "CBS Sports",
+      "Sporting News",
+      "The Sporting News",
       "The Athletic",
-      "ClutchPoints",
-      "Austin Horns Fan",
-      "LA Times"
+      "ClutchPoints"
     ],
-    "summary": "Texas and Wake Forest made no changes to their Rose Bowl injury reports 24 hours before their College Football Playoff game. Texas lists Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Andre Cojoe out, while Wake Forest has Ty Clark III, Rushaun Tongue, Devin Cook and Isaac Nelson out. Colin Simmons and Ryan Wingo are good to go for Texas."
+    "summary": null
   },
   "bd37d0a82e93ec23": {
     "createdAt": "2026-12-29T06:45:47.066Z",
