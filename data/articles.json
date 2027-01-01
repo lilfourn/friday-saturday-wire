@@ -1,5 +1,326 @@
 [
   {
+    "id": "cc5da1a6a582565f",
+    "title": "Rose Bowl game postponed to Saturday due to weather",
+    "url": "https://www.kxan.com/football/rose-bowl-game-postponed-to-saturday-due-to-weather/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:06:33.000Z",
+    "snippet": "An email sent to media says that the weather risk \"makes postponement the responsible decision.\"",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP100106032541.jpg?w=900"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "kxan-horns-report",
+    "clusterId": "29bd97faad2c0d01"
+  },
+  {
+    "id": "73dd9c1a82c79d10",
+    "title": "Texas-Wake Forest Rose Bowl game postponed to Saturday due to severe weather, flooding",
+    "url": "https://cbsaustin.com/sports/texas-wake-forest-rose-bowl-game-postponed-to-saturday-due-to-severe-weather-flooding",
+    "source": "CBS Austin",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:03:58.000Z",
+    "snippet": "Texas-Wake Forest Rose Bowl game postponed to Saturday due to severe weather, flooding",
+    "image": {
+      "url": "https://cbsaustin.com/resources/media2/16x9/1280/986/center/90/9faff971-0978-4942-afc7-87e30a470511-RoseBowl.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "keye-sports",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "29bd97faad2c0d01"
+  },
+  {
+    "id": "a28978fb5a1fdaf2",
+    "title": "Texas vs. Wake Forest prediction, pick, odds, spread: Longhorns take on Demon Deacons in Rose Bowl",
+    "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-prediction-picks-odds-rose-bowl-cfp-quarterfinal-2026/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:03:49.000Z",
+    "snippet": "Texas returns to the Grandaddy of Them All for a showdown with high-flying Wake Forest, with a spot in the College Football Playoff semifinals on the line",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/30/5f5cd7b4-a077-40c6-a9fd-7acb3c410070/arch-scores-1.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "bccbc690c2437576"
+  },
+  {
+    "id": "98d14e8120b3b7d3",
+    "title": "Nick Saban picks Texas to beat Wake Forest in Rose Bowl",
+    "url": "https://www.yardbarker.com/college_football/articles/nick_saban_picks_texas_to_beat_wake_forest_in_rose_bowl/s1_13132_44786676",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:02:18.000Z",
+    "snippet": "Saban has seen his share of big college football games, and the former Alabama head coach has an obvious opinion about the College Football Playoff…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "bccbc690c2437576"
+  },
+  {
+    "id": "75d1c97b7a2fa4c3",
+    "title": "Texas vs Wake Forest Rose Bowl Weather Tracker",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-vs-wake-forest-rose-bowl-weather-tracker/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:01:20.000Z",
+    "snippet": "The weather has justifiably dominated discussion leading up to the 113th Rose Bowl, despite the game featuring the Texas Longhorns and Arch Manning, and a…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31131615/On3-afi-hookly20.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "0153a7d3a56c7262"
+  },
+  {
+    "id": "e00f7aea02b67214",
+    "title": "Rose Bowl officials finally make the decision to postpone Texas-Wake Forest CFP battle",
+    "url": "https://hookemheadlines.com/rose-bowl-officials-finally-make-decision-to-postpone-texas-wake-forest-cfp-battle",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:59:51.000Z",
+    "snippet": "The Texas Longhorns and Wake Forest Demon Deacons are going to have to wait a bit longer to see who will win the College Football Playoff matchup.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6000,h_3375,x_0,y_368/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mb99363qaqpv7vxa88.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "2eb851049187d0e4"
+  },
+  {
+    "id": "13ded9fa50d0cc35",
+    "title": "Where to watch Texas vs. Wake Forest: TV channel, kickoff time, odds, prediction for Rose Bowl",
+    "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-where-to-watch-tv-channel-stream-kickoff-time-rose-bowl-2027/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:57:57.000Z",
+    "snippet": "The Longhorns and Demon Deacons will meet Saturday afternoon in the last CFP quarterfinal",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/31/033f01cc-7d73-49e5-9934-afd3a033f5a8/wake.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0153a7d3a56c7262"
+  },
+  {
+    "id": "acc2f3b1373ccf19",
+    "title": "Rose Bowl CFP Quarterfinal: Texas, Wake Forest game postponed",
+    "url": "https://www.fox7austin.com/news/rose-bowl-texas-wake-forest-game-postponed",
+    "source": "FOX 7 Austin",
+    "sourceHomepage": "https://www.fox7austin.com/sports",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:56:54.000Z",
+    "snippet": "The Rose Bowl CFP Quarterfinal game between the Texas Longhorns and Wake Forest Demon Deacons has been postponed.",
+    "image": {
+      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2027/01/gettyimages-2311233471-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "fox7-sports",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0153a7d3a56c7262"
+  },
+  {
+    "id": "d1927312d1cb242f",
+    "title": "Rose Bowl postponed: Texas-Wake Forest CFP game new date & time",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-postponed-texas-wake-185527609.html",
+    "source": "The Big Lead",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:55:27.000Z",
+    "snippet": "The 2027 Rose Bowl has been postponed because of severe weather in California.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/058c842a8f0ab35316730f560df1f6efa1268d10d39501f0f6adbe63e4d77766/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2Fb09e084877c8d25293c78ffddad58f99.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0153a7d3a56c7262"
+  },
+  {
+    "id": "3e24d2b5fd80d250",
+    "title": "Texas vs. Wake Forest Postponed Amid Weather Safety Concerns at Rose Bowl",
+    "url": "https://www.si.com/college/texas/football/texas-vs-wake-forest-postponed-amid-weather-safety-concerns-at-rose-bowl",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:54:38.000Z",
+    "snippet": "Kickoff between Texas and Wake Forest at the Rose Bowl has been changed.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_8640,h_4860,x_0,y_845/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb990frnf1qzdry4xa.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0153a7d3a56c7262"
+  },
+  {
+    "id": "17e54eb191d37cc0",
+    "title": "Texas Longhorns Football: Rose Bowl Postponed!",
+    "url": "https://www.orangebloods.com/2027/01/01/texas-longhorns-football-rose-bowl-postponed/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:53:51.000Z",
+    "snippet": "The Rose Bowl announced on Friday afternoon that the game between Texas Longhorns Football and Wake Forest has been moved to Saturday afternoon.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/uploads/2025/06/29180157/sark.webp",
+      "width": 768,
+      "height": 599
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "orangebloods",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "29bd97faad2c0d01"
+  },
+  {
+    "id": "ab40d0370d2b30fe",
+    "title": "2027 Rose Bowl Game weather forecast: Heavy rain expected as Texas battles Wake Forest in CFP quarterfinal",
+    "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest-cfp-quarterfinal/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:43:33.000Z",
+    "snippet": "Rain has only impacted the Rose Bowl three times in the game's illustrious history",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/28/7bce888c-0567-4905-83a2-2e09e06a98dd/rosebwol.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "2eb851049187d0e4"
+  },
+  {
+    "id": "769f689b7353c11f",
+    "title": "Rose Bowl postponed to Saturday amid weather concerns, flooding",
+    "url": "https://on3.com/news/report-rose-bowl-postponed-to-saturday-amid-weather-concerns-flooding/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:43:08.000Z",
+    "snippet": "The 2027 Rose Bowl, which will serve as the College Football Playoff quarterfinal, between Texas and Wake Forest has been postponed to Saturday amid weather…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/29110305/2025-01-01T182309Z_1330593180_MT1USATODAY25095162_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-OHIO-STATE-AT-OREGON-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "29bd97faad2c0d01"
+  },
+  {
+    "id": "86dd9b8f90ecacb6",
+    "title": "Xavier Worthy claps back at former Chiefs WR on social media after vrial comment",
+    "url": "https://www.sportingnews.com/us/nfl/kansas-city-chiefs/news/xavier-worthy-claps-back-ex-chiefs-wr-social-media-comment/bb5edc4d8e56fb41f4bf1342",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:39:10.000Z",
+    "snippet": "Worthy is calling out a former Chiefs' WR and teammate prior to Week 17.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2025-09/USATSI_24730188.jpg?itok=cq_mHR6p"
+    },
+    "topics": [],
+    "feedId": "sporting-news",
+    "entities": [
+      "Xavier Worthy"
+    ],
+    "clusterId": "86dd9b8f90ecacb6"
+  },
+  {
+    "id": "638e9e0110f70ac4",
+    "title": "Texas vs. Wake Forest: Rose Bowl weather update calls for heavy rain",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-rose-182917077.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:29:17.000Z",
+    "snippet": "Heavy rain and flash flood warnings have hit Pasadena ahead of Texas' College Football Playoff quarterfinal against Wake Forest.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/9096e86a5c8c4d5287d40d05aceecbd851fc062e24ee71bc3fe16991b5c29110/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2F443a67d71dc153f4a82525ea734329f2.png",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0153a7d3a56c7262"
+  },
+  {
     "id": "f11da717860ce6be",
     "title": "Expect Mutual Interest Between this O-lineman and Texas When the Portal Opens",
     "url": "https://on3.com/teams/texas-longhorns/news/expect-mutual-interest-between-this-o-lineman-and-texas-when-the-portal-opens/",
@@ -79,7 +400,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "bccbc690c2437576"
   },
   {
     "id": "450055f0ec777e14",
@@ -273,7 +594,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "bccbc690c2437576"
   },
   {
     "id": "c396de6cb988544a",
@@ -414,33 +735,6 @@
     "clusterId": "96f046d8069b5221"
   },
   {
-    "id": "75d1c97b7a2fa4c3",
-    "title": "Texas vs Wake Forest Rose Bowl Weather Tracker",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-vs-wake-forest-rose-bowl-weather-tracker/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2027-01-01T15:31:07.000Z",
-    "snippet": "The weather has justifiably dominated discussion leading up to the 113th Rose Bowl, despite the game featuring the Texas Longhorns and Arch Manning, and a…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31131615/On3-afi-hookly20.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Wake Forest",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "20c22e4c61af62ae"
-  },
-  {
     "id": "59d53749e3fe4332",
     "title": "Texas’ 5 Keys to a Rose Bowl Victory Against Wake Forest",
     "url": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/3ac7ad50-09ab-453f-b9ee-ca165afcd2d5/episodes/f8bde75e-c541-400c-b8f9-638dd0869977/audio/128/default.mp3?aid=rss_feed&awCollectionId=3ac7ad50-09ab-453f-b9ee-ca165afcd2d5&awEpisodeId=f8bde75e-c541-400c-b8f9-638dd0869977&feed=RDJ7SGEI",
@@ -459,7 +753,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "0896e16a8bd27d91",
@@ -501,7 +795,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "2eb851049187d0e4"
   },
   {
     "id": "6bc32adaa307f55b",
@@ -542,7 +836,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "bccbc690c2437576"
   },
   {
     "id": "84686b1f9b734b84",
@@ -565,7 +859,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "2aac71022abeb9f1",
@@ -735,7 +1029,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "2ff4770b302f7845",
@@ -756,7 +1050,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "487bc5918b71d755",
@@ -777,7 +1071,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "be79896efb14ce00",
@@ -798,7 +1092,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "bccbc690c2437576"
   },
   {
     "id": "6eb16e8f5fd86fae",
@@ -821,7 +1115,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "b33ffc3d26e2d150",
@@ -868,7 +1162,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "96374b9252cd53ae",
@@ -931,7 +1225,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "3bdff0361d836c7e",
@@ -952,7 +1246,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "9bf02e68f56473b3",
@@ -1036,7 +1330,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "f0a15365bca4c4df",
@@ -1057,7 +1351,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "0e7323a5c45ca5df",
@@ -1234,7 +1528,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "bccbc690c2437576"
   },
   {
     "id": "2a5d584a3770164d",
@@ -1255,7 +1549,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "a608ff7d05e561a8",
@@ -1276,7 +1570,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "1f127d64b0603dd8",
@@ -1440,7 +1734,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "c8c329b4d714f77c",
@@ -1506,27 +1800,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "04d9796e5d5d3c47"
-  },
-  {
-    "id": "13ded9fa50d0cc35",
-    "title": "Where to watch Texas vs. Wake Forest: TV channel, kickoff time, odds, prediction for Rose Bowl",
-    "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-where-to-watch-tv-channel-stream-kickoff-time-rose-bowl-2027/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-31T22:23:50.000Z",
-    "snippet": "The Longhorns and Demon Deacons will meet in soggy Pasadena on Friday night in the last CFP quarterfinal",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/31/033f01cc-7d73-49e5-9934-afd3a033f5a8/wake.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "b35468920e6d08d0",
@@ -1672,7 +1945,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "f2bb6caee378263c"
   },
   {
     "id": "574424eaa8355d1e",
@@ -1732,7 +2005,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "da4c1a766e5044e0"
+    "clusterId": "29bd97faad2c0d01"
   },
   {
     "id": "0e0b2059b9dd8ee0",
@@ -1753,7 +2026,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "bf408ef058a1d6f1",
@@ -1826,7 +2099,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "19e3e295747a8d19",
@@ -1934,7 +2207,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "da4c1a766e5044e0"
+    "clusterId": "c6833d81e13aba26"
   },
   {
     "id": "9551744804cc0a0d",
@@ -2018,7 +2291,7 @@
     "athletes": [
       "Jelani McDonald"
     ],
-    "clusterId": "da4c1a766e5044e0"
+    "clusterId": "c119fb7abc8cd49a"
   },
   {
     "id": "236acdf9eb1672dd",
@@ -2201,7 +2474,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "3e5378fd07a95d10",
@@ -2763,7 +3036,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "da4c1a766e5044e0"
+    "clusterId": "a6e8e4935abf7ec5"
   },
   {
     "id": "20c22e4c61af62ae",
@@ -2786,7 +3059,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "ee14120240b80194",
@@ -2807,7 +3080,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "da4c1a766e5044e0"
+    "clusterId": "ee14120240b80194"
   },
   {
     "id": "3fdf72be266c50b1",
@@ -2979,7 +3252,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "da4c1a766e5044e0"
+    "clusterId": "5a2699bc24493e17"
   },
   {
     "id": "75a20144dd5e51dc",
@@ -3890,27 +4163,6 @@
       "Bijan Robinson"
     ],
     "clusterId": "114dcd5e182f59cb"
-  },
-  {
-    "id": "a28978fb5a1fdaf2",
-    "title": "Texas vs. Wake Forest prediction, pick, odds, spread: Longhorns take on Demon Deacons in Rose Bowl",
-    "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-prediction-picks-odds-rose-bowl-cfp-quarterfinal-2026/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-30T21:06:57.000Z",
-    "snippet": "Texas returns to the Grandaddy of Them All for a showdown with high-flying Wake Forest, with a spot in the College Football Playoff semifinals on the line",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/30/5f5cd7b4-a077-40c6-a9fd-7acb3c410070/arch-scores-1.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "43738b5cfbdc4932",
@@ -17020,7 +17272,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "99e8361ec7fd780f",
@@ -17553,7 +17805,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "283994bf85d5b678",
@@ -17699,7 +17951,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -18390,7 +18642,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "9161ac0c2dc78490"
   },
   {
     "id": "27aa36272949c2dd",
@@ -18443,7 +18695,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -18462,7 +18714,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "9a8b32e350e640d5",
@@ -18489,7 +18741,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -18725,7 +18977,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "13ee50bfe7974dad",
@@ -18761,7 +19013,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "32f4223f7988c689",
@@ -18988,7 +19240,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "d5955069ada2f7d2",
@@ -19196,7 +19448,7 @@
       "Boise State",
       "Steve Sarkisian"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "550afead621bcaf2",
@@ -19240,7 +19492,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "c4cfc532d189418c",
@@ -19301,7 +19553,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "14853e1790c70cae",
@@ -19320,7 +19572,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "eb5862531439b4a5",
@@ -19412,7 +19664,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "a2e1151e55ef54f6",
@@ -19527,7 +19779,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "d5a506d43d80f9b3",
@@ -19548,7 +19800,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "cbcff0291a650bdd",
@@ -19569,7 +19821,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "87bd11a8ffa870c1",
@@ -19592,7 +19844,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "87bd11a8ffa870c1"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "70477243e32cbe75",
@@ -19616,7 +19868,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -19640,7 +19892,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "16b644cf2bf933c3",
@@ -19706,7 +19958,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "5143f1a578970634",
@@ -19766,7 +20018,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -19918,7 +20170,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -19960,7 +20212,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "2e99721dec39f724",
@@ -19988,7 +20240,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -20006,7 +20258,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "53074b291b71d183",
@@ -20029,7 +20281,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "1e43d455b00e45f9",
@@ -20051,7 +20303,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "31a2c63e044c4694",
@@ -20119,7 +20371,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "74dd451f2304489b",
@@ -20140,7 +20392,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "d9f40a9cc0280d0a",
@@ -20184,7 +20436,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "a9930b14b07a4f1b",
@@ -20205,7 +20457,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "a5767b0284a6f317",
@@ -20333,7 +20585,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "209d8ef670fdf970",
@@ -20503,7 +20755,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "9161ac0c2dc78490"
   },
   {
     "id": "91f76d1a6f77d326",
@@ -20526,7 +20778,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "38de5f893d2a67f0",
@@ -20573,7 +20825,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "867cbba2b8dcfa6f",
@@ -20596,7 +20848,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "d24deee0b0d621fb",
@@ -20660,7 +20912,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "33d17360fdea3e28",
@@ -20742,7 +20994,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "454dbea9945610cf",
@@ -20878,7 +21130,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "c3c606c5c7cdcd7f",
@@ -20944,7 +21196,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "790155078c624b8c"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "a47eec36be246865",
@@ -20987,278 +21239,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "790155078c624b8c"
-  },
-  {
-    "id": "7af66cb9929173e1",
-    "title": "Daniel Jeremiah Talks Arch Manning's Future, Floats Bold Transfer Landing Spot Amid NFL Draft Buzz",
-    "url": "https://bleacherreport.com/articles/25546971-daniel-jeremiah-talks-arch-mannings-future-floats-bold-transfer-landing-spot-amid-nfl-draft-buzz",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:03:38.000Z",
-    "snippet": "NFL Network draft analyst Daniel Jeremiah floated Notre Dame as a potential landing spot for Arch Manning should the quarterback wait another year to declare…",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2308394069_0_large_cropped.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "7af66cb9929173e1"
-  },
-  {
-    "id": "790155078c624b8c",
-    "title": "Texas vs. Boise State Live Updates: CFP score, highlights, analysis",
-    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-boise-state-live-185816799.html",
-    "source": "Longhorns Wire",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T18:58:16.000Z",
-    "snippet": "Texas Longhorns host Boise State in the first round of College Football Playoff.",
-    "image": {
-      "url": "https://s.yimg.com/lo/mysterio/api/9309ab6bdc3b48fee96dd35eb6d8e4dd387bee395648ae25ec778e0f6d034220/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2Fbde2f597bb3f299281e34583f81d2e18.png",
-      "width": 1200,
-      "height": 675
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "790155078c624b8c"
-  },
-  {
-    "id": "a0e8750c21ef096d",
-    "title": "Longhorns Quarterback Arch Manning Gives $100,000 to Austin's Hand to Hold for NICU Families",
-    "url": "https://ouraustin.org/news/2026/12/19/arch-manning-hand-to-hold-donation",
-    "source": "Our Austin",
-    "sourceHomepage": "https://ouraustin.org",
-    "kind": "article",
-    "publishedAt": "2026-12-19T18:46:49.209Z",
-    "snippet": "St. David's HealthCare announced the Dec. 15 gift, which follows Manning's 2023 donation from his first trading card sale.",
-    "image": {
-      "url": "https://images.highwise.com/media/business.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "ouraustin-news",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "a0e8750c21ef096d"
-  },
-  {
-    "id": "a74d55c1914a7997",
-    "title": "OTF Hangout: CFP Reactions! | FINAL Boise State Preview | Latest Injury Updates | Texas Football",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/e7c0e5fe-4b4c-45f6-bc20-b806a2f33016/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=e7c0e5fe-4b4c-45f6-bc20-b806a2f33016&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-19T18:32:33.000Z",
-    "snippet": "OTF Hangout is LIVE reacting to College Football Playoff action!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a74d55c1914a7997"
-  },
-  {
-    "id": "0f00430328e1fe45",
-    "title": "Texas vs. Boise State Picks, Predictions: Updated Odds, Expert Best Bets for College Football Playoff",
-    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-boise-state-picks-121522398.html",
-    "source": "Action Network",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T18:30:22.000Z",
-    "snippet": "Read Texas Longhorns vs. Boise State Broncos picks, predictions, odds and best bets for the College Football Playoff on Dec. 19.",
-    "image": {
-      "url": "https://media.zenfs.com/en/action_network_147/4a9e3b773c0c699f568bc70b7ea940b9.png_up.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "0f00430328e1fe45"
-  },
-  {
-    "id": "f5a0b0f7622eed6b",
-    "title": "Texas Has an Advantage Against Boise State That Goes Beyond Talent",
-    "url": "https://www.si.com/college/texas/football/texas-has-an-advantage-against-boise-state-that-goes-beyond-talent",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-19T18:00:00.000Z",
-    "snippet": "No College Football Playoff participant has faced a tougher schedule than Texas this season, while none has faced an easier one than Boise State",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6321,h_3555,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma5fazzs9grmw9j1vb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "f5a0b0f7622eed6b"
-  },
-  {
-    "id": "5d19509b8531dbbf",
-    "title": "NFL scouts reportedly disagree on whether Arch Manning could be a first-round pick in 2027",
-    "url": "https://www.yardbarker.com/college_football/articles/nfl_scouts_reportedly_disagree_on_whether_arch_manning_could_be_a_first_round_pick_in_2027/s1_13132_44734507",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-19T17:41:17.000Z",
-    "snippet": "Manning has been hyped since his freshman year, but his career has been a mixed bag since he arrived in Austin.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "5d19509b8531dbbf"
-  },
-  {
-    "id": "32f05714750062c4",
-    "title": "ESPN College GameDay makes picks for CFP first round",
-    "url": "https://on3.com/news/espn-college-gameday-makes-picks-cfp-first-round-playoff/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T16:59:25.000Z",
-    "snippet": "After one game on Friday, three more first-round matchups will take place Saturday as the College Football Playoff gets underway.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19075203/On3-college-gameday-hookly-1.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "32f05714750062c4"
-  },
-  {
-    "id": "bff35de7a4c456f1",
-    "title": "Every Playoff Snap Matters for the Draft Futures of Texas' Top Longhorns",
-    "url": "https://on3.com/teams/texas-longhorns/news/every-playoff-snap-matters-for-the-draft-futures-of-texas-top-longhorns/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T16:47:03.000Z",
-    "snippet": "Arch Manning, Cam Coleman and Maraad Watson all have NFL choices to make, and how deep Texas goes in the playoff could tip them.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/31213713/watson.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Arch Manning",
-      "Cam Coleman",
-      "Maraad Watson"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Maraad Watson"
-    ],
-    "clusterId": "bff35de7a4c456f1"
-  },
-  {
-    "id": "c6d8466cddc2d027",
-    "title": "Arch Manning's NFL Draft Stock Evaluated by Scouts Ahead of Texas' CFP Opener vs. Boise State",
-    "url": "https://bleacherreport.com/articles/25546948-arch-mannings-nfl-draft-stock-evaluated-scouts-ahead-texas-cfp-opener-vs-boise-state",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T16:46:31.000Z",
-    "snippet": "As Arch Manning gets ready to lead Texas into the College Football Playoff on Saturday, the debate over his NFL draft stock remains very unsettled after an…",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2308362472_large_cropped.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Arch Manning",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "c6d8466cddc2d027"
-  },
-  {
-    "id": "024033dd02ed094f",
-    "title": "Texas Football and Boise State Bring Different Playoff Experiences Into Saturday’s First-Round Matchup",
-    "url": "https://www.si.com/college/texas/football/texas-football-and-boise-state-bring-different-playoff-experiences-into-saturdays-first-round-matchup",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-19T16:30:00.000Z",
-    "snippet": "Texas takes on Boise State in the first round of the College Football Playoff on Saturday Afternoon.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4074,h_2291,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma6a09fwxtxchap2ph.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "024033dd02ed094f"
-  },
-  {
-    "id": "e972ff070a2b2fa9",
-    "title": "Nick Saban hits the nail on the head on how Texas needs to play for Arch Manning to succeed",
-    "url": "https://hookemheadlines.com/nick-saban-hits-the-nail-on-the-head-on-how-texas-needs-to-play-for-arch-manning-to-succeed",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T16:30:00.000Z",
-    "snippet": "Nick Saban hits the nail on the head on how Texas needs to play for Arch Manning to succeed, and the greatest coach of all time, Nick Saban, knows it.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5000,h_2812,x_0,y_359/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma7gpvwghk38wg52t7.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "e972ff070a2b2fa9"
+    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "21dee9a7b90a216e",
