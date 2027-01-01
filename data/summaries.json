@@ -2784,6 +2784,22 @@
     ],
     "summary": "Bill Simmons floated a hypothetical trade sending Rockets Kevin Durant and Steven Adams for Jaylen Brown, and argued the Rockets would take an on-court production downgrade. He cited Durant’s greater efficiency and 40.8% shooting from 3-point range since 2021-22. Durant is owed $43.9 million this season, compared with Brown’s $57.1 million."
   },
+  "75d1c97b7a2fa4c3": {
+    "createdAt": "2027-01-01T15:38:59.607Z",
+    "inputHash": "c93b9fac23c1c042",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "Inside Texas Football",
+      "CBS Sports",
+      "AZCentral | The Arizona Republic",
+      "Action Network",
+      "Longhorns Wire",
+      "Sporting News",
+      "The Sporting News"
+    ],
+    "summary": "No. 5 Texas and No. 4 Wake Forest remain set to play the 113th Rose Bowl tonight, a College Football Playoff quarterfinal, at 7:00 p.m. CT/5:00 p.m. PT. Heavy rain is expected to taper off closer to kickoff, but a tornado warning has been issued for the Los Angeles area. The Rose Parade has been postponed to Saturday morning."
+  },
   "75f914d72bf2e006": {
     "createdAt": "2026-12-20T23:39:35.884Z",
     "inputHash": "227d07d020f69cb1",
@@ -4426,20 +4442,18 @@
     "summary": "Texas appears well positioned for 2027 as new eligibility rules could reduce the transfer market. The Protect College Sports Act is pending the president’s signature on January 1 and would limit transfers to one free pass as an undergraduate and one as a graduate student."
   },
   "bccbc690c2437576": {
-    "createdAt": "2027-01-01T08:43:29.326Z",
-    "inputHash": "24a897c3ed6a93ca",
+    "createdAt": "2027-01-01T15:38:59.607Z",
+    "inputHash": "c365645a7b7eec0e",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Bleacher Report",
       "HEAVY",
-      "CBS Sports",
-      "Sporting News",
-      "The Sporting News",
-      "The Athletic",
-      "ClutchPoints"
+      "Talk 1370",
+      "ClutchPoints",
+      "USA TODAY Sports"
     ],
-    "summary": null
+    "summary": "Texas and Wake Forest made no changes to their injury reports 24 hours before the 2027 Rose Bowl. Texas lists Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Andre Cojoe as out, while Colin Simmons and Ryan Wingo are good to go. Kanu and Smothers are making progress and could likely be available for the semifinal round, while Wake Forest lists Ty Clark III, Rushaun Tongue, Devin Cook and Isaac Nelson as out."
   },
   "bd37d0a82e93ec23": {
     "createdAt": "2026-12-29T06:45:47.066Z",
@@ -4979,16 +4993,6 @@
       "Hook 'Em Headlines"
     ],
     "summary": "Andre Cojoe appeared to be stuck on the bench as Texas warmed up for the College Football Playoff. The Longhorns' offensive lineman did not warm up with the starting five as he usually did."
-  },
-  "d26236efb441a05f": {
-    "createdAt": "2026-12-20T03:14:51.711Z",
-    "inputHash": "7c57d845e386cc1a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Sporting News",
-      "CBS Sports"
-    ],
-    "summary": "Texas starting quarterback Arch Manning is considering his NFL future before the Longhorns' first-round game against Boise State. His camp held preliminary conversations earlier this season with other programs about a potential transfer for 2027, so the NFL draft is not his only option."
   },
   "d297d03ff1aecd5b": {
     "createdAt": "2026-12-21T13:13:19.139Z",
@@ -5586,6 +5590,15 @@
       "Hook 'Em Headlines"
     ],
     "summary": null
+  },
+  "e9e1d481e1e9f8a6": {
+    "createdAt": "2027-01-01T15:38:59.607Z",
+    "inputHash": "c09303b31e7f2be5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ESPN"
+    ],
+    "summary": "Brad Jackson is set to enter the transfer portal after two seasons as Texas State's starting quarterback. He has more than 8,200 total yards and 81 career touchdowns with the Bobcats."
   },
   "e9f47e0c5a52a8d0": {
     "createdAt": "2026-12-30T15:12:23.312Z",
