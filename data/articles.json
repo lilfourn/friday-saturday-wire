@@ -1,5 +1,47 @@
 [
   {
+    "id": "6ab02c9f28e0867e",
+    "title": "Arch Manning doesn't know his future plans, but Texas QB doesn't anticipate them including popular reality TV show",
+    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_doesnt_know_his_future_plans_but_texas_qb_doesnt_anticipate_them_including_popular_reality_tv_show/s1_13132_44783476",
+    "source": "Yardbarker",
+    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
+    "kind": "article",
+    "publishedAt": "2027-01-01T05:57:07.000Z",
+    "snippet": "The only time Texas Longhorns junior quarterback Arch Manning will dispense roses is during this week's Rose Bowl.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yardbarker-texas",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "6ab02c9f28e0867e"
+  },
+  {
+    "id": "1ff50a505fb4f114",
+    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/what-time-rose-bowl-channel-schedule-stream-wake-forest-texas-cfp/eb9402f7df10deac5ff91372",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T05:50:01.000Z",
+    "snippet": "The Rose Bowl is in a different time slot than usual this year.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR%202.jpg?itok=a_h1gLvE"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
     "id": "be897a6f561aa257",
     "title": "Inside Texas transfer portal promo: Subscribe NOW for 75% off exclusive access",
     "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-transfer-portal-poromo-sign-up-now-exclusive-access-longhorns-football/",
@@ -626,27 +668,6 @@
       "Arch Manning"
     ],
     "clusterId": "b9a15fa69bfa6130"
-  },
-  {
-    "id": "6ab02c9f28e0867e",
-    "title": "Arch Manning doesn't know his future plans, but Texas QB doesn't anticipate them including popular reality TV show",
-    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_doesnt_know_his_future_plans_but_texas_qb_doesnt_anticipate_them_including_popular_reality_tv_show/s1_13132_44783476",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-31T21:08:55.000Z",
-    "snippet": "The only time Texas Longhorns junior quarterback Arch Manning will dispense roses is during this week's Rose Bowl.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "6ab02c9f28e0867e"
   },
   {
     "id": "e2b1ff24408fec57",
@@ -21292,29 +21313,6 @@
       "Justin Tucker"
     ],
     "clusterId": "9d0c0b818ebd17c2"
-  },
-  {
-    "id": "33595399ee4ca2e4",
-    "title": "College Football Playoff Game: Boise State Broncos in Austin",
-    "url": "https://austinhornsfan.com/college-football-playoff-game-boise-state-broncos-in-austin/",
-    "source": "Austin Horns Fan",
-    "sourceHomepage": "https://austinhornsfan.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T19:10:02.000Z",
-    "snippet": "Photo from The Daily Texan No. 5 Texas Longhorns vs. No. 12 Boise State Broncos The University of Texas welcomes…",
-    "image": {
-      "url": "https://austinhornsfan.com/wp-content/uploads/2026/11/img_9836.jpg",
-      "width": 1290,
-      "height": 736
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "austin-horns-fan",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "33595399ee4ca2e4"
   },
   {
     "id": "21dee9a7b90a216e",
