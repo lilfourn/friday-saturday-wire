@@ -1977,17 +1977,6 @@
     ],
     "summary": "Texas started SEC play with a win over Georgia that gave the Longhorns their first conference victory of the season."
   },
-  "501ed0b42520a8ea": {
-    "createdAt": "2026-12-22T03:08:48.776Z",
-    "inputHash": "bc5ffc51e29450e2",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "ClutchPoints",
-      "Saturday Down South",
-      "Yardbarker"
-    ],
-    "summary": "Texas quarterback Arch Manning could shape the Longhorns’ College Football Playoff chances, with Desmond Howard saying he can quiet his doubters. Howard believes a dominant playoff run can improve Manning’s perception. Texas enters the playoff as the No. 5 seed."
-  },
   "50ad4628c60d7548": {
     "createdAt": "2026-12-27T23:11:16.958Z",
     "inputHash": "bfa9d08402837184",
@@ -3595,6 +3584,24 @@
     ],
     "summary": "Greg McElroy urged Texas quarterback Arch Manning to keep it simple against Wake Forest, telling him to take what the defense gives him. Manning has thrown 26 touchdowns and 12 interceptions this season, while Wake Forest has turned the ball over seven times, ahead of the College Football Playoff quarterfinal."
   },
+  "96f046d8069b5221": {
+    "createdAt": "2027-01-01T16:13:49.614Z",
+    "inputHash": "6d7571bfbdff09d0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Longhorns On SI"
+    ],
+    "summary": null
+  },
+  "9735d8cf203b84c0": {
+    "createdAt": "2027-01-01T16:13:49.614Z",
+    "inputHash": "d819d14ccbe39eb4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "982050df620bdd10": {
     "createdAt": "2026-12-23T06:20:28.376Z",
     "inputHash": "642a7c3cb1ce61e2",
@@ -4159,17 +4166,6 @@
     ],
     "summary": "Miami Dolphins activate rookie linebacker Trey Moore from injured reserve for Sunday’s game against the Los Angeles Chargers. Moore, a fourth-round pick this year, suffered an ankle injury in the preseason and could make his NFL debut in Week 16. Miami also signed defensive tackle Junior Tafuna and elevated safety Major Burns and wide receiver AJ Henning."
   },
-  "afb0ddee602927cb": {
-    "createdAt": "2026-12-20T04:38:47.212Z",
-    "inputHash": "7c14fd3ede87ef28",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines",
-      "Action Network",
-      "Longhorns On SI"
-    ],
-    "summary": "Texas faces Boise State in the first round of the College Football Playoff on Saturday afternoon, December 19, with the Longhorns heavily favored over their Group of Six opponent."
-  },
   "afff330e182b5b8a": {
     "createdAt": "2026-12-21T18:38:26.968Z",
     "inputHash": "0ce615b99be17ded",
@@ -4651,6 +4647,15 @@
     ],
     "summary": "No. 3 Texas stayed perfect, beating Harvard 76-60 Monday at Moody Center to finish 16-0 and close out its nonconference schedule. Madison Booker moved to second on the program's all-time scoring list with a late first-quarter 3-pointer and led the Longhorns with 18 points. Texas opens its Southeastern Conference slate against Georgia at 1 p.m. CT on New Year's Eve in Athens, Georgia."
   },
+  "c396de6cb988544a": {
+    "createdAt": "2027-01-01T16:13:49.614Z",
+    "inputHash": "03d28ca61b6f4d63",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": null
+  },
   "c3b0e1ee0e52b2b5": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "e53345df65672a7c",
@@ -4912,15 +4917,6 @@
       "USA TODAY Sports"
     ],
     "summary": "Kevin Durant is disputing Nike's decision to end their nearly 20-year partnership. His lawyer, Alex Spiro, accused Nike Tuesday of wrongfully terminating the contract over Durant's backing of a rival youth basketball circuit. Spiro alleges anti-competitive behavior and points to Nike's declining stock, and Durant said he was shocked and saddened."
-  },
-  "ccb2a25c0d81568f": {
-    "createdAt": "2026-12-20T02:38:01.009Z",
-    "inputHash": "5aca7aeee64f22ff",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Athletic"
-    ],
-    "summary": "No. 3 Texas beat No. 16 Duke 84-80 Saturday at the Players Era Women’s Basketball Showcase. Madison Booker led the Longhorns with a game-high 37 points and took over the third quarter, scoring 16 points on 6-of-8 shooting while outscoring Duke’s entire lineup. She went 4-for-4 at the free-throw line in the final 26 seconds as Texas held on after Duke cut the lead to one."
   },
   "cce9498e1457b0d3": {
     "createdAt": "2026-12-28T02:20:29.655Z",
@@ -5958,15 +5954,6 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines"
-    ],
-    "summary": null
-  },
-  "f91e1d218cb4b035": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "84f83643311a1c14",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
     ],
     "summary": null
   },
