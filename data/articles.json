@@ -63,6 +63,78 @@
     "clusterId": "26bce4063bbecfb3"
   },
   {
+    "id": "0e7323a5c45ca5df",
+    "title": "OTF Clubhouse: LIVE From State Social House! | Texas Football",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/67a2e80a-8633-41c9-bfd8-6faef47058d5/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=67a2e80a-8633-41c9-bfd8-6faef47058d5&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2027-01-01T05:16:09.000Z",
+    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "clusterId": "0e7323a5c45ca5df"
+  },
+  {
+    "id": "2f92e51d496a20e4",
+    "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
+    "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T05:03:49.000Z",
+    "snippet": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "2f92e51d496a20e4"
+  },
+  {
+    "id": "7dd6b9928cf4eedb",
+    "title": "Arch Manning sidesteps future talk, says Texas ready for Rose Bowl rain",
+    "url": "https://www.espn.com/college-football/story/_/id/50930899/arch-manning-avoids-future-talk-says-texas-ready-rain",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T05:03:49.000Z",
+    "snippet": "While avoiding questions on his future in the NFL or transfer portal, Texas quarterback Arch Manning said his team is prepared for the Rose Bowl weather woes.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "ebc82591e6d35240"
+  },
+  {
+    "id": "f2601d0d0de07955",
+    "title": "Lopez, Wake focused on CFP matchup with Texas, not Dickert departure",
+    "url": "https://www.espn.com/college-football/story/_/id/50932326/gio-lopez-wake-forest-focused-cfp-not-dickert-exit",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T05:03:49.000Z",
+    "snippet": "Wake Forest QB Gio Lopez said the team has rallied around each other after the departure of coach Jake Dickert prior to the CFP quarterfinal vs. Texas.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "f2601d0d0de07955"
+  },
+  {
     "id": "be897a6f561aa257",
     "title": "Inside Texas transfer portal promo: Subscribe NOW for 75% off exclusive access",
     "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-transfer-portal-poromo-sign-up-now-exclusive-access-longhorns-football/",
@@ -863,6 +935,21 @@
     "clusterId": "ebbd51ffc8524593"
   },
   {
+    "id": "a67c5de5421698fe",
+    "title": "\"Curry saved this guy from being another James Harden\" - NBA Fans Lose It As Steph Curry & Kevin Durant Chops It Up On Sidelines In Viral Moment",
+    "url": "https://www.sportskeeda.com/basketball/news-curry-saved-guy-another-james-harden-nba-fans-lose-it-as-steph-curry-kevin-durant-chops-it-up-on-sidelines-in-viral-moment",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-31T20:25:56.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "a67c5de5421698fe"
+  },
+  {
     "id": "450055f0ec777e14",
     "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
     "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-live-weather-updates-001401866.html",
@@ -1472,6 +1559,21 @@
     "clusterId": "ebc82591e6d35240"
   },
   {
+    "id": "9d9ff5b7dedbcdac",
+    "title": "\"Just thank Durant\" - Eddie Johnson Throws Kevin Durant Into Michael Jordan vs LeBron James GOAT Debate With Shocking Take",
+    "url": "https://www.sportskeeda.com/basketball/news-just-thank-durant-eddie-johnson-throws-kevin-durant-into-michael-jordan-vs-lebron-james-goat-debate-with-shocking-take",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2026-12-31T18:02:58.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "9d9ff5b7dedbcdac"
+  },
+  {
     "id": "ac3b40194bd400d7",
     "title": "Steve Sarkisian and Texas aren't ducking any smoke (or rain) at the Rose Bowl",
     "url": "https://hookemheadlines.com/steve-sarkisian-texas-longhorns-arent-ducking-any-smoke-or-rain-at-rose-bowl",
@@ -1999,6 +2101,21 @@
     "clusterId": "e4e5ae4fcbd0b645"
   },
   {
+    "id": "77e4e5fe61b30a10",
+    "title": "Texas' Rose Bowl magic, Notre Dame's Cotton Bowl wins: CFP quarterfinal history at sites",
+    "url": "https://www.espn.com/college-football/story/_/id/50924352/college-football-quarterfinals-site-notable-games",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2026-12-31T13:57:11.000Z",
+    "snippet": "For some teams, their College Football Playoff quarterfinal site brings memories their fans will never forget.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "clusterId": "77e4e5fe61b30a10"
+  },
+  {
     "id": "eca512a275036e5e",
     "title": "2027 National Player of the Year Polymarket Odds updated after Week 8",
     "url": "https://on3.com/pro/news/2027-national-player-of-the-year-polymarket-odds-updated-after-week-8/",
@@ -2168,24 +2285,6 @@
     "clusterId": "54accab5fd4db803"
   },
   {
-    "id": "2f92e51d496a20e4",
-    "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
-    "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-31T06:24:17.000Z",
-    "snippet": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "2f92e51d496a20e4"
-  },
-  {
     "id": "a8a0312026957afe",
     "title": "Men’s College Basketball Rankings: Texas Is 14-0 and Second in the Coaches Poll. We Have It 15th",
     "url": "https://www.yardbarker.com/general_sports/articles/mens_college_basketball_rankings_texas_is_14_0_and_second_in_the_coaches_poll_we_have_it_15th/s1_17668_44780775",
@@ -2345,7 +2444,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01001632/Pn6Frja.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01021157/BT9IdBm.jpg"
     },
     "topics": [
       "texas-football"
@@ -20402,7 +20501,7 @@
     "entities": [
       "Steve Sarkisian"
     ],
-    "clusterId": "790795a95d3b751c"
+    "clusterId": "f91e1d218cb4b035"
   },
   {
     "id": "cefe6831e903d4ee",
@@ -21141,7 +21240,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2f0db707aa6c0a58"
+    "clusterId": "55d8330cfe7a97d4"
   },
   {
     "id": "76b77137ceef4001",
@@ -21182,136 +21281,6 @@
     ],
     "feedId": "yahoo-ncaaf",
     "clusterId": "8d1cdbf6a616c29b"
-  },
-  {
-    "id": "0480a885ebe89382",
-    "title": "Longhorns women’s sports news: Texas volleyball’s Torrey Stafford earns fourth career All-America honor",
-    "url": "https://www.burntorangenation.com/texas-longhorns-womens-basketball/109105/torrey-stafford-all-american-texas-longhorns",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T20:42:00.000Z",
-    "snippet": "Texas Longhorns volleyball’s Torrey Stafford added another accolade to her résumé this week as she earned All-America recognition for a fourth consecutive…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/stafford_356e00.jpeg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "bon-all",
-    "athletes": [
-      "Torrey Stafford"
-    ],
-    "clusterId": "0480a885ebe89382"
-  },
-  {
-    "id": "790795a95d3b751c",
-    "title": "Steve Sarkisian Reveals Why Texas is Built For Another College Football Playoff Run",
-    "url": "https://www.si.com/college/texas/football/steve-sarkisian-reveals-why-texas-is-built-for-another-college-football-playoff-run",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-18T20:35:37.000Z",
-    "snippet": "Can the Texas Longhorns finally break through in the CFP?",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4955,h_2787,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma56q916jzh8g59mpb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Steve Sarkisian"
-    ],
-    "clusterId": "790795a95d3b751c"
-  },
-  {
-    "id": "61b5d873e8d34937",
-    "title": "Texas Faces Six Notable Absences Ahead Of College Football Playoff Opener",
-    "url": "https://sports.yahoo.com/college-football/articles/texas-faces-six-notable-absences-201500577.html",
-    "source": "SEC Country",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T20:15:00.000Z",
-    "snippet": "AUSTIN, Texas — The No. 5 Texas Longhorns (10-3) will enter Saturday’s College Football Playoff matchup against No. 12 Boise State (11-2) without several…",
-    "image": {
-      "url": "https://media.zenfs.com/en/sec_country_157/87a57b6213cedf5c37ad2d0fd557ae97.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "61b5d873e8d34937"
-  },
-  {
-    "id": "37f07eaef4efca64",
-    "title": "“Not Happening”: Tensions Rise for Steve Sarkisian’s Texas as ESPN’s Paul Finebaum Takes Pointed Shot at Arch Manning",
-    "url": "https://sports.yahoo.com/college-football/articles/not-happening-tensions-rise-steve-200807733.html",
-    "source": "EssentiallySports",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T20:08:07.000Z",
-    "snippet": "Steve Sarkisian’s Texas team has plenty to prove after its recent setbacks, and the spotlight on the Longhorns isn’t fading anytime soon.",
-    "image": {
-      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/2a078f076448e3b58d7f7f7c9b8413e5.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Steve Sarkisian",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "37f07eaef4efca64"
-  },
-  {
-    "id": "399ab8a182a720f7",
-    "title": "Tracking potential Texas transfer portal targets: Auburn LB Xavier Atkins addresses dismissal",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/108406/texas-longhorns-transfer-portal-targets-xavier-atkins",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T20:02:02.000Z",
-    "snippet": "As the No. 5 Texas Longhorns prepare to face off against the Boise State Broncos in the first round of the College Football Playoff, the NCAA transfer portal…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2297972739.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "399ab8a182a720f7"
-  },
-  {
-    "id": "2f0db707aa6c0a58",
-    "title": "2 reasons Texas should glide past Boise State and 2 reasons to worry about the CFP 1st round",
-    "url": "https://hookemheadlines.com/2-reasons-texas-should-glide-past-boise-state-and-2-reasons-to-worry-about-cfp-1st-round",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T20:00:01.000Z",
-    "snippet": "The Texas Longhorns should be just fine against the Boise State Broncos, but nobody can afford to look past this College Football Playoff game quite yet.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2557,h_1438,x_0,y_509/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma4xxcpnj6j3d5pnr4.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "2f0db707aa6c0a58"
   },
   {
     "id": "21dee9a7b90a216e",

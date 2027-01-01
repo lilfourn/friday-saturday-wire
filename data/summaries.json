@@ -100,15 +100,6 @@
     ],
     "summary": null
   },
-  "0480a885ebe89382": {
-    "createdAt": "2026-12-18T21:37:45.855Z",
-    "inputHash": "8f8e9deccec1e544",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Torrey Stafford earned second-team All-America honors from the American Volleyball Coaches Association, her fourth consecutive All-America selection. The Texas outside hitter started all 27 matches this season and led the team with 443 kills and 23 service aces."
-  },
   "0487a2aefdb7bc61": {
     "createdAt": "2026-12-28T05:15:07.196Z",
     "inputHash": "f3dc5f765fbf0dd5",
@@ -1286,18 +1277,6 @@
     ],
     "summary": "No. 3 Texas beat No. 10 UCLA 63-52 Sunday night at the Players Era Showcase, using full-court pressure and on-ball defense to disrupt the Bruins. Bryanna Preston helped force 28 UCLA turnovers, then made a floater at the end of the third quarter to give Texas a two-point lead. UCLA freshman Somto Okafor played a season-high 34 minutes and was the primary defender on Madison Booker."
   },
-  "2f0db707aa6c0a58": {
-    "createdAt": "2026-12-21T23:38:21.874Z",
-    "inputHash": "42b9dd9714312419",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines",
-      "SEC Country",
-      "The Morning Kick-Off",
-      "Horns247 Podcast"
-    ],
-    "summary": null
-  },
   "2f90b62868601e98": {
     "createdAt": "2026-12-30T16:14:34.331Z",
     "inputHash": "422cc14ae5b9982e",
@@ -1512,15 +1491,6 @@
     ],
     "summary": "Arch Manning threw a backward pass in Texas’ first-round College Football Playoff game against Boise State, and Boise linebacker Boen Phelps recovered it for a 49-yard touchdown. The play cut Texas’ lead to 15, with the score 27-12. The mistake came while the broadcast discussed whether Manning could be a first-round NFL draft pick."
   },
-  "37f07eaef4efca64": {
-    "createdAt": "2026-12-18T20:37:10.304Z",
-    "inputHash": "2fefdbbc646f4f86",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "EssentiallySports"
-    ],
-    "summary": "Paul Finebaum said on the ESPN Big Day that he does not believe Arch Manning's Texas can beat Georgia. He predicted Georgia and Notre Dame will meet in the College Football Playoff final, with the Bulldogs winning their third national championship of the decade."
-  },
   "38de5f893d2a67f0": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "c10ba8db9c21a508",
@@ -1548,15 +1518,6 @@
       "Burnt Orange Nation"
     ],
     "summary": "Derek Williams will return to Texas for a fifth season in 2027 after withdrawing from the transfer portal. The safety recorded 63 tackles through the first 14 games of the 2026 season after taking on a bigger role when junior Kobe Black dealt with injuries."
-  },
-  "399ab8a182a720f7": {
-    "createdAt": "2026-12-18T20:12:35.285Z",
-    "inputHash": "db496468b3863874",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "Texas is tracking potential transfer portal targets as the Longhorns prepare for the College Football Playoff first round against Boise State. Auburn linebacker Xavier Atkins, dismissed in October, took responsibility for what he could have handled differently without giving specifics. He led Auburn last season with 84 tackles, 17.0 tackles for loss and 9.0 sacks, and is ranked the top linebacker in the portal."
   },
   "3a472ebf45944305": {
     "createdAt": "2026-12-28T22:13:40.717Z",
@@ -2455,15 +2416,6 @@
     ],
     "summary": null
   },
-  "61b5d873e8d34937": {
-    "createdAt": "2026-12-18T20:37:10.304Z",
-    "inputHash": "fbcaf6752899a6a8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SEC Country"
-    ],
-    "summary": "Texas enters Saturday’s College Football Playoff opener against No. 12 Boise State without six players. The No. 5 Longhorns (10-3) will miss Hollywood Smothers, Trevor Goosby, Laurence Seymore III, Nick Townsend, Kobe Black and Hero Kanu. Their offensive line absences add pressure to protecting quarterback Arch Manning and sustaining the rushing attack. The game starts at 3:30 p.m. ET on TNT, TBS and truTV."
-  },
   "61ca464fdc71f469": {
     "createdAt": "2026-12-28T17:38:26.317Z",
     "inputHash": "a571cf5c81994b51",
@@ -2954,6 +2906,15 @@
     ],
     "summary": null
   },
+  "77e4e5fe61b30a10": {
+    "createdAt": "2027-01-01T07:15:21.598Z",
+    "inputHash": "865927119dfea9a5",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ESPN"
+    ],
+    "summary": null
+  },
   "77fa69f802973787": {
     "createdAt": "2026-12-29T18:16:15.116Z",
     "inputHash": "9e531bcb38335d2f",
@@ -2990,15 +2951,6 @@
       "TexasLonghorns.com"
     ],
     "summary": "No. 3 Texas women's basketball opens SEC play at Georgia on Thursday for the Longhorns' first SEC game. The Bulldogs are up first during the NYE ball drops."
-  },
-  "790795a95d3b751c": {
-    "createdAt": "2026-12-19T13:10:49.301Z",
-    "inputHash": "e757d96e7faffe6d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
   },
   "79198c866d365362": {
     "createdAt": "2026-12-29T20:38:21.914Z",
@@ -5817,6 +5769,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Clemson receiver Bryant Wesco Jr. plans to enter the NCAA transfer portal and could interest Texas. Wesco was Clemson’s leading receiver this season and has two seasons of eligibility remaining. Oregon State receiver Jesse Legree also plans to enter the portal after leading the country with 1,573 receiving yards, while Texas A&M tackle Tyree Adams is set to enter next month."
+  },
+  "f2601d0d0de07955": {
+    "createdAt": "2027-01-01T07:15:21.598Z",
+    "inputHash": "18985965929364e3",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ESPN"
+    ],
+    "summary": "Wake Forest quarterback Gio Lopez said the team has rallied around each other after coach Jake Dickert's departure, as the focus turns to the CFP quarterfinal against Texas."
   },
   "f2afb3339a32e187": {
     "createdAt": "2026-12-24T20:14:04.230Z",
