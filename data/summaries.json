@@ -4192,15 +4192,6 @@
     ],
     "summary": "Texas head coach Steve Sarkisian has canceled the team's traditional Disneyland trip before the Rose Bowl, saying players can go on their own time. The Longhorns advanced with a 44-18 win over Boise State and prepare for their College Football Playoff quarterfinal against Wake Forest on January 1."
   },
-  "accf8cf9266247da": {
-    "createdAt": "2026-12-18T18:17:35.678Z",
-    "inputHash": "5ae86880d7ba791d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "ad0b7f58866ab036": {
     "createdAt": "2026-12-20T01:39:49.505Z",
     "inputHash": "f9473f5a9fc79eef",

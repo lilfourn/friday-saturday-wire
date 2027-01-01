@@ -1,5 +1,26 @@
 [
   {
+    "id": "2a5d584a3770164d",
+    "title": "Rose Bowl Concession Menu Revealed in Photos for Texas vs. Wake Forest CFP Game",
+    "url": "https://bleacherreport.com/articles/25550998-rose-bowl-concession-menu-revealed-photos-texas-vs-wake-forest-cfp-game",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T00:54:24.000Z",
+    "snippet": "The Rose Bowl, home of this year's College Football Playoff quarterfinal matchup between No. 4 seed Wake Forest and No. 5 seed Texas, has a few interesting…",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311233471_0_large_cropped.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "518359aeae63fca3"
+  },
+  {
     "id": "a608ff7d05e561a8",
     "title": "Rose Bowl Makes Last-Minute Storm Adjustment, but Not for Texas-Wake Forest Kickoff",
     "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-makes-last-minute-002632426.html",
@@ -21276,28 +21297,6 @@
     "clusterId": "dde209c0871abae3"
   },
   {
-    "id": "accf8cf9266247da",
-    "title": "The Boise State Freshman Texas Can’t Afford to Lose Sight Of",
-    "url": "https://www.si.com/college/texas/football/the-boise-state-freshman-texas-cant-afford-to-lose-sight-of",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-18T17:30:00.000Z",
-    "snippet": "Rasean Jones’ production downfield could complicate how Will Muschamp accounts for one of college football’s most dangerous backfields.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4679,h_2631,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma3a2ss297pjx6ygw0.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State",
-      "Will Muschamp"
-    ],
-    "clusterId": "accf8cf9266247da"
-  },
-  {
     "id": "21dee9a7b90a216e",
     "title": "Offensive line paves way for scoring explosion in 41-22 win over Dripping Springs",
     "url": "https://westlakefeatherduster.com/2026/12/17/offensive-line-paves-way-for-scoring-explosion-in-41-22-win-over-dripping-springs/",
@@ -21544,6 +21543,24 @@
     ],
     "feedId": "kxan-high-school",
     "clusterId": "03b96aaa18c9be8a"
+  },
+  {
+    "id": "b985140eda0fb3e5",
+    "title": "Westlake football standouts sign with Texas, Penn",
+    "url": "https://www.kxan.com/sports-general/high-school-sports/westlake-football-standouts-sign-with-texas-penn/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/high-school-sports/",
+    "kind": "article",
+    "publishedAt": "2026-12-02T17:32:04.000Z",
+    "snippet": "Two Westlake football players are headed to college, with one staying in Austin to play for the Longhorns and the other heading to the Ivy League.",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/INV-001_8839.MXF_.21_04_33_02.Still003.jpg?w=900"
+    },
+    "topics": [
+      "westlake"
+    ],
+    "feedId": "kxan-high-school",
+    "clusterId": "b985140eda0fb3e5"
   },
   {
     "id": "6bba2fbb9fdcee58",
