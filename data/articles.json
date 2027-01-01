@@ -1,5 +1,24 @@
 [
   {
+    "id": "88a82f610f418d3c",
+    "title": "Byron Murphy II 'Mad as Hell' After Pro Bowl Snub, Seahawks DT 'Going to Make Them Pay'",
+    "url": "https://bleacherreport.com/articles/25551023-byron-murphy-ii-mad-hell-after-pro-bowl-snub-seahawks-dt-going-make-them-pay",
+    "source": "Bleacher Report",
+    "sourceHomepage": "https://bleacherreport.com/college-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T03:17:36.000Z",
+    "snippet": "Byron Murphy II was not pleased after learning this week that he was a Pro Bowl snub.",
+    "image": {
+      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-12/f5853eb3b2834d2d8bb53c33f0c065c1/Giants_Seahawks_Football_61355_3353x1886_(449,94).jpg"
+    },
+    "topics": [],
+    "feedId": "bleacher-report",
+    "entities": [
+      "Byron Murphy II"
+    ],
+    "clusterId": "88a82f610f418d3c"
+  },
+  {
     "id": "0e5e11e27ddf466e",
     "title": "Falcons vs. Saints injury report: Bijan Robinson, Drake London log full practices",
     "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-saints-injury-report-025452131.html",
@@ -2243,7 +2262,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31201700/wuy5YDr.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31221600/P4Delkn.jpg"
     },
     "topics": [
       "texas-football"
@@ -21293,21 +21312,6 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "c0b1900fe856b252"
-  },
-  {
-    "id": "513f0f1193dd52e6",
-    "title": "\"Texans still gonna lose,\" \"Will still find a way to blow it\": NFL fans react to Quinn Ewers replacing Trevor Lawrence for Jaguars' game vs. Houston",
-    "url": "https://www.sportskeeda.com/nfl/news-texans-still-gonna-lose-will-still-find-way-blow-it-nfl-fans-react-quinn-ewers-replacing-trevor-lawrence-jaguars-game-vs-houston",
-    "source": "Sportskeeda",
-    "sourceHomepage": "https://www.sportskeeda.com",
-    "kind": "article",
-    "publishedAt": "2026-12-18T18:38:32.000Z",
-    "topics": [],
-    "feedId": "sportskeeda-news",
-    "entities": [
-      "Quinn Ewers"
-    ],
-    "clusterId": "513f0f1193dd52e6"
   },
   {
     "id": "21dee9a7b90a216e",
