@@ -1653,6 +1653,19 @@
     ],
     "summary": "Carolina Panthers running back Chuba Hubbard addressed his surprise Pro Bowl omission. He ranked second in the NFC with 1,478 rushing yards and 18 rushing touchdowns."
   },
+  "42a6a4d6f5254fcb": {
+    "createdAt": "2027-01-01T19:39:29.557Z",
+    "inputHash": "2bd2f82f67e20e0a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com",
+      "KXAN",
+      "Orangebloods",
+      "Inside Texas",
+      "SEC Country"
+    ],
+    "summary": "The Rose Bowl moved the College Football Playoff quarterfinal between Texas and Wake Forest to Saturday because of weather concerns. The change was announced Friday afternoon. Kickoff is set for 1 p.m. PT/3 p.m. CT on January 2."
+  },
   "42f8a532761a198a": {
     "createdAt": "2026-12-30T19:38:23.837Z",
     "inputHash": "161235a8f53a268b",
@@ -2643,6 +2656,16 @@
       "Bleacher Report"
     ],
     "summary": "Nike terminated its lifetime contract with Houston Rockets forward Kevin Durant effective immediately Monday, ending a 20-year partnership. Fans are clamoring for Durant's signature Nike sneakers as sales get a major boost."
+  },
+  "6eb16e8f5fd86fae": {
+    "createdAt": "2027-01-01T19:39:29.557Z",
+    "inputHash": "81b694f416c0f63b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports",
+      "Bleacher Report"
+    ],
+    "summary": "The 2027 Rose Bowl between Texas and Wake Forest remains on for Jan. 1 despite heavy rain, thunderstorms and flash flooding in Southern California. It is scheduled for 8 p.m. ET/5 p.m. PT, with possible lightning threats that could delay the game. A flood watch and wind advisory are in effect, and flooded roads, closures and limited parking are complicating travel to Pasadena."
   },
   "6fe798c843860d10": {
     "createdAt": "2026-12-22T20:38:32.885Z",
@@ -3772,15 +3795,6 @@
     ],
     "summary": "Heavy rain is in the forecast for the 2027 Rose Bowl as a storm threatens the College Football Playoff quarterfinal. The game is between the Longhorns and Demon Deacons."
   },
-  "9d9345cd4db4b1bc": {
-    "createdAt": "2026-12-19T19:36:38.730Z",
-    "inputHash": "a11999a0c2cbe839",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Sporting News"
-    ],
-    "summary": null
-  },
   "9e0888e903d4b10c": {
     "createdAt": "2026-12-22T15:41:54.019Z",
     "inputHash": "d380958af295dc69",
@@ -4117,6 +4131,21 @@
       "Hook 'Em Headlines"
     ],
     "summary": "No. 5 Texas faces No. 4 Wake Forest in a College Football Playoff quarterfinal on New Year's Day. Texas is favored for the Rose Bowl game, but its 22 giveaways this season could doom Arch Manning and the Longhorns against the Demon Deacons and Gio Lopez."
+  },
+  "acc2f3b1373ccf19": {
+    "createdAt": "2027-01-01T19:39:29.557Z",
+    "inputHash": "843499e3261c381d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "FOX 7 Austin",
+      "CBS Sports",
+      "The Big Lead",
+      "CBS Austin",
+      "Sporting News",
+      "Longhorns Wire",
+      "Action Network"
+    ],
+    "summary": "Texas and Wake Forest will not play their College Football Playoff quarterfinal at the Rose Bowl on New Year's Day because heavy rainfall and flooding have forced a postponement."
   },
   "acc4d87eb980972b": {
     "createdAt": "2026-12-23T17:38:05.251Z",
@@ -4496,13 +4525,13 @@
     "summary": null
   },
   "be79896efb14ce00": {
-    "createdAt": "2027-01-01T11:11:54.754Z",
-    "inputHash": "8c193143b36db381",
+    "createdAt": "2027-01-01T19:39:29.557Z",
+    "inputHash": "0c805db78d8c2fd3",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Hook 'Em Headlines"
     ],
-    "summary": "Texas is favored over Wake Forest in a second-round College Football Playoff game expected to be one of the sloppiest Rose Bowl games ever."
+    "summary": "Texas is favored over Wake Forest in the College Football Playoff quarterfinal at the Rose Bowl. The game is expected to be one of the sloppiest Rose Bowl games ever. Steve Sarkisian’s latest availability report brought no surprises for Texas."
   },
   "be897a6f561aa257": {
     "createdAt": "2027-01-01T05:13:35.230Z",

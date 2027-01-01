@@ -1,5 +1,113 @@
 [
   {
+    "id": "2ff4770b302f7845",
+    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:18:01.000Z",
+    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR.jpg?itok=xFalLDqL"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
+    "id": "b10429f026036cf1",
+    "title": "BREAKING: Rose Bowl postponed! Texas-Wake Forest moved to Saturday",
+    "url": "https://sports.yahoo.com/college-football/articles/breaking-rose-bowl-postponed-texas-191433837.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:14:33.000Z",
+    "snippet": "The Rose Bowl CFP quarterfinal between the Texas Longhorns and Wake Forest has been postponed.The game will be played Sunday, Jan. 2 at 3 p.m. CT.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/1e35468fe91e8293a70d20fab3a0f5d5c8672474ba5f444714408ec2aa5316ed/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2F0c43e547b5c06f0d8b1850129460d48f.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
+    "id": "edd3e0796a9db13e",
+    "title": "Rose Bowl postponed: Texas vs. Wake Forest CFP quarterfinal game moved to Jan. 2 as heavy rainfall floods area",
+    "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-postponed-rainfall-texas-wake-forest-college-football-playoff/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:13:37.000Z",
+    "snippet": "Texas and Wake Forest will have to wait until Saturday to play their College Football Playoff quarterfinal",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2027/01/01/2109fb4e-bf54-4ab0-873b-0bb9ffdb17c4/rose-bowl.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
+    "id": "1ff50a505fb4f114",
+    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/what-time-rose-bowl-channel-schedule-stream-wake-forest-texas-cfp/eb9402f7df10deac5ff91372",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:12:01.000Z",
+    "snippet": "Here's when and where to watch Wake vs. Texas after the Rose Bowl was postponed due to weather.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR%202.jpg?itok=a_h1gLvE"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
+    "id": "42a6a4d6f5254fcb",
+    "title": "CFP Quarterfinal at the Rose Bowl Game postponed to Saturday",
+    "url": "https://texaslonghorns.com/news/2027/1/1/football-cfp-quarterfinal-at-the-rose-bowl-game-postponed-to-saturday",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:09:00.000Z",
+    "snippet": "Texas and Wake Forest will now play at 1 p.m. PT/3 p.m. CT on Saturday, January 2.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2027/1/1/Rose_Bowl.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "texaslonghorns-football",
+    "entities": [
+      "Wake Forest",
+      "Alex January"
+    ],
+    "clusterId": "29bd97faad2c0d01"
+  },
+  {
     "id": "cc5da1a6a582565f",
     "title": "Rose Bowl game postponed to Saturday due to weather",
     "url": "https://www.kxan.com/football/rose-bowl-game-postponed-to-saturday-due-to-weather/",
@@ -9,7 +117,7 @@
     "publishedAt": "2027-01-01T19:06:33.000Z",
     "snippet": "An email sent to media says that the weather risk \"makes postponement the responsible decision.\"",
     "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP100106032541.jpg?w=900"
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2027/01/GettyImages-2312517524.jpg?w=900"
     },
     "topics": [
       "texas-football"
@@ -25,7 +133,7 @@
     "sourceHomepage": "https://cbsaustin.com/sports",
     "kind": "article",
     "publishedAt": "2027-01-01T19:03:58.000Z",
-    "snippet": "Texas-Wake Forest Rose Bowl game postponed to Saturday due to severe weather, flooding",
+    "snippet": "The College Football Playoff quarterfinal matchup between the Texas Longhorns and Wake Forest Demon Deacons at the Rose Bowl has been postponed to Saturday…",
     "image": {
       "url": "https://cbsaustin.com/resources/media2/16x9/1280/986/center/90/9faff971-0978-4942-afc7-87e30a470511-RoseBowl.png"
     },
@@ -36,7 +144,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "29bd97faad2c0d01"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "a28978fb5a1fdaf2",
@@ -57,7 +165,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bccbc690c2437576"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "98d14e8120b3b7d3",
@@ -75,7 +183,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bccbc690c2437576"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "75d1c97b7a2fa4c3",
@@ -105,6 +213,24 @@
     "clusterId": "0153a7d3a56c7262"
   },
   {
+    "id": "e9e1d481e1e9f8a6",
+    "title": "Texas St. QB Jackson to enter transfer portal after 2 seasons as starter",
+    "url": "https://www.espn.com/college-football/story/_/id/50938071/texas-state-qb-brad-jackson-enter-transfer-portal",
+    "source": "ESPN",
+    "sourceHomepage": "https://www.espn.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:00:00.000Z",
+    "snippet": "Texas State QB Brad Jackson, who has amassed more than 8,200 total yards and 81 career touchdowns with the Bobcats, is set to enter the transfer portal.",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "espn-ncf",
+    "entities": [
+      "Texas State"
+    ],
+    "clusterId": "e9e1d481e1e9f8a6"
+  },
+  {
     "id": "e00f7aea02b67214",
     "title": "Rose Bowl officials finally make the decision to postpone Texas-Wake Forest CFP battle",
     "url": "https://hookemheadlines.com/rose-bowl-officials-finally-make-decision-to-postpone-texas-wake-forest-cfp-battle",
@@ -123,7 +249,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "2eb851049187d0e4"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "13ded9fa50d0cc35",
@@ -144,19 +270,19 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
-    "id": "acc2f3b1373ccf19",
+    "id": "241bec37dd74fa51",
     "title": "Rose Bowl CFP Quarterfinal: Texas, Wake Forest game postponed",
-    "url": "https://www.fox7austin.com/news/rose-bowl-texas-wake-forest-game-postponed",
+    "url": "https://www.fox7austin.com/news/rose-bowl-texas-wake-forest-game-postponed-cfp-college-football",
     "source": "FOX 7 Austin",
     "sourceHomepage": "https://www.fox7austin.com/sports",
     "kind": "article",
     "publishedAt": "2027-01-01T18:56:54.000Z",
     "snippet": "The Rose Bowl CFP Quarterfinal game between the Texas Longhorns and Wake Forest Demon Deacons has been postponed.",
     "image": {
-      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2027/01/gettyimages-2311233471-scaled.jpg"
+      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2027/01/gettyimages-2312510941-scaled.jpg"
     },
     "topics": [
       "texas-football"
@@ -165,7 +291,28 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
+  },
+  {
+    "id": "acc2f3b1373ccf19",
+    "title": "Rose Bowl CFP Quarterfinal: Texas, Wake Forest game postponed",
+    "url": "https://www.fox7austin.com/news/rose-bowl-texas-wake-forest-game-postponed",
+    "source": "FOX 7 Austin",
+    "sourceHomepage": "https://www.fox7austin.com/tag/ncaa-football/longhorns",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:56:54.000Z",
+    "snippet": "The Rose Bowl CFP Quarterfinal game between the Texas Longhorns and Wake Forest Demon Deacons has been postponed.",
+    "image": {
+      "url": "https://static.fox7austin.com/www.fox7austin.com/content/uploads/2027/01/gettyimages-2312510941-scaled.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "fox7-longhorns-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "d1927312d1cb242f",
@@ -175,7 +322,7 @@
     "sourceHomepage": "https://sports.yahoo.com/college-football/",
     "kind": "article",
     "publishedAt": "2027-01-01T18:55:27.000Z",
-    "snippet": "The 2027 Rose Bowl has been postponed because of severe weather in California.",
+    "snippet": "The Rose Bowl won't happen on New Year's Day.",
     "image": {
       "url": "https://s.yimg.com/lo/mysterio/api/058c842a8f0ab35316730f560df1f6efa1268d10d39501f0f6adbe63e4d77766/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2Fb09e084877c8d25293c78ffddad58f99.jpg",
       "width": 1200,
@@ -188,7 +335,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "3e24d2b5fd80d250",
@@ -253,7 +400,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "2eb851049187d0e4"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "769f689b7353c11f",
@@ -400,7 +547,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bccbc690c2437576"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "450055f0ec777e14",
@@ -594,7 +741,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "bccbc690c2437576"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "c396de6cb988544a",
@@ -637,24 +784,6 @@
       "Arch Manning"
     ],
     "clusterId": "ae64f24684fcc211"
-  },
-  {
-    "id": "e9e1d481e1e9f8a6",
-    "title": "Texas St. QB Jackson to enter transfer portal after 2 seasons as starter",
-    "url": "https://www.espn.com/college-football/story/_/id/50938071/texas-state-qb-brad-jackson-enter-transfer-portal",
-    "source": "ESPN",
-    "sourceHomepage": "https://www.espn.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2027-01-01T15:54:59.000Z",
-    "snippet": "Texas State QB Brad Jackson, who has amassed more than 8,200 total yards and 81 career touchdowns with the Bobcats, is set to enter the transfer portal.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "espn-ncf",
-    "entities": [
-      "Texas State"
-    ],
-    "clusterId": "e9e1d481e1e9f8a6"
   },
   {
     "id": "5ac9c1c9a10365b9",
@@ -795,7 +924,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "2eb851049187d0e4"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "6bc32adaa307f55b",
@@ -836,7 +965,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bccbc690c2437576"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "84686b1f9b734b84",
@@ -859,7 +988,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "2aac71022abeb9f1",
@@ -899,7 +1028,7 @@
       "Wake Forest",
       "Steve Sarkisian"
     ],
-    "clusterId": "967bad40ec8e2bba"
+    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "c471aff2785e000e",
@@ -1029,28 +1158,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
-  },
-  {
-    "id": "2ff4770b302f7845",
-    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2027-01-01T11:00:01.000Z",
-    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR.jpg?itok=xFalLDqL"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "487bc5918b71d755",
@@ -1071,7 +1179,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "be79896efb14ce00",
@@ -1092,7 +1200,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bccbc690c2437576"
+    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "6eb16e8f5fd86fae",
@@ -1162,7 +1270,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "96374b9252cd53ae",
@@ -1312,27 +1420,6 @@
     "clusterId": "6ab02c9f28e0867e"
   },
   {
-    "id": "1ff50a505fb4f114",
-    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/what-time-rose-bowl-channel-schedule-stream-wake-forest-texas-cfp/eb9402f7df10deac5ff91372",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2027-01-01T05:50:01.000Z",
-    "snippet": "The Rose Bowl is in a different time slot than usual this year.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR%202.jpg?itok=a_h1gLvE"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "0153a7d3a56c7262"
-  },
-  {
     "id": "f0a15365bca4c4df",
     "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
     "url": "https://sports.yahoo.com/college-football/articles/time-rose-bowl-today-tv-055001460.html",
@@ -1351,7 +1438,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "0e7323a5c45ca5df",
@@ -1384,7 +1471,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "2f92e51d496a20e4"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "7dd6b9928cf4eedb",
@@ -1528,7 +1615,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "bccbc690c2437576"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "2a5d584a3770164d",
@@ -1549,7 +1636,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "a608ff7d05e561a8",
@@ -1570,7 +1657,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "1f127d64b0603dd8",
@@ -1734,7 +1821,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "c8c329b4d714f77c",
@@ -1945,7 +2032,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "f2bb6caee378263c"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "574424eaa8355d1e",
@@ -2099,7 +2186,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0153a7d3a56c7262"
+    "clusterId": "e2b1ff24408fec57"
   },
   {
     "id": "19e3e295747a8d19",
@@ -3726,7 +3813,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01121125/gi3D5xb.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01141013/0OUPVIS.jpg"
     },
     "topics": [
       "texas-football"
@@ -17272,7 +17359,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "99e8361ec7fd780f",
@@ -17805,7 +17892,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "283994bf85d5b678",
@@ -17951,7 +18038,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -18695,7 +18782,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -18714,7 +18801,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "9a8b32e350e640d5",
@@ -18741,7 +18828,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -18977,7 +19064,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "13ee50bfe7974dad",
@@ -19013,7 +19100,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "32f4223f7988c689",
@@ -19240,7 +19327,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "d5955069ada2f7d2",
@@ -19448,7 +19535,7 @@
       "Boise State",
       "Steve Sarkisian"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "550afead621bcaf2",
@@ -19492,7 +19579,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "c4cfc532d189418c",
@@ -19553,7 +19640,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "14853e1790c70cae",
@@ -19572,7 +19659,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "eb5862531439b4a5",
@@ -19664,7 +19751,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "a2e1151e55ef54f6",
@@ -19779,7 +19866,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "d5a506d43d80f9b3",
@@ -19800,7 +19887,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "cbcff0291a650bdd",
@@ -19821,7 +19908,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "87bd11a8ffa870c1",
@@ -19844,7 +19931,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "87bd11a8ffa870c1"
   },
   {
     "id": "70477243e32cbe75",
@@ -19868,7 +19955,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -19892,7 +19979,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "16b644cf2bf933c3",
@@ -20018,7 +20105,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -20170,7 +20257,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -20212,7 +20299,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "2e99721dec39f724",
@@ -20240,7 +20327,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -20258,7 +20345,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "53074b291b71d183",
@@ -20281,7 +20368,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "1e43d455b00e45f9",
@@ -20303,7 +20390,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "31a2c63e044c4694",
@@ -20371,7 +20458,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "74dd451f2304489b",
@@ -20392,7 +20479,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "d9f40a9cc0280d0a",
@@ -20436,7 +20523,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "a9930b14b07a4f1b",
@@ -20457,7 +20544,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "a5767b0284a6f317",
@@ -20585,7 +20672,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "209d8ef670fdf970",
@@ -20778,7 +20865,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "38de5f893d2a67f0",
@@ -20825,7 +20912,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "867cbba2b8dcfa6f",
@@ -20848,7 +20935,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "d24deee0b0d621fb",
@@ -20912,7 +20999,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "33d17360fdea3e28",
@@ -20994,7 +21081,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "454dbea9945610cf",
@@ -21130,7 +21217,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "74e97d9584c816f3"
+    "clusterId": "a9b83e37add4815d"
   },
   {
     "id": "c3c606c5c7cdcd7f",
@@ -21152,94 +21239,6 @@
       "Boise State"
     ],
     "clusterId": "c3c606c5c7cdcd7f"
-  },
-  {
-    "id": "9d9345cd4db4b1bc",
-    "title": "How Cole Hutson's rookie scoring pace compares to Mike Green, John Carlson and more Capitals defensemen",
-    "url": "https://www.sportingnews.com/us/nhl/news/cole-hutson-rookie-scoring-pace-mike-green-john-carlson-capitals-defensemen/96f783458e1fc119a24792c5",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:27:00.000Z",
-    "snippet": "Hutson is producing historic numbers in his first full season.",
-    "image": {
-      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/Cole%20Hutson%20121926%20Imagn%20ftr.jpg?itok=G4OHQx-7"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Cole Hutson"
-    ],
-    "athletes": [
-      "Cole Hutson"
-    ],
-    "clusterId": "9d9345cd4db4b1bc"
-  },
-  {
-    "id": "4b62f10417d2bdce",
-    "title": "Texas Longhorns' final injury report ahead of first-round CFP game vs. Boise State Broncos",
-    "url": "https://hookemheadlines.com/texas-longhorns-final-injury-report-ahead-of-first-round-cfp-game-vs-boise-state-broncos",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:15:00.000Z",
-    "snippet": "Everything you need to know about which players will or won't be available for the Texas Longhorns' College Football Playoff game against the Boise State…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3176,h_1786,x_246,y_194/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma7sw0y59nmbs3krwg.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "74e97d9584c816f3"
-  },
-  {
-    "id": "a47eec36be246865",
-    "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
-    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:09:20.000Z",
-    "snippet": "Texas will try to avoid a monumental upset when it hosts a first-round College Football Playoff home game against Boise State",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/17/38b638b0-2e4c-47f7-8d25-f83175100df6/gettyimages-2304660296-2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a47eec36be246865"
-  },
-  {
-    "id": "74e97d9584c816f3",
-    "title": "No. 5 Texas vs. Boise State live updates: Horns host the Broncos in the CFP",
-    "url": "https://sports.yahoo.com/college-football/articles/no-5-texas-vs-boise-190813589.html",
-    "source": "SB Nation",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:08:13.000Z",
-    "snippet": "Wake Forest awaits the winner in Pasadena.",
-    "image": {
-      "url": "https://media.zenfs.com/en/sb_nation_articles_115/82712f13a0e7243e74b187f7bdd0f0eb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State",
-      "Wake Forest"
-    ],
-    "clusterId": "74e97d9584c816f3"
   },
   {
     "id": "21dee9a7b90a216e",
