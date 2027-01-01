@@ -1,5 +1,23 @@
 [
   {
+    "id": "450055f0ec777e14",
+    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-live-weather-updates-001401866.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T17:13:01.000Z",
+    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/33c1fb80c959e1a85deb7c39a386bfbf"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "450055f0ec777e14"
+  },
+  {
     "id": "9d84bf389e3f14de",
     "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/rose-bowl-weather-updates-news-forecast-rainfall-2027-cfp/1dcbf63f644e0dc0b716be3e",
@@ -194,6 +212,28 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "c396de6cb988544a"
+  },
+  {
+    "id": "ae64f24684fcc211",
+    "title": "Coffee and Football: Texas vs Wake Forest PREDICTIONS! | Dusty Mangum Joins Us! | Arch Manning",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/0ab54e04-f5af-499a-aebb-5b68c6e03c22/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=0ab54e04-f5af-499a-aebb-5b68c6e03c22&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2027-01-01T15:58:06.000Z",
+    "snippet": "OTF's Coffee and Football is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "ae64f24684fcc211"
   },
   {
     "id": "e9e1d481e1e9f8a6",
@@ -507,24 +547,6 @@
       "Byron Murphy II"
     ],
     "clusterId": "88a82f610f418d3c"
-  },
-  {
-    "id": "450055f0ec777e14",
-    "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
-    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-live-weather-updates-001401866.html",
-    "source": "The Sporting News",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2027-01-01T13:38:01.000Z",
-    "snippet": "Weather has been a significant storyline ahead of the 2027 Rose Bowl between the Longhorns and Demon Deacons, with heavy rain in the forecast.",
-    "image": {
-      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/33c1fb80c959e1a85deb7c39a386bfbf"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "clusterId": "450055f0ec777e14"
   },
   {
     "id": "9b2fa0426cfd294d",
@@ -16919,7 +16941,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "99e8361ec7fd780f",
@@ -17452,7 +17474,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "283994bf85d5b678",
@@ -17598,7 +17620,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -18021,7 +18043,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "a5767b0284a6f317"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -18361,7 +18383,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "9a8b32e350e640d5",
@@ -18624,7 +18646,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "13ee50bfe7974dad",
@@ -18660,7 +18682,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "32f4223f7988c689",
@@ -18887,7 +18909,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "d5955069ada2f7d2",
@@ -19095,7 +19117,7 @@
       "Boise State",
       "Steve Sarkisian"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "550afead621bcaf2",
@@ -19139,7 +19161,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "c4cfc532d189418c",
@@ -19200,7 +19222,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "14853e1790c70cae",
@@ -19219,7 +19241,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "eb5862531439b4a5",
@@ -19311,7 +19333,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "a2e1151e55ef54f6",
@@ -19426,7 +19448,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "d5a506d43d80f9b3",
@@ -19447,7 +19469,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "cbcff0291a650bdd",
@@ -19468,7 +19490,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "cbcff0291a650bdd"
   },
   {
     "id": "87bd11a8ffa870c1",
@@ -19491,7 +19513,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "87bd11a8ffa870c1"
   },
   {
     "id": "70477243e32cbe75",
@@ -19515,7 +19537,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -19539,7 +19561,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "16b644cf2bf933c3",
@@ -19665,7 +19687,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -19817,7 +19839,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -19859,7 +19881,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "2e99721dec39f724",
@@ -19905,7 +19927,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "53074b291b71d183",
@@ -19928,7 +19950,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "1e43d455b00e45f9",
@@ -19950,7 +19972,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "31a2c63e044c4694",
@@ -20018,7 +20040,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "74dd451f2304489b",
@@ -20039,7 +20061,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "d9f40a9cc0280d0a",
@@ -20083,7 +20105,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "a9930b14b07a4f1b",
@@ -20104,7 +20126,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "a5767b0284a6f317",
@@ -20232,7 +20254,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "209d8ef670fdf970",
@@ -20425,7 +20447,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "38de5f893d2a67f0",
@@ -20472,7 +20494,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "867cbba2b8dcfa6f",
@@ -20495,7 +20517,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "d24deee0b0d621fb",
@@ -20559,7 +20581,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "33d17360fdea3e28",
@@ -20641,7 +20663,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "454dbea9945610cf",
@@ -20777,7 +20799,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "c3c606c5c7cdcd7f",
@@ -20843,7 +20865,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "a47eec36be246865",
@@ -20886,7 +20908,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "7af66cb9929173e1",
@@ -20933,7 +20955,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "dbd68ffa7c2cbc15"
+    "clusterId": "790155078c624b8c"
   },
   {
     "id": "a0e8750c21ef096d",
@@ -21241,27 +21263,6 @@
       "Kyle Flood"
     ],
     "clusterId": "77d2de1fae8ee57e"
-  },
-  {
-    "id": "dbd68ffa7c2cbc15",
-    "title": "Texas vs. Boise State: What the Longhorns Must Do to Advance in the College Football Playoff",
-    "url": "https://www.si.com/college/texas/football/texas-vs-boise-state-what-the-longhorns-must-do-to-advance-in-the-college-football-playoff",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-19T15:00:01.000Z",
-    "snippet": "Texas has the talent advantage entering Saturday's playoff opener. but the Longhorns must find offensive consistency, contain Boise State's explosive attack…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4495,h_2528,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma5fcf89gk11a58pp1.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "dbd68ffa7c2cbc15"
   },
   {
     "id": "21dee9a7b90a216e",
