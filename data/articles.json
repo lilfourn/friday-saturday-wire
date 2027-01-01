@@ -1,5 +1,78 @@
 [
   {
+    "id": "7c26d62249f5a862",
+    "title": "Steve Sarkisian releases statement on Rose Bowl postponement",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109723/steve-sarkisian-statement-rose-bowl-postponement",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T21:00:21.000Z",
+    "snippet": "On the record as hoping the No. 5 Texas Longhorns would be able to play in the Rose Bowl against the Wake Forest Demon Deacons on Friday despite unfavorable…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2027/01/gettyimages-2312510941.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "clusterId": "7c26d62249f5a862"
+  },
+  {
+    "id": "d031a293d66e658c",
+    "title": "Rose Bowl game delayed until Saturday due to flash flooding and storms",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-game-delayed-until-203508913.html",
+    "source": "UCLA Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T20:35:08.000Z",
+    "snippet": "Wet weather in Pasadena has delayed the Rose Bowl meeting between the Texas Longhorns and the Wake Forest Demon Deacons until Saturday.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/68d4c15f5cf838636418d60debea08eb03fee85077b15c08c08658ff2f5b7a4b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fucla_wire_articles_558%2F433d7a8b7ec11d2807bfa3b3f4b92ee8.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "d031a293d66e658c"
+  },
+  {
+    "id": "9a21d8e1a434b5d7",
+    "title": "Are Colin Simmons, Ryan Wingo playing in the Rose Bowl? Texas vs. Wake Forest injury report",
+    "url": "https://sports.yahoo.com/college-football/articles/colin-simmons-ryan-wingo-playing-202707674.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T20:27:07.000Z",
+    "snippet": "Coach Steve Sarkisian’s Texas Longhorns are taking on the Wake Forest Demon Deacons at the Rose Bowl in the second round of the College Football Playoffs on…",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/547f201cc3788954d404a8e9764bafd3.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Colin Simmons",
+      "Ryan Wingo",
+      "Wake Forest",
+      "Steve Sarkisian"
+    ],
+    "athletes": [
+      "Colin Simmons",
+      "Ryan Wingo"
+    ],
+    "clusterId": "9a21d8e1a434b5d7"
+  },
+  {
     "id": "ee84287cd0d9a45a",
     "title": "BREAKING: Rose Bowl Postponed | What It Means For Texas vs. Wake Forest",
     "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/e56d28cf-51b0-4ec9-a0ed-2f4af5bbb5ba/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=e56d28cf-51b0-4ec9-a0ed-2f4af5bbb5ba&feed=oflDcJp_",
@@ -17460,7 +17533,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "99e8361ec7fd780f",
@@ -18116,7 +18189,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "7dd8dd814167b9e0"
   },
   {
     "id": "48902dd24935385e",
@@ -18139,7 +18212,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -18562,7 +18635,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -18656,7 +18729,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "ed12d3c7e1b8522a"
+    "clusterId": "d9f40a9cc0280d0a"
   },
   {
     "id": "be985e8ad7abddb3",
@@ -18883,7 +18956,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -18902,7 +18975,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "9a8b32e350e640d5",
@@ -18929,7 +19002,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -19165,7 +19238,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "13ee50bfe7974dad",
@@ -19183,7 +19256,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "13ee50bfe7974dad"
+    "clusterId": "d9f40a9cc0280d0a"
   },
   {
     "id": "75f90036fea625f6",
@@ -19201,7 +19274,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "32f4223f7988c689",
@@ -19342,7 +19415,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "7dd8dd814167b9e0"
   },
   {
     "id": "7bae9731d4845f11",
@@ -19428,7 +19501,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "d5955069ada2f7d2",
@@ -19499,7 +19572,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "7dd8dd814167b9e0"
   },
   {
     "id": "4c885f7884d39186",
@@ -19572,7 +19645,7 @@
       "Ryan Wingo",
       "Arch Manning"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "7dd8dd814167b9e0"
   },
   {
     "id": "a7f8e810f2da4635",
@@ -19636,7 +19709,7 @@
       "Boise State",
       "Steve Sarkisian"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "550afead621bcaf2",
@@ -19680,7 +19753,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "c4cfc532d189418c",
@@ -19760,7 +19833,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "eb5862531439b4a5",
@@ -19785,7 +19858,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "7dd8dd814167b9e0"
   },
   {
     "id": "710de55ace487c07",
@@ -19852,7 +19925,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "a2e1151e55ef54f6",
@@ -19967,7 +20040,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "290480d73651afdb"
   },
   {
     "id": "d5a506d43d80f9b3",
@@ -19988,7 +20061,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "d9f40a9cc0280d0a"
   },
   {
     "id": "cbcff0291a650bdd",
@@ -20009,7 +20082,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "cbcff0291a650bdd"
+    "clusterId": "d9f40a9cc0280d0a"
   },
   {
     "id": "87bd11a8ffa870c1",
@@ -20206,7 +20279,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -20267,7 +20340,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "7dd8dd814167b9e0"
   },
   {
     "id": "4c519dcaa4eb1cd0",
@@ -20292,7 +20365,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "7dd8dd814167b9e0"
   },
   {
     "id": "a50fbd1f1acb9738",
@@ -20400,7 +20473,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "2e99721dec39f724",
@@ -20428,7 +20501,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -20446,7 +20519,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "53074b291b71d183",
@@ -20469,7 +20542,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "1e43d455b00e45f9",
@@ -20491,7 +20564,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "31a2c63e044c4694",
@@ -20559,7 +20632,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "74dd451f2304489b",
@@ -20580,7 +20653,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "d9f40a9cc0280d0a",
@@ -20624,7 +20697,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "a9930b14b07a4f1b",
@@ -20645,7 +20718,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "a5767b0284a6f317",
@@ -20731,7 +20804,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "454dbea9945610cf"
+    "clusterId": "7dd8dd814167b9e0"
   },
   {
     "id": "07dc579e894f53fc",
@@ -20773,7 +20846,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "209d8ef670fdf970",
@@ -20966,7 +21039,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "38de5f893d2a67f0",
@@ -21013,7 +21086,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "867cbba2b8dcfa6f",
@@ -21036,7 +21109,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "d24deee0b0d621fb",
@@ -21100,7 +21173,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "bd9d30a075e6378a"
+    "clusterId": "f7758562b23a71e7"
   },
   {
     "id": "33d17360fdea3e28",
@@ -21162,74 +21235,6 @@
       "Mack Brown"
     ],
     "clusterId": "e3e9bf1071645a1f"
-  },
-  {
-    "id": "bd9d30a075e6378a",
-    "title": "Texas vs Boise State Live Updates and Scores From College Football Playoff",
-    "url": "https://www.si.com/college/texas/texas-vs-boise-state-live-updates-and-scores-from-college-football-playoff",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:00:00.000Z",
-    "snippet": "The Texas Longhorns host the Boise State Broncos in the first round of the College Football Playoff on Saturday.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2851,h_1603,x_699,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma7wnc24hfnpfgdesx.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "bd9d30a075e6378a"
-  },
-  {
-    "id": "454dbea9945610cf",
-    "title": "What this ex-QB wants to see from Texas football’s Arch Manning in CFP game vs. Boise State",
-    "url": "https://sports.yahoo.com/college-football/articles/ex-qb-wants-see-texas-195651493.html",
-    "source": "ClutchPoints",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:56:51.000Z",
-    "snippet": "With the Texas football program taking on the Boise State Broncos in a first-round College Football Playoff game on Saturday afternoon, there is no doubt that…",
-    "image": {
-      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/80e24beb4f50c72cca4bb0cc10309ca5.jpg_up.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Arch Manning",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "454dbea9945610cf"
-  },
-  {
-    "id": "67580c4d89b03400",
-    "title": "‘He’ll Never Be World Number One Again’: Rory McIlroy Faces Scottie Scheffler Reality Check After Bold Insider Verdict",
-    "url": "https://sports.yahoo.com/golf/articles/ll-never-world-number-one-195336646.html",
-    "source": "EssentiallySports",
-    "sourceHomepage": "https://sports.yahoo.com/golf/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T19:53:36.000Z",
-    "snippet": "Rory McIlroy has repeatedly proved he can still deliver peak performances well into his late 30s. Everyone remembers how he defended his Masters title just a…",
-    "image": {
-      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/f828cb88d864f8f1680e05e2d58a76fc.jpg"
-    },
-    "topics": [],
-    "feedId": "yahoo-golf",
-    "entities": [
-      "Scottie Scheffler"
-    ],
-    "athletes": [
-      "Scottie Scheffler"
-    ],
-    "clusterId": "67580c4d89b03400"
   },
   {
     "id": "21dee9a7b90a216e",

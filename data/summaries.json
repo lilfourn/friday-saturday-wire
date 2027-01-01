@@ -2486,15 +2486,6 @@
     ],
     "summary": "Texas freshman running back Derrek Cooper has made College Football Playoff history after one playoff game and could do it again in the Rose Bowl."
   },
-  "67580c4d89b03400": {
-    "createdAt": "2026-12-19T20:36:37.498Z",
-    "inputHash": "b3e5874e1a5deafd",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "EssentiallySports"
-    ],
-    "summary": "Golf commentator Greg Allen says Scottie Scheffler's dominance means Rory McIlroy will never return to world No. 1. Allen cites Scheffler's 175 weeks at No. 1, compared with McIlroy's roughly 120, but says McIlroy should focus on winning majors and making a difference at Ryder Cups."
-  },
   "67739d2001e228cf": {
     "createdAt": "2026-12-24T02:38:00.918Z",
     "inputHash": "83c2158e0877ada5",
@@ -3015,6 +3006,15 @@
       "EssentiallySports"
     ],
     "summary": "Steve Sarkisian said his wife, Loreal, helped him regain perspective after his difficult October stretch. He spoke ahead of Friday’s Rose Bowl quarterfinal against Wake Forest, in which No. 4 Wake Forest stands between Texas and a College Football Playoff semifinal. Texas has gone 7-1 since its 27-24 home loss to Florida and beat Boise State 44-18 in the playoff’s first round."
+  },
+  "7c26d62249f5a862": {
+    "createdAt": "2027-01-01T21:11:00.725Z",
+    "inputHash": "518caf3d35fa6c8c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas and Wake Forest's Rose Bowl game was postponed from Friday to Saturday because of dangerous conditions. It moves from 7 p.m. Central to 3 p.m. Central, giving the No. 5 Longhorns an extra day to prepare. Coach Steve Sarkisian said the safety of players, teams, fans and everyone involved was the top priority."
   },
   "7cbf0eb282dc0431": {
     "createdAt": "2026-12-22T20:14:29.199Z",
@@ -3712,6 +3712,15 @@
       "Yardbarker"
     ],
     "summary": "Tennessee lost its College Football Playoff game to Iowa after Braylon Staley dropped a pass in the fourth quarter. The Volunteers were one catch away from taking the lead, and Staley had gone all season without a fourth-quarter drop."
+  },
+  "9a21d8e1a434b5d7": {
+    "createdAt": "2027-01-01T21:11:00.725Z",
+    "inputHash": "873793cd8259a84a",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ClutchPoints"
+    ],
+    "summary": "Texas and Wake Forest will meet in the Rose Bowl on January 2, 2027, after weather concerns postponed the game. Colin Simmons and Ryan Wingo are expected to play after recovering from a right high ankle sprain and a minor right foot issue, respectively. Wingo had seven catches for 105 yards against Boise State in round one."
   },
   "9a74afe48fa8a378": {
     "createdAt": "2026-12-31T01:17:19.381Z",
@@ -4987,6 +4996,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas will face Wake Forest in a College Football Playoff quarterfinal Friday at 7:10 p.m. Central on ESPN, the latest chapter in its long pursuit of the Rose Bowl. In 1941, Oregon State chose Duke over Texas, but Duke hosted the game in Durham after the Pearl Harbor attack and lost to Oregon State 20-16. Texas has won the Rose Bowl twice since finally getting there."
+  },
+  "d031a293d66e658c": {
+    "createdAt": "2027-01-01T21:11:00.725Z",
+    "inputHash": "082fbe485cac2c19",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "UCLA Wire"
+    ],
+    "summary": "Storms and flash flooding in Pasadena have pushed the Texas-Wake Forest Rose Bowl game back from New Year’s Day. It is now set for 1:00 p.m. local time on Saturday, January 2nd, leaving the winner one less day to prepare for the College Football Playoff semifinals."
   },
   "d19ef13a2e53082d": {
     "createdAt": "2026-12-31T15:38:19.827Z",
