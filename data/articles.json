@@ -1,5 +1,27 @@
 [
   {
+    "id": "d61d81a78c9a43c4",
+    "title": "How to watch CFP Quarterfinal No. 5 Texas vs. No. 4 Wake Forest: TV channel and streaming options for January 2",
+    "url": "https://www.nytimes.com/athletic/7902705/2027/01/01/texas-vs-wake-forest-stream-how-to-watch-jan-2/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T21:17:03.000Z",
+    "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/01161703/YzTCtkg.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Wake Forest",
+      "Alex January"
+    ],
+    "clusterId": "0f9a9ff9e75c4e55"
+  },
+  {
     "id": "7c26d62249f5a862",
     "title": "Steve Sarkisian releases statement on Rose Bowl postponement",
     "url": "https://www.burntorangenation.com/texas-longhorns-football/109723/steve-sarkisian-statement-rose-bowl-postponement",
@@ -21216,25 +21238,6 @@
       "Boise State"
     ],
     "clusterId": "be39d10cc1f0d43f"
-  },
-  {
-    "id": "e3e9bf1071645a1f",
-    "title": "Mack Brown Reveals What Kept Drake Maye at UNC as $5 Million Offer Dwarfed Tar Heels’ Pay: \"People Were Trying to Buy\"",
-    "url": "https://sports.yahoo.com/college-football/articles/mack-brown-reveals-kept-drake-200744802.html",
-    "source": "EssentiallySports",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:07:44.000Z",
-    "snippet": "College football changed forever once the money started flowing.",
-    "image": {
-      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/cf1bbd16c537f78aa9e006a26d06f4c4.jpg"
-    },
-    "topics": [],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Mack Brown"
-    ],
-    "clusterId": "e3e9bf1071645a1f"
   },
   {
     "id": "21dee9a7b90a216e",

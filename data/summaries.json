@@ -249,8 +249,8 @@
     "summary": "Nike dropped Kevin Durant from its lifetime contract in an announcement Monday. The exit clause was tied to Durant's investment in the Futures Basketball League, which is set to begin play in April 2027 and would compete with Nike's AAU. LeBron James also invested in the league, and Nike and James are in active discussions about dissolving his stake."
   },
   "0896e16a8bd27d91": {
-    "createdAt": "2027-01-01T15:15:34.316Z",
-    "inputHash": "28ffed211d9487f0",
+    "createdAt": "2027-01-01T21:41:17.882Z",
+    "inputHash": "904958c1772e2fd2",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Sports"
@@ -2799,20 +2799,19 @@
     "summary": "Bill Simmons floated a hypothetical trade sending Rockets Kevin Durant and Steven Adams for Jaylen Brown, and argued the Rockets would take an on-court production downgrade. He cited Durant’s greater efficiency and 40.8% shooting from 3-point range since 2021-22. Durant is owed $43.9 million this season, compared with Brown’s $57.1 million."
   },
   "75d1c97b7a2fa4c3": {
-    "createdAt": "2027-01-01T15:38:59.607Z",
-    "inputHash": "c93b9fac23c1c042",
+    "createdAt": "2027-01-01T21:41:17.882Z",
+    "inputHash": "a7e3eb61af9e543f",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
-      "Inside Texas Football",
+      "Yardbarker",
       "CBS Sports",
-      "AZCentral | The Arizona Republic",
-      "Action Network",
+      "Longhorns On SI",
       "Longhorns Wire",
-      "Sporting News",
-      "The Sporting News"
+      "Action Network",
+      "Inside Texas Football"
     ],
-    "summary": "No. 5 Texas and No. 4 Wake Forest remain set to play the 113th Rose Bowl tonight, a College Football Playoff quarterfinal, at 7:00 p.m. CT/5:00 p.m. PT. Heavy rain is expected to taper off closer to kickoff, but a tornado warning has been issued for the Los Angeles area. The Rose Parade has been postponed to Saturday morning."
+    "summary": "The Rose Bowl between Texas and Wake Forest has been postponed because of safety concerns over the weather. The College Football Playoff quarterfinal will now be played Saturday at 3:00 p.m. CT, or 4:00 p.m. EST, on ABC."
   },
   "75f914d72bf2e006": {
     "createdAt": "2026-12-20T23:39:35.884Z",
@@ -5135,6 +5134,17 @@
     ],
     "summary": null
   },
+  "d61d81a78c9a43c4": {
+    "createdAt": "2027-01-01T21:41:17.882Z",
+    "inputHash": "d8b9ae5496f8e10b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic",
+      "Burnt Orange Nation",
+      "SB Nation"
+    ],
+    "summary": "No. 5 Texas faces No. 4 Wake Forest in a College Football Playoff quarterfinal on January 2. Texas returns to the Rose Bowl after 16 years, and the Pasadena game is wet."
+  },
   "d659dd862b3a3489": {
     "createdAt": "2026-12-28T22:42:52.906Z",
     "inputHash": "36d8aaeb3db79565",
@@ -5464,15 +5474,6 @@
       "Yardbarker"
     ],
     "summary": "Texas beat Boise State 44-18 in Arch Manning's College Football Playoff debut, prompting discussion of his chances as a high pick in the 2027 NFL Draft. Manning fumbled a backward pass during the debut."
-  },
-  "e3e9bf1071645a1f": {
-    "createdAt": "2026-12-19T20:36:37.498Z",
-    "inputHash": "ca0083032960cd86",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "EssentiallySports"
-    ],
-    "summary": null
   },
   "e42dafccc678f114": {
     "createdAt": "2026-12-21T17:39:56.967Z",
