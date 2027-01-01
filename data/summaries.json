@@ -383,6 +383,15 @@
     ],
     "summary": "Greg McElroy broke down the College Football Playoff quarterfinals, leaning toward Utah over Miami in the Fiesta Bowl on Wednesday. He cited Utah's dynamic offense and Miami's inconsistent defense, and called Iowa-Notre Dame in Friday's Cotton Bowl a physical matchup."
   },
+  "0e5e11e27ddf466e": {
+    "createdAt": "2027-01-01T03:15:49.129Z",
+    "inputHash": "8853fce52a63ef1f",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation"
+    ],
+    "summary": "Falcons running back Bijan Robinson and receiver Drake London returned to practice Thursday and participated fully after knee and concussion injuries, respectively. Tight end Kyle Pitts remained limited with a foot injury, while the Saints had a lighter report, with running back Audric Estime the only player sidelined because of illness."
+  },
   "0e6f9a71debbdd19": {
     "createdAt": "2026-12-27T02:19:22.791Z",
     "inputHash": "d5d1bec0278c4718",
@@ -5844,18 +5853,17 @@
     "summary": "Texas coach Steve Sarkisian shared a private message to players and staff after consecutive losses to Oklahoma and Florida, warning against whining and urging unity. Texas responded with six straight wins, entered the playoff as the No. 5 seed and beat Boise State 44-18 on Dec. 19. The Longhorns (11-3) face fourth-seeded Wake Forest (12-1) on Jan. 1 in the Rose Bowl."
   },
   "f2bb6caee378263c": {
-    "createdAt": "2026-12-31T21:11:45.652Z",
-    "inputHash": "1f3f52914d7430a8",
+    "createdAt": "2027-01-01T03:15:49.129Z",
+    "inputHash": "7352a8a3b726fec2",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "ClutchPoints",
-      "Bleacher Report",
       "USA TODAY Sports",
-      "LA Times",
-      "HEAVY",
-      "Longhorns Wire"
+      "Longhorns Wire",
+      "Bleacher Report",
+      "HEAVY"
     ],
-    "summary": "No. 5 Texas travels to Pasadena for the Rose Bowl against No. 4 Wake Forest. Heavy rain is expected Thursday and Friday, and the game remains scheduled for Friday despite talk of moving it to Saturday. Wake Forest will play without head coach Jake Dickert, while Heisman finalist Gio Lopez leads its passing attack. Texas ranks fourth nationally in adjusted EPA per play."
+    "summary": "No. 5 Texas and No. 4 Wake Forest are set to meet in the Rose Bowl in Pasadena, with heavy rain expected in California throughout Thursday and Friday. The Rose Bowl Parade was moved to Saturday, but the game remains scheduled for Friday. Rain could favor Texas if it makes Wake Forest's passing game difficult."
   },
   "f2dc3013e7e38fb9": {
     "createdAt": "2026-12-19T09:11:00.388Z",
