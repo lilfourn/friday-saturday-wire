@@ -1,5 +1,87 @@
 [
   {
+    "id": "f11da717860ce6be",
+    "title": "Expect Mutual Interest Between this O-lineman and Texas When the Portal Opens",
+    "url": "https://on3.com/teams/texas-longhorns/news/expect-mutual-interest-between-this-o-lineman-and-texas-when-the-portal-opens/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:27:47.000Z",
+    "snippet": "Texas is once again faced with improving the offensive line after a disappointing season up front.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/22084021/sark-7.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "f11da717860ce6be"
+  },
+  {
+    "id": "1e4e5b753fec9456",
+    "title": "Falcons announce great Drake London, Bijan Robinson news for Week 17",
+    "url": "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-announce-great-drake-london-bijan-robinson-week-17/d19e03770bef22a61e7fce52",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:19:12.000Z",
+    "snippet": "This is some great news for the Falcons heading into Week 17 vs. the Saints.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2025-12/USATSI_27605122.jpg?itok=ahEySEw9"
+    },
+    "topics": [],
+    "feedId": "sporting-news",
+    "entities": [
+      "Bijan Robinson"
+    ],
+    "clusterId": "0e5e11e27ddf466e"
+  },
+  {
+    "id": "945fc7bf11560c60",
+    "title": "Seahawks’ Byron Murphy II ‘pissed off’ by Pro Bowl snub: ‘I’m going to make them pay’",
+    "url": "https://sports.yahoo.com/nfl/articles/seahawks-byron-murphy-ii-pissed-181336407.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T18:13:36.000Z",
+    "snippet": "Seahawks star Byron Murphy II is one of many Pro Bowl snubs.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/f478f16988355bf94e016ddc9228402a.jpg"
+    },
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Byron Murphy II"
+    ],
+    "athletes": [
+      "Byron Murphy II"
+    ],
+    "clusterId": "88a82f610f418d3c"
+  },
+  {
+    "id": "9b2fa0426cfd294d",
+    "title": "Texas vs Wake Forest Prediction, Odds, Time: Expert College Football Playoff Picks",
+    "url": "https://sports.yahoo.com/betting/articles/texas-vs-wake-forest-prediction-130340340.html",
+    "source": "Action Network",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T17:35:40.000Z",
+    "snippet": "Read Texas Longhorns vs Wake Forest Demon Deacons predictions, picks and odds in our College Football Playoff preview for Jan. 1.",
+    "image": {
+      "url": "https://media.zenfs.com/en/action_network_147/24c5d18a01cd9025c1543086ae67b8e9.png_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "be79896efb14ce00"
+  },
+  {
     "id": "450055f0ec777e14",
     "title": "Rose Bowl live weather updates: Latest news on forecast as storm threatens 2027 CFP quarterfinal",
     "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-live-weather-updates-001401866.html",
@@ -191,7 +273,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "c396de6cb988544a",
@@ -419,7 +501,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "2eb851049187d0e4"
+    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "6bc32adaa307f55b",
@@ -460,7 +542,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "84686b1f9b734b84",
@@ -484,6 +566,24 @@
       "Wake Forest"
     ],
     "clusterId": "20c22e4c61af62ae"
+  },
+  {
+    "id": "2aac71022abeb9f1",
+    "title": "Picks and predictions for Florida at Texas and every top-25 matchup this weekend",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/picks-predictions-florida-texas-every-140006202.html",
+    "source": "FanSided",
+    "sourceHomepage": "https://sports.yahoo.com/college-basketball/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T14:00:06.000Z",
+    "snippet": "College basketball is back with a bang this weekend as a loaded slate of Top 25 matchups is set to ring in the new year.",
+    "image": {
+      "url": "https://media.zenfs.com/en/fansided_articles_440/ec875bdbe616e282fa61f1f622b456a0.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yahoo-ncaab",
+    "clusterId": "2aac71022abeb9f1"
   },
   {
     "id": "967bad40ec8e2bba",
@@ -547,27 +647,6 @@
       "Byron Murphy II"
     ],
     "clusterId": "88a82f610f418d3c"
-  },
-  {
-    "id": "9b2fa0426cfd294d",
-    "title": "Texas vs Wake Forest Prediction, Pick, College Football Playoff Odds for Friday, Jan. 1",
-    "url": "https://sports.yahoo.com/betting/articles/texas-vs-wake-forest-prediction-130340340.html",
-    "source": "Action Network",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2027-01-01T13:03:40.000Z",
-    "snippet": "Read Texas Longhorns vs Wake Forest Demon Deacons predictions, picks and odds in our College Football Playoff preview for Jan. 1.",
-    "image": {
-      "url": "https://media.zenfs.com/en/action_network_147/24c5d18a01cd9025c1543086ae67b8e9.png_up.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "4ab7666dc5a58d34",
@@ -719,7 +798,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "6eb16e8f5fd86fae",
@@ -1155,7 +1234,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "2a5d584a3770164d",
@@ -1176,7 +1255,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "a608ff7d05e561a8",
@@ -1197,7 +1276,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "26bce4063bbecfb3"
+    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "1f127d64b0603dd8",
@@ -21180,89 +21259,6 @@
       "Arch Manning"
     ],
     "clusterId": "e972ff070a2b2fa9"
-  },
-  {
-    "id": "1659016dd980dec9",
-    "title": "Scottie Scheffler & Tiger Woods Have Surprising Truth Emerge Ahead of 2027 Season",
-    "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-tiger-woods-surprising-162110602.html",
-    "source": "HEAVY",
-    "sourceHomepage": "https://sports.yahoo.com/golf/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T16:21:10.000Z",
-    "snippet": "Imagine teeing off in a tournament and already feeling like you’ve lost before it’s even over.",
-    "image": {
-      "url": "https://media.zenfs.com/en/heavy_214/e3be3c56f79c1f0f1eab64a0a670c6f1.jpg"
-    },
-    "topics": [],
-    "feedId": "yahoo-golf",
-    "entities": [
-      "Scottie Scheffler"
-    ],
-    "athletes": [
-      "Scottie Scheffler"
-    ],
-    "clusterId": "1659016dd980dec9"
-  },
-  {
-    "id": "e8d90107a41b0c96",
-    "title": "College football games: Schedule of playoff action for Saturday, Dec. 19",
-    "url": "https://www.yardbarker.com/college_football/articles/college_football_games_schedule_of_playoff_action_for_saturday_dec_19/s1_13132_44733159",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-19T16:19:06.000Z",
-    "snippet": "College football is at the height of the season, and there's lots of action on TV on Saturday, Dec. 19, as several teams are fighting to keep their seasons…",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "clusterId": "e8d90107a41b0c96"
-  },
-  {
-    "id": "187ec1408618f304",
-    "title": "Beating Boise State is Expected. Showing Championship Progress is Essential",
-    "url": "https://on3.com/teams/texas-longhorns/news/beating-boise-state-is-expected-showing-championship-progress-is-essential/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T15:46:50.000Z",
-    "snippet": "Texas should handle Boise State, but the playoff opener is about more than advancing.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/17153949/2026-10-17T180702Z_1289922351_MT1USATODAY30110765_RTRMADP_3_NCAA-FOOTBALL-FLORIDA-AT-TEXAS.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "187ec1408618f304"
-  },
-  {
-    "id": "77d2de1fae8ee57e",
-    "title": "The Texas playoff run is about one thing more than any other | The Last Word",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-playoff-run-about-one-thing-more-than-any-other-longhorns-defense-cfp/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T15:18:04.000Z",
-    "snippet": "This article isn't about Kyle Flood or the Texas offensive line, but it's necessary to get a couple thoughts on the subject out of the way before getting into…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19090932/ut_vs_tx_state-4796_simmons.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Kyle Flood"
-    ],
-    "clusterId": "77d2de1fae8ee57e"
   },
   {
     "id": "21dee9a7b90a216e",

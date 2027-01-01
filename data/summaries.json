@@ -589,15 +589,6 @@
     ],
     "summary": "Texas heads to the Rose Bowl after its playoff victory, with Steve Sarkisian eyeing another national semifinal appearance."
   },
-  "1659016dd980dec9": {
-    "createdAt": "2026-12-19T19:58:53.619Z",
-    "inputHash": "96889552513c2703",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "HEAVY"
-    ],
-    "summary": "Dottie Pepper says Scottie Scheffler and Tiger Woods leave competitors feeling beaten before tournaments are decided, with little hope of catching them. Scheffler tied Woods' record with five consecutive PGA Tour Player of the Year awards. He won three times in 20 starts in 2026, including the Tour Championship, and remained world No. 1 for 187 consecutive weeks."
-  },
   "16b644cf2bf933c3": {
     "createdAt": "2026-12-20T05:12:24.031Z",
     "inputHash": "ecffc954c7294d89",
@@ -606,6 +597,17 @@
       "Fly War Eagle"
     ],
     "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the CFP First Round, with former Auburn wide receiver Cam Coleman catching one pass for four yards on three targets. Ryan Wingo caught all seven of his targets for 105 yards and three touchdowns as the Longhorns advanced."
+  },
+  "16dd295e96473233": {
+    "createdAt": "2027-01-01T18:39:49.061Z",
+    "inputHash": "a4f51bd32fd84d6c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "ProFootball Talk on NBC Sports",
+      "NY Post Sports",
+      "Bleacher Report"
+    ],
+    "summary": "Seahawks defensive tackle Byron Murphy II said Thursday he was angry after missing out on the Pro Bowl, believing he would be selected. He said he would put the snub behind him and focus on finishing the season. Cornerback Devon Witherspoon also questioned Murphy's omission, while the NFC defensive tackles named for the Pro Bowl were Jeffery Simmons, Jalen Carter and Quinnen Williams."
   },
   "1704c0a6e09bdbe5": {
     "createdAt": "2026-12-28T20:38:21.657Z",
@@ -633,15 +635,6 @@
       "Inside Texas"
     ],
     "summary": "Texas and Wake Forest meet in the Rose Bowl with their quarterbacks facing very different pass protection. Texas has allowed pressure at a 36.4% rate against Power Four teams, while Wake Forest’s 43.2% ranks as the worst in the Power Four. Gio Lopez has thrived under constant pressure while Arch Manning has struggled in Pasadena."
-  },
-  "187ec1408618f304": {
-    "createdAt": "2026-12-19T16:11:39.635Z",
-    "inputHash": "084971b75295f021",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": "Texas is expected to beat Boise State in the playoff opener, but advancing is not enough. The Longhorns need improved offensive line cohesion, a functional run game, better pass protection and a disciplined defense to show progress toward a championship-caliber matchup with Georgia."
   },
   "19a35300874aee9c": {
     "createdAt": "2026-12-19T22:37:31.066Z",
@@ -783,6 +776,16 @@
       "ClutchPoints"
     ],
     "summary": "Boise State lost 44-18 to Texas in the first round of the College Football Playoff on Saturday, December 19. Starting quarterback Maddux Madsen left with a head injury after finishing with 100 passing yards and a fumble that led to a Texas field goal. Arch Manning threw two touchdown passes to Ryan Wingo as the Longhorns led 24-0 at halftime."
+  },
+  "1e4e5b753fec9456": {
+    "createdAt": "2027-01-01T18:39:49.061Z",
+    "inputHash": "502b9b5c02d9cb94",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News",
+      "SB Nation"
+    ],
+    "summary": "Drake London and Bijan Robinson logged full practices before the Falcons' Week 17 game against the Saints."
   },
   "1ef42521d5126e70": {
     "createdAt": "2026-12-22T01:15:13.516Z",
@@ -1156,6 +1159,15 @@
       "ClutchPoints"
     ],
     "summary": "Texas beat Boise State 44-18 to reach the College Football Playoff's second round. Arch Manning threw three touchdown passes, and Derek Cooper added a 49-yard touchdown run for the No. 5 Longhorns. Texas will face No. 4 Wake Forest at the Rose Bowl Jan. 1."
+  },
+  "2aac71022abeb9f1": {
+    "createdAt": "2027-01-01T18:39:49.061Z",
+    "inputHash": "e18e4d7ac38468d4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "FanSided"
+    ],
+    "summary": "College basketball resumes in 2027 with a slate of AP Top 25 matchups. No. 8 Florida visits undefeated No. 2 Texas at 6:00 p.m. ET on Saturday, in a game that opens SEC play. Florida entered the year as No. 1 in the polls after losses to Houston and Duke."
   },
   "2ae01b3d0dedca0f": {
     "createdAt": "2026-12-31T21:11:45.652Z",
@@ -2849,15 +2861,6 @@
     ],
     "summary": null
   },
-  "77d2de1fae8ee57e": {
-    "createdAt": "2026-12-19T15:36:24.992Z",
-    "inputHash": "3be1ddaa1a472b38",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
-  },
   "77e4e5fe61b30a10": {
     "createdAt": "2027-01-01T07:15:21.598Z",
     "inputHash": "865927119dfea9a5",
@@ -4127,6 +4130,17 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "ac8fd0e40bfa47ec": {
+    "createdAt": "2027-01-01T18:39:49.061Z",
+    "inputHash": "a47478d302a1f9d1",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports",
+      "Action Network",
+      "Hook 'Em Headlines"
+    ],
+    "summary": "No. 5 Texas faces No. 4 Wake Forest in a College Football Playoff quarterfinal on New Year's Day. Texas is favored for the Rose Bowl game, but its 22 giveaways this season could doom Arch Manning and the Longhorns against the Demon Deacons and Gio Lopez."
   },
   "acc4d87eb980972b": {
     "createdAt": "2026-12-23T17:38:05.251Z",
@@ -5576,15 +5590,6 @@
     ],
     "summary": "Cleveland center Jarrett Allen wore high-top Converse Chuck Taylors against the Washington Wizards on Sunday. Allen recorded 16 points and 10 rebounds in Cleveland's 123-104 win. The victory was Cleveland's second over Washington in four days and gave the Cavs four straight wins."
   },
-  "e8d90107a41b0c96": {
-    "createdAt": "2026-12-19T05:11:20.931Z",
-    "inputHash": "8b34becefda61ea3",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker"
-    ],
-    "summary": null
-  },
   "e8e4cb4ab42548a8": {
     "createdAt": "2026-12-20T01:12:28.973Z",
     "inputHash": "70dd5b2c35f8be89",
@@ -5779,6 +5784,15 @@
       "Bleacher Report"
     ],
     "summary": "The Rose Bowl has moved to prime time for the Wake Forest and Texas College Football Playoff quarterfinal. The game kicks off Friday, Jan. 1, at 8 p.m. ET in Pasadena, California, airs on ESPN and streams on DIRECTV, and sends the winner to the semifinals."
+  },
+  "f11da717860ce6be": {
+    "createdAt": "2027-01-01T18:39:49.061Z",
+    "inputHash": "c1e53145ca135663",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas is looking to improve its offensive line after a disappointing season up front. The transfer portal opens January 4, and an unnamed lineman is expected to show mutual interest with the school."
   },
   "f160dec556e6e29d": {
     "createdAt": "2026-12-31T23:11:14.215Z",
