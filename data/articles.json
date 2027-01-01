@@ -1,5 +1,47 @@
 [
   {
+    "id": "04a258b64e9a3262",
+    "title": "Who will Texas or Wake Forest play next? Explaining the 2027 CFP bracket opponent for semifinals",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-wake-forest-next-opponent-cfp-bracket/7b4b3c3fe9255a4e6b0e37bf",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T09:30:01.000Z",
+    "snippet": "Here's a look at who the winner of the Rose Bowl will see in the next round of the CFP.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/Split%20%286%29.png?itok=prjUqYF9"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "04a258b64e9a3262"
+  },
+  {
+    "id": "3bdff0361d836c7e",
+    "title": "Why Wake Forest has a rose on helmets during 2027 CFP game vs. Texas",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/wake-forest-rose-helmets-explained/e96700d15e492f9617fd8466",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T09:30:01.000Z",
+    "snippet": "Wake Forest is debuting some Rose Bowl-themed lids for its game vs. Texas.",
+    "image": {
+      "url": "https://ng-sportingnews.com/s3/files/styles/thumbnail/s3/2026-12/2026-11-29T000357Z_887455069_MT1USATODAY30467922_RTRMADP_3_NCAA-FOOTBALL-DUKE-AT-WAKE-FOREST%20%281%29.JPG?itok=0MT7Mdok"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
     "id": "f6f669e77a4c2ab7",
     "title": "‘Unacceptable,’ ‘Refs Blew This, They Should’ve Thrown Multiple Flags’ — CFB Fans React To Missouri-Baylor Texas Brawl",
     "url": "https://sports.yahoo.com/college-football/articles/unacceptable-refs-blew-ve-thrown-064348715.html",
@@ -9,7 +51,7 @@
     "publishedAt": "2027-01-01T06:43:48.000Z",
     "snippet": "The Missouri Tigers and Baylor Bears were supposed to close out the season with a hard-fought bowl game, but the final moments brought a fight neither side…",
     "image": {
-      "url": "https://media.zenfs.com/en/pro_football_network_512/3bba955b26703e79eafe964afc815212.jpg"
+      "url": "https://media.zenfs.com/en/pro_football_network_512/9bdb8aeafd7588b8e4ac1b2dceaaa7b7.jpg"
     },
     "topics": [
       "texas-football"
@@ -2465,7 +2507,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01021157/BT9IdBm.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01041312/TcdqBim.jpg"
     },
     "topics": [
       "texas-football"
@@ -21241,47 +21283,6 @@
       "Arch Manning"
     ],
     "clusterId": "fec0166de1b26580"
-  },
-  {
-    "id": "55d8330cfe7a97d4",
-    "title": "Texas vs. Boise State Preview: Longhorns Look to Avoid First Round CFP Upset",
-    "url": "https://sports.yahoo.com/college-football/articles/texas-vs-boise-state-preview-210733219.html",
-    "source": "SEC Country",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T21:07:33.000Z",
-    "snippet": "Texas is preparing for another College Football Playoff appearance as the Longhorns welcome Boise State to Darrell K Royal-Texas Memorial Stadium for a first…",
-    "image": {
-      "url": "https://media.zenfs.com/en/sec_country_157/e1f6f5e7d689317135a82cbad2f860fb.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "55d8330cfe7a97d4"
-  },
-  {
-    "id": "76b77137ceef4001",
-    "title": "Humidor: Pot Luck Dinner for Texas Longhorns Injury Intel, Recruiting, and Transfer Portal",
-    "url": "https://on3.com/teams/texas-longhorns/news/humidor-pot-luck-dinner-for-texas-longhorns-injury-intel-recruiting-and-transfer-portal/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T20:52:27.000Z",
-    "snippet": "Inside Texas is in the Christmas spirit as we're serving pot luck dinner with team intel, recruiting news, and latest from the NCAA Transfer Portal in Friday's…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/07215719/rsz_12026-09-20t014148z_864730709_mt1usatoday29867030_rtrmadp_3_ncaa-football-texas-san-antonio-at-texas.jpg",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "76b77137ceef4001"
   },
   {
     "id": "21dee9a7b90a216e",

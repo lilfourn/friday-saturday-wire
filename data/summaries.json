@@ -110,6 +110,15 @@
     ],
     "summary": "Darian Mensah and Arch Manning's 2027 NFL Draft decisions remain unclear, with the possibility they could play in the College Football Playoff again next season."
   },
+  "04a258b64e9a3262": {
+    "createdAt": "2027-01-01T09:38:38.677Z",
+    "inputHash": "b2779247d372b82c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Sporting News"
+    ],
+    "summary": null
+  },
   "04d3b4d091a38fc2": {
     "createdAt": "2026-12-20T21:39:05.659Z",
     "inputHash": "e01ac3a9a3b5b731",
@@ -2160,17 +2169,6 @@
     ],
     "summary": "Texas will open its 2027 schedule with four straight home games, including Michigan on Sept. 4, and play seven games at DKR."
   },
-  "55d8330cfe7a97d4": {
-    "createdAt": "2026-12-20T06:41:02.251Z",
-    "inputHash": "41c8ec4afb4b2b1e",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SEC Country",
-      "The Morning Kick-Off",
-      "Horns247 Podcast"
-    ],
-    "summary": null
-  },
   "560141862f98903b": {
     "createdAt": "2026-12-25T20:38:33.602Z",
     "inputHash": "4e6a2cd71f72e52d",
@@ -2853,15 +2851,6 @@
       "TexasLonghorns.com"
     ],
     "summary": "Texas Rising, presented by St. David's HealthCare, is a four-part docuseries offering an all-access look at the men's basketball program."
-  },
-  "76b77137ceef4001": {
-    "createdAt": "2026-12-18T21:09:28.655Z",
-    "inputHash": "2ced62cf395a7402",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
   },
   "771a3f0d68d1e784": {
     "createdAt": "2026-12-30T03:40:11.120Z",
