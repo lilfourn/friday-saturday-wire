@@ -1401,20 +1401,6 @@
     ],
     "summary": "Texas beat Boise State 44-18 in the opening College Football Playoff round, gaining 205 yards on 39 carries. ESPN analyst Greg McElroy said Derrek Cooper carried 20 times for 143 yards, including a 49-yard touchdown run. Texas next faces Wake Forest in the quarterfinals."
   },
-  "33d17360fdea3e28": {
-    "createdAt": "2026-12-19T00:25:42.556Z",
-    "inputHash": "eb59c07c4c8dc818",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports",
-      "Horns247 Podcast",
-      "The Morning Kick-Off",
-      "Inside Texas",
-      "Hook 'Em Headlines",
-      "SEC Country"
-    ],
-    "summary": "Texas hosts Boise State on Saturday in a first-round College Football Playoff game. The Longhorns are seeking their second trip to the CFP quarterfinals in three years."
-  },
   "34c3b35d652b27f1": {
     "createdAt": "2026-12-24T09:38:39.689Z",
     "inputHash": "d41c830850fbef5e",
@@ -3172,6 +3158,15 @@
     ],
     "summary": "Nike reportedly dropped Kevin Durant over his investment in Futures Basketball League, a competing youth basketball league. The Houston Rockets star parted ways with the brand on Monday, three years into a lifetime contract signed in 2023. Durant signed with Nike in 2007."
   },
+  "81cbbd5f89bfdfc8": {
+    "createdAt": "2027-01-01T22:11:13.868Z",
+    "inputHash": "84d537586ca7e3a9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Pro Football Network"
+    ],
+    "summary": "Texas faces Wake Forest in the Rose Bowl with a College Football Playoff semifinal berth at stake. ESPN analyst Paul Finebaum named Arch Manning’s running ability as a possible Longhorns secret weapon and said Jake Dickert’s move to Michigan could be a factor for Wake Forest. Manning has run for 216 yards and five touchdowns this season."
+  },
   "81f2a7fb8040929a": {
     "createdAt": "2026-12-24T18:37:35.094Z",
     "inputHash": "45d56cb28bbef70f",
@@ -4402,6 +4397,16 @@
     ],
     "summary": null
   },
+  "b8311f7e27265b8f": {
+    "createdAt": "2027-01-01T22:11:13.868Z",
+    "inputHash": "13ccaf13a3fd3b49",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation"
+    ],
+    "summary": "Texas fell to fifth in the College Football Playoff rankings after its SEC Championship loss to Georgia, costing the Longhorns a first-round bye and the chance to pick their destination. Heavy rain and flooding moved the Pasadena quarterfinal to Saturday, where Texas is to play Wake Forest on a field covered by a tarp this week."
+  },
   "b84891b1d5e46aeb": {
     "createdAt": "2026-12-27T02:19:22.791Z",
     "inputHash": "e7103091279b90d3",
@@ -4530,15 +4535,6 @@
       "Sportsnaut"
     ],
     "summary": "Texas and Wake Forest are set to meet in the 2027 Rose Bowl in the College Football Playoff quarterfinals. Texas is the fifth-ranked SEC program, while Wake Forest is fourth. The predictions have Wake Forest quarterback Gio Lopez throwing twice and scoring three touchdowns, Texas quarterback Arch Manning facing at least three sacks and an interception, and Derrek Cooper scoring with 60-plus yards."
-  },
-  "be39d10cc1f0d43f": {
-    "createdAt": "2026-12-20T08:37:26.963Z",
-    "inputHash": "f16ca5fc630e91aa",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Burnt Orange Nation"
-    ],
-    "summary": "No. 5 Texas remained unbeaten at 14-0 after Boise State missed a 50-yard field goal in the first round of the College Football Playoff. Dylan Riley dropped a potential 71-yard touchdown and later fumbled on an opening drive. Boise State was trying to end an 11-game losing streak against power conference opponents."
   },
   "be60f0d674e20c56": {
     "createdAt": "2026-12-28T17:38:26.317Z",

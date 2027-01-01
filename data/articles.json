@@ -1,5 +1,87 @@
 [
   {
+    "id": "7cf4ee196d9c4af1",
+    "title": "CFP committee’s punishment comes back to haunt Texas",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109722/texas-wake-forest-rose-bowl-cfp-committee",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T21:46:57.000Z",
+    "snippet": "When the Rose Bowl organizers and key stakeholders moved to postpone the College Football Playoff quarterfinal in Pasadena until Saturday due to heavy rain and…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2311842845.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "clusterId": "7cf4ee196d9c4af1"
+  },
+  {
+    "id": "b8311f7e27265b8f",
+    "title": "CFP committee’s punishment comes back to haunt Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/cfp-committee-punishment-comes-back-214657784.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T21:46:57.000Z",
+    "snippet": "Friday would have been a good day to play a game at AT&T Stadium.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/2856566ee2cc1add4e50056684c1ece9.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "clusterId": "7cf4ee196d9c4af1"
+  },
+  {
+    "id": "d62c80b1b443a0fa",
+    "title": "Steve Sarkisian Releases Statement After Rose Bowl Postponement",
+    "url": "https://www.si.com/college/texas/football/steve-sarkisian-releases-statement-after-rose-bowl-postponement",
+    "source": "Longhorns On SI",
+    "sourceHomepage": "https://www.si.com/college/texas",
+    "kind": "article",
+    "publishedAt": "2027-01-01T21:36:55.000Z",
+    "snippet": "The Texas Longhorns are being hit with some scheduling adversity during the College Football Playoff.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4842,h_2723,x_0,y_97/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01mb9gjh5kwnkc76eaqn.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "si-longhorns",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "7c26d62249f5a862"
+  },
+  {
+    "id": "81cbbd5f89bfdfc8",
+    "title": "‘That Can Be Texas’ Secret Weapon’ — Paul Finebaum Singles Out Arch Manning Trait Ahead of Longhorns’ CFP Quarterfinal Against Wake Forest",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-secret-weapon-paul-finebaum-212009961.html",
+    "source": "Pro Football Network",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T21:20:09.000Z",
+    "snippet": "Texas is one win from the College Football Playoff semifinals, and with a storm soaking Pasadena ahead of the Rose Bowl against Wake Forest, ESPN analyst Paul…",
+    "image": {
+      "url": "https://media.zenfs.com/en/pro_football_network_512/03c9ec566bc9214dd4638a2b7274af76.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "81cbbd5f89bfdfc8"
+  },
+  {
     "id": "d61d81a78c9a43c4",
     "title": "How to watch CFP Quarterfinal No. 5 Texas vs. No. 4 Wake Forest: TV channel and streaming options for January 2",
     "url": "https://www.nytimes.com/athletic/7902705/2027/01/01/texas-vs-wake-forest-stream-how-to-watch-jan-2/",
@@ -2044,9 +2126,9 @@
     "publishedAt": "2026-12-31T23:01:22.000Z",
     "snippet": "LOS ANGELES (AP) — Arch Manning wasn't old enough to personally witness Texas' landmark Rose Bowl victory in the BCS title game 21 years ago.",
     "image": {
-      "url": "https://www.audacy.com/media-library/cfp-rose-bowl-texas-football.jpg?id=69055976&width=2000&height=1500&coordinates=278%2C0%2C278%2C0",
-      "width": 2000,
-      "height": 1500
+      "url": "https://www.audacy.com/media-library/cfp-rose-bowl-texas-football.jpg?id=69055976&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -18234,7 +18316,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -18657,7 +18739,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -18978,7 +19060,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -19024,7 +19106,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -19296,7 +19378,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "32f4223f7988c689",
@@ -19796,7 +19878,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a5767b0284a6f317"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "1def633253971478",
@@ -20301,7 +20383,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -20495,7 +20577,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "2e99721dec39f724",
@@ -20507,9 +20589,9 @@
     "publishedAt": "2026-12-20T00:22:43.000Z",
     "snippet": "AUSTIN, Texas (AP) — Two weeks ago, Arch Manning wore a sling on his throwing arm after taking a beating in a loss in the Southeastern Conference title game.",
     "image": {
-      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=2000&height=1500&coordinates=111%2C0%2C111%2C0",
-      "width": 2000,
-      "height": 1500
+      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "texas-football"
@@ -20523,7 +20605,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -20541,7 +20623,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "53074b291b71d183",
@@ -20564,7 +20646,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "1e43d455b00e45f9",
@@ -20586,7 +20668,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "31a2c63e044c4694",
@@ -20654,7 +20736,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "74dd451f2304489b",
@@ -20675,7 +20757,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "d9f40a9cc0280d0a",
@@ -20719,7 +20801,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "a9930b14b07a4f1b",
@@ -20740,7 +20822,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "a5767b0284a6f317",
@@ -20868,7 +20950,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "209d8ef670fdf970",
@@ -21061,7 +21143,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "38de5f893d2a67f0",
@@ -21108,7 +21190,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "867cbba2b8dcfa6f",
@@ -21131,7 +21213,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "f7758562b23a71e7"
+    "clusterId": "867cbba2b8dcfa6f"
   },
   {
     "id": "d24deee0b0d621fb",
@@ -21156,88 +21238,6 @@
       "Andre Cojoe"
     ],
     "clusterId": "d24deee0b0d621fb"
-  },
-  {
-    "id": "8d701fb4e6f988c3",
-    "title": "Report: Chiefs signed Justin Tucker to 53-man roster because Giants tried to sign him",
-    "url": "https://sports.yahoo.com/nfl/articles/report-chiefs-signed-justin-tucker-203015023.html",
-    "source": "ProFootball Talk on NBC Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:30:15.000Z",
-    "snippet": "Signing with the Giants would have reunited Tucker with coach John Harbaugh",
-    "topics": [],
-    "feedId": "yahoo-nfl",
-    "entities": [
-      "Justin Tucker"
-    ],
-    "athletes": [
-      "Justin Tucker"
-    ],
-    "clusterId": "8d701fb4e6f988c3"
-  },
-  {
-    "id": "f7758562b23a71e7",
-    "title": "Live updates: No. 12 Boise State vs. No. 5 Texas in first round of CFP",
-    "url": "https://www.kxan.com/sports-general/horns-report/live-updates-no-12-boise-state-vs-no-5-texas-in-first-round-of-cfp/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:30:00.000Z",
-    "snippet": "No. 5 Texas hosts No. 12 Boise State in the first round of the CFP.",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AP26325777607848.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-horns-report",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "f7758562b23a71e7"
-  },
-  {
-    "id": "33d17360fdea3e28",
-    "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-    "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:25:21.000Z",
-    "snippet": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/16/95988e22-dc4a-4189-ae28-80e5c0f90865/gettyimages-2306005455-2.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "33d17360fdea3e28"
-  },
-  {
-    "id": "be39d10cc1f0d43f",
-    "title": "No. 5 Texas vs. Boise State live updates: Horns maintain 14-0 after muffed punt thanks to missed FG",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-score-highlights-injuries",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T20:08:28.000Z",
-    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2306005150.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "be39d10cc1f0d43f"
   },
   {
     "id": "21dee9a7b90a216e",
