@@ -1,5 +1,28 @@
 [
   {
+    "id": "bccbc690c2437576",
+    "title": "Texas Injury Report 24 hours before CFB Playoff vs Wake Forest in Rose Bowl",
+    "url": "https://on3.com/teams/texas-longhorns/news/texas-injury-report-24-hours-before-cfb-playoff-vs-wake-forest-in-rose-bowl/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T02:00:24.000Z",
+    "snippet": "No. 5 Texas and No. 4 Wake Forest released no changes 24 hours before the 2027 Rose Bowl in Thursday’s College Football Playoff Availability Report tonight…",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/21124155/wingo-4.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
     "id": "2a5d584a3770164d",
     "title": "Rose Bowl Concession Menu Revealed in Photos for Texas vs. Wake Forest CFP Game",
     "url": "https://bleacherreport.com/articles/25550998-rose-bowl-concession-menu-revealed-photos-texas-vs-wake-forest-cfp-game",
@@ -18,7 +41,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "a608ff7d05e561a8",
@@ -39,7 +62,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "1f127d64b0603dd8",
@@ -241,7 +264,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "b35468920e6d08d0",
@@ -271,7 +294,7 @@
     "title": "No. 3 Women’s Basketball wins SEC opener, 70-50, at Georgia",
     "url": "https://texaslonghorns.com/news/2026/12/31/womens-basketball-no-3-womens-basketball-wins-sec-opener-70-50-at-georgia",
     "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/",
+    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
     "kind": "article",
     "publishedAt": "2026-12-31T22:16:00.000Z",
     "snippet": "Booker becomes first player in program history to reach 2,000 points, 500 rebounds and 500 assists.",
@@ -281,7 +304,7 @@
     "topics": [
       "texas-athletics"
     ],
-    "feedId": "texaslonghorns-all",
+    "feedId": "texaslonghorns-wbball",
     "clusterId": "04d9796e5d5d3c47"
   },
   {
@@ -387,7 +410,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "574424eaa8355d1e",
@@ -468,7 +491,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "bf408ef058a1d6f1",
@@ -562,7 +585,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "19e3e295747a8d19",
@@ -958,7 +981,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "3e5378fd07a95d10",
@@ -1220,7 +1243,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "14ae5ba9c284caf6"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "ffc09bb4ae378aef",
@@ -1746,6 +1769,27 @@
     "clusterId": "75a20144dd5e51dc"
   },
   {
+    "id": "d2d3b595802dd814",
+    "title": "Rose Bowl rain deterring die-hard UT Alum from travel",
+    "url": "https://cbsaustin.com/sports/rose-bowl-rain-deterring-die-hard-ut-alum-from-travel-texas-exes-excited-to-welcome-other",
+    "source": "CBS Austin",
+    "sourceHomepage": "https://cbsaustin.com/sports",
+    "kind": "article",
+    "publishedAt": "2026-12-31T14:52:35.000Z",
+    "snippet": "The Rose Bowl football game between the Wake Forest Demon Deacons and the Texas Longhorns is still set to take place Friday, but weather concerns are already…",
+    "image": {
+      "url": "https://cbsaustin.com/resources/media2/16x9/2592/986/0x135/90/34c0fa09-f3aa-4579-b861-c534073ad8c9-IMG_7324.jpeg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "keye-sports",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "d2d3b595802dd814"
+  },
+  {
     "id": "9d1023c8025e3651",
     "title": "Bijan Robinson, Chris Lindstrom are 2026 Pro Bowlers",
     "url": "https://sports.yahoo.com/nfl/articles/bijan-robinson-chris-lindstrom-2026-143738557.html",
@@ -1914,7 +1958,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "5020ae6973a05d5c",
@@ -1935,7 +1979,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "518359aeae63fca3"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "f8d36c7d92531eb2",
@@ -21257,44 +21301,6 @@
     ],
     "feedId": "pod-on-texas-football",
     "clusterId": "ee74ef98441e007e"
-  },
-  {
-    "id": "7e4061697a010f6d",
-    "title": "Texas Portal Watch: The Connections and Intel Behind Two Linebacker Names",
-    "url": "https://on3.com/teams/texas-longhorns/news/texas-portal-watch-the-connections-and-intel-behind-two-linebacker-names/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T17:43:56.000Z",
-    "snippet": "As we’ve reported, the portal is rotating a little faster behind the scenes than it publicly appears.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/28090700/muschamp.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "clusterId": "7e4061697a010f6d"
-  },
-  {
-    "id": "dde209c0871abae3",
-    "title": "No. 3 Women’s Basketball preview: Players Era Showcase",
-    "url": "https://texaslonghorns.com/news/2026/12/18/womens-basketball-no-3-womens-basketball-preview-players-era-showcase",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/womens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-18T17:40:00.000Z",
-    "snippet": "Longhorns return to Las Vegas for Players Era Showcase.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/17/Team_Women_s_Basketball_vs_Little_Rock_SAM166.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-wbball",
-    "clusterId": "dde209c0871abae3"
   },
   {
     "id": "21dee9a7b90a216e",

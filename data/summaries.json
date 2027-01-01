@@ -3164,15 +3164,6 @@
     ],
     "summary": null
   },
-  "7e4061697a010f6d": {
-    "createdAt": "2026-12-18T18:17:35.678Z",
-    "inputHash": "670f0dfcc5ed0f6d",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
-  },
   "7e872a171965fada": {
     "createdAt": "2026-12-29T17:11:38.357Z",
     "inputHash": "7310ab125de8f193",
@@ -3493,6 +3484,17 @@
       "Longhorns On SI"
     ],
     "summary": null
+  },
+  "9075873aea4724c2": {
+    "createdAt": "2027-01-01T02:20:27.671Z",
+    "inputHash": "04cdaa870b017ffd",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SB Nation",
+      "Burnt Orange Nation",
+      "The Athletic"
+    ],
+    "summary": "No. 5 Texas returns to the Rose Bowl for the first time in 16 years, facing No. 4 Wake Forest on January 1. The game is set for 7:00 p.m. Central on ESPN, with streaming on WatchESPN. Rain is expected to leave the field wet, and the Rose Bowl Parade has been postponed for the first time in the event's history."
   },
   "9161ac0c2dc78490": {
     "createdAt": "2026-12-20T08:16:16.607Z",
@@ -4492,6 +4494,22 @@
     ],
     "summary": "Texas appears well positioned for 2027 as new eligibility rules could reduce the transfer market. The Protect College Sports Act is pending the president’s signature on January 1 and would limit transfers to one free pass as an undergraduate and one as a graduate student."
   },
+  "bccbc690c2437576": {
+    "createdAt": "2027-01-01T02:20:27.671Z",
+    "inputHash": "e698e0ad08233b64",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas",
+      "Bleacher Report",
+      "HEAVY",
+      "CBS Sports",
+      "The Athletic",
+      "ClutchPoints",
+      "Austin Horns Fan",
+      "LA Times"
+    ],
+    "summary": "Texas and Wake Forest made no changes to their Rose Bowl injury reports 24 hours before their College Football Playoff game. Texas lists Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Andre Cojoe out, while Wake Forest has Ty Clark III, Rushaun Tongue, Devin Cook and Isaac Nelson out. Colin Simmons and Ryan Wingo are good to go for Texas."
+  },
   "bd37d0a82e93ec23": {
     "createdAt": "2026-12-29T06:45:47.066Z",
     "inputHash": "7132e3e816978f22",
@@ -5039,6 +5057,15 @@
     ],
     "summary": null
   },
+  "d2d3b595802dd814": {
+    "createdAt": "2027-01-01T02:20:27.671Z",
+    "inputHash": "aa958e73a469bf83",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Austin"
+    ],
+    "summary": "Some fans in Austin are changing their Rose Bowl travel plans because of rain concerns. The game between the Longhorns and Wake Forest is still set for Friday."
+  },
   "d41616cb8b688107": {
     "createdAt": "2026-12-21T22:38:27.706Z",
     "inputHash": "5683299a09bdc170",
@@ -5282,15 +5309,6 @@
       "Inside Texas"
     ],
     "summary": "Goodyear (Ariz.) Desert Edge safety Jaelyn Easterling-Flores is set to announce his decision January 9 at the Navy All-American Bowl."
-  },
-  "dde209c0871abae3": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "59b2822325c11335",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com"
-    ],
-    "summary": null
   },
   "de54daf3980fe9b7": {
     "createdAt": "2026-12-21T17:39:56.967Z",
