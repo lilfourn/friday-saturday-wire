@@ -21,6 +21,27 @@
     "clusterId": "04a258b64e9a3262"
   },
   {
+    "id": "1fe934a810f946ac",
+    "title": "Why Wake Forest has a rose on helmets during 2027 CFP game vs. Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/why-wake-forest-rose-helmets-093001247.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T09:30:01.000Z",
+    "snippet": "Wake Forest is debuting some Rose Bowl-themed lids for its game vs. Texas.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/331fc5da0cf753d2cbd0d66f2f941001"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
     "id": "3bdff0361d836c7e",
     "title": "Why Wake Forest has a rose on helmets during 2027 CFP game vs. Texas",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/wake-forest-rose-helmets-explained/e96700d15e492f9617fd8466",
@@ -42,6 +63,27 @@
     "clusterId": "26bce4063bbecfb3"
   },
   {
+    "id": "9bf02e68f56473b3",
+    "title": "Who will Texas or Wake Forest play next? Explaining the 2027 CFP bracket opponent for semifinals",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-wake-forest-play-next-093001949.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T09:30:01.000Z",
+    "snippet": "Here's a look at who the winner of the Rose Bowl will see in the next round of the CFP.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/ee6780efe6c77b45a7abe4e4f7d2dfa1"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "04a258b64e9a3262"
+  },
+  {
     "id": "f6f669e77a4c2ab7",
     "title": "‘Unacceptable,’ ‘Refs Blew This, They Should’ve Thrown Multiple Flags’ — CFB Fans React To Missouri-Baylor Texas Brawl",
     "url": "https://sports.yahoo.com/college-football/articles/unacceptable-refs-blew-ve-thrown-064348715.html",
@@ -51,7 +93,7 @@
     "publishedAt": "2027-01-01T06:43:48.000Z",
     "snippet": "The Missouri Tigers and Baylor Bears were supposed to close out the season with a hard-fought bowl game, but the final moments brought a fight neither side…",
     "image": {
-      "url": "https://media.zenfs.com/en/pro_football_network_512/9bdb8aeafd7588b8e4ac1b2dceaaa7b7.jpg"
+      "url": "https://media.zenfs.com/en/pro_football_network_512/9400ff49ceff108a60de3c4d468619b5.jpg"
     },
     "topics": [
       "texas-football"
@@ -19366,7 +19408,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "07dc579e894f53fc"
+    "clusterId": "09898ed1f76c721c"
   },
   {
     "id": "d96ae9c114f65092",
@@ -19864,7 +19906,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "fec0166de1b26580"
+    "clusterId": "09898ed1f76c721c"
   },
   {
     "id": "2883381c44a56bd4",
@@ -20611,7 +20653,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "fec0166de1b26580"
+    "clusterId": "09898ed1f76c721c"
   },
   {
     "id": "afb0ddee602927cb",
@@ -20947,7 +20989,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "fec0166de1b26580"
+    "clusterId": "09898ed1f76c721c"
   },
   {
     "id": "134c3152754bf4ea",
@@ -21239,50 +21281,6 @@
       "Colin Simmons"
     ],
     "clusterId": "1b53913c506b963d"
-  },
-  {
-    "id": "9e68a8e5a0cf0fd2",
-    "title": "What Texas is trying to prove to itself in Las Vegas Players Era Showcase",
-    "url": "https://on3.com/teams/texas-longhorns/news/what-texas-trying-to-prove-womens-basketball-players-era-showcase/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T21:25:01.000Z",
-    "snippet": "The tuneups are mostly behind Vic Schaefer and the Texas Longhorns.",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/04/04165910/Untitled-design-85-1.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Vic Schaefer"
-    ],
-    "clusterId": "9e68a8e5a0cf0fd2"
-  },
-  {
-    "id": "fec0166de1b26580",
-    "title": "Texas Lands Important Arch Manning Message Before CFP",
-    "url": "https://www.yardbarker.com/college_football/articles/texas_lands_important_arch_manning_message_before_cfp/s1_17355_44732131",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-18T21:18:49.000Z",
-    "snippet": "Texas enters the College Football Playoff as the No. 5 seed after a season filled with both promise and frustration.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "fec0166de1b26580"
   },
   {
     "id": "21dee9a7b90a216e",

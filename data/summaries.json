@@ -3708,6 +3708,16 @@
     ],
     "summary": "Texas will face No. 4 Wake Forest in a College Football Playoff quarterfinal at the Rose Bowl. The No. 5 Longhorns return to the site of their last national title, won two decades ago. Interim coach Justin Kramer will lead Wake Forest after Jake Dickert left for Michigan."
   },
+  "9bf02e68f56473b3": {
+    "createdAt": "2027-01-01T10:12:39.790Z",
+    "inputHash": "0b012e501827a50d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Sporting News",
+      "Sporting News"
+    ],
+    "summary": "The Rose Bowl winner between Texas and Wake Forest will face the Peach Bowl winner, BYU or Georgia, in a College Football Playoff semifinal. The Orange Bowl game is scheduled for Thursday, Jan. 14 at 7:30 p.m. ET at Hard Rock Stadium in Miami Gardens, Florida. Texas lost 34-17 to Georgia in the SEC Championship, while Wake Forest has not faced either opponent this season."
+  },
   "9c9cc4803e387b1d": {
     "createdAt": "2026-12-21T19:10:54.778Z",
     "inputHash": "c1a6edace0e841d4",
@@ -3807,15 +3817,6 @@
       "Longhorns On SI"
     ],
     "summary": "Texas has six players listed out on the initial College Football Playoff availability report before its Rose Bowl quarterfinal against Wake Forest. Trevor Goosby, Nick Townsend, Hero Kanu, Hollywood Smothers, Kobe Black and Andre Cojoe are out. Wake Forest also has Ty Clark III, Rushaun Tongue and Devin Cook listed out, with Isaac Nelson doubtful."
-  },
-  "9e68a8e5a0cf0fd2": {
-    "createdAt": "2026-12-18T21:37:45.855Z",
-    "inputHash": "7efaddfbc27d8fd7",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas"
-    ],
-    "summary": null
   },
   "9e9bd25ca5cf253b": {
     "createdAt": "2026-12-23T16:14:36.400Z",
@@ -6045,18 +6046,6 @@
       "Longhorns On SI"
     ],
     "summary": "Texas' College Football Playoff hopes against Wake Forest depend on efficiency, explosive plays and ball security, and Arch Manning has not thrown for 300 yards since the season opener."
-  },
-  "fec0166de1b26580": {
-    "createdAt": "2026-12-21T20:14:41.868Z",
-    "inputHash": "519e0240881c905f",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Yardbarker",
-      "ClutchPoints",
-      "Saturday Down South",
-      "HEAVY"
-    ],
-    "summary": "Texas enters the College Football Playoff as the No. 5 seed after finishing 10-3 and losing the SEC Championship Game to Georgia. Quarterback Arch Manning's health and future are questions, and an analyst sees him as a wildcard for Texas' CFP chances."
   },
   "ff7766bd41f9d4a9": {
     "createdAt": "2026-12-23T20:13:56.342Z",
