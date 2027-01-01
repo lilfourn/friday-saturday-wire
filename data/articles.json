@@ -1,5 +1,70 @@
 [
   {
+    "id": "2ff4770b302f7845",
+    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-01T11:00:01.000Z",
+    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR.jpg?itok=xFalLDqL"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
+    "id": "be79896efb14ce00",
+    "title": "Texas vs. Wake Forest: Final odds and prediction for 2nd-round College Football Playoff game",
+    "url": "https://hookemheadlines.com/texas-vs-wake-forest-final-odds-prediction-for-2nd-round-college-football-playoff-game",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T11:00:00.000Z",
+    "snippet": "The Texas Longhorns are favored over the Wake Forest Demon Deacons in what is expected to be one of the sloppiest Rose Bowl games ever.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_8660,h_4871,x_0,y_112/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mb6dan8bw73efh7mng.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "hookem-headlines",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "be79896efb14ce00"
+  },
+  {
+    "id": "6eb16e8f5fd86fae",
+    "title": "Rose Bowl weather updates: How will storms affect Texas vs Wake Forest CFP game?",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-weather-updates-storms-103102409.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T10:31:02.000Z",
+    "snippet": "The 2027 Rose Bowl between Texas and Wake Forest faces heavy rain, thunderstorms and flash flooding.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/40ffa06df00994d903ef92dc40f3f150a70ded80d78b9dbda582b9eaf698def4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fe473e2f1274beed33540b534b8381aca.png",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
     "id": "b33ffc3d26e2d150",
     "title": "A post-hype Arch Manning still has potential, at Texas or in the NFL",
     "url": "https://www.nytimes.com/athletic/7901359/2027/01/01/arch-manning-texas-future-nfl/",
@@ -1950,7 +2015,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "ee14120240b80194",
@@ -2455,7 +2520,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "f2bb6caee378263c"
   },
   {
     "id": "a8a0312026957afe",
@@ -2648,7 +2713,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "9a74afe48fa8a378",
@@ -3038,7 +3103,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "114dcd5e182f59cb",
@@ -3283,7 +3348,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "0d61fceb4d144fd0",
@@ -3507,7 +3572,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "70a331f518a3ceb8"
+    "clusterId": "06e18ba6e732f381"
   },
   {
     "id": "befad1b3fb2a4039",
@@ -3738,7 +3803,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "54accab5fd4db803"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "68738a65a799fcbd",
@@ -3999,7 +4064,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "7adc236467dd04ca"
+    "clusterId": "d69d2916cdd16b4b"
   },
   {
     "id": "e85405d05276c680",
@@ -4168,7 +4233,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d69d2916cdd16b4b"
+    "clusterId": "06e18ba6e732f381"
   },
   {
     "id": "480a94432210001e",
@@ -21120,7 +21185,7 @@
       "texas-football"
     ],
     "feedId": "fox4-college-sports",
-    "clusterId": "548b388e5864139e"
+    "clusterId": "50446dfb8477e5d5"
   },
   {
     "id": "348ce93169dd0c14",
@@ -21211,72 +21276,6 @@
       "Arch Manning"
     ],
     "clusterId": "711b97f77d4d4930"
-  },
-  {
-    "id": "548b388e5864139e",
-    "title": "Texas court denies NCAA's appeal in Thomas Castellanos College Football Playoff eligibility case",
-    "url": "https://www.cbssports.com/college-football/news/ncaa-appeals-court-thomas-castellanos-texas-techs-cfp-miami/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T23:10:55.000Z",
-    "snippet": "A Texas court quickly shut down the NCAA's latest effort to deny the Texas Tech QB's eligibility for the CFP",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/18/1e212de8-1501-45cd-b85a-202c91240702/texas-tech-courth-1.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "cbssports-cfb",
-    "clusterId": "548b388e5864139e"
-  },
-  {
-    "id": "ca71020d88a99937",
-    "title": "Former Texas QB Quinn Ewers can clinch Jaguars' playoff spot with Trevor Lawrence sidelined",
-    "url": "https://hookemheadlines.com/former-texas-qb-quinn-ewers-can-clinch-jaguars-playoff-spot-with-trevor-lawrence-sidelined",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T23:00:00.000Z",
-    "snippet": "Former Texas quarterback Quinn Ewers led the Longhorns to a couple of College Football Playoffs; now he has the chance to do the same in the NFL with the…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5566,h_3130,x_91,y_614/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma58k61k6hp61rk26z.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Quinn Ewers"
-    ],
-    "athletes": [
-      "Quinn Ewers"
-    ],
-    "clusterId": "ca71020d88a99937"
-  },
-  {
-    "id": "62893a5433dc5a4c",
-    "title": "Former Longhorns QB Quinn Ewers to start as Jaguars look to clinch AFC South title against Texans",
-    "url": "https://www.kxan.com/news/local/former-longhorns-qb-quinn-ewers-to-start-as-jaguars-look-to-clinch-afc-south-title-against-texans/",
-    "source": "KXAN",
-    "sourceHomepage": "https://www.kxan.com/sports/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T22:54:17.000Z",
-    "snippet": "Former Texas quarterback Quinn Ewers will make his fourth NFL start Sunday as the Jacksonville Jaguars look to clinch the AFC South title with a win over the…",
-    "image": {
-      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/AP26352146243283.jpg?w=900"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kxan-sports",
-    "entities": [
-      "Quinn Ewers"
-    ],
-    "athletes": [
-      "Quinn Ewers"
-    ],
-    "clusterId": "62893a5433dc5a4c"
   },
   {
     "id": "21dee9a7b90a216e",

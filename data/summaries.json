@@ -2113,16 +2113,6 @@
     ],
     "summary": "Derrek Cooper's breakout performance against Boise State should earn the Longhorns freshman a larger role in the run game moving forward."
   },
-  "548b388e5864139e": {
-    "createdAt": "2026-12-19T06:20:12.769Z",
-    "inputHash": "c8264a2e84f0ee19",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports",
-      "FOX 4 Dallas-Fort Worth"
-    ],
-    "summary": "A Texas appeals court denied the NCAA's emergency motion to block Texas Tech quarterback Thomas Castellanos from playing in the team's College Football Playoff."
-  },
   "55236e5434b8c6a2": {
     "createdAt": "2026-12-20T16:18:05.584Z",
     "inputHash": "faee37dbb70acd67",
@@ -2421,15 +2411,6 @@
       "Inside Texas"
     ],
     "summary": null
-  },
-  "62893a5433dc5a4c": {
-    "createdAt": "2026-12-19T01:39:36.221Z",
-    "inputHash": "b867151233bc7349",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "KXAN"
-    ],
-    "summary": "Former Texas quarterback Quinn Ewers will make his fourth NFL start Sunday as the Jacksonville Jaguars face the Houston Texans. Jacksonville is looking to clinch the AFC South title with a win."
   },
   "62c8b41cb54871ac": {
     "createdAt": "2026-12-21T16:14:45.293Z",
@@ -4472,6 +4453,15 @@
     ],
     "summary": null
   },
+  "be79896efb14ce00": {
+    "createdAt": "2027-01-01T11:11:54.754Z",
+    "inputHash": "8c193143b36db381",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas is favored over Wake Forest in a second-round College Football Playoff game expected to be one of the sloppiest Rose Bowl games ever."
+  },
   "be897a6f561aa257": {
     "createdAt": "2027-01-01T05:13:35.230Z",
     "inputHash": "e1e8216bafd5e45d",
@@ -4565,15 +4555,17 @@
     "summary": "Texas quarterback Arch Manning plans to seek advice from Vince Young before the Rose Bowl. Young capped Texas' 41-38 comeback over USC in the 2006 BCS National Championship with an 8-yard touchdown run and two-point conversion. Texas is three games from a national championship and faces Wake Forest in the quarterfinals."
   },
   "c1693b48be44b47d": {
-    "createdAt": "2027-01-01T00:34:15.079Z",
-    "inputHash": "a684a69ee50f559e",
+    "createdAt": "2027-01-01T11:11:54.754Z",
+    "inputHash": "5e6304064ed4f00a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
+      "Inside Texas Football",
       "Hook 'Em Headlines",
+      "Longhorns On SI",
       "Burnt Orange Nation"
     ],
-    "summary": "Texas made no changes to its availability report for the College Football Playoff quarterfinal, with six players listed as out. Hero Kanu and Hollywood Smothers are making progress and are likely to be available for the semifinals if Texas wins the Rose Bowl. No. 4 Wake Forest listed running back Ty Clark III, safety Rushaun Tongue, cornerback Devin Cook and linebacker Isaac Nelson as out."
+    "summary": "No. 5 Texas kept its injury list unchanged in Thursday’s College Football Playoff availability report, with six players listed as out. Hero Kanu and Hollywood Smothers are making progress and are likely to play in the semifinals if Texas wins the Rose Bowl. No. 4 Wake Forest listed Ty Clark III, Rushaun Tongue, Devin Cook and Isaac Nelson as out."
   },
   "c1e23c4f3899bc96": {
     "createdAt": "2026-12-24T14:14:27.422Z",
@@ -4831,15 +4823,6 @@
       "Inside Texas"
     ],
     "summary": "Texas limited Boise State to 53 rushing yards in a 44-18 CFP win. Its defense pairs blue-chip talent with a blue-collar mentality as it works to stop the run, and Will Muschamp explained that mentality behind college football's premier run-stopping defense."
-  },
-  "ca71020d88a99937": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "aea54dc3646d031b",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Hook 'Em Headlines"
-    ],
-    "summary": null
   },
   "cae20dccf4ac502e": {
     "createdAt": "2026-12-27T12:17:27.312Z",
@@ -5769,17 +5752,13 @@
     "summary": "Texas coach Steve Sarkisian shared a private message to players and staff after consecutive losses to Oklahoma and Florida, warning against whining and urging unity. Texas responded with six straight wins, entered the playoff as the No. 5 seed and beat Boise State 44-18 on Dec. 19. The Longhorns (11-3) face fourth-seeded Wake Forest (12-1) on Jan. 1 in the Rose Bowl."
   },
   "f2bb6caee378263c": {
-    "createdAt": "2027-01-01T03:15:49.129Z",
-    "inputHash": "7352a8a3b726fec2",
+    "createdAt": "2027-01-01T11:11:54.754Z",
+    "inputHash": "b7fd52d34b708d7a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "ClutchPoints",
-      "USA TODAY Sports",
-      "Longhorns Wire",
-      "Bleacher Report",
-      "HEAVY"
+      "ClutchPoints"
     ],
-    "summary": "No. 5 Texas and No. 4 Wake Forest are set to meet in the Rose Bowl in Pasadena, with heavy rain expected in California throughout Thursday and Friday. The Rose Bowl Parade was moved to Saturday, but the game remains scheduled for Friday. Rain could favor Texas if it makes Wake Forest's passing game difficult."
+    "summary": "No. 5 Texas and No. 4 Wake Forest are set to meet in the Rose Bowl in Pasadena on Friday in heavy rain. The weather has prompted talk of moving the game to Saturday. Wake Forest will play without head coach Jake Dickert after he took the job at Michigan."
   },
   "f2dc3013e7e38fb9": {
     "createdAt": "2026-12-19T09:11:00.388Z",
