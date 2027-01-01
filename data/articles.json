@@ -1,5 +1,25 @@
 [
   {
+    "id": "be897a6f561aa257",
+    "title": "Inside Texas transfer portal promo: Subscribe NOW for 75% off exclusive access",
+    "url": "https://on3.com/teams/texas-longhorns/news/inside-texas-transfer-portal-poromo-sign-up-now-exclusive-access-longhorns-football/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T05:01:00.000Z",
+    "snippet": "A subscription to Inside Texas is 75% OFF for a limited time only during the transfer portal window.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31221730/on3-promo-9439eb7dda2bc176.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "clusterId": "be897a6f561aa257"
+  },
+  {
     "id": "7b94627ef74b4e4a",
     "title": "Steve Sarkisian Reveals His Wife Loreal's Role in Pulling Him Out of a Dark Place During Texas’ Toughest Stretch",
     "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-reveals-wife-loreals-032051584.html",
@@ -21295,24 +21315,6 @@
       "Boise State"
     ],
     "clusterId": "33595399ee4ca2e4"
-  },
-  {
-    "id": "5055664256b86edf",
-    "title": "2027 NCAA Tournament Bracketology: Texas rises to No. 1 seed, North Carolina squeaks in 76-team projection",
-    "url": "https://www.cbssports.com/college-basketball/news/bracketology-2027-ncaa-tournament-texas-no-1-seed-north-carolina-76-team-projection/",
-    "source": "CBS Sports",
-    "sourceHomepage": "https://www.cbssports.com/college-basketball/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T18:51:06.000Z",
-    "snippet": "There is another shift among the No. 1 seeds in our latest Bracketology update",
-    "image": {
-      "url": "https://sportshub.cbsistatic.com/i/2026/12/18/df20727d-db85-4644-9b1b-9c5713271acf/bracketology-texas.jpg"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "cbssports-cbb",
-    "clusterId": "5055664256b86edf"
   },
   {
     "id": "21dee9a7b90a216e",

@@ -2045,15 +2045,6 @@
     ],
     "summary": "Texas quarterback Arch Manning could shape the Longhorns’ College Football Playoff chances, with Desmond Howard saying he can quiet his doubters. Howard believes a dominant playoff run can improve Manning’s perception. Texas enters the playoff as the No. 5 seed."
   },
-  "5055664256b86edf": {
-    "createdAt": "2026-12-18T19:09:50.107Z",
-    "inputHash": "f8b1c2183fe59370",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "CBS Sports"
-    ],
-    "summary": null
-  },
   "50ad4628c60d7548": {
     "createdAt": "2026-12-27T23:11:16.958Z",
     "inputHash": "bfa9d08402837184",
@@ -4580,6 +4571,15 @@
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic"
+    ],
+    "summary": null
+  },
+  "be897a6f561aa257": {
+    "createdAt": "2027-01-01T05:13:35.230Z",
+    "inputHash": "e1e8216bafd5e45d",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
     ],
     "summary": null
   },
