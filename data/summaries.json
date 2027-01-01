@@ -698,16 +698,6 @@
     ],
     "summary": "Paul Finebaum said Texas coach Steve Sarkisian has the most to lose in the playoff quarterfinals. Sarkisian has taken the Longhorns to two playoff semifinals and lost both, and he needs a win over Wake Forest in the Rose Bowl on Friday for a third chance. Texas is favored by about three points against a team playing its first playoff game without head coach Jake Dickert."
   },
-  "1b53913c506b963d": {
-    "createdAt": "2026-12-19T19:36:38.730Z",
-    "inputHash": "ec28c34c1e6369b8",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SEC Country",
-      "Longhorns On SI"
-    ],
-    "summary": "Texas edge rusher Colin Simmons faces a test against Boise State’s pass protection Saturday, with the Longhorns’ postseason fate possibly hinging on his performance. Simmons enters the College Football Playoff with 10.5 sacks and first-team All-SEC honors, while Boise State has allowed only 10 sacks. The winner will face Wake Forest in the Rose Bowl."
-  },
   "1bc4d04264ee01e5": {
     "createdAt": "2026-12-22T01:15:13.516Z",
     "inputHash": "5672904d553e6ff9",
@@ -2450,15 +2440,6 @@
     ],
     "summary": "Texas soccer signed Reese Borer, a 5-foot-6 defender who appeared in 67 career matches over four seasons at Nebraska."
   },
-  "62ca22298b715540": {
-    "createdAt": "2026-12-18T22:09:40.435Z",
-    "inputHash": "9e733548f2c77030",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Longhorns On SI"
-    ],
-    "summary": null
-  },
   "6330c098ec48c206": {
     "createdAt": "2026-12-21T01:18:15.024Z",
     "inputHash": "b3962d5205c2f159",
@@ -2779,15 +2760,6 @@
       "HITC"
     ],
     "summary": "Scottie Scheffler has 22 PGA Tour victories and 20 missed cuts, giving him a 1.10 wins-to-missed-cut ratio. The figures compare with 82 wins and 39 misses for Tiger Woods at 2.10, and 73 wins and 89 misses for Jack Nicklaus at 0.82. Scheffler would need to win his next 21 events to match Woods' ratio."
-  },
-  "71994bc829a9a5aa": {
-    "createdAt": "2026-12-18T22:36:47.252Z",
-    "inputHash": "c27970885ae3a428",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SEC Country"
-    ],
-    "summary": "Texas and Boise State meet in the College Football Playoff on Saturday for the first time. Both beat Texas State during the 2026 regular season, but Texas won 59-7 while Boise State prevailed 46-45. Texas allowed 38 fewer points in its game, and the Longhorns have five victories over opponents in the final CFP Top 25."
   },
   "72fd3012d346e897": {
     "createdAt": "2026-12-22T20:38:32.885Z",
@@ -3583,6 +3555,15 @@
     ],
     "summary": "Pittsburgh signed defensive back Sebastian Castro to its practice squad Wednesday, two days after waiving him from the active roster. Castro played cornerback for Texas."
   },
+  "96374b9252cd53ae": {
+    "createdAt": "2027-01-01T10:40:54.988Z",
+    "inputHash": "cd8aa5467d948871",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Pro Football Network"
+    ],
+    "summary": "Texas and Wake Forest prepare for Friday's Rose Bowl quarterfinal as a winter storm leaves the field under a tarp and concerns grow about playing conditions. Kickoff remained set for 5 p.m. PT, with organizers monitoring lightning and severe wind and officials ruling out a new venue or date."
+  },
   "9654b029d39a4786": {
     "createdAt": "2026-12-20T22:42:16.468Z",
     "inputHash": "56cac3461bda2842",
@@ -4212,6 +4193,15 @@
       "Inside Texas"
     ],
     "summary": "On3's experts split their College Football Playoff quarterfinal predictions, choosing Utah five times over No. 7 Miami in the Fiesta Bowl and naming different Rose Bowl winners. They unanimously picked Notre Dame over No. 11 Iowa and Georgia over No. 8 BYU. Miami faces No. 2 Utah Wednesday at 7:30 p.m. ET, with the other games on January 1, 2027."
+  },
+  "b33ffc3d26e2d150": {
+    "createdAt": "2027-01-01T10:40:54.988Z",
+    "inputHash": "5ae87d520c1c810c",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "The Athletic"
+    ],
+    "summary": "Arch Manning inherited what may be the greatest football legacy in history, a gift wrapped in burden."
   },
   "b35468920e6d08d0": {
     "createdAt": "2026-12-31T22:37:54.495Z",

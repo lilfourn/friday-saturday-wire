@@ -1,5 +1,73 @@
 [
   {
+    "id": "b33ffc3d26e2d150",
+    "title": "A post-hype Arch Manning still has potential, at Texas or in the NFL",
+    "url": "https://www.nytimes.com/athletic/7901359/2027/01/01/arch-manning-texas-future-nfl/",
+    "source": "The Athletic",
+    "sourceHomepage": "https://www.nytimes.com/athletic/college-football/team/texas-longhorns-college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T10:30:07.000Z",
+    "snippet": "Manning inherited perhaps the greatest football legacy in history.",
+    "image": {
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31165435/GettyImages-2310754524-scaled-e1798758484604.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "athletic-texas-football",
+    "entities": [
+      "Arch Manning"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "b33ffc3d26e2d150"
+  },
+  {
+    "id": "75ca3e14ba97dbf0",
+    "title": "Rose Bowl predictions: Who wins Texas vs Wake Forest matchup in the CFP quarterfinal?",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-predictions-wins-texas-102219154.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T10:22:19.000Z",
+    "snippet": "The Rose Bowl is set to be a rainy spectacle.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/318e3239b5d15338cf4773491f2e2bdbc225c938054c022295622f624c0540c0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F81acc223f81d0bfcfc33442bd9092abd.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
+    "id": "96374b9252cd53ae",
+    "title": "‘Someone Is Going To Get Hurt Out There,’ ‘Just Move the Game’ — CFB Analysts, Fans React to Rose Bowl Field Conditions for Texas-Wake Forest Matchup",
+    "url": "https://sports.yahoo.com/college-football/articles/someone-going-hurt-just-move-094007668.html",
+    "source": "Pro Football Network",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T09:40:07.000Z",
+    "snippet": "College football analysts and fans spent New Year’s Eve worrying and arguing over whether the Rose Bowl field will be fit for Texas and Wake Forest on Friday.",
+    "image": {
+      "url": "https://media.zenfs.com/en/pro_football_network_512/765881e68b6fcac89b8934c6bfe411e3.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "96374b9252cd53ae"
+  },
+  {
     "id": "04a258b64e9a3262",
     "title": "Who will Texas or Wake Forest play next? Explaining the 2027 CFP bracket opponent for semifinals",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-wake-forest-next-opponent-cfp-bracket/7b4b3c3fe9255a4e6b0e37bf",
@@ -19953,7 +20021,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "1b53913c506b963d"
+    "clusterId": "95cc83dae5106072"
   },
   {
     "id": "a9b83e37add4815d",
@@ -21209,78 +21277,6 @@
       "Quinn Ewers"
     ],
     "clusterId": "62893a5433dc5a4c"
-  },
-  {
-    "id": "71994bc829a9a5aa",
-    "title": "One Common Opponent Reveals Interesting Difference Between Texas And Boise State",
-    "url": "https://sports.yahoo.com/college-football/articles/one-common-opponent-reveals-interesting-221500210.html",
-    "source": "SEC Country",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T22:15:00.000Z",
-    "snippet": "AUSTIN, Texas — Saturday’s College Football Playoff matchup between Texas and Boise State will mark the first meeting between the two programs.",
-    "image": {
-      "url": "https://media.zenfs.com/en/sec_country_157/e6085f1b1a336a02c9b2628f77393df8.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "71994bc829a9a5aa"
-  },
-  {
-    "id": "62ca22298b715540",
-    "title": "Arch Manning Has a Chance to Silence His Critics in the College Football Playoff",
-    "url": "https://www.si.com/college/texas/football/arch-manning-has-chance-to-silence-his-critics-in-college-football-playoff",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-18T22:00:01.000Z",
-    "snippet": "After a season filled with uneven performances and questions about his development, Arch Manning has an opportunity to change the conversation when the stakes…",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7455,h_4193,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma5e6cskbed7ex5y8b.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "62ca22298b715540"
-  },
-  {
-    "id": "1b53913c506b963d",
-    "title": "Texas Star Faces One Of His Biggest Challenges Of Season Against Boise State",
-    "url": "https://sports.yahoo.com/college-football/articles/texas-star-faces-one-biggest-213000493.html",
-    "source": "SEC Country",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-18T21:30:00.000Z",
-    "snippet": "AUSTIN, Texas — While quarterback Arch Manning will understandably receive considerable attention Saturday, Texas edge rusher Colin Simmons could play an…",
-    "image": {
-      "url": "https://media.zenfs.com/en/sec_country_157/855902444f943ff7881b1488012fedb8.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State",
-      "Arch Manning",
-      "Colin Simmons"
-    ],
-    "athletes": [
-      "Arch Manning",
-      "Colin Simmons"
-    ],
-    "clusterId": "1b53913c506b963d"
   },
   {
     "id": "21dee9a7b90a216e",
