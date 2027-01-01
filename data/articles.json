@@ -1,5 +1,47 @@
 [
   {
+    "id": "0896e16a8bd27d91",
+    "title": "Use DraftKings promo code to get $150 in bonus bets for Texas-Wake Forest, College Football Playoff picks",
+    "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-texas-wake-forest-college-football-playoff-picks/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T14:53:07.000Z",
+    "snippet": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for the College Football Playoff quarterfinals on New Year's Day",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "0896e16a8bd27d91"
+  },
+  {
+    "id": "2eb851049187d0e4",
+    "title": "2027 Rose Bowl Game weather forecast: Heavy rain expected during Texas vs. Wake Forest as downpour continues",
+    "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T14:52:58.000Z",
+    "snippet": "Rain has only impacted the Rose Bowl three times in the game's illustrious history",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/12/28/7bce888c-0567-4905-83a2-2e09e06a98dd/rosebwol.png"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "2eb851049187d0e4"
+  },
+  {
     "id": "6bc32adaa307f55b",
     "title": "Texas Longhorns Transfer Portal Intel: Top Tight End could be on Horns radar + Elite LB update + Safety to know",
     "url": "https://on3.com/teams/texas-longhorns/news/texas-longhorns-transfer-portal-intel-top-tight-end-could-be-on-horns-radar-elite-lb-update-safety-to-know/",
@@ -18,6 +60,27 @@
     ],
     "feedId": "on3-inside-texas",
     "clusterId": "6bc32adaa307f55b"
+  },
+  {
+    "id": "ac8fd0e40bfa47ec",
+    "title": "Texas vs. Wake Forest odds, Rose Bowl picks, prediction, time: College Football Playoff betting preview",
+    "url": "https://www.cbssports.com/betting/news/texas-vs-wake-forest-odds-rose-bowl-picks-prediction-time-college-football-playoff-betting-preview/",
+    "source": "CBS Sports",
+    "sourceHomepage": "https://www.cbssports.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T14:22:18.000Z",
+    "snippet": "No. 5 Texas faces No. 4 Wake Forest on New Year's Day in a College Football Playoff quarterfinal matchup",
+    "image": {
+      "url": "https://sportshub.cbsistatic.com/i/2026/09/12/fdba90bd-36ef-4157-b03c-05980e0f525c/arch-manning-texas-imagn.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "cbssports-cfb",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "84686b1f9b734b84",
@@ -62,7 +125,7 @@
       "Wake Forest",
       "Steve Sarkisian"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "967bad40ec8e2bba"
   },
   {
     "id": "c471aff2785e000e",
@@ -160,7 +223,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "4ab7666dc5a58d34",
@@ -206,7 +269,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "7e8ee6aab4aa7af8",
@@ -337,7 +400,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "20c22e4c61af62ae"
   },
   {
     "id": "6eb16e8f5fd86fae",
@@ -815,7 +878,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "a608ff7d05e561a8"
   },
   {
     "id": "1f127d64b0603dd8",
@@ -1004,6 +1067,27 @@
       "Arch Manning"
     ],
     "clusterId": "ebc82591e6d35240"
+  },
+  {
+    "id": "738c7ce03f008a63",
+    "title": "Video: Sean Miller media availability (Dec. 31)",
+    "url": "https://texaslonghorns.com/news/2026/12/31/mens-basketball-video-sean-miller-media-availability-dec-31",
+    "source": "TexasLonghorns.com",
+    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
+    "kind": "article",
+    "publishedAt": "2026-12-31T22:37:00.000Z",
+    "snippet": "Men's Basketball head coach met with the local media on Thursday afternoon.",
+    "image": {
+      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/10/19/Sean_Miller_presser_image_Oct_19.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "texaslonghorns-mbball",
+    "entities": [
+      "Sean Miller"
+    ],
+    "clusterId": "738c7ce03f008a63"
   },
   {
     "id": "37ec23a8385ffae2",
@@ -1981,7 +2065,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "20c22e4c61af62ae"
+    "clusterId": "14ae5ba9c284caf6"
   },
   {
     "id": "ffc09bb4ae378aef",
@@ -18279,7 +18363,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "32f4223f7988c689",
@@ -19284,7 +19368,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -19547,7 +19631,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "1e43d455b00e45f9",
@@ -19569,7 +19653,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "31a2c63e044c4694",
@@ -19637,7 +19721,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "74dd451f2304489b",
@@ -19658,7 +19742,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "d9f40a9cc0280d0a",
@@ -19702,7 +19786,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "a9930b14b07a4f1b",
@@ -19723,7 +19807,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "a5767b0284a6f317",
@@ -19851,7 +19935,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "209d8ef670fdf970",
@@ -20044,7 +20128,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "38de5f893d2a67f0",
@@ -20091,7 +20175,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "867cbba2b8dcfa6f",
@@ -20114,7 +20198,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "d24deee0b0d621fb",
@@ -20178,7 +20262,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "33d17360fdea3e28",
@@ -20199,7 +20283,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "be39d10cc1f0d43f",
@@ -20260,7 +20344,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "454dbea9945610cf",
@@ -20396,7 +20480,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "c3c606c5c7cdcd7f",
@@ -20462,7 +20546,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "a74d55c1914a7997"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "a47eec36be246865",
@@ -20483,7 +20567,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "943e1d4c3a259015"
+    "clusterId": "18c139d3d7b1837f"
   },
   {
     "id": "74e97d9584c816f3",
@@ -20505,7 +20589,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "7af66cb9929173e1",
@@ -20552,7 +20636,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "a0e8750c21ef096d",
@@ -20615,7 +20699,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "943e1d4c3a259015"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "f5a0b0f7622eed6b",
@@ -20752,7 +20836,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "943e1d4c3a259015"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "e972ff070a2b2fa9",
@@ -20880,7 +20964,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "4cebd6744d1f872f",
@@ -20964,7 +21048,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "943e1d4c3a259015"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "09c876e621278eef",
@@ -21007,7 +21091,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "3fe365632fb38fe3"
+    "clusterId": "0dd8dedf1105b3c9"
   },
   {
     "id": "f91e1d218cb4b035",
@@ -21051,7 +21135,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "943e1d4c3a259015"
+    "clusterId": "18c139d3d7b1837f"
   },
   {
     "id": "501ed0b42520a8ea",
@@ -21096,7 +21180,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "943e1d4c3a259015"
+    "clusterId": "afb0ddee602927cb"
   },
   {
     "id": "ccb2a25c0d81568f",
@@ -21170,7 +21254,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "943e1d4c3a259015"
+    "clusterId": "18c139d3d7b1837f"
   },
   {
     "id": "d26236efb441a05f",
@@ -21196,92 +21280,6 @@
       "Arch Manning"
     ],
     "clusterId": "d26236efb441a05f"
-  },
-  {
-    "id": "943e1d4c3a259015",
-    "title": "Where to watch Texas vs. Boise State today: Channel, live stream, time, TV schedule for CFP first-round playoff game",
-    "url": "https://sports.yahoo.com/college-football/articles/where-watch-texas-vs-boise-093001907.html",
-    "source": "The Sporting News",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T09:30:01.000Z",
-    "snippet": "Here's everything you need to know about Texas vs. Boise State, including TV channel and streaming options for the CFP first-round game.",
-    "image": {
-      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/d2e1b7b662700e6ef4f744e10cfaab0f"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "943e1d4c3a259015"
-  },
-  {
-    "id": "e06d99ac19a7cb1c",
-    "title": "Where to watch Texas vs. Boise State today: Channel, live stream, time, TV schedule for CFP first-round playoff game",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-texas-boise-state-channel-stream-time-schedule-cfp/09e36378438f398fb9f336b9",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T09:30:01.000Z",
-    "snippet": "Here's everything you need to know about Texas vs. Boise State, including TV channel and streaming options for the CFP first-round game.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Texas%20vs.%20Boise%20State%20FTR.jpg?itok=JJ4K6d1S"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "943e1d4c3a259015"
-  },
-  {
-    "id": "f2dc3013e7e38fb9",
-    "title": "Boise State vs. Texas NIL money breakdown: How underdog Broncos compare to $50M Longhorns roster",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/boise-state-texas-nil-money-broncos-longhorns-roster/cc4b46d9881c8739a636f472",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T08:50:01.000Z",
-    "snippet": "The 2026 College Football Playoff first-round matchup will feature one of the highest NIL spenders facing one of the lowest.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/Split%20%287%29.png?itok=YOCWnweZ"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "f2dc3013e7e38fb9"
-  },
-  {
-    "id": "3fe365632fb38fe3",
-    "title": "Texas Faces Boise State in CFP Opening Round",
-    "url": "https://www.audacy.com/talk1370/sports/local/texas-faces-boise-state-in-cfp-opening-round",
-    "source": "Talk 1370",
-    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-19T05:25:30.000Z",
-    "snippet": "AUSTIN, Texas — Fifth-seeded Texas is preparing to host No. 12 Boise State in the first round of the College Football Playoff , with the Longhorns heavily…",
-    "image": {
-      "url": "https://www.audacy.com/media-library/dkr-memorial-stadium.jpg?id=68964396&width=1245&height=700&coordinates=0%2C260%2C0%2C261",
-      "width": 1245,
-      "height": 700
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "audacy-talk1370-sports",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "3fe365632fb38fe3"
   },
   {
     "id": "21dee9a7b90a216e",

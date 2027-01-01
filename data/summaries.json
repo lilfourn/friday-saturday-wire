@@ -264,6 +264,15 @@
     ],
     "summary": "Nike dropped Kevin Durant from its lifetime contract in an announcement Monday. The exit clause was tied to Durant's investment in the Futures Basketball League, which is set to begin play in April 2027 and would compete with Nike's AAU. LeBron James also invested in the league, and Nike and James are in active discussions about dissolving his stake."
   },
+  "0896e16a8bd27d91": {
+    "createdAt": "2027-01-01T15:15:34.316Z",
+    "inputHash": "28ffed211d9487f0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": null
+  },
   "0902b94cd79b7fdd": {
     "createdAt": "2026-12-22T03:17:31.878Z",
     "inputHash": "c9f69c4603a67b6d",
@@ -1246,6 +1255,15 @@
       "On3"
     ],
     "summary": "Texas led Boise State 14-0 after Arch Manning's touchdown pass in the first round of the College Football Playoffs. Boise State quarterback Maddux Madsen was ruled out after a hard hit and a sideline medical evaluation. Madsen had thrown for 2,847 yards and 21 touchdowns, and run for 204 yards and five touchdowns this season."
+  },
+  "2eb851049187d0e4": {
+    "createdAt": "2027-01-01T15:15:34.316Z",
+    "inputHash": "7d1b0f67eef24719",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports"
+    ],
+    "summary": "Heavy rain is expected during the 2027 Rose Bowl Game between Texas and Wake Forest. Rain has affected the game only three times in its history."
   },
   "2effea7a536ef0a9": {
     "createdAt": "2026-12-25T05:13:15.265Z",
@@ -2730,6 +2748,15 @@
     ],
     "summary": "Booker was named national and SEC player of the week after averaging 29.5 points per game and leading Texas to two ranked wins."
   },
+  "738c7ce03f008a63": {
+    "createdAt": "2027-01-01T15:15:34.316Z",
+    "inputHash": "645d20c87e186cc9",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "TexasLonghorns.com"
+    ],
+    "summary": null
+  },
   "74ac7fda03a5e83e": {
     "createdAt": "2026-12-27T02:19:22.791Z",
     "inputHash": "9c2a77d092604620",
@@ -3533,6 +3560,15 @@
       "USA TODAY Sports"
     ],
     "summary": "Green Bay's Matthew Golden caught four of five targets for 38 yards against the Miami Dolphins in Week 15. He also rushed for six yards on one carry."
+  },
+  "967bad40ec8e2bba": {
+    "createdAt": "2027-01-01T15:15:34.316Z",
+    "inputHash": "bbd29f645bea884e",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": null
   },
   "96e637b1e5aa16bb": {
     "createdAt": "2026-12-29T01:48:31.341Z",
@@ -5773,15 +5809,6 @@
       "ClutchPoints"
     ],
     "summary": "No. 5 Texas and No. 4 Wake Forest are set to meet in the Rose Bowl in Pasadena on Friday in heavy rain. The weather has prompted talk of moving the game to Saturday. Wake Forest will play without head coach Jake Dickert after he took the job at Michigan."
-  },
-  "f2dc3013e7e38fb9": {
-    "createdAt": "2026-12-19T09:11:00.388Z",
-    "inputHash": "e068453fefb88071",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Sporting News"
-    ],
-    "summary": "Boise State will face Texas in the 2026 College Football Playoff first round, with the Broncos among the lowest NIL spenders and the Longhorns among the highest. Texas has a $50M roster."
   },
   "f408c24defa4e871": {
     "createdAt": "2026-12-24T02:19:16.593Z",
