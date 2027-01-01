@@ -1,5 +1,28 @@
 [
   {
+    "id": "4d5ba86998a52fdc",
+    "title": "Where to Watch Rose Bowl: Texas vs. Wake Forest time, channel, stream",
+    "url": "https://sports.yahoo.com/college-football/articles/where-watch-rose-bowl-texas-110505374.html",
+    "source": "Longhorns Wire",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T11:05:05.000Z",
+    "snippet": "Texas Longhorns play in their fourth Rose Bowl tonight against the Wake Forest Demon Deacons in a CFP quarterfinal.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/2efce877b7d1f54bb5893308c0efe3182767a2514652b6c6f206881d2a62422f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2F44df5ec6588d0b7e8591e8d0b0b2c904.png",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "26bce4063bbecfb3"
+  },
+  {
     "id": "2ff4770b302f7845",
     "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
@@ -2682,7 +2705,7 @@
     "publishedAt": "2026-12-31T01:12:01.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01041312/TcdqBim.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01061306/cF4tBV1.jpg"
     },
     "topics": [
       "texas-football"
@@ -18574,7 +18597,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "f7639c33f8500a53"
+    "clusterId": "5e9ed1efeb54d314"
   },
   {
     "id": "710de55ace487c07",
@@ -19056,7 +19079,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "7dd8dd814167b9e0"
+    "clusterId": "5e9ed1efeb54d314"
   },
   {
     "id": "4c519dcaa4eb1cd0",
@@ -19081,7 +19104,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "7dd8dd814167b9e0"
+    "clusterId": "5e9ed1efeb54d314"
   },
   {
     "id": "a50fbd1f1acb9738",
@@ -19996,7 +20019,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "f7639c33f8500a53"
+    "clusterId": "5e9ed1efeb54d314"
   },
   {
     "id": "67580c4d89b03400",
@@ -20442,7 +20465,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "f7639c33f8500a53"
+    "clusterId": "5e9ed1efeb54d314"
   },
   {
     "id": "024033dd02ed094f",
@@ -20858,7 +20881,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "f7639c33f8500a53"
+    "clusterId": "5e9ed1efeb54d314"
   },
   {
     "id": "18c139d3d7b1837f",
@@ -21017,7 +21040,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "711b97f77d4d4930"
+    "clusterId": "5e9ed1efeb54d314"
   },
   {
     "id": "7ad7bec9038ff777",
@@ -21253,29 +21276,6 @@
       "Boise State"
     ],
     "clusterId": "902f86347e4b68d1"
-  },
-  {
-    "id": "711b97f77d4d4930",
-    "title": "OTF LIVE From The Co-Op: #5 Texas vs #12 Boise State PREDICTIONS | Arch Manning | CFP",
-    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/5c114ed4-6f65-4bdc-bb81-2487182372df/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=5c114ed4-6f65-4bdc-bb81-2487182372df&feed=oflDcJp_",
-    "source": "On Texas Football",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "podcast",
-    "publishedAt": "2026-12-18T23:15:00.000Z",
-    "snippet": "OTF Clubhouse is LIVE from The Co-Op reacting to the latest Texas football news, previewing Arkansas and taking your questions!",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "pod-on-texas-football",
-    "entities": [
-      "Boise State",
-      "Arch Manning",
-      "Arkansas"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "711b97f77d4d4930"
   },
   {
     "id": "21dee9a7b90a216e",
