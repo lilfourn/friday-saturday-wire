@@ -1009,6 +1009,15 @@
     ],
     "summary": "Arch Manning has a chance to lead Texas to a national championship during the College Football Playoff. Texas beat Boise State 44-18 in the first round, and head coach Steve Sarkisian believes the Longhorns have the talent to compete with anyone in the country."
   },
+  "24e8685cadd84692": {
+    "createdAt": "2027-01-01T23:37:47.623Z",
+    "inputHash": "ef7a79a50cb55c31",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Florida quarterback Tramell Jones Jr. plans to enter the transfer portal after helping the Gators upset Texas in October. His agent told CBS Sports on Friday, Jan. 1, and Jones has made two starts and 11 appearances over his first two seasons. In Florida's 27-24 win over Texas, he threw for 155 yards and two touchdowns without an interception."
+  },
   "2590b673f84c0327": {
     "createdAt": "2026-12-22T04:17:20.489Z",
     "inputHash": "8d102874acd2b3b0",
@@ -1450,15 +1459,6 @@
       "USA TODAY Sports"
     ],
     "summary": "Arch Manning threw a backward pass in Texas’ first-round College Football Playoff game against Boise State, and Boise linebacker Boen Phelps recovered it for a 49-yard touchdown. The play cut Texas’ lead to 15, with the score 27-12. The mistake came while the broadcast discussed whether Manning could be a first-round NFL draft pick."
-  },
-  "38de5f893d2a67f0": {
-    "createdAt": "2026-12-22T03:17:31.878Z",
-    "inputHash": "c10ba8db9c21a508",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Saturday Down South"
-    ],
-    "summary": "Texas opened its scoring against Boise State in the first round of the College Football Playoff with a 7-0 lead after Arch Manning's 22-yard touchdown pass to Ryan Wingo late in the first quarter. Wingo caught the ball near the 15-yard line and ran in to finish an eight-play, 83-yard drive."
   },
   "38f44d3f05ab19c3": {
     "createdAt": "2026-12-22T03:08:48.776Z",
