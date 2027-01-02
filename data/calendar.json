@@ -714,14 +714,14 @@
       "venue": "Austin, Texas, Weller Tennis Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs Texas A&M",
       "start": "2027-01-29T21:00:00.000Z",
       "date": "2027-01-29",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs Texas A&M",
       "start": "2027-01-29T21:00:00.000Z",
       "date": "2027-01-29",
@@ -959,14 +959,14 @@
       "venue": "Palm Desert, Calif."
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-14T18:00:00.000Z",
       "date": "2027-02-14",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-14T18:00:00.000Z",
       "date": "2027-02-14",
@@ -1036,13 +1036,6 @@
       "venue": "Fullerton, Calif., Anderson Family Field"
     },
     {
-      "sport": "Men's Swimming and Diving",
-      "title": "Texas vs SEC Championship",
-      "start": "2027-02-17T15:30:00.000Z",
-      "date": "2027-02-17",
-      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
-    },
-    {
       "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-17T15:30:00.000Z",
@@ -1050,11 +1043,11 @@
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Softball",
-      "title": "Texas at Long Beach State",
-      "start": "2027-02-18T02:00:00.000Z",
+      "sport": "Men's Swimming and Diving",
+      "title": "Texas vs SEC Championship",
+      "start": "2027-02-17T15:30:00.000Z",
       "date": "2027-02-17",
-      "venue": "Long Beach, Calif., LBSU Softball Complex"
+      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
       "sport": "Men's Basketball",
@@ -1065,11 +1058,11 @@
       "tv": "ESPN2 or ESPNU"
     },
     {
-      "sport": "Women's Swimming and Diving",
-      "title": "Texas vs SEC Championship",
-      "start": "2027-02-18T15:30:00.000Z",
-      "date": "2027-02-18",
-      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
+      "sport": "Softball",
+      "title": "Texas at Long Beach State",
+      "start": "2027-02-18T02:00:00.000Z",
+      "date": "2027-02-17",
+      "venue": "Long Beach, Calif., LBSU Softball Complex"
     },
     {
       "sport": "Men's Swimming and Diving",
@@ -1079,10 +1072,11 @@
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Rowing",
-      "title": "Texas at UCF",
-      "date": "2027-02-19",
-      "venue": "Orlando, Fla."
+      "sport": "Women's Swimming and Diving",
+      "title": "Texas vs SEC Championship",
+      "start": "2027-02-18T15:30:00.000Z",
+      "date": "2027-02-18",
+      "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
       "sport": "Track & Field / Cross Country",
@@ -1091,14 +1085,20 @@
       "venue": "Fayetteville, Ark., Randal Tyson Track Center"
     },
     {
-      "sport": "Men's Swimming and Diving",
+      "sport": "Rowing",
+      "title": "Texas at UCF",
+      "date": "2027-02-19",
+      "venue": "Orlando, Fla."
+    },
+    {
+      "sport": "Women's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-19T15:30:00.000Z",
       "date": "2027-02-19",
       "venue": "Austin, Texas, Lee and Joe Jamail Texas Swimming Center"
     },
     {
-      "sport": "Women's Swimming and Diving",
+      "sport": "Men's Swimming and Diving",
       "title": "Texas vs SEC Championship",
       "start": "2027-02-19T15:30:00.000Z",
       "date": "2027-02-19",
@@ -2069,16 +2069,16 @@
       "venue": "Baton Rouge, La., Tiger Park"
     },
     {
-      "sport": "Baseball",
-      "title": "Texas at Florida",
-      "date": "2027-04-16",
-      "venue": "Gainesville, Fla., Condron Family Ballpark"
-    },
-    {
       "sport": "Women's Golf",
       "title": "Texas vs SEC Championship Stroke Play",
       "date": "2027-04-16",
       "venue": "Belleair, Fla."
+    },
+    {
+      "sport": "Baseball",
+      "title": "Texas at Florida",
+      "date": "2027-04-16",
+      "venue": "Gainesville, Fla., Condron Family Ballpark"
     },
     {
       "sport": "Women's Tennis",
@@ -2094,28 +2094,28 @@
       "venue": "Baton Rouge, La., Tiger Park"
     },
     {
-      "sport": "Women's Golf",
-      "title": "Texas vs SEC Championship Stroke Play",
-      "date": "2027-04-17",
-      "venue": "Belleair, Fla."
-    },
-    {
       "sport": "Baseball",
       "title": "Texas at Florida",
       "date": "2027-04-17",
       "venue": "Gainesville, Fla., Condron Family Ballpark"
     },
     {
-      "sport": "Baseball",
-      "title": "Texas at Florida",
-      "date": "2027-04-18",
-      "venue": "Gainesville, Fla., Condron Family Ballpark"
+      "sport": "Women's Golf",
+      "title": "Texas vs SEC Championship Stroke Play",
+      "date": "2027-04-17",
+      "venue": "Belleair, Fla."
     },
     {
       "sport": "Women's Golf",
       "title": "Texas vs SEC Championship Stroke Play",
       "date": "2027-04-18",
       "venue": "Belleair, Fla."
+    },
+    {
+      "sport": "Baseball",
+      "title": "Texas at Florida",
+      "date": "2027-04-18",
+      "venue": "Gainesville, Fla., Condron Family Ballpark"
     },
     {
       "sport": "Softball",
@@ -21332,8 +21332,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,

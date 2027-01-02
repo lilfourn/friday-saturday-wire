@@ -6035,13 +6035,18 @@
     "summary": "Texas will bring Bevo, its 12-year-old live mascot, to Friday's College Football Playoff quarterfinal against Wake Forest. The Rose Bowl takes place Jan. 1 at 8 p.m. ET on ABC in Pasadena, California. Texas and Wake Forest are playing for a spot in the semifinals, with the winner facing the BYU-Georgia winner in the Orange Bowl on Jan. 14."
   },
   "fa4b2a0a2f164b86": {
-    "createdAt": "2027-01-01T12:17:42.405Z",
-    "inputHash": "8243e93bab161eb9",
+    "createdAt": "2027-01-02T06:20:10.943Z",
+    "inputHash": "905666b205a44e7d",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "CBS Sports"
+      "CBS Sports",
+      "Action Network",
+      "AZCentral | The Arizona Republic",
+      "The Big Lead",
+      "Longhorns Wire",
+      "Hook 'Em Headlines"
     ],
-    "summary": "Texas faces Wake Forest in the Rose Bowl College Football Playoff quarterfinal, where the Longhorns' 22 giveaways this season could be a liability against the Demon Deacons and Gio Lopez."
+    "summary": "No. 5 Texas faces No. 4 Wake Forest in a College Football Playoff quarterfinal at the Rose Bowl, with a semifinal berth at stake. The Longhorns have 22 giveaways this season, and the matchup features Arch Manning and Wake Forest's Gio Lopez."
   },
   "fb4b3e3781318ea8": {
     "createdAt": "2026-12-26T22:11:36.039Z",
