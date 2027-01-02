@@ -1,5 +1,47 @@
 [
   {
+    "id": "2ff4770b302f7845",
+    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:28:01.000Z",
+    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR.jpg?itok=xFalLDqL"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "be79896efb14ce00"
+  },
+  {
+    "id": "1ff50a505fb4f114",
+    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/what-time-rose-bowl-channel-schedule-stream-wake-forest-texas-cfp/eb9402f7df10deac5ff91372",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:27:01.000Z",
+    "snippet": "Here's when and where to watch Wake vs. Texas after the Rose Bowl was postponed due to weather.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR%202.jpg?itok=a_h1gLvE"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "be79896efb14ce00"
+  },
+  {
     "id": "5885c5a7eda491f1",
     "title": "Rose Bowl Game postponed due to weather",
     "url": "https://www.fox7austin.com/video/fmc-9cobxdbn0s8utj2s",
@@ -60,48 +102,6 @@
       "Wake Forest"
     ],
     "clusterId": "5a33fe64598202a9"
-  },
-  {
-    "id": "1ff50a505fb4f114",
-    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/what-time-rose-bowl-channel-schedule-stream-wake-forest-texas-cfp/eb9402f7df10deac5ff91372",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2027-01-01T22:50:01.000Z",
-    "snippet": "Here's when and where to watch Wake vs. Texas after the Rose Bowl was postponed due to weather.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR%202.jpg?itok=a_h1gLvE"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "be79896efb14ce00"
-  },
-  {
-    "id": "2ff4770b302f7845",
-    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2027-01-01T22:50:01.000Z",
-    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR.jpg?itok=xFalLDqL"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "487bc5918b71d755",
