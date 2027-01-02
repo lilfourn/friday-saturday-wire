@@ -65,6 +65,36 @@
     "clusterId": "4e588478cac81f4d"
   },
   {
+    "id": "c3dfd5144d4a44fc",
+    "title": "\"Patrick Mahomes sent you a warning?\" \"Don't have to sugarcoat\": NFL fans react to Gehrig Dieter's clarification on Xavier Worthy after pushback",
+    "url": "https://www.sportskeeda.com/nfl/news-patrick-mahomes-sent-warning-don-t-sugarcoat-nfl-fans-react-gehrig-dieter-s-clarification-xavier-worthy-criticism-chiefs-wr-s-pushback",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2027-01-02T05:58:33.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Xavier Worthy"
+    ],
+    "clusterId": "c3dfd5144d4a44fc"
+  },
+  {
+    "id": "9a3613b58140a40b",
+    "title": "\"Most Mentally Soft Star Ever\" - NBA Fans React to Kevin Durant Relying on Twitter For Helping Him and Rockets Avoid 5th Straight Loss",
+    "url": "https://www.sportskeeda.com/basketball/news-most-mentally-soft-star-ever-nba-fans-react-kevin-durant-relying-twitter-for-helping-him-rockets-avoid-5th-straight-loss",
+    "source": "Sportskeeda",
+    "sourceHomepage": "https://www.sportskeeda.com",
+    "kind": "article",
+    "publishedAt": "2027-01-02T05:33:48.000Z",
+    "topics": [],
+    "feedId": "sportskeeda-news",
+    "entities": [
+      "Kevin Durant"
+    ],
+    "clusterId": "9a3613b58140a40b"
+  },
+  {
     "id": "becc4badb8de6a87",
     "title": "Kevin Durant Says Rockets Need to 'Go Read Twitter' to See How 'Terrible' They Are amid Struggles",
     "url": "https://bleacherreport.com/articles/25552009-kevin-durant-says-rockets-need-go-read-twitter-see-how-terrible-they-are-amid-struggles",
@@ -770,7 +800,7 @@
     "publishedAt": "2027-01-01T21:17:03.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/02021627/TUL0eHa.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/02041021/bY8qGHq.jpg"
     },
     "topics": [
       "texas-football"
@@ -18800,7 +18830,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "70477243e32cbe75"
   },
   {
     "id": "283994bf85d5b678",
@@ -20548,7 +20578,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "70477243e32cbe75"
   },
   {
     "id": "14853e1790c70cae",
@@ -20863,7 +20893,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "70477243e32cbe75"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -20887,7 +20917,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "a4fb55460d323e50"
+    "clusterId": "70477243e32cbe75"
   },
   {
     "id": "16b644cf2bf933c3",
@@ -21142,51 +21172,6 @@
       "Boise State"
     ],
     "clusterId": "a50fbd1f1acb9738"
-  },
-  {
-    "id": "a4fb55460d323e50",
-    "title": "Derrek Cooper runs wild as Texas cruises past Boise State",
-    "url": "https://on3.com/teams/texas-longhorns/news/derrek-cooper-runs-wild-as-texas-cruises-past-boise-state/",
-    "source": "Inside Texas",
-    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:23:20.000Z",
-    "snippet": "Texas freshman RB Derrek Cooper explodes for the Longhorns' second 100-yard game for a running back all year as Texas dominates Boise State in the first round…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19175244/coop-1.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-inside-texas",
-    "entities": [
-      "Derrek Cooper",
-      "Boise State"
-    ],
-    "clusterId": "a4fb55460d323e50"
-  },
-  {
-    "id": "aba9ec66fb859e3b",
-    "title": "Texas Is Headed to the Rose Bowl After Dominant CFP Victory",
-    "url": "https://sports.yahoo.com/college-football/articles/texas-headed-rose-bowl-dominant-002316896.html",
-    "source": "SEC Country",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:23:16.000Z",
-    "snippet": "Texas football is officially headed to the Rose Bowl after delivering a convincing 44-18 victory over Boise State in the first round of the College Football…",
-    "image": {
-      "url": "https://media.zenfs.com/en/sec_country_157/443f007e96778fc13099a5697904dd40.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "aba9ec66fb859e3b"
   },
   {
     "id": "21dee9a7b90a216e",

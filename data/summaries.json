@@ -4000,19 +4000,6 @@
     ],
     "summary": "Nike cut ties with Kevin Durant a few years after signing him to a lifetime deal. Sporticast hosts Scott Soshnick and Eben Novy-Williams discuss the apparent cause, Durant’s investment in a youth basketball league that could compete with Nike’s youth efforts, and possible deeper reasons. LeBron James and Paolo Banchero also are invested in the league."
   },
-  "a4fb55460d323e50": {
-    "createdAt": "2026-12-21T17:39:56.967Z",
-    "inputHash": "949d327c48a24d72",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Inside Texas",
-      "On3",
-      "Saturday Down South",
-      "Longhorns On SI",
-      "Bucky & BK"
-    ],
-    "summary": "Texas beat Boise State 44-18 Saturday in the College Football Playoff first round. Freshman running back Derrek Cooper rushed for 143 yards and a touchdown on 20 carries, becoming only the second freshman to rush for 100-plus yards in a College Football Playoff game. Texas faces Wake Forest in the Rose Bowl quarterfinal on New Year's Day."
-  },
   "a4fb9839c8ba8912": {
     "createdAt": "2026-12-19T20:09:44.527Z",
     "inputHash": "8defdbda347eff15",
@@ -4113,15 +4100,6 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas beat Boise State 44-18 on Saturday to reach the College Football Playoff quarterfinals. Freshman running back Derrek Cooper rushed for 143 yards and a touchdown, setting career highs in carries, yards and longest run for the second straight game. His 143 yards were the most by a first-year player in a CFP game."
-  },
-  "aba9ec66fb859e3b": {
-    "createdAt": "2026-12-20T00:50:09.673Z",
-    "inputHash": "2c349abf4d35a5fd",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SEC Country"
-    ],
-    "summary": "Texas beat Boise State 44-18 in the first round of the College Football Playoff and advanced to the Rose Bowl. The No. 5 seeded Longhorns improved to 11-3, and Arch Manning threw three touchdown passes to Ryan Wingo. Texas will face No. 4 Wake Forest in Pasadena on January 1."
   },
   "abdde0d37e8a879d": {
     "createdAt": "2026-12-24T20:38:43.478Z",
