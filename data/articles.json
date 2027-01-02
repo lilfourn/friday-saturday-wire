@@ -1,5 +1,46 @@
 [
   {
+    "id": "daa634c997b64efa",
+    "title": "Soccer superstar Erling Haaland says Texas BBQ reigns supreme",
+    "url": "https://www.kvue.com/article/sports/soccer/soccer-superstar-erling-haaland-says-texas-bbq-reigns-supreme-terry-blacks/287-f46b9816-1b6c-4b75-b8b0-7c2be3a6172a",
+    "source": "KVUE",
+    "sourceHomepage": "https://www.kvue.com/sports",
+    "kind": "article",
+    "publishedAt": "2027-01-02T01:43:11.000Z",
+    "snippet": "The Norwegian striker reflected fondly on his time in Texas during the World Cup in a vlog on his YouTube page.",
+    "image": {
+      "url": "https://media.tegna-media.com/assets/WFAA/images/b120bc9d-a54f-4bd1-bc2e-005e5d1ebab6/20260702T031117/b120bc9d-a54f-4bd1-bc2e-005e5d1ebab6_750x422.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "kvue-sports",
+    "clusterId": "daa634c997b64efa"
+  },
+  {
+    "id": "4a383e9f1a267084",
+    "title": "Steve Sarkisian: Postponing Rose Bowl was 'the right decision'",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-postponing-rose-bowl-013315609.html",
+    "source": "On3",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T01:33:15.000Z",
+    "snippet": "Following concerns throughout the week about heavy rain in Pasadena, the Rose Bowl has been postponed.",
+    "image": {
+      "url": "https://media.zenfs.com/en/on3_football_473/5bba07dcab521ab14c03459635fe35d1.png_up.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "7c26d62249f5a862"
+  },
+  {
     "id": "8b97a34aca2ad2cd",
     "title": "Steve Sarkisian: Postponing Rose Bowl was 'the right decision'",
     "url": "https://on3.com/news/steve-sarkisian-postponing-rose-bowl-was-right-decision/",
@@ -106,6 +147,24 @@
       "Arch Manning"
     ],
     "clusterId": "5a4302bc9cd7e9c6"
+  },
+  {
+    "id": "e3bd6bfc75b5d1aa",
+    "title": "Betr Promo Code SOUTH: Get $100 Bonus Match, Free Entry for CFP Picks",
+    "url": "https://www.saturdaydownsouth.com/news/betting/betr-promo-code-south-get-100-bonus-match-free-entry-for-cfp-picks/",
+    "source": "Saturday Down South",
+    "sourceHomepage": "https://www.saturdaydownsouth.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:36:21.000Z",
+    "snippet": "New users ready to handicap the upcoming clash between the Texas Longhorns and the Wake Forest Demon Deacons can lock in the Betr promo code SOUTH to score a…",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "saturday-down-south",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "e3bd6bfc75b5d1aa"
   },
   {
     "id": "2ff4770b302f7845",
@@ -18559,7 +18618,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "7dd8dd814167b9e0"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "48902dd24935385e",
@@ -18582,7 +18641,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -19005,7 +19064,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -19326,7 +19385,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -19372,7 +19431,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -19644,7 +19703,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "32f4223f7988c689",
@@ -19722,7 +19781,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "27a00d79fe0a36a3",
@@ -19785,7 +19844,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "7dd8dd814167b9e0"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "7bae9731d4845f11",
@@ -19942,7 +20001,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "7dd8dd814167b9e0"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "4c885f7884d39186",
@@ -20015,7 +20074,7 @@
       "Ryan Wingo",
       "Arch Manning"
     ],
-    "clusterId": "7dd8dd814167b9e0"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "a7f8e810f2da4635",
@@ -20097,7 +20156,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "550afead621bcaf2"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "9f4683dfa78f2423",
@@ -20144,7 +20203,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "1def633253971478",
@@ -20228,7 +20287,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "7dd8dd814167b9e0"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "710de55ace487c07",
@@ -20271,7 +20330,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "f462d7de30e28a09",
@@ -20649,7 +20708,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -20710,7 +20769,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "7dd8dd814167b9e0"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "4c519dcaa4eb1cd0",
@@ -20735,7 +20794,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "7dd8dd814167b9e0"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "a50fbd1f1acb9738",
@@ -20843,7 +20902,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "2e99721dec39f724",
@@ -20871,7 +20930,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -20889,7 +20948,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "53074b291b71d183",
@@ -20912,7 +20971,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "1e43d455b00e45f9",
@@ -20934,7 +20993,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "31a2c63e044c4694",
@@ -20955,7 +21014,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "de54daf3980fe9b7",
@@ -21002,7 +21061,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "74dd451f2304489b",
@@ -21023,7 +21082,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "d9f40a9cc0280d0a",
@@ -21046,7 +21105,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "ae8f291abc375c06",
@@ -21088,7 +21147,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d96ae9c114f65092"
+    "clusterId": "a9930b14b07a4f1b"
   },
   {
     "id": "a5767b0284a6f317",
@@ -21150,73 +21209,6 @@
       "Ryan Wingo"
     ],
     "clusterId": "e8e4cb4ab42548a8"
-  },
-  {
-    "id": "7dd8dd814167b9e0",
-    "title": "Watch Texas’ Arch Manning silence doubters early vs. Boise State in CFP",
-    "url": "https://sports.yahoo.com/college-football/articles/watch-texas-arch-manning-silence-233941883.html",
-    "source": "ClutchPoints",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T23:39:41.000Z",
-    "snippet": "The Texas Longhorns welcomed the Boise State Broncos to Darrell K Royal Texas Memorial Stadium for a first-round College Football Playoff game that gave Arch…",
-    "image": {
-      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/b7854455cad8622c89397ababab5eb9a.jpg_up.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Arch Manning",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "7dd8dd814167b9e0"
-  },
-  {
-    "id": "07dc579e894f53fc",
-    "title": "Arch Manning costs Texas with baffling mistake",
-    "url": "https://www.yardbarker.com/college_football/articles/arch_manning_costs_texas_with_baffling_mistake/s1_127_44736477",
-    "source": "Yardbarker",
-    "sourceHomepage": "https://www.yardbarker.com/colleges/texas_longhorns/61",
-    "kind": "article",
-    "publishedAt": "2026-12-19T23:33:55.000Z",
-    "snippet": "Plays like this one are what make Manning so tremendously frustrating as a young quarterback.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yardbarker-texas",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "07dc579e894f53fc"
-  },
-  {
-    "id": "d96ae9c114f65092",
-    "title": "Texas vs. Boise State live score, updates, highlights from 2026 College Football Playoff first round",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/texas-boise-state-live-score-highlights-college-football-playoff/87aef27baa07748228d94d94",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-19T23:20:01.000Z",
-    "snippet": "The Sporting News is tracking updates from the Longhorns and Broncos' clash.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/Arch%20Manning%20121926%20Imagn%20ftr.jpg?itok=qXHWQb31"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "d96ae9c114f65092"
   },
   {
     "id": "21dee9a7b90a216e",
