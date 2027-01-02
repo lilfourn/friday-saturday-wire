@@ -1,5 +1,49 @@
 [
   {
+    "id": "4e588478cac81f4d",
+    "title": "Longhorns women’s sports roundup: Mourning Annette Smith-Knight as basketball standout Madison Booker climbs Texas’ scoring list",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/longhorns-women-sports-roundup-mourning-061150632.html",
+    "source": "SB Nation",
+    "sourceHomepage": "https://sports.yahoo.com/college-womens-basketball/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T06:11:50.000Z",
+    "snippet": "Booker is now the second all-time leading scorer for the Longhorns.",
+    "image": {
+      "url": "https://media.zenfs.com/en/sb_nation_articles_115/3e7b291662df967f0ed6594ccbfaf3c5.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yahoo-ncaaw",
+    "athletes": [
+      "Madison Booker",
+      "Annette Smith"
+    ],
+    "clusterId": "4e588478cac81f4d"
+  },
+  {
+    "id": "d456fae4c2817c8b",
+    "title": "Longhorns women’s sports roundup: Mourning Annette Smith-Knight as basketball standout Madison Booker climbs Texas’ scoring list",
+    "url": "https://www.burntorangenation.com/texas-longhorns-womens-basketball/109677/texas-longhorns-womens-sports-madison-booker",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T06:11:50.000Z",
+    "snippet": "On the same day that Texas Athletics announced the passing of the women’s basketball program’s all-time leading scorer, senior forward and longtime Longhorns…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/reuters-tagreuters.com2024newsml_MT1USATODAY250810881210008713.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "bon-all",
+    "athletes": [
+      "Madison Booker",
+      "Annette Smith"
+    ],
+    "clusterId": "4e588478cac81f4d"
+  },
+  {
     "id": "becc4badb8de6a87",
     "title": "Kevin Durant Says Rockets Need to 'Go Read Twitter' to See How 'Terrible' They Are amid Struggles",
     "url": "https://bleacherreport.com/articles/25552009-kevin-durant-says-rockets-need-go-read-twitter-see-how-terrible-they-are-amid-struggles",
@@ -715,7 +759,7 @@
       "Wake Forest",
       "Alex January"
     ],
-    "clusterId": "0f9a9ff9e75c4e55"
+    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "7c26d62249f5a862",
@@ -906,6 +950,27 @@
     "clusterId": "c119fb7abc8cd49a"
   },
   {
+    "id": "0f9a9ff9e75c4e55",
+    "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109700/texas-longhorns-wake-forest-demon-deacons-game-time-tv-weather",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T19:40:10.000Z",
+    "snippet": "After 16 years, the No. 5 Texas Longhorns return to the Rose Bowl, the site of one their highest highs and lowest lows in modern history — the site of Vince…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758234.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "be79896efb14ce00"
+  },
+  {
     "id": "9075873aea4724c2",
     "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
     "url": "https://sports.yahoo.com/college-football/articles/watch-no-5-texas-vs-221028862.html",
@@ -924,7 +989,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "0f9a9ff9e75c4e55"
+    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "5acbb923bc9db17d",
@@ -2792,27 +2857,6 @@
     ],
     "feedId": "texaslonghorns-wbball",
     "clusterId": "04d9796e5d5d3c47"
-  },
-  {
-    "id": "0f9a9ff9e75c4e55",
-    "title": "How to watch No. 5 Texas vs. No. 4 Wake Forest: Game time, TV, streaming, and more",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109700/texas-longhorns-wake-forest-demon-deacons-game-time-tv-weather",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-31T22:10:28.000Z",
-    "snippet": "After 16 years, the No. 5 Texas Longhorns return to the Rose Bowl, the site of one their highest highs and lowest lows in modern history — the site of Vince…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310758234.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "0f9a9ff9e75c4e55"
   },
   {
     "id": "f160dec556e6e29d",
@@ -18735,7 +18779,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "283994bf85d5b678",
@@ -18858,7 +18902,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "48902dd24935385e",
@@ -18881,7 +18925,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -18902,7 +18946,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "91d293f0ea996067",
@@ -18923,7 +18967,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "9be832c2df17b888",
@@ -19010,7 +19054,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "c13cd22415d9fe8d"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "50f27936732a3b6e",
@@ -19304,7 +19348,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -19625,7 +19669,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -19671,7 +19715,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -19763,7 +19807,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "a411bdead806db39",
@@ -19943,7 +19987,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "32f4223f7988c689",
@@ -20021,7 +20065,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "27a00d79fe0a36a3",
@@ -20084,7 +20128,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "7bae9731d4845f11",
@@ -20241,7 +20285,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "4c885f7884d39186",
@@ -20314,7 +20358,7 @@
       "Ryan Wingo",
       "Arch Manning"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "a7f8e810f2da4635",
@@ -20396,7 +20440,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "9f4683dfa78f2423",
@@ -20443,7 +20487,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "1def633253971478",
@@ -20483,7 +20527,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "14853e1790c70cae",
@@ -20527,7 +20571,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "710de55ace487c07",
@@ -20570,7 +20614,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "f462d7de30e28a09",
@@ -20730,7 +20774,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "cbcff0291a650bdd",
@@ -20751,7 +20795,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "87bd11a8ffa870c1",
@@ -20798,7 +20842,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -20822,7 +20866,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "16b644cf2bf933c3",
@@ -20888,7 +20932,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "5143f1a578970634",
@@ -20948,7 +20992,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -21009,7 +21053,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "4c519dcaa4eb1cd0",
@@ -21034,7 +21078,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "2e99721dec39f724"
+    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "a50fbd1f1acb9738",
@@ -21100,7 +21144,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -21142,53 +21186,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "75ca8a977aec8a52"
-  },
-  {
-    "id": "2e99721dec39f724",
-    "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
-    "url": "https://www.audacy.com/knss/sports/boise-state-texas-football-score-25c2bb38336acdc2bcd573ca5bbee86f",
-    "source": "Talk 1370",
-    "sourceHomepage": "https://www.audacy.com/talk1370/sports",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:22:43.000Z",
-    "snippet": "AUSTIN, Texas (AP) — Two weeks ago, Arch Manning wore a sling on his throwing arm after taking a beating in a loss in the Southeastern Conference title game.",
-    "image": {
-      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=2000&height=1500&coordinates=111%2C0%2C111%2C0",
-      "width": 2000,
-      "height": 1500
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "audacy-talk1370-sports",
-    "entities": [
-      "Ryan Wingo",
-      "Boise State",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "2e99721dec39f724"
-  },
-  {
-    "id": "75ca8a977aec8a52",
-    "title": "3 takeaways from Texas’ blowout win over Boise State",
-    "url": "https://www.saturdaydownsouth.com/news/college-football/3-takeaways-from-texas-blowout-win-over-boise-state/",
-    "source": "Saturday Down South",
-    "sourceHomepage": "https://www.saturdaydownsouth.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:21:09.000Z",
-    "snippet": "Here's 3 takeaways from Texas's dominant takedown of Boise State, as the Longhorns easily advanced to the Playoff quarterfinals.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-down-south",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "75ca8a977aec8a52"
+    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "21dee9a7b90a216e",
@@ -21282,9 +21280,9 @@
     "publishedAt": "2026-12-11T20:01:01.000Z",
     "snippet": "C.E. King punched its ticket to the state semifinals for a second straight season with a 50-10 rout of district rival Atascocita in the Region III final, the…",
     "image": {
-      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1245&height=700&coordinates=0%2C104%2C0%2C104",
-      "width": 1245,
-      "height": 700
+      "url": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODg1ODYwOS9vcmlnaW4uanBnIiwiZXhwaXJlc19hdCI6MTgyMTY1MDI3M30.cvlfe1plgCsdH63uMbp4UDks3m9KIHq6Axu6eufYe3o/img.jpg?width=1200&height=800&coordinates=0%2C0%2C0%2C0",
+      "width": 1200,
+      "height": 800
     },
     "topics": [
       "westlake"
