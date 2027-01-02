@@ -1452,6 +1452,15 @@
     ],
     "summary": "Texas quarterback Arch Manning said he felt fine after leading the Longhorns to a 44-18 College Football Playoff win over Boise State, despite playing with bumps and bruises from the SEC Championship Game against Georgia. Manning threw for 248 yards and three touchdowns, and said Texas has two weeks to rest and recover. The Longhorns next face Wake Forest in the Rose Bowl."
   },
+  "374f1e0f09f1279f": {
+    "createdAt": "2027-01-02T11:37:43.346Z",
+    "inputHash": "bd737c5790940214",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "USA TODAY Sports"
+    ],
+    "summary": "The 2027 Rose Bowl between Wake Forest and Texas has been postponed by a day because of a severe storm in Southern California. The game will now be played Saturday, Jan. 2, at 4 p.m. ET (1 p.m. PT) after heavy rain and strong winds caused flash flooding and mudslides."
+  },
   "37fc139a1c8ea2f1": {
     "createdAt": "2027-01-02T03:14:29.672Z",
     "inputHash": "f0b06599518a94be",
@@ -5389,16 +5398,6 @@
       "Inside Texas"
     ],
     "summary": "College football’s playoff run shows the value of evaluating players beyond recruiting rankings and developing them over time. Utah walk-on Jackson Bennee played four sports in high school. Quarterback Devon Dampier followed offensive coordinator Jason Beck from New Mexico to Utah, where he has thrown 59 touchdowns against 14 interceptions over the last two years and led the team to the semifinals and an undefeated record."
-  },
-  "dfd50fcf7f40d70d": {
-    "createdAt": "2026-12-20T06:41:02.251Z",
-    "inputHash": "20737a5acd533129",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Sporting News",
-      "The Sporting News"
-    ],
-    "summary": null
   },
   "e00f7aea02b67214": {
     "createdAt": "2027-01-01T20:39:05.409Z",

@@ -1,5 +1,28 @@
 [
   {
+    "id": "374f1e0f09f1279f",
+    "title": "Rose Bowl on Jan. 2? Why Texas-Wake Forest CFP game is today after torrential rain",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-jan-2-why-110301148.html",
+    "source": "USA TODAY Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T11:03:01.000Z",
+    "snippet": "The 2027 Rose Bowl Game will be on Jan. 2 after an intense storm forced officials to move the game away from New Year's Day.",
+    "image": {
+      "url": "https://s.yimg.com/lo/mysterio/api/d8a2c91389a5b55c96f38acedbe9e5c887bbe93eaccbd237d05e831f9208f613/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F245c34ea614ba234341ba18971d30eeb.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "374f1e0f09f1279f"
+  },
+  {
     "id": "86cf31bfe128010c",
     "title": "Texas’ Steve Sarkisian Sees Silver Lining in Rose Bowl Postponement",
     "url": "https://sports.yahoo.com/college-football/articles/texas-steve-sarkisian-sees-silver-061428676.html",
@@ -800,7 +823,7 @@
     "publishedAt": "2027-01-01T21:17:03.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/02041021/bY8qGHq.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/02061041/D8iMz9Q.jpg"
     },
     "topics": [
       "texas-football"
@@ -21147,27 +21170,6 @@
       "texas-football"
     ],
     "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a50fbd1f1acb9738"
-  },
-  {
-    "id": "dfd50fcf7f40d70d",
-    "title": "G6 teams in CFP: Boise State’s blowout loss to Texas continues alarming trend for little guys",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/g6-teams-cfp-boise-state-loss-texas-trend/d6c8543151d1ac8ccd7dd09b",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:24:35.000Z",
-    "snippet": "While the College Football Playoff has made a point of featuring lesser-known schools, it hasn't yet resulted in competitive games.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/2026-12-19T224121Z_1601898326_MT1USATODAY30629188_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS.JPG?itok=wXYtdzWk"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
     "entities": [
       "Boise State"
     ],
