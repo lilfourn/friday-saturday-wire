@@ -1,5 +1,90 @@
 [
   {
+    "id": "7d8e558b6598c777",
+    "title": "Rose Bowl, CFP Executives Explain Why Game Was Postponed",
+    "url": "https://on3.com/teams/texas-longhorns/news/rose-bowl-cfp-executives-explain-why-game-was-postponed/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:59:02.000Z",
+    "snippet": "Severe weather has pushed the Texas-Wake Forest CFP Quarterfinal to Jan. 2 at 1 p.m. PT.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/29110305/2025-01-01T182309Z_1330593180_MT1USATODAY25095162_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-OHIO-STATE-AT-OREGON-1.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "7d8e558b6598c777"
+  },
+  {
+    "id": "9d56282131ef984c",
+    "title": "Rose Bowl move creates incredible opportunity for Longhorn Nation at the Moody Center",
+    "url": "https://hookemheadlines.com/rose-bowl-move-creates-incredible-opportunity-for-longhorn-nation-at-moody-center",
+    "source": "Hook 'Em Headlines",
+    "sourceHomepage": "https://hookemheadlines.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:50:00.000Z",
+    "snippet": "The Texas Longhorns are going to have a busy day on Saturday, with the Rose Bowl happening right before SEC play tips off for the men's basketball team.",
+    "image": {
+      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3290,h_1850,x_161,y_47/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01mb9wyczpzyg76hfntj.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "hookem-headlines",
+    "clusterId": "9d56282131ef984c"
+  },
+  {
+    "id": "d99903b75a3a7ca2",
+    "title": "Mike Macdonald on Byron Murphy II Pro Bowl snub: \"He's deserving\"",
+    "url": "https://sports.yahoo.com/nfl/articles/mike-macdonald-byron-murphy-ii-004107929.html",
+    "source": "ProFootball Talk on NBC Sports",
+    "sourceHomepage": "https://sports.yahoo.com/nfl/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:41:07.000Z",
+    "snippet": "Seahawks defensive tackle Byron Murphy II was \"pissed off\" that he didn't make the NFC Pro Bowl roster.",
+    "topics": [],
+    "feedId": "yahoo-nfl",
+    "entities": [
+      "Byron Murphy II"
+    ],
+    "athletes": [
+      "Byron Murphy II"
+    ],
+    "clusterId": "88a82f610f418d3c"
+  },
+  {
+    "id": "5a4302bc9cd7e9c6",
+    "title": "Arch Manning shares cold 6-word verdict on brutal Rose Bowl weather",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-shares-cold-6-003920111.html",
+    "source": "NY Post Sports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:39:20.000Z",
+    "snippet": "Arch Manning and the Texas Longhorns were supposed to be playing against Wake Forest in the Rose Bowl College Football Playoff quarterfinal on Friday night.",
+    "image": {
+      "url": "https://media.zenfs.com/en/ny_post_sports_articles_389/da2e13e0bc2c37c22eabd050e802f793.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Arch Manning",
+      "Wake Forest"
+    ],
+    "athletes": [
+      "Arch Manning"
+    ],
+    "clusterId": "5a4302bc9cd7e9c6"
+  },
+  {
     "id": "2ff4770b302f7845",
     "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
     "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
@@ -15,6 +100,27 @@
       "texas-football"
     ],
     "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "be79896efb14ce00"
+  },
+  {
+    "id": "487bc5918b71d755",
+    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
+    "url": "https://sports.yahoo.com/college-football/articles/where-watch-wake-forest-vs-110001857.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:28:01.000Z",
+    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/5fc30073a6025d382e9e1dffeb0e471a"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
     "entities": [
       "Wake Forest"
     ],
@@ -40,6 +146,66 @@
       "Wake Forest"
     ],
     "clusterId": "be79896efb14ce00"
+  },
+  {
+    "id": "f0a15365bca4c4df",
+    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
+    "url": "https://sports.yahoo.com/college-football/articles/time-rose-bowl-today-tv-055001460.html",
+    "source": "The Sporting News",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:27:01.000Z",
+    "snippet": "Here's when and where to watch Wake vs. Texas after the Rose Bowl was postponed due to weather.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/c52e78c5195db15c213908884e8c911b"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "be79896efb14ce00"
+  },
+  {
+    "id": "8f33ce3c147c09d4",
+    "title": "Rose Bowl Ticket Prices for Texas-Wake Forest Skyrocket After Postponement",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-ticket-prices-texas-000350162.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T00:03:50.000Z",
+    "snippet": "Rose Bowl Game ticket prices for Texas-Wake Forest skyrocket after sudden postponement from Friday night to Saturday evening due to weather concerns.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/b5c54f87a95dea87686e72a98bb59e2d.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "be79896efb14ce00"
+  },
+  {
+    "id": "17dae971761ce8e7",
+    "title": "Rose Bowl Postponed, Georgia vs. BYU Live Reactions & More! | OTF Hangout",
+    "url": "https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/f4e3e9d6-cdd5-434f-a6bc-0378f1271884/audio/128/default.mp3?aid=rss_feed&awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&awEpisodeId=f4e3e9d6-cdd5-434f-a6bc-0378f1271884&feed=oflDcJp_",
+    "source": "On Texas Football",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "podcast",
+    "publishedAt": "2027-01-01T23:55:38.000Z",
+    "snippet": "OTF Clubhouse is LIVE reacting to the latest Texas football news and taking your questions!",
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "pod-on-texas-football",
+    "entities": [
+      "Georgia"
+    ],
+    "clusterId": "17dae971761ce8e7"
   },
   {
     "id": "5885c5a7eda491f1",
@@ -102,48 +268,6 @@
       "Wake Forest"
     ],
     "clusterId": "5a33fe64598202a9"
-  },
-  {
-    "id": "487bc5918b71d755",
-    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
-    "url": "https://sports.yahoo.com/college-football/articles/where-watch-wake-forest-vs-110001857.html",
-    "source": "The Sporting News",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2027-01-01T22:50:01.000Z",
-    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
-    "image": {
-      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/5fc30073a6025d382e9e1dffeb0e471a"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "be79896efb14ce00"
-  },
-  {
-    "id": "f0a15365bca4c4df",
-    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
-    "url": "https://sports.yahoo.com/college-football/articles/time-rose-bowl-today-tv-055001460.html",
-    "source": "The Sporting News",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2027-01-01T22:50:01.000Z",
-    "snippet": "Here's when and where to watch Wake vs. Texas after the Rose Bowl was postponed due to weather.",
-    "image": {
-      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/c52e78c5195db15c213908884e8c911b"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "24e8685cadd84692",
@@ -418,7 +542,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "be79896efb14ce00"
   },
   {
     "id": "dfa9b58309f4b5e2",
@@ -18796,7 +18920,7 @@
       "texas-athletics"
     ],
     "feedId": "orangebloods",
-    "clusterId": "47848d4d8fdb80f2"
+    "clusterId": "8277b02b34dd56db"
   },
   {
     "id": "1595aef792fd4890",
@@ -21092,133 +21216,6 @@
       "Arch Manning"
     ],
     "clusterId": "209d8ef670fdf970"
-  },
-  {
-    "id": "03b04b6069fce32d",
-    "title": "“This guy thinks he is Clark Kent”: NFL fans react to Arch Manning arriving for CFP game vs. Boise State",
-    "url": "https://www.sportskeeda.com/college-football/news-this-guy-thinks-clark-kent-nfl-fans-mock-arch-manning-wearing-glasses-texas-qb-arrives-cfp-game-vs-boise-state",
-    "source": "Sportskeeda",
-    "sourceHomepage": "https://www.sportskeeda.com",
-    "kind": "article",
-    "publishedAt": "2026-12-19T22:36:30.000Z",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sportskeeda-news",
-    "entities": [
-      "Arch Manning",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "03b04b6069fce32d"
-  },
-  {
-    "id": "4054131735046f58",
-    "title": "Social Media Torches Group Of Six Playoff Inclusion During Texas-Boise State Game",
-    "url": "https://sports.yahoo.com/college-football/articles/social-media-torches-group-six-222628653.html",
-    "source": "SEC Country",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T22:26:28.000Z",
-    "snippet": "AUSTIN, Texas — It did not take long for one of college football’s most controversial debates to resurface Saturday afternoon.",
-    "image": {
-      "url": "https://media.zenfs.com/en/sec_country_157/acf6dbc3156e6c99366e4e420eb4009a.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "4054131735046f58"
-  },
-  {
-    "id": "19a35300874aee9c",
-    "title": "Devin Duvernay added to active roster for Baltimore",
-    "url": "https://sports.yahoo.com/nfl/articles/devin-duvernay-added-active-roster-222355859.html",
-    "source": "USA TODAY Sports",
-    "sourceHomepage": "https://sports.yahoo.com/nfl/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T22:23:55.000Z",
-    "snippet": "The Baltimore Ravens added wide receiver/kick returner Devin Duvernay to the active roster Saturday, and placekicker Tyler Loop was activated from IR.",
-    "topics": [],
-    "feedId": "yahoo-nfl",
-    "athletes": [
-      "Devin Duvernay"
-    ],
-    "clusterId": "19a35300874aee9c"
-  },
-  {
-    "id": "47848d4d8fdb80f2",
-    "title": "No. 2/2 Men's Basketball preview: Prairie View A&M",
-    "url": "https://texaslonghorns.com/news/2026/12/19/no-2-2-mens-basketball-preview-prairie-view-am",
-    "source": "TexasLonghorns.com",
-    "sourceHomepage": "https://texaslonghorns.com/sports/mens-basketball",
-    "kind": "article",
-    "publishedAt": "2026-12-19T22:01:00.000Z",
-    "snippet": "The Longhorns host the Panthers on Monday (7 p.m. CT/SEC Network+) in Moody Center.",
-    "image": {
-      "url": "https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/14/Marcus_Spears_Jr.__David_Punch__Isaiah_Johnson_Men_s_Basketball_at_the_Texas_Children_s_Hoopfest_BH3271.JPG"
-    },
-    "topics": [
-      "texas-athletics"
-    ],
-    "feedId": "texaslonghorns-mbball",
-    "clusterId": "47848d4d8fdb80f2"
-  },
-  {
-    "id": "2e6df74a7a2516e6",
-    "title": "Boise State quarterback Maddux Madsen ruled out after being checked out in medical tent",
-    "url": "https://on3.com/news/boise-state-quarterback-maddux-madsen-ruled-out-after-being-checked-in-medical-tent/",
-    "source": "On3",
-    "sourceHomepage": "https://www.on3.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T21:52:32.000Z",
-    "snippet": "Things went from bad to worse as Texas struck on a touchdown pass from Arch Manning to extend its lead to 14-0 over Boise State in the first round of the…",
-    "image": {
-      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19155157/On3-afi-hookly13.png",
-      "width": 1200,
-      "height": 630
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "on3-national",
-    "entities": [
-      "Boise State",
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "2e6df74a7a2516e6"
-  },
-  {
-    "id": "d65e7e0df560bd48",
-    "title": "Texas QB Arch Manning Linked to Notre Dame Amid Growing Transfer Speculation",
-    "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-linked-214155825.html",
-    "source": "HEAVY",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T21:41:55.000Z",
-    "snippet": "NFL draft analyst Daniel Jeremiah doesn't think Arch Manning should return to Texas, and he named Notre Dame as a transfer fit.",
-    "image": {
-      "url": "https://media.zenfs.com/en/heavy_214/76fd0b86955d9b617e3d3a967feccc17.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Arch Manning"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "d65e7e0df560bd48"
   },
   {
     "id": "21dee9a7b90a216e",

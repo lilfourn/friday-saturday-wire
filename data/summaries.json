@@ -603,15 +603,15 @@
     "summary": "No. 5 Texas beat No. 12 Boise State 44-18 Saturday in the CFP First Round, with former Auburn wide receiver Cam Coleman catching one pass for four yards on three targets. Ryan Wingo caught all seven of his targets for 105 yards and three touchdowns as the Longhorns advanced."
   },
   "16dd295e96473233": {
-    "createdAt": "2027-01-01T18:39:49.061Z",
-    "inputHash": "a4f51bd32fd84d6c",
+    "createdAt": "2027-01-02T01:12:57.817Z",
+    "inputHash": "3a28ea5b9548aee7",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "ProFootball Talk on NBC Sports",
       "NY Post Sports",
       "Bleacher Report"
     ],
-    "summary": "Seahawks defensive tackle Byron Murphy II said Thursday he was angry after missing out on the Pro Bowl, believing he would be selected. He said he would put the snub behind him and focus on finishing the season. Cornerback Devon Witherspoon also questioned Murphy's omission, while the NFC defensive tackles named for the Pro Bowl were Jeffery Simmons, Jalen Carter and Quinnen Williams."
+    "summary": "Seahawks defensive tackle Byron Murphy II said he was angry after missing the NFC Pro Bowl roster, calling the selection a snub. He thought he would make the team and said he would put the disappointment aside and finish the season. Teammate Devon Witherspoon also questioned Murphy's omission, saying he stood out more than anyone else."
   },
   "1704c0a6e09bdbe5": {
     "createdAt": "2026-12-28T20:38:21.657Z",
@@ -651,15 +651,6 @@
       "Inside Texas"
     ],
     "summary": "Texas and Wake Forest meet in the Rose Bowl with their quarterbacks facing very different pass protection. Texas has allowed pressure at a 36.4% rate against Power Four teams, while Wake Forest’s 43.2% ranks as the worst in the Power Four. Gio Lopez has thrived under constant pressure while Arch Manning has struggled in Pasadena."
-  },
-  "19a35300874aee9c": {
-    "createdAt": "2026-12-19T22:37:31.066Z",
-    "inputHash": "79a005da835ad5ed",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "USA TODAY Sports"
-    ],
-    "summary": "The Baltimore Ravens added Devin Duvernay, Adisa Isaac and Rayshawn Jenkins to the active roster Saturday, Dec. 19. Placekicker Tyler Loop was activated from the reserve/injured list, while Trey Hendrickson and Devontez Walker were placed on the list, ending their seasons."
   },
   "19e3e295747a8d19": {
     "createdAt": "2026-12-31T22:13:10.052Z",
@@ -1265,15 +1256,6 @@
     ],
     "summary": null
   },
-  "2e6df74a7a2516e6": {
-    "createdAt": "2026-12-19T22:03:24.814Z",
-    "inputHash": "1afe45411f8de778",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "On3"
-    ],
-    "summary": "Texas led Boise State 14-0 after Arch Manning's touchdown pass in the first round of the College Football Playoffs. Boise State quarterback Maddux Madsen was ruled out after a hard hit and a sideline medical evaluation. Madsen had thrown for 2,847 yards and 21 touchdowns, and run for 204 yards and five touchdowns this season."
-  },
   "2eb851049187d0e4": {
     "createdAt": "2027-01-01T15:15:34.316Z",
     "inputHash": "7d1b0f67eef24719",
@@ -1628,15 +1610,6 @@
     ],
     "summary": "The Texans lost to the Jacksonville Jaguars on Sunday as their difficult season continued. C.J. Stroud was embarrassed after the defeat. Quinn Ewers will start Week 15 for Jacksonville after Trevor Lawrence was ruled out with a concussion."
   },
-  "4054131735046f58": {
-    "createdAt": "2026-12-19T23:10:15.460Z",
-    "inputHash": "7f53cb3b1c012826",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "SEC Country"
-    ],
-    "summary": "Social media debate over Group of Six playoff places intensified as No. 5 Texas built a 21-0 first-half lead over No. 12 Boise State. Boise State won the Pac-12 championship and went 11-2, but missed the selection committee’s final top 25 before earning a No. 12 seed through the group’s automatic qualifying berth."
-  },
   "410aa08501c483de": {
     "createdAt": "2026-12-30T18:14:57.478Z",
     "inputHash": "56ad4ac36abdb2ed",
@@ -1786,17 +1759,6 @@
       "Longhorns On SI"
     ],
     "summary": "No. 5 Texas will face No. 4 Wake Forest at the Rose Bowl on New Year’s Day for a College Football Playoff semifinal berth. It is Texas’ first Pasadena bowl game since the 2009 national championship game. Wake Forest enters 11-1, with Heisman finalist Gio Lopez throwing for 25 touchdowns and running for 12."
-  },
-  "47848d4d8fdb80f2": {
-    "createdAt": "2026-12-21T15:12:50.864Z",
-    "inputHash": "bfe00d28b17b77e7",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "TexasLonghorns.com",
-      "Orangebloods",
-      "Hook 'Em Headlines"
-    ],
-    "summary": "Texas hosts Prairie View A&M on Monday, December 21, 2026, at 7 p.m. CT in Moody Center. The game will air on SEC Network+."
   },
   "47858c5a7c91f374": {
     "createdAt": "2026-12-30T19:38:23.837Z",
@@ -2230,6 +2192,15 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas will play fourth-seeded Wake Forest in the Rose Bowl for a chance to become the only program to reach three College Football Playoff semifinals over the past four seasons. The 11-3 Longhorns and 12-1 Demon Deacons kick off at 7 p.m. Central on New Year’s Day on ESPN. A win would give coach Steve Sarkisian his 60th victory at Texas."
+  },
+  "5a4302bc9cd7e9c6": {
+    "createdAt": "2027-01-02T01:12:57.817Z",
+    "inputHash": "1fb15404f1860491",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "NY Post Sports"
+    ],
+    "summary": "Texas and Wake Forest's Rose Bowl College Football Playoff quarterfinal was postponed Friday for the first time in its history because of torrential downpours in Los Angeles. The rain caused problems for the Rose Bowl's natural playing surface. Arch Manning told reporters Thursday, 'I guess bring a rain jacket,' saying he had expected sunny and 70-degree weather but was ready to play in anything."
   },
   "5acbb923bc9db17d": {
     "createdAt": "2027-01-01T20:39:05.409Z",
@@ -2846,17 +2817,15 @@
     "summary": "Texas Rising, presented by St. David's HealthCare, is a four-part docuseries offering an all-access look at the men's basketball program."
   },
   "769f689b7353c11f": {
-    "createdAt": "2027-01-01T19:10:37.101Z",
-    "inputHash": "a8682faf8175e042",
+    "createdAt": "2027-01-02T01:12:57.817Z",
+    "inputHash": "186345388f7f7557",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
-      "Orangebloods",
-      "CBS Austin",
       "KXAN",
-      "SEC Country"
+      "FOX 7 Austin"
     ],
-    "summary": "The Texas-Wake Forest College Football Playoff quarterfinal has been moved from Friday to Saturday because of heavy rain and flooding. The new kickoff is 4 pm ET on Jan. 2, and fans have been told not to travel to Rose Bowl Stadium on Friday. The parade and game will now take place on the same day after the parade was postponed earlier in the week."
+    "summary": "The College Football Playoff quarterfinal between Texas and Wake Forest has been postponed because of heavy rain and flooding. The 2027 Rose Bowl is now set for 4 pm ET on Jan. 2, Saturday, instead of 8 pm ET Friday. The decision puts the parade and game back on the same day after the parade was postponed earlier this week."
   },
   "771a3f0d68d1e784": {
     "createdAt": "2026-12-30T03:40:11.120Z",
@@ -3047,6 +3016,15 @@
       "ProFootball Talk on NBC Sports"
     ],
     "summary": "The Falcons pulled off a 22-21 comeback win over the Commanders on Sunday without wide receiver Drake London and running back Bijan Robinson. London left with a concussion, and Robinson exited with a knee injury late in the game. Coach Kevin Stefanski said Robinson felt he could keep going, but he did not want to risk it."
+  },
+  "7d8e558b6598c777": {
+    "createdAt": "2027-01-02T01:12:57.817Z",
+    "inputHash": "618c0bb8a041c1ce",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Inside Texas"
+    ],
+    "summary": "Texas and Wake Forest will play the College Football Playoff quarterfinal at the Rose Bowl on Saturday, Jan. 2, instead of Friday, Jan. 1. The game was postponed to 1 p.m. PT after severe weather forecasts, overnight and morning rainfall and flooding, and concerns about stadium conditions and travel prompted organizers to move it."
   },
   "7da9e4af8a160962": {
     "createdAt": "2026-12-22T02:19:01.566Z",
@@ -3785,6 +3763,15 @@
       "Sporting News"
     ],
     "summary": "Texas starting quarterback Arch Manning's future remains uncertain, and the NFL is not his only option. His camp held preliminary conversations earlier this season with other programs about a potential transfer for 2027 ahead of the Longhorns' first-round game against Boise State."
+  },
+  "9d56282131ef984c": {
+    "createdAt": "2027-01-02T01:12:57.817Z",
+    "inputHash": "a6fabd1156b1b889",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Hook 'Em Headlines"
+    ],
+    "summary": "Texas has a busy Saturday, with the Rose Bowl taking place right before SEC play begins for the men's basketball team at the Moody Center."
   },
   "9d78339d945ca634": {
     "createdAt": "2026-12-30T15:37:58.598Z",
@@ -5131,15 +5118,6 @@
       "Longhorns On SI"
     ],
     "summary": null
-  },
-  "d65e7e0df560bd48": {
-    "createdAt": "2026-12-19T22:37:31.066Z",
-    "inputHash": "81cc5096af6be40b",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "HEAVY"
-    ],
-    "summary": "NFL draft analyst Daniel Jeremiah said Arch Manning would not benefit from returning to Texas for another season and would be better off in the NFL or at another program. He named Notre Dame as a possible transfer fit. Jeremiah pointed to the Fighting Irish offensive line, which allowed five sacks this season, the fewest in the country, after Texas gave up 36."
   },
   "d69d2916cdd16b4b": {
     "createdAt": "2026-12-30T03:15:26.868Z",
