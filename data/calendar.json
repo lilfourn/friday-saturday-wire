@@ -18190,6 +18190,18 @@
         },
         {
           "sport": "Tennis",
+          "date": "2027-01-04",
+          "endDate": "2027-01-10",
+          "title": "ASB Classic",
+          "venue": "Auckland, NZL",
+          "fieldId": "1049/2027",
+          "fieldUrl": "https://www.wtatennis.com/tournaments/1049/auckland/2027/player-list",
+          "athletes": [
+            "Allura Zamarripa"
+          ]
+        },
+        {
+          "sport": "Tennis",
           "date": "2027-01-11",
           "endDate": "2027-01-16",
           "title": "Hobart International",
@@ -21332,8 +21344,8 @@
       "slug": "womens-rowing",
       "current": 564,
       "pending": [
-        177,
-        178
+        178,
+        177
       ],
       "completed": [
         496,

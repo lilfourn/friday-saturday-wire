@@ -3347,16 +3347,20 @@
     "summary": "Arch Manning said a drive with his father after Texas' 27-24 loss to Florida changed his perspective on the season. The Longhorns were 4-2 and Manning had fumbled late, but Steve Sarkisian stayed with him and Texas won its next six. Texas now waits for No. 4 Wake Forest on New Year's Day, with two wins separating the No. 5 seed from the national championship game."
   },
   "8b97a34aca2ad2cd": {
-    "createdAt": "2027-01-02T01:41:23.102Z",
-    "inputHash": "566e94e8020fb226",
+    "createdAt": "2027-01-02T08:16:19.772Z",
+    "inputHash": "49c359ac9b5bf8a3",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
+      "On3",
+      "EssentiallySports",
+      "ClutchPoints",
       "The Big Lead",
       "Longhorns On SI",
-      "Burnt Orange Nation"
+      "Burnt Orange Nation",
+      "HEAVY"
     ],
-    "summary": "The Rose Bowl was postponed Friday after concerns about heavy rain in Pasadena, with Texas and Wake Forest now set to play Saturday afternoon. Steve Sarkisian said the change was the right decision for the safety of fans, players and staff. The game will kick off Saturday at 4 p.m. ET on ABC, and the winner will advance to the Orange Bowl, where top-seeded Georgia awaits."
+    "summary": "The Rose Bowl between Texas and Wake Forest has been postponed after heavy rain and flooding concerns in Pasadena. The game is scheduled for Saturday at 4 p.m. ET on ABC, and the winner will advance to the Orange Bowl against top-seeded Georgia. Steve Sarkisian said he supports the decision because of fan, player and staff safety."
   },
   "8ba0afa45320c1ec": {
     "createdAt": "2026-12-25T00:33:41.998Z",
