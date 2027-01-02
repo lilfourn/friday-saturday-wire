@@ -3389,6 +3389,15 @@
     ],
     "summary": "Kevin Durant responded in a video to former Cavaliers players JR Smith, Kevin Love and Richard Jefferson, who mocked his 2016 decision to sign with the Golden State Warriors on a recent podcast. Patrick Beverley weighed in on Durant's social media comments about Smith's costly mistake in the 2018 NBA Finals."
   },
+  "8bf26262b83749ae": {
+    "createdAt": "2027-01-02T12:37:26.476Z",
+    "inputHash": "469cbbbb7b857334",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "EssentiallySports"
+    ],
+    "summary": "South Carolina and Texas are both unbeaten at 17-0 ahead of their matchup Sunday. South Carolina coach Dawn Staley said her team will try to make it difficult for Texas star Madison Booker to reach her preferred spots on the floor, rather than expecting to stop her completely. Booker averages 20.1 points per game."
+  },
   "8d563e8b98c18e4e": {
     "createdAt": "2026-12-27T22:38:08.118Z",
     "inputHash": "0605122f3b27ae6a",
@@ -3415,6 +3424,23 @@
       "Inside Texas"
     ],
     "summary": "Texas has key roster decisions at every position in its 2027 outlook, with Arch Manning and other potential returners shaping the plan."
+  },
+  "8f33ce3c147c09d4": {
+    "createdAt": "2027-01-02T12:37:26.476Z",
+    "inputHash": "8945f914e1c8bdc4",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY",
+      "Bleacher Report",
+      "On Texas Football",
+      "The Big Lead",
+      "Locked On Longhorns",
+      "Burnt Orange Nation",
+      "Longhorns Wire",
+      "CBS Sports",
+      "TexasLonghorns.com"
+    ],
+    "summary": "The Rose Bowl between No. 5 Texas and No. 4 Wake Forest was postponed because of rain and flooding, moving it from Friday night to Saturday, Jan. 2, at 4 p.m. ET. After tickets fell as low as $56 during the weather concerns, the get-in price jumped to $172 following the postponement and was expected to exceed $200 later Friday."
   },
   "8f4a5d1b8f180342": {
     "createdAt": "2026-12-29T02:28:04.423Z",
@@ -5063,16 +5089,16 @@
     "summary": "Some fans in Austin are changing their Rose Bowl travel plans because of rain concerns. The game between the Longhorns and Wake Forest is still set for Friday."
   },
   "d30bf0b532aae1bc": {
-    "createdAt": "2027-01-01T14:39:46.927Z",
-    "inputHash": "54bc9dffa38253f9",
+    "createdAt": "2027-01-02T12:37:26.476Z",
+    "inputHash": "308f997078acdd81",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Talk 1370",
       "ClutchPoints",
-      "Bleacher Report",
-      "USA TODAY Sports"
+      "USA TODAY Sports",
+      "Bleacher Report"
     ],
-    "summary": "Texas and Wake Forest meet Friday night in Pasadena for a Rose Bowl College Football Playoff quarterfinal, with the winner advancing to the Orange Bowl. Texas is 11-3 and No. 5, while Wake Forest is 12-1 and No. 4, and rain is expected for the game."
+    "summary": "Texas will face Wake Forest in Friday night's Rose Bowl quarterfinal in Pasadena, with the winner advancing to the Orange Bowl. The No. 5 Longhorns are 11-3 and the No. 4 Demon Deacons are 12-1. Quarterback Arch Manning, who was not old enough to see Texas' 2006 Rose Bowl win over Southern California, recently sought advice from Vince Young, who led that victory."
   },
   "d41616cb8b688107": {
     "createdAt": "2026-12-21T22:38:27.706Z",
@@ -5149,20 +5175,18 @@
     "summary": null
   },
   "d61d81a78c9a43c4": {
-    "createdAt": "2027-01-02T04:16:30.736Z",
-    "inputHash": "2f73de00307ebf80",
+    "createdAt": "2027-01-02T12:37:26.476Z",
+    "inputHash": "8b2135f488b5744a",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic",
-      "The Big Lead",
       "Burnt Orange Nation",
       "SB Nation",
       "CBS Sports",
-      "HEAVY",
       "Sporting News",
       "The Sporting News"
     ],
-    "summary": "No. 5 Texas and No. 4 Wake Forest meet January 2 in Pasadena for the last College Football Playoff quarterfinal, with a semifinal berth at stake. The Rose Bowl game was postponed from Friday night to Saturday evening because of weather concerns, and ticket prices skyrocketed."
+    "summary": "Texas and Wake Forest will meet in the Rose Bowl for the last College Football Playoff quarterfinal, with a semifinal spot at stake. The game was postponed because of weather."
   },
   "d659dd862b3a3489": {
     "createdAt": "2026-12-28T22:42:52.906Z",

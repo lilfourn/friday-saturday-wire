@@ -1,5 +1,49 @@
 [
   {
+    "id": "d96a69a2e14f471f",
+    "title": "Rose Bowl postponed for first time ever as flooding hits Texas-Wake Forest CFP quarterfinal",
+    "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-postponed-first-time-120337295.html",
+    "source": "Gridiron Heroics",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T12:03:37.000Z",
+    "snippet": "The Texas Longhorns and Wake Forest Demon Deacons were hours from kicking off in Pasadena, California, when the storm sitting over the area forced their…",
+    "image": {
+      "url": "https://media.zenfs.com/en/gridiron_heroics_307/07ce9a2a4ddb79f50d1fbfae1219eb47.jpg",
+      "width": 2287,
+      "height": 1529
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "d1927312d1cb242f"
+  },
+  {
+    "id": "8bf26262b83749ae",
+    "title": "Dawn Staley Reveals How No. 1 South Carolina Plans to \"Impede\" Madison Booker Ahead of No. 3 Texas Clash",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/dawn-staley-reveals-no-1-114711680.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-womens-basketball/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T11:47:11.000Z",
+    "snippet": "Madison Booker has been one of the toughest players to contain in women’s college basketball this season, and Dawn Staley knows that expecting South Carolina…",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/29a7b07c9a657c2fae1e8becf174bbc1.jpg"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "yahoo-ncaaw",
+    "athletes": [
+      "Madison Booker"
+    ],
+    "clusterId": "8bf26262b83749ae"
+  },
+  {
     "id": "78f3a8ae42692c58",
     "title": "College football best bets for Saturday, Jan. 2: Wake Forest lands upset pick vs. Texas",
     "url": "https://sports.yahoo.com/betting/articles/college-football-best-bets-saturday-113943606.html",
@@ -42,7 +86,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "374f1e0f09f1279f"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "86cf31bfe128010c",
@@ -294,7 +338,7 @@
       "Steve Sarkisian",
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "37fc139a1c8ea2f1",
@@ -629,7 +673,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "17dae971761ce8e7",
@@ -961,7 +1005,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "a8349254f1286557",
@@ -984,7 +1028,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "b1eb8bd16ffc67e5",
@@ -1025,7 +1069,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "b092320f48e0291a",
@@ -1106,7 +1150,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "b10429f026036cf1",
@@ -1129,7 +1173,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "edd3e0796a9db13e",
@@ -1150,7 +1194,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "42a6a4d6f5254fcb",
@@ -1172,7 +1216,7 @@
       "Wake Forest",
       "Alex January"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "cc5da1a6a582565f",
@@ -1211,7 +1255,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "a28978fb5a1fdaf2",
@@ -1316,7 +1360,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "13ded9fa50d0cc35",
@@ -1358,7 +1402,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "acc2f3b1373ccf19",
@@ -1379,7 +1423,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "d1927312d1cb242f",
@@ -1402,7 +1446,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "d1927312d1cb242f"
   },
   {
     "id": "3e24d2b5fd80d250",
@@ -2316,7 +2360,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "96374b9252cd53ae",
@@ -2496,7 +2540,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "2f92e51d496a20e4"
   },
   {
     "id": "7dd6b9928cf4eedb",
@@ -2661,7 +2705,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "a608ff7d05e561a8",
@@ -2846,7 +2890,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "c8c329b4d714f77c",
@@ -3169,7 +3213,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "e2b1ff24408fec57"
+    "clusterId": "26bce4063bbecfb3"
   },
   {
     "id": "19e3e295747a8d19",
@@ -18998,7 +19042,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "137acea2c5fdd9ee"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "48902dd24935385e",
@@ -19765,7 +19809,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "137acea2c5fdd9ee"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -19811,7 +19855,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "137acea2c5fdd9ee"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -20224,7 +20268,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "137acea2c5fdd9ee"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "7bae9731d4845f11",
@@ -20381,7 +20425,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "137acea2c5fdd9ee"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "4c885f7884d39186",
@@ -20454,7 +20498,7 @@
       "Ryan Wingo",
       "Arch Manning"
     ],
-    "clusterId": "137acea2c5fdd9ee"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "a7f8e810f2da4635",
@@ -20667,7 +20711,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "137acea2c5fdd9ee"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "710de55ace487c07",
@@ -21125,56 +21169,6 @@
     ],
     "feedId": "yahoo-ncaaf",
     "clusterId": "22b0a9996d466f8a"
-  },
-  {
-    "id": "137acea2c5fdd9ee",
-    "title": "Arch Manning, Texas Eliminate Boise State, Box Score Player Stats & Highlights from CFP",
-    "url": "https://bleacherreport.com/articles/25547064-arch-manning-texas-eliminate-boise-state-box-score-player-stats-highlights-cfp",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:24:53.000Z",
-    "snippet": "Arch Manning and the Texas Longhorns are heading to the College Football Playoff quarterfinal.",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310754794_large_cropped.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Arch Manning",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "137acea2c5fdd9ee"
-  },
-  {
-    "id": "4c519dcaa4eb1cd0",
-    "title": "Arch Manning, Texas Eliminate Boise State, Box Score Player Stats & Highlights from CFP Playoffs",
-    "url": "https://bleacherreport.com/articles/25547064-arch-manning-texas-eliminate-boise-state-box-score-player-stats-highlights-cfp-playoffs",
-    "source": "Bleacher Report",
-    "sourceHomepage": "https://bleacherreport.com/college-football",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:24:53.000Z",
-    "snippet": "Arch Manning and the Texas Longhorns are heading to the College Football Playoff quarterfinal.",
-    "image": {
-      "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310754794_large_cropped.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bleacher-report",
-    "entities": [
-      "Arch Manning",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "137acea2c5fdd9ee"
   },
   {
     "id": "21dee9a7b90a216e",
