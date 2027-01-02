@@ -1425,14 +1425,14 @@
     ],
     "summary": "Texas quarterback Arch Manning said he felt fine after leading the Longhorns to a 44-18 College Football Playoff win over Boise State, despite playing with bumps and bruises from the SEC Championship Game against Georgia. Manning threw for 248 yards and three touchdowns, and said Texas has two weeks to rest and recover. The Longhorns next face Wake Forest in the Rose Bowl."
   },
-  "376555b45adcd208": {
-    "createdAt": "2026-12-20T00:31:40.430Z",
-    "inputHash": "630e08c0994687db",
+  "37fc139a1c8ea2f1": {
+    "createdAt": "2027-01-02T03:14:29.672Z",
+    "inputHash": "f0b06599518a94be",
     "model": "mistralai/mistral-5-nano",
     "sources": [
-      "USA TODAY Sports"
+      "HEAVY"
     ],
-    "summary": "Arch Manning threw a backward pass in Texas’ first-round College Football Playoff game against Boise State, and Boise linebacker Boen Phelps recovered it for a 49-yard touchdown. The play cut Texas’ lead to 15, with the score 27-12. The mistake came while the broadcast discussed whether Manning could be a first-round NFL draft pick."
+    "summary": "Texas's Rose Bowl quarterfinal against Wake Forest was postponed because of dangerous weather. The Tournament of Roses committee moved the game from Friday night, January 1, to Saturday, January 2, with a 4 p.m. ET kickoff. The 4-seed Longhorns and 5-seed Demon Deacons are playing for a spot in the CFP semifinals."
   },
   "38f44d3f05ab19c3": {
     "createdAt": "2026-12-22T03:08:48.776Z",
@@ -4118,15 +4118,18 @@
     "summary": null
   },
   "ac8fd0e40bfa47ec": {
-    "createdAt": "2027-01-01T18:39:49.061Z",
-    "inputHash": "a47478d302a1f9d1",
+    "createdAt": "2027-01-02T03:14:29.672Z",
+    "inputHash": "5c5fa7f6516a4a0b",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Sports",
+      "AZCentral | The Arizona Republic",
       "Action Network",
-      "Hook 'Em Headlines"
+      "Longhorns Wire",
+      "Hook 'Em Headlines",
+      "The Big Lead"
     ],
-    "summary": "No. 5 Texas faces No. 4 Wake Forest in a College Football Playoff quarterfinal on New Year's Day. Texas is favored for the Rose Bowl game, but its 22 giveaways this season could doom Arch Manning and the Longhorns against the Demon Deacons and Gio Lopez."
+    "summary": "No. 5 Texas is favored over No. 4 Wake Forest in a College Football Playoff quarterfinal at the Rose Bowl. The game will decide a spot in the semifinals, and Texas has 22 giveaways this season."
   },
   "acc2f3b1373ccf19": {
     "createdAt": "2027-01-01T19:39:29.557Z",
