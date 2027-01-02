@@ -1,5 +1,27 @@
 [
   {
+    "id": "78f3a8ae42692c58",
+    "title": "College football best bets for Saturday, Jan. 2: Wake Forest lands upset pick vs. Texas",
+    "url": "https://sports.yahoo.com/betting/articles/college-football-best-bets-saturday-113943606.html",
+    "source": "The Big Lead",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T11:39:43.000Z",
+    "snippet": "A true freshman quarterback, LSU's opt-outs and a sunny Rose Bowl forecast shape the picks for five games.",
+    "image": {
+      "url": "https://media.zenfs.com/en/the_big_lead_articles_114/c51c9c0578edab3b927549fd36d35b75.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Wake Forest",
+      "LSU"
+    ],
+    "clusterId": "78f3a8ae42692c58"
+  },
+  {
     "id": "374f1e0f09f1279f",
     "title": "Rose Bowl on Jan. 2? Why Texas-Wake Forest CFP game is today after torrential rain",
     "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-jan-2-why-110301148.html",
@@ -21153,27 +21175,6 @@
       "Arch Manning"
     ],
     "clusterId": "137acea2c5fdd9ee"
-  },
-  {
-    "id": "a50fbd1f1acb9738",
-    "title": "G6 teams in CFP: Boise State’s blowout loss to Texas continues alarming trend for little guys",
-    "url": "https://sports.yahoo.com/college-football/articles/g6-teams-cfp-boise-state-002435533.html",
-    "source": "The Sporting News",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:24:35.000Z",
-    "snippet": "While the College Football Playoff has made a point of featuring lesser-known schools, it hasn't yet resulted in competitive games.",
-    "image": {
-      "url": "https://media.zenfs.com/en/the_sporting_news_articles_584/528f4ec22a689569fefcedd3d791d8dc"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "a50fbd1f1acb9738"
   },
   {
     "id": "21dee9a7b90a216e",
