@@ -4580,6 +4580,15 @@
     ],
     "summary": "Texas advanced to the College Football Playoff quarterfinals with a 44-18 win over Boise State on Saturday. Arch Manning threw for 248 yards and three touchdowns without an interception, and Steve Sarkisian called him the toughest player he has coached. Texas plays No. 4 Wake Forest at the Rose Bowl on Jan. 1."
   },
+  "becc4badb8de6a87": {
+    "createdAt": "2027-01-02T05:38:11.783Z",
+    "inputHash": "592b48d911756384",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Bleacher Report"
+    ],
+    "summary": "Kevin Durant urged his Rockets teammates to check social media and see how their recent struggles were being perceived. The comments followed Houston's 114-104 loss to the Dallas Mavericks on Friday."
+  },
   "bf0f3700ef7cf040": {
     "createdAt": "2026-12-27T23:37:57.665Z",
     "inputHash": "0def14b892350a85",
