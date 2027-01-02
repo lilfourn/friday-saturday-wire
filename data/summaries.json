@@ -538,6 +538,16 @@
     ],
     "summary": "Texas defensive coordinator Will Muschamp recalled Texas' loss to Alabama in the 2009-10 national championship as he prepares for the Rose Bowl on New Year's Day. The No. 5 seed Longhorns face No. 4 seed Wake Forest, with a College Football Playoff semifinal berth on the line. Muschamp praised Gio Lopez and credited Rob Ezell with tailoring Wake Forest's offense to the player's strengths."
   },
+  "141ca04195eb66d3": {
+    "createdAt": "2027-01-02T00:28:52.885Z",
+    "inputHash": "013cea80e36fb3cb",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Sports",
+      "FanSided"
+    ],
+    "summary": null
+  },
   "14ae5ba9c284caf6": {
     "createdAt": "2026-12-31T19:10:35.682Z",
     "inputHash": "31ef69bd3b19a906",
@@ -3417,17 +3427,6 @@
       "Burnt Orange Nation"
     ],
     "summary": "Texas and Wake Forest were set to meet in the Rose Bowl on Saturday after organizers postponed the game because of heavy rain. The No. 5 Longhorns returned to the Rose Bowl after 16 years, while the No. 4 Demon Deacons entered as ACC champions. ABC was scheduled to air the game at 3:00 p.m. Central."
-  },
-  "9161ac0c2dc78490": {
-    "createdAt": "2026-12-20T08:16:16.607Z",
-    "inputHash": "7c77c48acf7b64ab",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Big Lead",
-      "On Texas Football",
-      "ESPN"
-    ],
-    "summary": "Boise State quarterback Maddux Madsen went to the medical tent after slamming his helmet on the turf in the College Football Playoff game against Texas. He was being evaluated for a concussion, and trainers later took his helmet as he appeared to be done for the day. Boise State trailed 14-0 with six minutes remaining in the first half."
   },
   "91a28b544fe2dd0b": {
     "createdAt": "2027-01-01T17:11:24.584Z",
