@@ -1,5 +1,28 @@
 [
   {
+    "id": "8b97a34aca2ad2cd",
+    "title": "Steve Sarkisian: Postponing Rose Bowl was 'the right decision'",
+    "url": "https://on3.com/news/steve-sarkisian-postponing-rose-bowl-was-right-decision/",
+    "source": "Inside Texas",
+    "sourceHomepage": "https://www.on3.com/teams/texas-longhorns/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T01:33:15.000Z",
+    "snippet": "Following concerns throughout the week about heavy rain in Pasadena, the Rose Bowl has been postponed.",
+    "image": {
+      "url": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2027/01/01192413/On3-steve-sarkisian-hookly.png",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "on3-inside-texas",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "7c26d62249f5a862"
+  },
+  {
     "id": "7d8e558b6598c777",
     "title": "Rose Bowl, CFP Executives Explain Why Game Was Postponed",
     "url": "https://on3.com/teams/texas-longhorns/news/rose-bowl-cfp-executives-explain-why-game-was-postponed/",
@@ -403,7 +426,7 @@
     "publishedAt": "2027-01-01T21:17:03.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/01181657/4fF9WsH.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/01201613/Rhzv9mU.jpg"
     },
     "topics": [
       "texas-football"
@@ -2369,9 +2392,9 @@
     "publishedAt": "2026-12-31T23:01:22.000Z",
     "snippet": "LOS ANGELES (AP) — Arch Manning wasn't old enough to personally witness Texas' landmark Rose Bowl victory in the BCS title game 21 years ago.",
     "image": {
-      "url": "https://www.audacy.com/media-library/cfp-rose-bowl-texas-football.jpg?id=69055976&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/cfp-rose-bowl-texas-football.jpg?id=69055976&width=2000&height=1500&coordinates=278%2C0%2C278%2C0",
+      "width": 2000,
+      "height": 1500
     },
     "topics": [
       "texas-football"
@@ -20832,9 +20855,9 @@
     "publishedAt": "2026-12-20T00:22:43.000Z",
     "snippet": "AUSTIN, Texas (AP) — Two weeks ago, Arch Manning wore a sling on his throwing arm after taking a beating in a loss in the Southeastern Conference title game.",
     "image": {
-      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
-      "width": 1200,
-      "height": 800
+      "url": "https://www.audacy.com/media-library/boise-st-texas-football-668.jpg?id=68967290&width=2000&height=1500&coordinates=111%2C0%2C111%2C0",
+      "width": 2000,
+      "height": 1500
     },
     "topics": [
       "texas-football"
@@ -21194,28 +21217,6 @@
       "Boise State"
     ],
     "clusterId": "d96ae9c114f65092"
-  },
-  {
-    "id": "209d8ef670fdf970",
-    "title": "Social media reacts to Arch Manning’s excellent first half vs. Boise State",
-    "url": "https://www.saturdaydownsouth.com/news/college-football/social-media-reacts-to-arch-mannings-excellent-first-half-vs-boise-state/",
-    "source": "Saturday Down South",
-    "sourceHomepage": "https://www.saturdaydownsouth.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T22:42:12.000Z",
-    "snippet": "Social media had a field day, in a good way, with Arch Manning after the Texas quarterback lit up Boise State in the first half.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-down-south",
-    "entities": [
-      "Arch Manning",
-      "Boise State"
-    ],
-    "athletes": [
-      "Arch Manning"
-    ],
-    "clusterId": "209d8ef670fdf970"
   },
   {
     "id": "21dee9a7b90a216e",
