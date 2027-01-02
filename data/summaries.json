@@ -1043,6 +1043,15 @@
     ],
     "summary": null
   },
+  "26f1ab76f8e3633a": {
+    "createdAt": "2027-01-02T03:41:17.188Z",
+    "inputHash": "4fe1c602a2b44471",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "CBS Austin"
+    ],
+    "summary": "The Rose Bowl game between Texas and Wake Forest has been moved from tonight to tomorrow afternoon, prompting Austin bars and Longhorn fans to adjust their plans."
+  },
   "27918a2725d03139": {
     "createdAt": "2026-12-30T04:16:41.991Z",
     "inputHash": "5fc3331619b42f4b",
@@ -3998,23 +4007,6 @@
       "Inside Texas"
     ],
     "summary": null
-  },
-  "a5767b0284a6f317": {
-    "createdAt": "2026-12-21T23:38:21.874Z",
-    "inputHash": "076d480284843fe2",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "The Spun",
-      "Talk 1370",
-      "Inside Texas",
-      "ClutchPoints",
-      "Inside Texas Football",
-      "HEAVY",
-      "KXAN",
-      "The Daily Texan",
-      "On Texas Football"
-    ],
-    "summary": "No. 5 Texas defeated No. 12 Boise State 44-18 on Saturday in the College Football Playoff first round to advance. Arch Manning threw three touchdown passes to Ryan Wingo, while Boise State lost starting quarterback Maddux Madsen to injury. The Broncos trailed 24-0 at halftime and had earned the final Group of Six playoff berth over schools including USC and Alabama."
   },
   "a608ff7d05e561a8": {
     "createdAt": "2027-01-01T13:38:57.360Z",
