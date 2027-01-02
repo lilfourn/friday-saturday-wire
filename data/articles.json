@@ -1,5 +1,26 @@
 [
   {
+    "id": "86cf31bfe128010c",
+    "title": "Texas’ Steve Sarkisian Sees Silver Lining in Rose Bowl Postponement",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-steve-sarkisian-sees-silver-061428676.html",
+    "source": "HEAVY",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T06:14:28.000Z",
+    "snippet": "Texas Longhorns football coach Steve Sarkisian shares his thoughts on the decision to postpone the Rose Bowl Game for Jan. 2.",
+    "image": {
+      "url": "https://media.zenfs.com/en/heavy_214/c91536a5e9c37155342a7b03d243c360.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
+    ],
+    "clusterId": "7c26d62249f5a862"
+  },
+  {
     "id": "4e588478cac81f4d",
     "title": "Longhorns women’s sports roundup: Mourning Annette Smith-Knight as basketball standout Madison Booker climbs Texas’ scoring list",
     "url": "https://sports.yahoo.com/womens-college-basketball/articles/longhorns-women-sports-roundup-mourning-061150632.html",
@@ -749,7 +770,7 @@
     "publishedAt": "2027-01-01T21:17:03.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/02001035/y8mopIq.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/02021627/TUL0eHa.jpg"
     },
     "topics": [
       "texas-football"
@@ -18246,7 +18267,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "99e8361ec7fd780f",
@@ -18779,7 +18800,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "283994bf85d5b678",
@@ -18925,7 +18946,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -18946,7 +18967,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "91d293f0ea996067",
@@ -18967,7 +18988,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "9be832c2df17b888",
@@ -19054,7 +19075,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "c13cd22415d9fe8d"
   },
   {
     "id": "50f27936732a3b6e",
@@ -19348,7 +19369,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -19688,7 +19709,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "9a8b32e350e640d5",
@@ -19807,7 +19828,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "0e62e6b75caf98a5"
   },
   {
     "id": "a411bdead806db39",
@@ -19951,7 +19972,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "13ee50bfe7974dad",
@@ -19987,7 +20008,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "32f4223f7988c689",
@@ -20065,7 +20086,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "27a00d79fe0a36a3",
@@ -20214,7 +20235,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "d5955069ada2f7d2",
@@ -20422,7 +20443,7 @@
       "Boise State",
       "Steve Sarkisian"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "550afead621bcaf2",
@@ -20440,7 +20461,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "9f4683dfa78f2423",
@@ -20466,7 +20487,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "c4cfc532d189418c",
@@ -20487,7 +20508,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "1def633253971478",
@@ -20527,7 +20548,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "14853e1790c70cae",
@@ -20546,7 +20567,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "eb5862531439b4a5",
@@ -20614,7 +20635,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "f462d7de30e28a09",
@@ -20638,7 +20659,7 @@
       "Steve Sarkisian",
       "Boise State"
     ],
-    "clusterId": "290480d73651afdb"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "a2e1151e55ef54f6",
@@ -20774,7 +20795,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "cbcff0291a650bdd",
@@ -20795,7 +20816,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "87bd11a8ffa870c1",
@@ -20842,7 +20863,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "8a4e96dde2117c4e",
@@ -20866,7 +20887,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "16b644cf2bf933c3",
@@ -20992,7 +21013,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "708f7cd12a94faa1"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -21144,7 +21165,7 @@
       "Derrek Cooper",
       "Boise State"
     ],
-    "clusterId": "b4cc5b50510d462a"
+    "clusterId": "a4fb55460d323e50"
   },
   {
     "id": "aba9ec66fb859e3b",
@@ -21166,27 +21187,6 @@
       "Boise State"
     ],
     "clusterId": "aba9ec66fb859e3b"
-  },
-  {
-    "id": "b4cc5b50510d462a",
-    "title": "5 Instant Takeaways From Texas’ College Football Playoff Win Over Boise State",
-    "url": "https://www.si.com/college/texas/football/5-instant-takeaways-from-texas-college-football-playoff-win-over-boise-state",
-    "source": "Longhorns On SI",
-    "sourceHomepage": "https://www.si.com/college/texas",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:23:06.000Z",
-    "snippet": "The Texas Longhorns are moving on in the College Football Playoff after taking care of business against Boise State.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2892,h_1626,x_229,y_129/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01ma8ahqvmnepjh2j92x.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "si-longhorns",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "b4cc5b50510d462a"
   },
   {
     "id": "21dee9a7b90a216e",
