@@ -1,5 +1,23 @@
 [
   {
+    "id": "05fd94bace14d408",
+    "title": "Texas to host Rose Bowl watch party at Moody Center ahead of Florida basketball game",
+    "url": "https://www.kxan.com/sports-general/horns-report/texas-to-host-rose-bowl-watch-party-at-moody-center-ahead-of-florida-basketball-game/",
+    "source": "KXAN",
+    "sourceHomepage": "https://www.kxan.com/sports-general/horns-report/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T04:46:24.000Z",
+    "snippet": "Longhorns fans can get an early start at Moody Center on Saturday, with doors opening at 2 p.m. CT and happy hour concession prices available ahead of the…",
+    "image": {
+      "url": "https://www.kxan.com/wp-content/uploads/sites/40/2025/11/IMG_0277.jpg?w=900"
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "kxan-horns-report",
+    "clusterId": "05fd94bace14d408"
+  },
+  {
     "id": "2760e104e459a7a6",
     "title": "Texas Faces Unusual College Football Playoff Situation Following Georgia’s Victory",
     "url": "https://sports.yahoo.com/college-football/articles/texas-faces-unusual-college-football-040616025.html",
@@ -73,6 +91,27 @@
     "entities": [
       "Steve Sarkisian",
       "Wake Forest"
+    ],
+    "clusterId": "7c26d62249f5a862"
+  },
+  {
+    "id": "ef78267ae38fe7c9",
+    "title": "Steve Sarkisian Makes Feelings Clear on Postponed Rose Bowl Game as Fans Forced to Make Tough Decision",
+    "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-makes-feelings-clear-032334551.html",
+    "source": "EssentiallySports",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T03:23:34.000Z",
+    "snippet": "Heavy rain and flooding in Pasadena forced Rose Bowl officials to postpone Friday’s College Football Playoff quarterfinal between No. 5 Texas and No.",
+    "image": {
+      "url": "https://media.zenfs.com/en/essentiallysports_articles_591/17e040dea70de8685bac165d0ec693a6.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian"
     ],
     "clusterId": "7c26d62249f5a862"
   },
@@ -647,7 +686,7 @@
     "publishedAt": "2027-01-01T21:17:03.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/01221027/saVaeXJ.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/02001035/y8mopIq.jpg"
     },
     "topics": [
       "texas-football"
@@ -18823,7 +18862,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -18844,7 +18883,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "91d293f0ea996067",
@@ -18865,7 +18904,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "9be832c2df17b888",
@@ -19246,7 +19285,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -19567,7 +19606,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -19613,7 +19652,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -19705,7 +19744,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "0e62e6b75caf98a5"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "a411bdead806db39",
@@ -19885,7 +19924,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "32f4223f7988c689",
@@ -19963,7 +20002,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "27a00d79fe0a36a3",
@@ -20338,7 +20377,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "9f4683dfa78f2423",
@@ -20385,7 +20424,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "1def633253971478",
@@ -20512,7 +20551,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "f462d7de30e28a09",
@@ -20672,7 +20711,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "cbcff0291a650bdd",
@@ -20693,7 +20732,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "87bd11a8ffa870c1",
@@ -20830,7 +20869,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "076148992e415e99"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "5143f1a578970634",
@@ -20890,7 +20929,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -21084,7 +21123,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "2e99721dec39f724",
@@ -21112,7 +21151,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -21130,7 +21169,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "53074b291b71d183",
@@ -21153,50 +21192,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "31a2c63e044c4694"
-  },
-  {
-    "id": "1e43d455b00e45f9",
-    "title": "Texas breezes by Boise State in first round of College Football Playoff",
-    "url": "https://www.kvue.com/article/sports/ncaa/longhorns/texas-longhorns-boise-state-broncos-college-football-playoff-final-score-recap-arch-manning/269-bd90499a-593b-4f2c-ae8e-f5ca1a02f0f4",
-    "source": "KVUE",
-    "sourceHomepage": "https://www.kvue.com/longhorns",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:19:49.000Z",
-    "snippet": "With the win, the Longhorns move on to the quarterfinal round where they will face No. 4 seed Wake Forest in the Rose Bowl on New Year's Day.",
-    "image": {
-      "url": "https://media.tegna-media.com/assets/KVUE/images/fcec005f-482d-46c5-b9ac-6adae78606e5/20261219T234605/fcec005f-482d-46c5-b9ac-6adae78606e5_750x422.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "kvue-longhorns",
-    "entities": [
-      "Boise State",
-      "Wake Forest"
-    ],
-    "clusterId": "31a2c63e044c4694"
-  },
-  {
-    "id": "31a2c63e044c4694",
-    "title": "4 winners and 2 lucky losers from the Texas Longhorns' demolition of the Boise State Broncos",
-    "url": "https://hookemheadlines.com/4-winners-and-2-lucky-losers-from-texas-longhorns-demolition-of-boise-state-broncos",
-    "source": "Hook 'Em Headlines",
-    "sourceHomepage": "https://hookemheadlines.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:19:39.000Z",
-    "snippet": "The Texas Longhorns are moving on to the second round of the College Football Playoff after blowing out the Boise State Broncos.",
-    "image": {
-      "url": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3185,h_1791,x_0,y_146/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01ma868b1phg33a815tn.jpg"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "hookem-headlines",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "31a2c63e044c4694"
+    "clusterId": "53074b291b71d183"
   },
   {
     "id": "21dee9a7b90a216e",

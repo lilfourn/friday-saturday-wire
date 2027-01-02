@@ -132,6 +132,15 @@
     ],
     "summary": "Sunday's NFL games bring key absences and stakes in the race for the No. 1 overall pick. The Falcons will be without Bijan Robinson and Drake London against Tampa Bay, which also lacks Bucky Irving. The Chargers and Dolphins face off, and the loser stands to gain ground in the race for the No. 1 pick."
   },
+  "05fd94bace14d408": {
+    "createdAt": "2027-01-02T05:12:38.031Z",
+    "inputHash": "21fbd5dba2f1172b",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "KXAN"
+    ],
+    "summary": "Texas fans can gather at Moody Center for a Rose Bowl watch party ahead of the men's basketball game against Florida. Doors open Saturday at 2 p.m. CT, with happy hour concession prices."
+  },
   "06e18ba6e732f381": {
     "createdAt": "2026-12-31T00:30:15.121Z",
     "inputHash": "fc83b88d41cca4bd",
