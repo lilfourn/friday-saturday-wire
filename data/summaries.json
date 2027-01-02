@@ -2770,19 +2770,20 @@
     "summary": "Bill Simmons floated a hypothetical trade sending Rockets Kevin Durant and Steven Adams for Jaylen Brown, and argued the Rockets would take an on-court production downgrade. He cited Durant’s greater efficiency and 40.8% shooting from 3-point range since 2021-22. Durant is owed $43.9 million this season, compared with Brown’s $57.1 million."
   },
   "75d1c97b7a2fa4c3": {
-    "createdAt": "2027-01-01T21:41:17.882Z",
-    "inputHash": "a7e3eb61af9e543f",
+    "createdAt": "2027-01-02T04:16:30.736Z",
+    "inputHash": "333a27d8c0d403d6",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
       "Yardbarker",
-      "CBS Sports",
       "Longhorns On SI",
+      "CBS Sports",
       "Longhorns Wire",
-      "Action Network",
-      "Inside Texas Football"
+      "Inside Texas Football",
+      "The Sporting News",
+      "Sporting News"
     ],
-    "summary": "The Rose Bowl between Texas and Wake Forest has been postponed because of safety concerns over the weather. The College Football Playoff quarterfinal will now be played Saturday at 3:00 p.m. CT, or 4:00 p.m. EST, on ABC."
+    "summary": "The Rose Bowl between Texas and Wake Forest has been moved to Saturday at 3:00 PM CT because of severe weather and safety concerns. Steve Sarkisian supports the postponement and says the safety of players, teams, fans and everyone involved is the top priority."
   },
   "75f914d72bf2e006": {
     "createdAt": "2026-12-20T23:39:35.884Z",
@@ -4211,6 +4212,15 @@
     ],
     "summary": null
   },
+  "b1eb8bd16ffc67e5": {
+    "createdAt": "2027-01-02T04:16:30.736Z",
+    "inputHash": "953d0b96f6318bd0",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Orangebloods"
+    ],
+    "summary": null
+  },
   "b215d83a7d0994a4": {
     "createdAt": "2027-01-01T12:17:42.405Z",
     "inputHash": "b8e97ebe78ee43f5",
@@ -5093,15 +5103,20 @@
     "summary": null
   },
   "d61d81a78c9a43c4": {
-    "createdAt": "2027-01-01T21:41:17.882Z",
-    "inputHash": "d8b9ae5496f8e10b",
+    "createdAt": "2027-01-02T04:16:30.736Z",
+    "inputHash": "2f73de00307ebf80",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "The Athletic",
+      "The Big Lead",
       "Burnt Orange Nation",
-      "SB Nation"
+      "SB Nation",
+      "CBS Sports",
+      "HEAVY",
+      "Sporting News",
+      "The Sporting News"
     ],
-    "summary": "No. 5 Texas faces No. 4 Wake Forest in a College Football Playoff quarterfinal on January 2. Texas returns to the Rose Bowl after 16 years, and the Pasadena game is wet."
+    "summary": "No. 5 Texas and No. 4 Wake Forest meet January 2 in Pasadena for the last College Football Playoff quarterfinal, with a semifinal berth at stake. The Rose Bowl game was postponed from Friday night to Saturday evening because of weather concerns, and ticket prices skyrocketed."
   },
   "d659dd862b3a3489": {
     "createdAt": "2026-12-28T22:42:52.906Z",

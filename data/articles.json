@@ -1,5 +1,27 @@
 [
   {
+    "id": "8f9b71665c046217",
+    "title": "Texas’ Steve Sarkisian breaks down how Longhorns managed last-minute Rose Bowl delay",
+    "url": "https://sports.yahoo.com/college-football/articles/texas-steve-sarkisian-breaks-down-033421209.html",
+    "source": "ClutchPoints",
+    "sourceHomepage": "https://sports.yahoo.com/college-football/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T03:34:21.000Z",
+    "snippet": "When news broke that the Rose Bowl showdown between the Texas Longhorns and Wake Forest Demon Deacons was officially postponed due to rain, it set up a…",
+    "image": {
+      "url": "https://media.zenfs.com/en/clutchpoints_articles_939/ce2b28249d491b6efc418f4b8457f426.jpg_up.jpg"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "yahoo-ncaaf",
+    "entities": [
+      "Steve Sarkisian",
+      "Wake Forest"
+    ],
+    "clusterId": "7c26d62249f5a862"
+  },
+  {
     "id": "c9114afc7450532c",
     "title": "Texas' Steve Sarkisian Reacts to Rose Bowl Postponement, Talks Adjustments for CFP vs. Wake Forest",
     "url": "https://bleacherreport.com/articles/25551992-texas-steve-sarkisian-reacts-rose-bowl-postponement-talks-adjustments-cfp-vs-wake-forest",
@@ -710,6 +732,26 @@
       "Wake Forest"
     ],
     "clusterId": "be79896efb14ce00"
+  },
+  {
+    "id": "b1eb8bd16ffc67e5",
+    "title": "Texas basketball vs #8 Florida preview",
+    "url": "https://www.orangebloods.com/2027/01/01/texas-basketball-vs-8-florida-preview/",
+    "source": "Orangebloods",
+    "sourceHomepage": "https://www.orangebloods.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-01T20:00:00.000Z",
+    "snippet": "Catch the Texas basketball game against Florida on January 2, 2027.",
+    "image": {
+      "url": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/21121910/OB-Headline-picture-template-11.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "topics": [
+      "texas-athletics"
+    ],
+    "feedId": "orangebloods",
+    "clusterId": "b1eb8bd16ffc67e5"
   },
   {
     "id": "dfa9b58309f4b5e2",
@@ -18726,7 +18768,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "703a94e0fc4e69d0",
@@ -18747,7 +18789,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "703a94e0fc4e69d0"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "91d293f0ea996067",
@@ -18768,7 +18810,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "703a94e0fc4e69d0"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "9be832c2df17b888",
@@ -19149,7 +19191,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "7824b4cc490b46e2",
@@ -19470,7 +19512,7 @@
     "athletes": [
       "Ryan Wingo"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "c21ca31c0ee8644b",
@@ -19516,7 +19558,7 @@
       "Arch Manning",
       "Ryan Wingo"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "a4fb9839c8ba8912",
@@ -19788,7 +19830,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "32f4223f7988c689",
@@ -19866,7 +19908,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "27a00d79fe0a36a3",
@@ -20241,7 +20283,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "9f4683dfa78f2423",
@@ -20288,7 +20330,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "1def633253971478",
@@ -20415,7 +20457,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "f462d7de30e28a09",
@@ -20733,7 +20775,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "076148992e415e99"
   },
   {
     "id": "5143f1a578970634",
@@ -20793,7 +20835,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "22b0a9996d466f8a",
@@ -20987,7 +21029,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "2e99721dec39f724",
@@ -21015,7 +21057,7 @@
     "athletes": [
       "Arch Manning"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "75ca8a977aec8a52",
@@ -21033,7 +21075,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "53074b291b71d183",
@@ -21056,7 +21098,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "1e43d455b00e45f9",
@@ -21078,7 +21120,7 @@
       "Boise State",
       "Wake Forest"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "31a2c63e044c4694",
@@ -21099,7 +21141,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "de54daf3980fe9b7",
@@ -21146,7 +21188,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "74dd451f2304489b",
@@ -21167,51 +21209,7 @@
     "entities": [
       "Boise State"
     ],
-    "clusterId": "d9f40a9cc0280d0a"
-  },
-  {
-    "id": "d9f40a9cc0280d0a",
-    "title": "Boise State vs Texas: Winners, Losers from Longhorns’ Up-and-Down 44-18 Win Over Broncos",
-    "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-winners-001931151.html",
-    "source": "Sportsnaut",
-    "sourceHomepage": "https://sports.yahoo.com/college-football/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:19:31.000Z",
-    "snippet": "The Boise State Broncos took the field at DKR-Texas Memorial Stadium on Saturday as a massive underdog against the Texas […]",
-    "image": {
-      "url": "https://media.zenfs.com/en/sportsnaut_articles_397/3ea5d58bc35e0a20d82d1b302fbdbb09.jpg",
-      "width": 2560,
-      "height": 1706
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "yahoo-ncaaf",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "d9f40a9cc0280d0a"
-  },
-  {
-    "id": "ae8f291abc375c06",
-    "title": "No. 5 Texas 44, Boise State 18: Longhorns take care of business to advance in the College Football Playoff",
-    "url": "https://www.burntorangenation.com/texas-longhorns-football/109186/texas-longhorns-boise-state-broncos-final-score-highlights-injuries",
-    "source": "Burnt Orange Nation",
-    "sourceHomepage": "https://www.burntorangenation.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-20T00:18:41.000Z",
-    "snippet": "AUSTIN — Since beating the Florida State Seminoles in 2019, the Boise State Broncos have gone winless against power conference opponents, an 11-game slide head…",
-    "image": {
-      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2310740734.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "bon-football",
-    "entities": [
-      "Boise State"
-    ],
-    "clusterId": "ae8f291abc375c06"
+    "clusterId": "0ccb2209c96a5464"
   },
   {
     "id": "21dee9a7b90a216e",
