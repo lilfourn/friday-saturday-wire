@@ -1052,6 +1052,15 @@
     ],
     "summary": "The Rose Bowl game between Texas and Wake Forest has been moved from tonight to tomorrow afternoon, prompting Austin bars and Longhorn fans to adjust their plans."
   },
+  "2760e104e459a7a6": {
+    "createdAt": "2027-01-02T04:38:53.790Z",
+    "inputHash": "5c6db041106907df",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "SEC Country"
+    ],
+    "summary": "Texas faces Wake Forest Saturday in a rescheduled Rose Bowl that will determine the final College Football Playoff semifinalist. The fifth-seeded Longhorns will play fourth-seeded Wake Forest, with the game moved from New Year’s Day because of severe weather and flooding concerns in Southern California. The winner faces Georgia on Jan. 14 after the Bulldogs beat BYU 31-15 Friday to secure an Orange Bowl berth."
+  },
   "27918a2725d03139": {
     "createdAt": "2026-12-30T04:16:41.991Z",
     "inputHash": "5fc3331619b42f4b",
@@ -4499,6 +4508,15 @@
     ],
     "summary": "Texas tight end Michael Masunas will return for a sixth year of eligibility after being injured in 2024 and playing in only four games. He caught eight passes for 79 yards from 13 targets last season and will give Texas another experienced blocker in Steve Sarkisian's offense. Fellow tight end Spencer Shannon also has another year of eligibility."
   },
+  "bd70804b3bb1399a": {
+    "createdAt": "2027-01-02T04:38:53.790Z",
+    "inputHash": "aba5d1f033d2be17",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "HEAVY"
+    ],
+    "summary": "Clemson wide receiver Bryant Wesco Jr. plans to enter the transfer portal, with Texas among five landing spots listed for him. The Texas native led Clemson with 58 catches for 672 yards this season and has two years of eligibility remaining. On3 estimates his NIL value at $600K, while Texas receivers Cam Coleman and Ryan Wingo are both eligible for the 2027 NFL draft."
+  },
   "bd93953a524727b4": {
     "createdAt": "2026-12-20T23:13:13.447Z",
     "inputHash": "cca20d3caa802199",
@@ -5306,17 +5324,6 @@
       "Inside Texas"
     ],
     "summary": "Goodyear (Ariz.) Desert Edge safety Jaelyn Easterling-Flores is set to announce his decision January 9 at the Navy All-American Bowl."
-  },
-  "de54daf3980fe9b7": {
-    "createdAt": "2026-12-21T17:39:56.967Z",
-    "inputHash": "196e211be67e875a",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "FanSided",
-      "Athlon Sports",
-      "On Texas Football"
-    ],
-    "summary": "Texas beat Boise State 44-18 on Saturday to reach the College Football Playoff quarterfinals. The Longhorns will face No. 4 Wake Forest in the Rose Bowl on New Year's Day, with Arch Manning throwing for 248 yards and three touchdowns in the win. A Rose Bowl victory would put Texas two wins from the national title, followed by the Orange Bowl on Jan. 14 against the Peach Bowl winner."
   },
   "de885dc6b58f9f31": {
     "createdAt": "2026-12-30T19:38:23.837Z",
