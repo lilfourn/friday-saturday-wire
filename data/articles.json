@@ -1,5 +1,47 @@
 [
   {
+    "id": "1ff50a505fb4f114",
+    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/what-time-rose-bowl-channel-schedule-stream-wake-forest-texas-cfp/eb9402f7df10deac5ff91372",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-02T13:13:01.000Z",
+    "snippet": "Here's when and where to watch Wake vs. Texas after the Rose Bowl was postponed due to weather.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR%202.jpg?itok=a_h1gLvE"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "84686b1f9b734b84"
+  },
+  {
+    "id": "2ff4770b302f7845",
+    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
+    "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
+    "source": "Sporting News",
+    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
+    "kind": "article",
+    "publishedAt": "2027-01-02T13:13:01.000Z",
+    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
+    "image": {
+      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR.jpg?itok=xFalLDqL"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "sporting-news",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "84686b1f9b734b84"
+  },
+  {
     "id": "d96a69a2e14f471f",
     "title": "Rose Bowl postponed for first time ever as flooding hits Texas-Wake Forest CFP quarterfinal",
     "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-postponed-first-time-120337295.html",
@@ -20,7 +62,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "8bf26262b83749ae",
@@ -86,7 +128,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "86cf31bfe128010c",
@@ -338,7 +380,7 @@
       "Steve Sarkisian",
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "7c26d62249f5a862"
   },
   {
     "id": "37fc139a1c8ea2f1",
@@ -488,7 +530,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "7d8e558b6598c777"
+    "clusterId": "769f689b7353c11f"
   },
   {
     "id": "9d56282131ef984c",
@@ -571,27 +613,6 @@
     "clusterId": "e3bd6bfc75b5d1aa"
   },
   {
-    "id": "2ff4770b302f7845",
-    "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-wake-forest-texas-channel-stream-time-schedule-cfp/48be179ee2169dbc41837872",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2027-01-02T00:28:01.000Z",
-    "snippet": "Here's everything you need to know about Wake Forest vs. Texas, including TV channel and streaming options for the Rose Bowl.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR.jpg?itok=xFalLDqL"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "be79896efb14ce00"
-  },
-  {
     "id": "487bc5918b71d755",
     "title": "Where to watch Wake Forest vs. Texas: Channel, live stream, time, TV schedule for Rose Bowl CFP game",
     "url": "https://sports.yahoo.com/college-football/articles/where-watch-wake-forest-vs-110001857.html",
@@ -610,28 +631,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
-  },
-  {
-    "id": "1ff50a505fb4f114",
-    "title": "What time is the Rose Bowl today? TV channel, schedule, live stream to watch Wake Forest vs. Texas in CFP",
-    "url": "https://www.sportingnews.com/us/ncaa-football/news/what-time-rose-bowl-channel-schedule-stream-wake-forest-texas-cfp/eb9402f7df10deac5ff91372",
-    "source": "Sporting News",
-    "sourceHomepage": "https://www.sportingnews.com/us/ncaa-football",
-    "kind": "article",
-    "publishedAt": "2027-01-02T00:27:01.000Z",
-    "snippet": "Here's when and where to watch Wake vs. Texas after the Rose Bowl was postponed due to weather.",
-    "image": {
-      "url": "https://library.sportingnews.com/styles/thumbnail/s3/2026-12/CFP%20Wake%20Forest%20vs.%20Texas%20Rose%20Bowl%20FTR%202.jpg?itok=a_h1gLvE"
-    },
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "sporting-news",
-    "entities": [
-      "Wake Forest"
-    ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "f0a15365bca4c4df",
@@ -652,7 +652,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "8f33ce3c147c09d4",
@@ -673,7 +673,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "17dae971761ce8e7",
@@ -889,7 +889,7 @@
     "publishedAt": "2027-01-01T21:17:03.000Z",
     "snippet": "Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.",
     "image": {
-      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/02061041/D8iMz9Q.jpg"
+      "url": "https://static01.nyt.com/athletic/uploads/wp/2027/01/02080956/HYojSKT.jpg"
     },
     "topics": [
       "texas-football"
@@ -899,7 +899,7 @@
       "Wake Forest",
       "Alex January"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "0f9a9ff9e75c4e55"
   },
   {
     "id": "7c26d62249f5a862",
@@ -1005,7 +1005,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "a8349254f1286557",
@@ -1028,7 +1028,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "b1eb8bd16ffc67e5",
@@ -1069,7 +1069,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "b092320f48e0291a",
@@ -1108,7 +1108,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "0f9a9ff9e75c4e55"
   },
   {
     "id": "9075873aea4724c2",
@@ -1129,7 +1129,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "0f9a9ff9e75c4e55"
   },
   {
     "id": "5acbb923bc9db17d",
@@ -1150,7 +1150,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "b10429f026036cf1",
@@ -1173,7 +1173,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "edd3e0796a9db13e",
@@ -1194,7 +1194,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "42a6a4d6f5254fcb",
@@ -1216,7 +1216,7 @@
       "Wake Forest",
       "Alex January"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "769f689b7353c11f"
   },
   {
     "id": "cc5da1a6a582565f",
@@ -1255,7 +1255,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "a28978fb5a1fdaf2",
@@ -1360,7 +1360,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "13ded9fa50d0cc35",
@@ -1381,7 +1381,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "241bec37dd74fa51",
@@ -1402,7 +1402,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "acc2f3b1373ccf19",
@@ -1423,7 +1423,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "d1927312d1cb242f",
@@ -1446,7 +1446,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "d1927312d1cb242f"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "3e24d2b5fd80d250",
@@ -2099,7 +2099,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "84686b1f9b734b84"
   },
   {
     "id": "2aac71022abeb9f1",
@@ -2269,7 +2269,7 @@
     "entities": [
       "Wake Forest"
     ],
-    "clusterId": "be79896efb14ce00"
+    "clusterId": "0153a7d3a56c7262"
   },
   {
     "id": "be79896efb14ce00",

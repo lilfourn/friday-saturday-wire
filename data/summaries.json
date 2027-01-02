@@ -1654,21 +1654,16 @@
     "summary": "Carolina Panthers running back Chuba Hubbard addressed his surprise Pro Bowl omission. He ranked second in the NFC with 1,478 rushing yards and 18 rushing touchdowns."
   },
   "42a6a4d6f5254fcb": {
-    "createdAt": "2027-01-02T01:41:23.102Z",
-    "inputHash": "272657a97eeacde8",
+    "createdAt": "2027-01-02T13:38:21.404Z",
+    "inputHash": "854eb234f82b2d0e",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "TexasLonghorns.com",
-      "CBS Sports",
-      "CBS Austin",
-      "Longhorns Wire",
-      "Hook 'Em Headlines",
-      "FOX 7 Austin",
-      "The Big Lead",
-      "Burnt Orange Nation",
-      "Locked On Longhorns"
+      "KXAN",
+      "Inside Texas",
+      "FOX 7 Austin"
     ],
-    "summary": "Texas' College Football Playoff quarterfinal against Wake Forest at the Rose Bowl has been postponed because of heavy rainfall and flooding. The game is now set for 1 p.m. PT/3 p.m. CT on Saturday, January 2."
+    "summary": "Texas and Wake Forest will now play their College Football Playoff quarterfinal at the Rose Bowl on Saturday, January 2, because severe weather forced a postponement. The game is set for 1 p.m. PT/3 p.m. CT."
   },
   "42f8a532761a198a": {
     "createdAt": "2026-12-30T19:38:23.837Z",
@@ -2797,8 +2792,8 @@
     "summary": "Bill Simmons floated a hypothetical trade sending Rockets Kevin Durant and Steven Adams for Jaylen Brown, and argued the Rockets would take an on-court production downgrade. He cited Durant’s greater efficiency and 40.8% shooting from 3-point range since 2021-22. Durant is owed $43.9 million this season, compared with Brown’s $57.1 million."
   },
   "75d1c97b7a2fa4c3": {
-    "createdAt": "2027-01-02T04:16:30.736Z",
-    "inputHash": "333a27d8c0d403d6",
+    "createdAt": "2027-01-02T13:38:21.404Z",
+    "inputHash": "29d1aee3f4b739fc",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "Inside Texas",
@@ -2807,10 +2802,9 @@
       "CBS Sports",
       "Longhorns Wire",
       "Inside Texas Football",
-      "The Sporting News",
-      "Sporting News"
+      "The Sporting News"
     ],
-    "summary": "The Rose Bowl between Texas and Wake Forest has been moved to Saturday at 3:00 PM CT because of severe weather and safety concerns. Steve Sarkisian supports the postponement and says the safety of players, teams, fans and everyone involved is the top priority."
+    "summary": "Texas and Wake Forest's Rose Bowl game has been postponed because of weather safety concerns. The College Football Playoff quarterfinal will be played Saturday at 4 p.m. EST on ABC after heavy rain and flash flood warnings in Los Angeles."
   },
   "75f914d72bf2e006": {
     "createdAt": "2026-12-20T23:39:35.884Z",
@@ -4155,18 +4149,15 @@
     "summary": null
   },
   "ac8fd0e40bfa47ec": {
-    "createdAt": "2027-01-02T03:14:29.672Z",
-    "inputHash": "5c5fa7f6516a4a0b",
+    "createdAt": "2027-01-02T13:38:21.404Z",
+    "inputHash": "e9759a105aa14e2c",
     "model": "mistralai/mistral-5-nano",
     "sources": [
       "CBS Sports",
-      "AZCentral | The Arizona Republic",
       "Action Network",
-      "Longhorns Wire",
-      "Hook 'Em Headlines",
-      "The Big Lead"
+      "Hook 'Em Headlines"
     ],
-    "summary": "No. 5 Texas is favored over No. 4 Wake Forest in a College Football Playoff quarterfinal at the Rose Bowl. The game will decide a spot in the semifinals, and Texas has 22 giveaways this season."
+    "summary": "No. 5 Texas and No. 4 Wake Forest meet in the College Football Playoff quarterfinal at the Rose Bowl on New Year's Day. Texas is favored, and a semifinal spot is at stake."
   },
   "acc2f3b1373ccf19": {
     "createdAt": "2027-01-01T19:39:29.557Z",
