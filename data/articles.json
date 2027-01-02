@@ -1,5 +1,26 @@
 [
   {
+    "id": "da5c8990823c75aa",
+    "title": "Why the Rose Bowl postponement decision came so late",
+    "url": "https://www.burntorangenation.com/texas-longhorns-football/109733/rose-bowl-postponement-decision-tickets",
+    "source": "Burnt Orange Nation",
+    "sourceHomepage": "https://www.burntorangenation.com/",
+    "kind": "article",
+    "publishedAt": "2027-01-02T02:21:01.000Z",
+    "snippet": "In the aftermath of the Rose Bowl postponing Friday’s College Football Playoff quarterfinals between the No. 5 Texas Longhorns and the No. 4 Wake Forest Demon…",
+    "image": {
+      "url": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2027/01/gettyimages-2311800746.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    "topics": [
+      "texas-football"
+    ],
+    "feedId": "bon-football",
+    "entities": [
+      "Wake Forest"
+    ],
+    "clusterId": "da5c8990823c75aa"
+  },
+  {
     "id": "daa634c997b64efa",
     "title": "Soccer superstar Erling Haaland says Texas BBQ reigns supreme",
     "url": "https://www.kvue.com/article/sports/soccer/soccer-superstar-erling-haaland-says-texas-bbq-reigns-supreme-terry-blacks/287-f46b9816-1b6c-4b75-b8b0-7c2be3a6172a",
@@ -21187,28 +21208,6 @@
       "Arch Manning"
     ],
     "clusterId": "376555b45adcd208"
-  },
-  {
-    "id": "e8e4cb4ab42548a8",
-    "title": "Hat trick: Ryan Wingo puts Boise State to bed with another touchdown",
-    "url": "https://www.saturdaydownsouth.com/news/college-football/hat-trick-ryan-wingo-puts-boise-state-to-bed-with-another-touchdown/",
-    "source": "Saturday Down South",
-    "sourceHomepage": "https://www.saturdaydownsouth.com/",
-    "kind": "article",
-    "publishedAt": "2026-12-19T23:56:00.000Z",
-    "snippet": "Ryan Wingo cannot be stopped.",
-    "topics": [
-      "texas-football"
-    ],
-    "feedId": "saturday-down-south",
-    "entities": [
-      "Ryan Wingo",
-      "Boise State"
-    ],
-    "athletes": [
-      "Ryan Wingo"
-    ],
-    "clusterId": "e8e4cb4ab42548a8"
   },
   {
     "id": "21dee9a7b90a216e",

@@ -5206,6 +5206,15 @@
     ],
     "summary": "Texas has six players listed as out for its Rose Bowl quarterfinal against Wake Forest. The initial College Football Playoff availability report names running back Hollywood Smothers, offensive tackles Trevor Goosby and Andre Cojoe, tight end Nick Townsend, defensive tackle Hero Kanu and defensive back Kobe Black. The No. 5 Longhorns and No. 4 Demon Deacons play Friday, January 1."
   },
+  "da5c8990823c75aa": {
+    "createdAt": "2027-01-02T02:38:10.005Z",
+    "inputHash": "f89f2261d82d9934",
+    "model": "mistralai/mistral-5-nano",
+    "sources": [
+      "Burnt Orange Nation"
+    ],
+    "summary": "The Rose Bowl postponed Friday’s College Football Playoff quarterfinal between No. 5 Texas and No. 4 Wake Forest hours before kickoff. Organizers said initial forecasts expected the storm to ease by New Year’s Day afternoon, but another forecast storm band, overnight and morning rainfall and flooding led them to change course. Fans who bought tickets through Ticketmaster or the Tournament of Roses must request refunds before 1 p.m. Pacific Saturday."
+  },
   "daa634c997b64efa": {
     "createdAt": "2027-01-02T02:16:50.685Z",
     "inputHash": "421649db844aa3df",
@@ -5583,15 +5592,6 @@
       "Yahoo Sports"
     ],
     "summary": "Cleveland center Jarrett Allen wore high-top Converse Chuck Taylors against the Washington Wizards on Sunday. Allen recorded 16 points and 10 rebounds in Cleveland's 123-104 win. The victory was Cleveland's second over Washington in four days and gave the Cavs four straight wins."
-  },
-  "e8e4cb4ab42548a8": {
-    "createdAt": "2026-12-20T01:12:28.973Z",
-    "inputHash": "70dd5b2c35f8be89",
-    "model": "mistralai/mistral-5-nano",
-    "sources": [
-      "Saturday Down South"
-    ],
-    "summary": null
   },
   "e939114bed82489c": {
     "createdAt": "2026-12-29T00:35:06.873Z",
